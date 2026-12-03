@@ -1,0 +1,1323 @@
+1
+00:00:07,820 --> 00:00:11,640
+A Ética dos Hackers e o Espírito da Era da Informação
+
+2
+00:00:11,640 --> 00:00:13,240
+Capítulo 3
+
+3
+00:00:13,240 --> 00:00:15,260
+O motivo é dinheiro
+
+4
+00:00:16,610 --> 00:00:18,710
+A Ética do Dinheiro
+
+5
+00:00:20,230 --> 00:00:28,130
+Como já foi visto, a ética dos hackers é uma ética de trabalho que desafia a ética predominante do protestantismo.
+
+6
+00:00:28,730 --> 00:00:32,189
+É fácil concordar com os hackers na questão do desafio ao trabalho.
+
+7
+00:00:32,650 --> 00:00:38,870
+Na verdade, embora a ética protestante do trabalho ainda tenha um forte apelo sobre a economia da informação,
+
+8
+00:00:39,170 --> 00:00:44,990
+A ética do trabalho dos hackers parece estar se espalhando lentamente dos hackers para outras profissões da informática.
+
+9
+00:00:45,830 --> 00:00:52,350
+Ao analisar o segundo aspecto principal do conceito da ética do protestantismo de Weber, a ética do dinheiro,
+
+10
+00:00:52,670 --> 00:00:57,390
+a relação com o dinheiro, as reações tendem a ser mais divididas.
+
+11
+00:00:57,670 --> 00:01:03,830
+Ao escrever sobre as dimensões do princípio do velho capitalismo, representado pela ética do dinheiro do protestantismo,
+
+12
+00:01:04,010 --> 00:01:07,250
+Weber diz, o sun bonum desta ética.
+
+13
+00:01:08,130 --> 00:01:10,850
+Seu maior bem é ganhar cada vez mais dinheiro
+
+14
+00:01:11,530 --> 00:01:16,310
+Na ética do protestantismo, trabalho e dinheiro são encarados como objetivos
+
+15
+00:01:16,310 --> 00:01:21,850
+A novidade da nova economia não consiste em rejeitar a velha ideia de ganhar dinheiro
+
+16
+00:01:21,850 --> 00:01:28,330
+Mas, verdade seja dita, estamos vivendo na época mais capitalista de todos os tempos
+
+17
+00:01:28,330 --> 00:01:31,910
+E o símbolo sagrado da tradicional luta contra o capitalismo
+
+18
+00:01:31,910 --> 00:01:37,730
+que é o descanso aos domingos, começa a ser afastado.
+
+19
+00:01:38,010 --> 00:01:43,910
+Tanto que a prática comercial de manter as lojas fechadas aos domingos caiu em desuso
+
+20
+00:01:43,910 --> 00:01:47,290
+e os domingos estão se transformando em novas sextas-feiras.
+
+21
+00:01:48,410 --> 00:01:53,470
+A mudança com relação aos domingos é também um bom sinal de uma importante mudança
+
+22
+00:01:53,470 --> 00:01:57,690
+da nova economia resultante da ética do protestantismo, o domingo.
+
+23
+00:01:57,690 --> 00:02:01,870
+Por ser um dia de lazer, é o dia em que a principal atividade é o consumo.
+
+24
+00:02:04,850 --> 00:02:14,410
+O século XVII de Weber e a sua frugalidade puritana foram substituídos pelo consumidor onívoro do século XXI.
+
+25
+00:02:17,230 --> 00:02:23,910
+Isto significa que os conflitos centrais da ética do protestantismo são agora resolvidos por novos métodos.
+
+26
+00:02:25,110 --> 00:02:31,010
+Isso significa que os conflitos centrais da ética do protestantismo são agora resolvidos por novos métodos.
+
+27
+00:02:31,390 --> 00:02:38,010
+O conflito surgiu devido à ocorrência simultânea da demanda por trabalho e de mais prosperidade econômica
+
+28
+00:02:38,010 --> 00:02:41,270
+e da necessidade de assumir como dever qualquer espécie de trabalho.
+
+29
+00:02:41,810 --> 00:02:48,350
+Contudo, se o indivíduo de fato superestima o trabalho, a maximização da renda na verdade não importa.
+
+30
+00:02:48,350 --> 00:02:57,250
+Por outro lado, se o indivíduo encara o dinheiro como o seu objetivo maior, o valor do trabalho em si não importa muito, e o trabalho se torna simplesmente um meio.
+
+31
+00:02:57,910 --> 00:03:02,310
+No capitalismo antigo, esse conflito era resolvido colocando o trabalho acima do dinheiro,
+
+32
+00:03:02,730 --> 00:03:09,710
+comportamento este que se reflete na tendência geral de interpretar a expressão ética protestante como ética protestante do trabalho.
+
+33
+00:03:12,720 --> 00:03:17,820
+Na nova economia, o trabalho é um valor autônomo, mas ainda subordinado ao dinheiro.
+
+34
+00:03:18,420 --> 00:03:26,300
+É claro que ainda há quem considere o trabalho mais importante, o que pode ser percebido pela atitude da sociedade de repúdio à ociosidade.
+
+35
+00:03:27,320 --> 00:03:37,320
+Mesmo em relação a pessoas abastadas e que não precisam trabalhar, entretanto vale notar que, aos poucos, o equilíbrio entre o trabalho e o dinheiro está se deslocando em favor do segundo.
+
+36
+00:03:37,320 --> 00:03:51,740
+É estimulado pela maneira como o dinheiro se acumula na nova economia.
+
+37
+00:03:51,900 --> 00:04:03,020
+Os resultados financeiros do trabalho produzido em uma empresa, os dividendos, estão se tornando secundários em relação ao crescimento do capital e ao acréscimo do seu valor e de suas ações.
+
+38
+00:04:03,600 --> 00:04:08,260
+A relação entre trabalho, salário e capital está mudando a favor do capital.
+
+39
+00:04:09,460 --> 00:04:29,040
+Esse é o resultado das opções de ações, implantação do negócio, bonificação de ações e pessoas depositando cada vez menos dinheiro no banco para investir na bolsa de valores, embora os protestantes do século XVII tenham banido as apostas, a nova economia depende dela.
+
+40
+00:04:30,570 --> 00:04:44,570
+Além de fortalecer a posição do dinheiro, a nova economia também fortalece a ideia da propriedade, que é a ideia central do velho capitalismo, extrapolando essa ideia para o nível das informações, numa atitude sem precedentes.
+
+41
+00:04:44,570 --> 00:05:08,760
+Na economia da informação, as empresas atingem suas metas financeiras tentando deter informações através de patentes, direitos autorais, contratos de confidencialidade e outros métodos.
+
+42
+00:05:08,760 --> 00:05:16,960
+De fato, as informações são guardadas de tal forma que ao visitar uma empresa de informática, às vezes tem-se a inevitável impressão,
+
+43
+00:05:17,160 --> 00:05:23,500
+provavelmente devido às intermináveis chaves que protegem as informações, que o edifício parece uma prisão de segurança máxima.
+
+44
+00:05:26,450 --> 00:05:37,990
+Num contraste gritante com essa revitalizada ética protestante do dinheiro, está a abertura da ética original dos hackers de computação.
+
+45
+00:05:44,780 --> 00:05:51,640
+No contraste gritante com essa revitalizada ética protestante do dinheiro, está a abertura da ética original dos hackers de computadores.
+
+46
+00:05:51,920 --> 00:06:01,840
+Conforme mencionado de acordo com o arquivo de jargões dos hackers, a ética dos hackers inclui a crença de que o compartilhamento de informações é um bem positivo e poderoso,
+
+47
+00:06:02,040 --> 00:06:08,300
+e que é dever moral dos hackers compartilhar suas técnicas produzindo software grátis.
+
+48
+00:06:09,300 --> 00:06:21,160
+Enquanto o precursor histórico do controle do fluxo livre de informações, em sua regra, São Benedito elevava à condição de princípio uma passagem na Bíblia, que aplica-se com perfeição à empresa da nova economia.
+
+49
+00:06:21,980 --> 00:06:31,940
+Guarde para si até as coisas boas. Assim, nos mosteiros, até a compulsão por liberdade de informação, curiositas era considerado um defeito.
+
+50
+00:06:32,940 --> 00:06:37,440
+O precedente histórico da ética dos hackers é a ética acadêmica ou científica.
+
+51
+00:06:37,640 --> 00:06:47,760
+Quando o sociólogo Robert Merton deu a famosa interpretação do desenvolvimento ético da informação cientista na Renascença,
+
+52
+00:06:47,920 --> 00:06:53,840
+enfatizou que um dos seus alicerces era o comunismo, ou a ideia de que o conhecimento científico deve ser público.
+
+53
+00:06:53,840 --> 00:07:10,080
+Ideia esta que a Renascença ressuscitou na ética acadêmica da primeira comunidade científica, a Academia de Platão, que se baseava na ideia de sinúzia, ações de comum acordo em que o conhecimento era livremente compartilhado.
+
+54
+00:07:12,420 --> 00:07:21,520
+Mantendo-se fiéis a essa ética, muitos hackers distribuem os resultados da sua criatividade livremente, para que terceiros possam usar, testar e desenvolver.
+
+55
+00:07:21,880 --> 00:07:25,160
+Isso é um fato na rede, e o Linux é outro exemplo disso.
+
+56
+00:07:25,500 --> 00:07:29,940
+O Linux foi criado por um grupo de hackers que usaram seu tempo livre para trabalharem junto neles.
+
+57
+00:07:30,240 --> 00:07:36,460
+E para assegurar seu desenvolvimento posterior, Torvalds copyleft o Linux desde o começo.
+
+58
+00:07:37,000 --> 00:07:40,680
+Copyleft é uma forma de licenciamento desenvolvida originalmente no projeto,
+
+59
+00:07:40,880 --> 00:07:46,100
+o gênio de Stallman, que garante que todos os desenvolvimentos subsequentes
+
+60
+00:07:46,100 --> 00:07:50,020
+estariam disponíveis para terceiros para uso e desenvolvimento posteriores.
+
+61
+00:07:50,940 --> 00:07:54,800
+Stallman aproveitou o nome de um envelope de uma carta que recebera, copyleft,
+
+62
+00:07:54,800 --> 00:07:57,380
+Todos os direitos invertidos
+
+63
+00:08:09,380 --> 00:08:10,300
+Dinheiro é motivo
+
+64
+00:08:11,060 --> 00:08:16,580
+Em plena época em que o dinheiro, o motivo principal, levou a casos cada vez mais frequentes de sonegação de informações
+
+65
+00:08:16,580 --> 00:08:21,360
+É surpreendente que os hackers assumam a posição de proporções do Linux
+
+66
+00:08:21,360 --> 00:08:23,520
+No qual o dinheiro não é a força motriz
+
+67
+00:08:23,520 --> 00:08:27,060
+Pelo contrário, as invenções são dadas livremente a terceiros
+
+68
+00:08:27,060 --> 00:08:31,500
+No começo deste livro, Torvalds apresentou a lei de Linux para melhor explicar
+
+69
+00:08:32,679 --> 00:08:36,480
+essa forma de hackerismo no contexto das razões humanas.
+
+70
+00:08:38,299 --> 00:08:41,840
+Consciente dessa simplificação, Torvalds fala de três motivos essenciais,
+
+71
+00:08:41,980 --> 00:08:45,340
+que ele chama de sobrevivência, vida social e diversão.
+
+72
+00:08:46,940 --> 00:08:49,220
+Apenas uma breve menção é feita a sobrevivência,
+
+73
+00:08:49,420 --> 00:08:52,880
+que a seu ver constitui unicamente um pré-requisito para realizações maiores.
+
+74
+00:08:53,140 --> 00:08:55,700
+De acordo com o vocabulário deste livro,
+
+75
+00:08:56,040 --> 00:08:58,380
+diversão, que para Torvalds corresponde à paixão,
+
+76
+00:08:58,380 --> 00:09:03,940
+é a condição de ser motivado por algo intrinsecamente interessante, estimulante e alegre.
+
+77
+00:09:06,890 --> 00:09:11,690
+A vida social compreende a necessidade de pertencer, de reconhecimento e amor.
+
+78
+00:09:12,330 --> 00:09:15,310
+É fácil concordar que essas forças são fundamentais.
+
+79
+00:09:15,670 --> 00:09:18,690
+Todos sentimos necessidade de pertencer a um grupo que nos aprove.
+
+80
+00:09:18,970 --> 00:09:20,890
+Mas aprovação apenas não basta.
+
+81
+00:09:21,130 --> 00:09:23,410
+Também queremos ser reconhecidos pelo que fazemos.
+
+82
+00:09:23,710 --> 00:09:28,610
+E mais premente ainda está a necessidade de amar e sermos amados.
+
+83
+00:09:28,610 --> 00:09:40,070
+Em outras palavras, o ser humano precisa experimentar a sensação de pertencer a um determinado grupo, de existir como um ser independente e respeitado perante a comunidade, e de ser especial para outra pessoa.
+
+84
+00:09:43,350 --> 00:09:48,030
+Muitos hackers têm se manifestado nesse mesmo sentido desde a década de 1960.
+
+85
+00:09:48,510 --> 00:09:58,010
+O Anos Elk, por exemplo, resumiu os elementos que motivam seus atos na palestra que deu numa formatura na Universidade da Califórnia em Berkeley em 1986.
+
+86
+00:09:59,430 --> 00:10:03,650
+Tudo na vida é motivado pela busca da felicidade, e este é o meu teorema da vida.
+
+87
+00:10:03,950 --> 00:10:05,530
+Uma forma simples, na verdade.
+
+88
+00:10:05,770 --> 00:10:09,810
+F é igual a C multiplicado por D multiplicado por A.
+
+89
+00:10:10,510 --> 00:10:14,030
+A felicidade é igual a comida, diversão e amigos.
+
+90
+00:10:15,450 --> 00:10:19,170
+Verifica-se a correspondência entre a terminologia de Torvods com a de Uazanog,
+
+91
+00:10:19,470 --> 00:10:26,090
+na qual comida, amigos e diversão são representados pela sobrevivência, vida social e entretenimento, respectivamente.
+
+92
+00:10:26,090 --> 00:10:52,670
+Vale notar que o ponto de vista dos hackers apresenta semelhanças com as tentativas da psicologia de classificar as motivações humanas mais básicas, especialmente as cinco necessidades básicas desse início do livro Motivation and Personality, de 1954, It Solved a Psicology of Abilion, de 1962, de Abraham Meslow.
+
+93
+00:10:54,250 --> 00:11:17,870
+Essa classificação geralmente é representada por uma pirâmide, cujo topo representa a necessidade mais premente e a base, as necessidades psicológicas, como as necessidades de sobreviver, que estão ultimamente relacionadas ao segundo nível, que é a necessidade da segurança, o terceiro nível diz respeito à necessidade de pertencer a um grupo social e a necessidade de amor, que está intimamente relacionada ao quarto nível, a necessidade de reconhecimento social.
+
+94
+00:11:17,870 --> 00:11:21,110
+O nível mais elevado compreende a realização pessoal.
+
+95
+00:11:21,310 --> 00:11:27,550
+É fácil perceber a correspondência entre a tria de D. Torvalds e o modelo de Merlot.
+
+96
+00:11:28,350 --> 00:11:31,710
+Tais simplificações obviamente ignoram muitas facetas da natureza humana,
+
+97
+00:11:31,750 --> 00:11:35,710
+mas, dado o alerta teórico, o modelo de Torvalds e o de Maslow
+
+98
+00:11:35,710 --> 00:11:39,370
+podem lançar uma luz sobre as diferenças entre a motivação dos hackers
+
+99
+00:11:39,370 --> 00:11:42,050
+e a motivação intrínseca da ética do protestantismo.
+
+100
+00:11:43,110 --> 00:11:45,010
+Sobrevivência ou Preciso Ganhar na Vida
+
+101
+00:11:45,010 --> 00:11:51,190
+É a resposta que a maioria das pessoas dariam ao serem consultadas sobre seus motivos para trabalhar.
+
+102
+00:11:51,470 --> 00:11:56,510
+E provavelmente a resposta seria dada com um ar de surpresa, como se a mesma fosse óbvia.
+
+103
+00:11:58,330 --> 00:12:04,690
+Mas o que ocorre de fato é que essas pessoas não querem dizer sobrevivência no sentido estrito, ou ter comida e etc.
+
+104
+00:12:06,330 --> 00:12:09,290
+Sobrevivência segundo esses indivíduos reflete um determinado estilo de vida,
+
+105
+00:12:09,510 --> 00:12:15,550
+pois os mesmos não trabalham simplesmente para sobreviver, mas para satisfazer necessidades características de uma sociedade.
+
+106
+00:12:17,250 --> 00:12:24,370
+Na nossa sociedade que está impregnada da ética do protestantismo, o trabalho é realmente uma fonte de aceitação social.
+
+107
+00:12:24,610 --> 00:12:32,430
+Um exemplo extremo disso verifica-se no plano de sociedade ideal elaborado por Henry St. Simon, filósofo protestante do século XIX.
+
+108
+00:12:32,790 --> 00:12:37,670
+Segundo seus princípios, apenas os indivíduos que trabalham são considerados cidadãos.
+
+109
+00:12:38,010 --> 00:12:45,750
+Num contraste completo em relação às sociedades ideais da antiguidade, como por exemplo a sociedade apresentada por Aristóteles em política,
+
+110
+00:12:45,750 --> 00:12:50,110
+na qual apenas os indivíduos que não tinham trabalho eram computados e considerados cidadãos,
+
+111
+00:12:50,430 --> 00:12:53,790
+mesmo que não envolvam interação social,
+
+112
+00:12:54,370 --> 00:12:58,550
+ainda assim a citação social ocupa posição de relevo como forma de motivação,
+
+113
+00:12:58,750 --> 00:13:00,510
+para o trabalho afora, é claro.
+
+114
+00:13:01,130 --> 00:13:03,690
+O fato de que o trabalho representa o ganha-pão.
+
+115
+00:13:04,070 --> 00:13:07,770
+É claro que, em cada tipo de trabalho, a necessidade de pertencer ao grupo
+
+116
+00:13:07,770 --> 00:13:11,050
+reflete-se em circunstâncias sociais específicas daquele local de trabalho.
+
+117
+00:13:11,050 --> 00:13:17,290
+na medida em que as pessoas convivem e trocam experiências tanto com colegas de trabalho quanto com clientes.
+
+118
+00:13:17,990 --> 00:13:23,770
+No trabalho, pode-se fofocar, discutir seus problemas pessoais, discutir assuntos atuais
+
+119
+00:13:23,770 --> 00:13:27,390
+e, se fizer um bom trabalho, ainda obter reconhecimento.
+
+120
+00:13:27,730 --> 00:13:31,030
+Além disso, o local de trabalho também é um ambiente propício para o amor.
+
+121
+00:13:31,510 --> 00:13:36,070
+Esses motivos sociais naturalmente já existiam antes mesmo da ética do protestantismo,
+
+122
+00:13:36,230 --> 00:13:40,530
+mas o advento da ética levou a uma nova percepção dos mesmos de um modo todo peculiar.
+
+123
+00:13:41,170 --> 00:13:46,430
+Sendo a vida centralizada no trabalho e regida pelos padrões éticos do protestantismo,
+
+124
+00:13:46,670 --> 00:13:51,570
+o círculo de amizades fica restrito ao local de trabalho e há pouquíssimos lugares para se apaixonar.
+
+125
+00:13:51,850 --> 00:13:56,210
+Basta pensar no número de pessoas que acham seu par entre colegas de trabalho
+
+126
+00:13:56,210 --> 00:13:59,530
+ou pessoas que conhecem em circunstâncias associadas ao trabalho.
+
+127
+00:14:00,590 --> 00:14:04,310
+E em o quão frequentes são os romances no local de trabalho.
+
+128
+00:14:05,570 --> 00:14:14,550
+Com tal estilo de vida, a vida fora do local de trabalho não preenche a necessidade de pertencer a um grupo de reconhecimento ou amor vivido geralmente em casa ou no lazer.
+
+129
+00:14:14,830 --> 00:14:19,010
+Por conseguinte, o ambiente de trabalho facilmente se transforma num substituto do lar.
+
+130
+00:14:19,590 --> 00:14:26,390
+O que não significa que o indivíduo realiza seu trabalho num ambiente relaxado, mas que o indivíduo precisa trabalhar para satisfazer tais necessidades,
+
+131
+00:14:27,090 --> 00:14:33,330
+já que tal centralização do trabalho já invadiu e anda de mãos dadas com lazer.
+
+132
+00:14:35,760 --> 00:14:42,060
+Na comunidade dos hackers, o papel das razões sociais é bastante relevante, embora sobre outro aspecto.
+
+133
+00:14:42,760 --> 00:14:51,220
+Sem considerar os motivos sociais, é muito difícil compreender os motivos que levam os hackers a empregar seu tempo livre no desenvolvimento de programas que são dados a terceiros posteriormente.
+
+134
+00:14:51,340 --> 00:14:55,800
+Raymond comenta que os hackers são estimulados pelo poder do reconhecimento individual.
+
+135
+00:14:56,520 --> 00:15:04,280
+Para os hackers, obter reconhecimento em uma comunidade que compartilha suas paixões é mais importante e proporciona mais satisfação que o dinheiro.
+
+136
+00:15:04,280 --> 00:15:06,400
+Da mesma forma que estudiosos na academia.
+
+137
+00:15:06,980 --> 00:15:16,380
+A diferença fundamental da ética do protestantismo é que, para os hackers, o reconhecimento individual não deve substituir a paixão.
+
+138
+00:15:17,020 --> 00:15:24,260
+Pelo contrário, o reconhecimento deve resultar da paixão, da criação de algo socialmente válido para essa comunidade criativa.
+
+139
+00:15:24,700 --> 00:15:29,420
+Sob a ótica da ética do protestantismo, muitas vezes verifica-se o oposto.
+
+140
+00:15:29,420 --> 00:15:38,130
+As razões de cunho social servem para distrair a atenção da ideia
+
+141
+00:15:38,130 --> 00:15:41,690
+de que o trabalho por si só deve envolver a realização de uma paixão.
+
+142
+00:15:42,530 --> 00:15:48,290
+Consequentemente, a ênfase que a ética do protestantismo dá à socialização no trabalho
+
+143
+00:15:48,290 --> 00:15:50,470
+visa o preenchimento de dois aspectos básicos,
+
+144
+00:15:50,650 --> 00:15:55,170
+a falta de vida social fora dele e a ausência do elemento paixão no trabalho propriamente dito.
+
+145
+00:15:55,850 --> 00:16:00,890
+A ligação que os hackers fazem entre o nível social e de paixão pelo trabalho
+
+146
+00:16:00,890 --> 00:16:02,610
+É o que torna o seu modelo tão poderoso
+
+147
+00:16:02,610 --> 00:16:05,690
+Os hackers percebem a importância que existe por trás
+
+148
+00:16:05,690 --> 00:16:08,890
+De motivos sociais altamente satisfatórios de seu potencial
+
+149
+00:16:08,890 --> 00:16:14,330
+Sob esse aspecto, verifica-se um paradoxo com a imagem estereotipada
+
+150
+00:16:14,330 --> 00:16:16,690
+Do hacker como indivíduo não sociável
+
+151
+00:16:17,510 --> 00:16:19,810
+Estereótipo esse que nunca foi muito verdadeiro
+
+152
+00:16:20,890 --> 00:16:23,570
+Marvin Miskim, famoso pesquisador dos laboratórios
+
+153
+00:16:23,570 --> 00:16:26,390
+Onde os primeiros hackers do MIT atuavam
+
+154
+00:16:26,390 --> 00:16:30,290
+Ressaltou, provavelmente refletindo sobre esse mesmo fenômeno
+
+155
+00:16:30,290 --> 00:16:36,310
+que, ao contrário do que se crê, os hackers são indivíduos mais sociáveis que a maioria das pessoas pensa.
+
+156
+00:16:36,810 --> 00:16:40,690
+A busca empreendida pelo protestantismo, por trabalho e dinheiro,
+
+157
+00:16:40,830 --> 00:16:44,590
+também se baseia nessas mesmas três categorias de razões sociais.
+
+158
+00:16:44,950 --> 00:16:50,830
+Mas, como nessa busca a satisfação das necessidades sociais é ditada pelo dinheiro e pelo trabalho,
+
+159
+00:16:51,050 --> 00:16:55,450
+não sendo proveniente diretamente da natureza da atividade nem de seus resultados,
+
+160
+00:16:55,790 --> 00:16:57,870
+é de se esperar que o efeito não seja o mesmo.
+
+161
+00:17:00,330 --> 00:17:08,829
+Sendo as razões sociais desassociadas da paixão, tais razões se associam à sobrevivência, e a existência se resume em ganhar a vida
+
+162
+00:17:09,410 --> 00:17:31,240
+Na opinião de hackers como Torvalds, que propuseram a paixão e a comunhão, a vida conforme descrita acima, guiada pelos instintos mais básicos de sobrevivência, é bastante estranha
+
+163
+00:17:31,240 --> 00:17:37,820
+De fato é estranho que, apesar de todos os avanços tecnológicos, essa devoção à ideia de ganhar o pão de cada dia ainda subsista.
+
+164
+00:17:38,300 --> 00:17:43,840
+Não é verdade que essa formidável evolução tecnológica deveria ter levado os níveis de sobrevivência para outros superiores?
+
+165
+00:17:44,740 --> 00:17:51,100
+Talvez o progresso tecnológico devesse ser visto, não como uma forma de facilitar a vida, mas de tornar a luta pela sobrevivência mais acirrada.
+
+166
+00:17:51,860 --> 00:17:58,780
+Como já dizia o filósofo chinês, Lian Yiu Tuang, a partir da perspectiva da civilização governada pela ética do protestantismo,
+
+167
+00:17:58,780 --> 00:18:06,580
+Em essência, civilização é a busca por comida, ao passo que o desenvolvimento é o que torna essa busca mais difícil.
+
+168
+00:18:08,040 --> 00:18:14,680
+É grande a diferença que existe entre escolher uma área de atuação ou responder a um anúncio de emprego com o objetivo de aumentar a renda
+
+169
+00:18:14,680 --> 00:18:22,360
+e primeiro considerar o que se quer de fato fazer na sua vida e somente depois ponderar como tornar a sua ideia financeiramente viável.
+
+170
+00:18:22,360 --> 00:18:41,200
+Hackers como Torvalds acreditam que o fator organizacional fundamental não é nem o trabalho nem o dinheiro, mas a paixão e o desejo de criar, juntos a algo que seja valioso em termos sociais.
+
+171
+00:18:42,740 --> 00:18:53,240
+Estruturar a vida é a questão básica e de vital importância. Se ganhar dinheiro for o objetivo principal, muitas vezes o indivíduo acaba deixando de lado o seu verdadeiro interesse, que seria na verdade o reconhecimento.
+
+172
+00:18:54,080 --> 00:18:57,420
+Acrescentar outros valores quando a ideia fixa de ganhar dinheiro já está instalada
+
+173
+00:18:57,420 --> 00:19:01,460
+é muito mais difícil que tornar um interesse pessoal financeiramente viável ou mesmo rentável.
+
+174
+00:19:01,920 --> 00:19:05,960
+No primeiro caso, o que se faz não é especialmente interessante nem para si nem para os terceiros.
+
+175
+00:19:06,180 --> 00:19:13,220
+E para vender o trabalho para terceiros, é preciso primeiramente fazê-los crer que essa tarefa
+
+176
+00:19:13,840 --> 00:19:16,140
+extremamente enfadonha é, no final das contas, interessante.
+
+177
+00:19:17,200 --> 00:19:17,640
+Marketing.
+
+178
+00:19:30,320 --> 00:19:31,200
+Hackers capitalistas.
+
+179
+00:19:35,920 --> 00:19:45,280
+A despeito das discreções acima, não se deve pensar que os hackers encaram dinheiro com aquele ar de utopia paradisíaca ou com algum tipo de aversão.
+
+180
+00:19:45,280 --> 00:20:06,310
+A preocupação original dos hackers era que papel o dinheiro teria e em que ocasiões a influência do dinheiro deveria ser evitada.
+
+181
+00:20:06,450 --> 00:20:13,970
+Os hackers não são ingênuos. Eles percebem que numa sociedade capitalista, ninguém consegue ser completamente livre se não tiver capital próprio o suficiente.
+
+182
+00:20:13,970 --> 00:20:21,670
+O capitalista ganhou poder sobre a vida alheia através do dinheiro.
+
+183
+00:20:24,570 --> 00:20:26,890
+Exatamente quando trabalha para terceiros,
+
+184
+00:20:27,010 --> 00:20:30,230
+o indivíduo não consegue fundamentar seu trabalho em paixão pessoal,
+
+185
+00:20:30,470 --> 00:20:33,650
+que perde o direito de imprimir seu ritmo pessoal a seu trabalho,
+
+186
+00:20:34,210 --> 00:20:36,630
+perdendo o domínio sobre o ideal de abertura.
+
+187
+00:20:36,850 --> 00:20:42,390
+Mas, sendo o capitalista poderoso, pode tomar suas próprias decisões.
+
+188
+00:20:44,440 --> 00:20:47,780
+Há vários exemplos de hackers que elegeram o hackerismo capitalista.
+
+189
+00:20:47,980 --> 00:20:50,720
+Alguns participaram da vida capitalista apenas temporariamente.
+
+190
+00:20:50,980 --> 00:20:58,180
+Esses hackers tornaram-se financeiramente independentes através de ações ou opções de empresas para as quais trabalharam.
+
+191
+00:20:58,760 --> 00:21:00,240
+O Anazic é um bom exemplo.
+
+192
+00:21:00,600 --> 00:21:08,040
+Ao se retirar da Apple aos 29 anos, 6 anos após a sua fundação, as ações que ele detinha eram avaliadas em alguns milhares de dólares.
+
+193
+00:21:24,900 --> 00:21:44,630
+Mesmo após ter vendido a seus colegas de trabalho uma parcela considerável de suas ações por um valor extraordinariamente baixo,
+
+194
+00:21:44,650 --> 00:21:47,590
+pois queria distribuir a riqueza de forma mais justa dentro da empresa,
+
+195
+00:21:48,190 --> 00:21:52,470
+Graças a sua independência econômica, o Anansic pôde escolher seu futuro livremente.
+
+196
+00:21:52,690 --> 00:21:54,730
+Ele descreve sua vida na Apple da seguinte forma.
+
+197
+00:21:54,930 --> 00:21:58,010
+Eu tenho contadores e secretários que podem tomar conta de tudo pra mim.
+
+198
+00:21:58,510 --> 00:22:03,830
+Assim, eu posso empregar meu tempo fazendo coisas que gosto de fazer, como trabalhar com computadores, escolas e crianças.
+
+199
+00:22:04,650 --> 00:22:13,550
+Depois que deixou a Apple, o Anansic decidiu voltar pra faculdade a fim de preencher as formalidades necessárias pra realizar seu sonho de lecionar para novas gerações de hackers.
+
+200
+00:22:14,170 --> 00:22:17,510
+Ele dá aula de informática para crianças das escolas e em casa.
+
+201
+00:22:18,450 --> 00:22:32,630
+Há também outros hackers que pensam que ser hacker é fundamentalmente ter a dedicação e a liberdade de organizar seu tempo e que não há nada demais em ganhar dinheiro através do capitalismo convencional, contanto que sua ética de trabalho seja realizada.
+
+202
+00:22:32,630 --> 00:22:36,610
+Os melhores exemplos são a maior parte das empresas de tecnologia conhecidas.
+
+203
+00:22:36,850 --> 00:22:44,550
+O grupo de jovens que fundou a Sun Microsystems em 1982, cujo objetivo era o de projetar estações de trabalho,
+
+204
+00:22:45,470 --> 00:22:54,410
+era constituído por Billy Joy de Berkeley e três alunos de Stanford, entre eles o mago alemão Andreas Ente, Betelstein.
+
+205
+00:22:54,410 --> 00:23:04,530
+O nome de sua empresa era a sigla formada pelas palavras Stanford University Network, na qual Batchelstein estava trabalhando.
+
+206
+00:23:05,410 --> 00:23:08,590
+Batchelstein relembra a paixão que a equipe original compartilhava.
+
+207
+00:23:09,550 --> 00:23:16,870
+Tínhamos uns 20 e poucos anos administrarmos uma empresa e tínhamos acabado de nos conhecer, mas certamente tínhamos uma paixão comum.
+
+208
+00:23:17,450 --> 00:23:21,210
+Tanto Joy quanto Batchelstein continuaram o negócio.
+
+209
+00:23:21,210 --> 00:23:29,790
+Joy continuou para navegar na Sun e Vestocene passou para outra empresa, a Cisco Systems, fabricante de roteadores para a internet.
+
+210
+00:23:30,310 --> 00:23:36,870
+É através dessas empresas tecnológicas criadas por hackers que a ética dos hackers está sendo difundida em outros tipos de negócios,
+
+211
+00:23:37,270 --> 00:23:43,770
+exatamente como a ética do protestantismo influenciou as empresas na sua época e tornou-se o padrão que rege o capitalismo.
+
+212
+00:23:44,830 --> 00:23:49,790
+Contudo, a ideia do hackerismo conjugada ao capitalismo tradicional gera um certo desconforto.
+
+213
+00:23:49,790 --> 00:23:55,370
+Os significados originais das palavras capitalismo e hacker caminham em sentidos opostos.
+
+214
+00:23:56,330 --> 00:24:01,770
+O objetivo maior do capitalismo é o aumento das riquezas, o objetivo este que está afinado com a ética do protestantismo.
+
+215
+00:24:02,170 --> 00:24:08,730
+A ética de trabalho dos hackers, por outro lado, concentra-se em atividades que envolvem dedicação e ritmo de trabalho individualizado.
+
+216
+00:24:09,270 --> 00:24:14,150
+Embora teoricamente seja possível conciliar ambos os objetivos, o desconforto entre elas é muito deselecionado,
+
+217
+00:24:14,770 --> 00:24:20,830
+solucionado na prática, deixando de lado o hackerismo e simplesmente seguindo as diretrizes da ética do protestantismo.
+
+218
+00:24:21,250 --> 00:24:25,130
+Bill Gates, o inimigo número um dos hackers, é um bom exemplo disso.
+
+219
+00:24:25,670 --> 00:24:32,350
+Quando fundou sua empresa em 1975, Gates era um hacker, exatamente como Joy, Wannesick ou Tolvods.
+
+220
+00:24:32,810 --> 00:24:34,870
+Os computadores eram sua paixão desde a infância.
+
+221
+00:24:35,430 --> 00:24:39,310
+Todo o seu tempo livre era passado no computador da empresa local de informática.
+
+222
+00:24:39,310 --> 00:24:44,850
+Gates ganhou reconhecimento como hacker ao programar o primeiro intérprete da linguagem BASIC
+
+223
+00:24:44,850 --> 00:24:49,370
+De programação sem acesso ao computador ao qual o destinava-se, o MITS-ELTSER
+
+224
+00:24:49,370 --> 00:24:54,590
+Funcionava, juntamente com seu amigo Paul Allen
+
+225
+00:24:54,590 --> 00:24:59,770
+Gates fundou a Microsoft com a intenção expressa de inicialmente criar linguagem de computador para PCs
+
+226
+00:24:59,770 --> 00:25:02,970
+Esse ponto de partida, na verdade, é bem característico dos hackers
+
+227
+00:25:02,970 --> 00:25:06,190
+Já que somente os hackers usam essas máquinas para programação
+
+228
+00:25:07,050 --> 00:25:11,390
+No capítulo seguinte da história da Microsoft, o lucro passou a sobrepujar a paixão,
+
+229
+00:25:11,990 --> 00:25:17,010
+uma vez que o hackerismo capitalista comunga do objetivo primordial da ética do protestantismo,
+
+230
+00:25:17,150 --> 00:25:18,970
+representado pela maximização dos lucros.
+
+231
+00:25:19,130 --> 00:25:24,850
+Essa ideia é passiva de influenciar e finalmente dominar a ética de trabalho de uma empresa.
+
+232
+00:25:25,730 --> 00:25:27,930
+Quando o objetivo maior é a geração de renda por si,
+
+233
+00:25:29,680 --> 00:25:32,700
+a paixão deixa de ser critério essencial para escolher o trabalho.
+
+234
+00:25:33,280 --> 00:25:37,880
+Projetos são escolhidos, levando em consideração principalmente se sua maior ou menor rentabilidade.
+
+235
+00:25:38,100 --> 00:25:41,160
+O reconhecimento então é determinado pela posição que o indivíduo ocupa,
+
+236
+00:25:41,600 --> 00:25:44,600
+a posição dentro da organização da empresa e suas posses.
+
+237
+00:25:45,600 --> 00:25:55,480
+Após a fase de implementação da Microsoft, Gates ocasionalmente descreveu seu comportamento
+
+238
+00:25:55,480 --> 00:26:01,000
+em relação ao trabalho com um tom que se assemelhava mais à ética do protestantismo do que aos hackers.
+
+239
+00:26:03,910 --> 00:26:09,390
+Como por exemplo, se uma pessoa não gosta de pegar no pesado e dar tudo de si, então ela está trabalhando no lugar errado
+
+240
+00:26:11,150 --> 00:26:12,330
+Economia do mercado livre
+
+241
+00:26:12,990 --> 00:26:17,330
+Devido aos problemas encontrados quando se combinam o hackerismo e o capitalismo em sua forma atual
+
+242
+00:26:17,330 --> 00:26:21,110
+O grupo de hackers está tomando novos rumos e defendendo a nova forma de economia
+
+243
+00:26:21,110 --> 00:26:25,610
+Baseado na chamada empresa de fonte aberta, que desenvolve software de modelo aberto
+
+244
+00:26:26,210 --> 00:26:31,750
+Neste modelo, exemplificado por empresas de sucesso como a Red Hat, que desenvolveu o Linux
+
+245
+00:26:32,270 --> 00:26:39,090
+Qualquer empresa pode aprender estudando o código-fonte de tais programas e até mesmo modificá-los fazendo seus próprios produtos.
+
+246
+00:26:39,370 --> 00:26:44,350
+O mentor espiritual dessas empresas é o controvertido Richard Stallman,
+
+247
+00:26:44,530 --> 00:26:50,130
+de que muitas empresas de fonte aberta preferem manter distância, devido a suas ideias extremistas.
+
+248
+00:26:50,510 --> 00:26:53,850
+A abordagem de Stallman, que se abstende de qualquer tipo de comprometimento,
+
+249
+00:26:54,050 --> 00:26:57,950
+pode ser percebida na canção do software gratuito que ele gravou para a rede.
+
+250
+00:26:59,920 --> 00:27:02,200
+Junte-se a nós e compartilhe do software
+
+251
+00:27:02,200 --> 00:27:03,620
+Vocês serão livres, hackers
+
+252
+00:27:03,620 --> 00:27:04,540
+Vocês serão livres
+
+253
+00:27:05,860 --> 00:27:08,260
+Quem juntar vai ganhar montanhas de dinheiro
+
+254
+00:27:08,260 --> 00:27:09,280
+É verdade, hackers
+
+255
+00:27:09,280 --> 00:27:09,980
+É verdade
+
+256
+00:27:09,980 --> 00:27:12,160
+Mas não vai conseguir ajudar seus vizinhos
+
+257
+00:27:12,160 --> 00:27:13,300
+Isso não é bom, hackers
+
+258
+00:27:13,300 --> 00:27:13,860
+Isso não é bom
+
+259
+00:27:13,860 --> 00:27:16,640
+Quando tivermos bastante software de graça
+
+260
+00:27:16,640 --> 00:27:18,680
+Quando te clamarmos, hackers
+
+261
+00:27:18,680 --> 00:27:19,620
+Quando clamarmos
+
+262
+00:27:19,620 --> 00:27:21,880
+Vamos jogar fora nossas licenças podres, hackers
+
+263
+00:27:21,880 --> 00:27:22,620
+Vamos mesmo
+
+264
+00:27:22,620 --> 00:27:24,820
+Junte-se a nós e compartilhe do software
+
+265
+00:27:24,820 --> 00:27:26,060
+Vocês serão livres, hackers
+
+266
+00:27:26,060 --> 00:27:26,880
+Vocês serão livres
+
+267
+00:27:28,880 --> 00:27:34,280
+Para muitas pessoas é possível que essas palavras sonhem como uma forma de comunismo, ou até mesmo de utopia.
+
+268
+00:27:34,820 --> 00:27:39,540
+Todavia, visto de um outro ângulo, não se trata nem de uma coisa nem de outra.
+
+269
+00:27:39,860 --> 00:27:45,920
+Não obstante o seu tom aparentemente anticapitalista, o aquilismo de Stalman não se opõe ao capitalismo dessa forma.
+
+270
+00:27:46,320 --> 00:27:53,240
+Stalman diz que a palavra grátis, na expressão software grátis que ele utiliza na música, não significa senhores, mas simplesmente sem amarras.
+
+271
+00:27:53,740 --> 00:27:57,920
+Stalman sugere que a ideia da interpretação deve ser no sentido do discurso livre.
+
+272
+00:27:58,320 --> 00:27:59,620
+e não de cerveja grátis.
+
+273
+00:27:59,880 --> 00:28:02,820
+A versão de Stalman para a ética dos hackers em relação ao dinheiro
+
+274
+00:28:02,820 --> 00:28:04,000
+não se opõe a ganhar dinheiro,
+
+275
+00:28:04,240 --> 00:28:08,380
+somente a ganhar dinheiro isolando informações de terceiros.
+
+276
+00:28:08,680 --> 00:28:11,160
+O que ele propõe é uma nova economia de mercado livre.
+
+277
+00:28:33,540 --> 00:28:35,840
+O que ele propõe é uma nova economia de mercado livre,
+
+278
+00:28:36,100 --> 00:28:39,060
+no sentido muito mais amplo do que no capitalismo comum,
+
+279
+00:28:39,580 --> 00:28:41,600
+mas ainda assim uma economia capitalista.
+
+280
+00:28:41,940 --> 00:28:45,660
+Esse radicalismo é a parte mais difícil para muitas empresas de fonte aberta,
+
+281
+00:28:45,660 --> 00:28:49,660
+que preferem fundamentar seu modelo de fonte aberta em argumentos puramente pragmáticos.
+
+282
+00:28:49,940 --> 00:28:53,920
+Os programas de fonte aberta são escolhidos para determinados projetos
+
+283
+00:28:53,920 --> 00:28:57,220
+tendo em vista sua menor aplicabilidade em termos técnicos e econômicos,
+
+284
+00:28:57,300 --> 00:29:00,040
+caso contrário, dá-se preferência ao modelo fechado.
+
+285
+00:29:00,940 --> 00:29:09,640
+Na abordagem ética de Stalman, os riscos são maiores.
+
+286
+00:29:09,780 --> 00:29:13,920
+O X da questão é se a prática da restrição de informações da empresa
+
+287
+00:29:13,920 --> 00:29:15,980
+é de fato eticamente sustentável.
+
+288
+00:29:16,400 --> 00:29:19,320
+Ser um modelo atual não o torna um modelo certo,
+
+289
+00:29:19,540 --> 00:29:22,340
+nem significa que o modelo tenha sido discutido de maneira adequada.
+
+290
+00:29:22,780 --> 00:29:26,540
+Implementar determinado procedimento sem efetuar nenhuma alteração no mesmo é caso raro.
+
+291
+00:29:27,080 --> 00:29:30,960
+Mesmo que tal procedimento seja satisfatório sob o ponto de vista intelectual,
+
+292
+00:29:31,700 --> 00:29:37,060
+as tentativas sérias nesse sentido devem abordar questões fundamentais da era da informação.
+
+293
+00:29:37,540 --> 00:29:42,400
+Inclusive, por exemplo, a relação paradoxal de dependência existente
+
+294
+00:29:42,400 --> 00:29:44,660
+entre a informação restrita e a informação aberta.
+
+295
+00:29:47,500 --> 00:29:49,960
+Tal paradoxo está em destaque na nossa época.
+
+296
+00:29:50,180 --> 00:29:54,060
+Na verdade, se a dependência que as empresas de tecnologia têm de pesquisas
+
+297
+00:29:54,060 --> 00:29:57,560
+for seriamente considerada,
+
+298
+00:29:57,760 --> 00:30:01,260
+pode-se dizer que o dilema ético das empresas na nova economia da informação
+
+299
+00:30:01,260 --> 00:30:06,500
+é que o sucesso capitalista só é possível na medida em que a maioria dos pesquisadores
+
+300
+00:30:06,500 --> 00:30:09,920
+sejam comunistas, segundo o entendimento de Merton.
+
+301
+00:30:10,960 --> 00:30:13,140
+Somente na medida em que o conhecimento científico é aberto
+
+302
+00:30:13,140 --> 00:30:18,120
+é que os acréscimos secretos das informações coletivas levam a ganhos individuais significativos.
+
+303
+00:30:19,200 --> 00:30:24,620
+Tal paradoxo deve-se ao fato de que a sociedade virtual não é determinada apenas pelo capitalismo,
+
+304
+00:30:24,800 --> 00:30:28,560
+mas a um determinado comunismo científico.
+
+305
+00:30:28,680 --> 00:30:33,180
+É bem possível que um hacker que segue os preceitos talmente proclame que o capitalismo atual
+
+306
+00:30:33,180 --> 00:30:35,720
+baseia-se na exploração do comunismo científico.
+
+307
+00:30:36,800 --> 00:30:42,460
+Receber informações produzidas por terceiros ao mesmo tempo e reter todas as informações produzidas é um dilema ético.
+
+308
+00:30:42,460 --> 00:30:51,640
+Esse dilema piora à medida em que a era da informação avança, uma vez que uma parcela cada vez maior do valor dos produtos deriva das pesquisas subjacentes.
+
+309
+00:30:52,920 --> 00:31:05,300
+Esse radicalismo da ética dos hackers ironicamente indaga se seria possível haver uma economia de mercado livre na qual a concorrência não seria fundamentada no controle das informações, mas em outros fatores.
+
+310
+00:31:05,600 --> 00:31:11,360
+Uma economia na qual a concorrência se daria em outro nível, e obviamente não apenas em relação ao software, mas em outras áreas também.
+
+311
+00:31:11,920 --> 00:31:34,460
+Ao responder essa pergunta, não tentamos contorná-la com uma solução fácil e errônea, chamando-a de uma nova forma de comunismo, que, como foi visto, não funcionou.
+
+312
+00:31:34,840 --> 00:31:39,060
+Não se trata de comunismo. Na verdade, comunismo envolve um modelo de autoridade centralizada.
+
+313
+00:31:39,360 --> 00:31:43,240
+Comunismo é uma forma de economia estatizada, o que é estranho aos hackers.
+
+314
+00:31:43,240 --> 00:31:53,440
+Desta forma, a escolha de rótulo de comunismo feita por Merton para a principal característica da ética científica é infeliz, pois o que ele tem em mente com isso é totalmente diferente.
+
+315
+00:31:53,720 --> 00:31:55,320
+É a divulgação de informações.
+
+316
+00:31:56,140 --> 00:32:05,920
+Além disso, quando a ética de trabalho dos hackers se opõe à centralização do trabalho imposto pelo capitalismo, também se opõe ao mesmo aspecto em relação ao comunismo.
+
+317
+00:32:05,920 --> 00:32:19,340
+É preciso lembrar que, a despeito das diferenças existentes, tanto o capitalismo quanto o continismo
+
+318
+00:32:19,340 --> 00:32:29,080
+basiam-se historicamente na ética do protestantismo, como mencionou o sociólogo Peter Antony em The Ideology of Work.
+
+319
+00:32:29,820 --> 00:32:51,620
+Todos os ingredientes identificados na ética do protestantismo por trás do capitalismo, trabalho, medidas, racionalidade, materialismo, estão presentes no comunismo,
+
+320
+00:32:51,620 --> 00:32:55,880
+não como alternativas confusas para outras ideias ou para ideias a citas mais amplamente,
+
+321
+00:32:56,080 --> 00:33:00,680
+mas como temas predominantes que exigem a retirada de outros.
+
+322
+00:33:00,920 --> 00:33:04,140
+Visto dessa forma, não há grande diferença entre o CEO de uma empresa
+
+323
+00:33:04,140 --> 00:33:06,940
+que arregaça as mangas e um trabalhador soviético.
+
+324
+00:33:07,280 --> 00:33:09,140
+Ambos são campeões do trabalho.
+
+325
+00:33:09,600 --> 00:33:12,740
+Capitalismo, comunismo e uma nova economia da informação
+
+326
+00:33:12,740 --> 00:33:16,800
+até agora simplesmente propaga a forma de ética do protestantismo,
+
+327
+00:33:16,980 --> 00:33:18,680
+que cada um considera mais pura.
+
+328
+00:33:18,680 --> 00:33:25,080
+Todas as formas de ética dos hackers em relação ao dinheiro representam desafios a todos os sistemas existentes.
+
+329
+00:33:25,320 --> 00:33:31,260
+A comunidade de hackers não tem uma resposta única para as questões de vulto que se apresentam.
+
+330
+00:33:31,480 --> 00:33:36,620
+Começa a debater que tais questões da economia da informação propõem um grande desafio.
+
+331
+00:33:37,020 --> 00:33:38,180
+Fim do capítulo 3.

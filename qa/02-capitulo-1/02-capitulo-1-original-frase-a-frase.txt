@@ -1,0 +1,276 @@
+== 0.0 2040.0
+     0.0-   1.4 E aí
+     2.0-   2.8 E aí
+     2.8-   3.6 E aí
+     3.6-   5.7 Ahem!
+     6.8-   7.5 E aí
+     7.5-   8.5 E aí
+     8.5-   9.4 E aí
+     9.4-  10.8 E aí
+    10.8-  12.2 E aí
+    12.8-  28.8 A Ética dos Hackers e o Espírito da Era da Informação, de Pekka Himinen, edição da editora Campus, leitura de Lucas Riquelme para fins acadêmicos de acessibilidade. Capítulo 1. A Ética dos Hackers no Trabalho.
+    28.8-  36.6 No prefácio, Linus Torvalds disse que, para um hacker, o computador por si só já é diversão.
+    36.6-  44.4 Com isso, ele quer dizer que o hacker programa porque acha a programação uma atividade intrinsecamente interessante.
+    44.4-  47.2 excitante e lúdica.
+    47.2-  52.6 O princípio que rege as outras criações dos hackers é bastante semelhante a esse.
+    52.6-  58.3 Torvalds não está só descrevendo seu trabalho fazendo afirmativas do tipo
+    58.3-  63.4 Os hackers que usam o Linux o fazem porque acham tudo interessante.
+    63.4-  72.3 Vinton Surf, por exemplo, que pode ser chamado de pai da internet, faz comentários sobre o fascínio exercido pela programação.
+    72.8-  75.6 Existe algo super...
+    76.1-  78.4 Existe algo super...
+    78.9-  82.2 Existe algo super...
+    82.2-  83.0 E aí
+    83.0-  84.8 E aí
+    85.4-  87.7 Existe algo super Eden.
+    88.4-  93.1 Surpreendentemente. Surpreendentemente.
+    93.8-  98.0 Existe algo surpreendentemente excitante na programação.
+    98.0- 100.3 Steve Wozik
+   100.3- 107.1 Criador do primeiro computador pessoal, fez um comentário direto sobre as suas descobertas, sobre a programação.
+   107.1- 110.0 Esse mundo é cheio de mistérios.
+   110.0- 110.9 E aí
+   110.9- 117.4 O princípio geral é esse. Os hackers programam porque os desafios da...
+   117.4- 118.3 Obrigado.
+   119.4- 124.8 O princípio geral é esse, os hackers programam porque os desafios da programação são interessantes.
+   124.8- 129.8 Os problemas encontrados na programação causam curiosidade nos hackers
+   129.8- 132.6 e os tornam ávidos por mais conhecimento.
+   132.6- 133.6 O hacker...
+   133.6- 134.5 sente-se
+   134.5- 138.3 fascinado pela programação. Ele recarrega as suas energias.
+   138.6- 140.5 originário do MIT.
+   140.5- 142.4 na década de 1960
+   142.4- 143.9 O hacker clássico.
+   143.9- 148.0 emergiu da letargia e partiu para a programação
+   148.0- 148.9 com furor.
+   148.9- 153.5 E assim continua a agir profundamente imerso na codificação.
+   153.5- 159.7 indo até altas horas de madrugada. Um bom exemplo disso é a forma como o hacker
+   159.7- 161.4 E aí
+   161.4- 166.8 Um bom exemplo disso é a forma como a hacker irlandesa Sarah Flanelli, de 16 anos,
+   166.8- 171.7 descreve seu trabalho sobre o chamado algoritmo de criptografia de Kylie Burser.
+   171.7- 172.6 E aí
+   172.6- 177.3 Eu estava ansiosa, trabalhava sem parar o dia todo até o final.
+   177.3- 178.0 Obrigado.
+   178.0- 178.8 Obrigado.
+   178.8- 398.6 Eu estava ansiosa, trabalhava sem parar o dia todo até o final, e era divertido. Tinha horas em que eu não queria parar nunca. A atividade do hacker também é lúdica. Muitas vezes tem raízes em explorações divertidas. Torvalds escreveu em passagens na net como o Linux começou a ganhar proporções a partir de pequenas experiências com o computador, que ele tinha acabado de comprar. Mesmo em mensagens, ele explicou seus motivos para desenvolver o Linux, afirmando simplesmente que era divertido trabalhar com ele. Tim Berners-Lee, o homem por trás da web, também conta que sua criação começou com uma série de experiências ao conectar o que ele chamava de Play Programmas. O Zanik relata quantas das características dos computadores Apple vieram de um jogo, e o que os aspectos engraçados foram... O Osanic relata quantas das características dos computadores Apple vieram de um jogo e que os aspectos engraçados foram inseridos apenas por causa do projeto de um brinquedo, que foi programar um jogo chamado Brink. e demonstrá-lo no clube. Os comentários da Flannery sobre o seu próprio trabalho de tecnologia de codificação evoluiu de uma alternação entre o estudo teórico sobre os teoremas e a prática de programação exploratória. Com um teorema especialmente interessante, eu poderia escrever um programa para dar exemplos. Sempre que eu programava alguma coisa, acabava ficando horas brincando em vez de ficar me arrastando no trabalho de papel. reflexo da vida liberal, levada pelos hackers. Sandy Lerner, por exemplo, é conhecida não só por ser uma hacker por trás de roxadores de internet, mas também por cavalgar nua. Richard Stallman, o guru barbado e de cabelo comprido, vai a reuniões de hobby e exorciza programas comerciais das máquinas que são trazidas a ele por seus seguidores. Eric Raymond, conhecido defensor da cultura hacker, também é conhecido por Ele é fã de jogos de interpretação ao vivo e vagueia por sua cidade natal na Pensilvânia e nos bosques que cercam a cidade trajada de Eremita. Senador romano ou cavaleiro do século XVII. Raymond também fez um bom resumo dos princípios gerais do hacker em sua descrição da filosofia dos hackers do Unix. Para se conduzir corretamente pela filosofia do Unix, é preciso ser leal à excelência. É preciso acreditar que os softwares são ferramentas que valem por toda a inteligência e fanatismo. O projeto de software e a sua implementação pode ser uma arte lúdica, um tipo de jogo de alto nível. Se essa atitude parecer absurda ou ligeiramente embaraçosa, pare e pense. Pergunte a si mesmo para refrescar a memória. Pelo menos uma vez na vida você deve ter achado que os softwares eram uma paixão que valiam a pena. Para aplicar corretamente a filosofia dos hackers, você precisa ter...
+   398.6- 400.7 ou recuperar essa postura.
+   400.7- 404.2 É preciso que você goste. É preciso que você jogue.
+   404.2- 406.2 É preciso que você queira explorar.
+   407.0- 412.2 Ao resumir o princípio que rege as atividades de um hacker, Hamilton utiliza a palavra paixão.
+   412.2- 414.7 que na teoria de Linux corresponde à diversão.
+   414.7- 416.6 conforme definido no prefácio.
+   416.6- 427.6 Mas a terminologia de Raymond talvez se encaixe melhor porque, embora ambas as palavras levem associações que fogem do alcance desse contexto, paixão transmite de forma mais intuitiva que diversão.
+   428.0- 428.9 Strain it.
+   428.9- 431.0 Obrigado.
+   431.0- 434.5 Mas a terminologia de Raymond...
+   434.5- 436.3 Talvez se encaixe melhor.
+   436.3- 439.4 Embora ambas as palavras levem associações que fogem...
+   439.4- 441.0 ao alcance desse contexto.
+   441.0- 444.2 Paixão transmite de forma mais intuitiva que diversão.
+   444.5- 451.4 Os três níveis anteriormente descritos, a dedicação à atividade que é intrinsecamente interessante, inspiradora e lúdica.
+   451.4- 457.9 A relação passional com o trabalho não é uma postura que se encontra exclusivamente entre os hackers de computador.
+   457.9- 458.8 Por exemplo,
+   458.8- 462.6 O mundo acadêmico pode ser considerado seu precursor mais antigo.
+   462.6- 464.9 A estude do questionamento intelectual...
+   464.9- 468.8 teve uma expressão semelhante aproximadamente 2.500 anos.
+   468.8- 471.3 quando Platão, fundador da primeira academia,
+   471.3- 472.9 disse sobre a filosofia
+   473.3- 480.6 Como uma luz que ilumina o caminho, quando o fogo é aceso, ela nasce na alma e alimenta-se imediatamente.
+   481.2- 486.8 A mesma postura pode ser encontrada em qualquer outro segmento, entre artistas, artesãos...
+   486.8- 491.3 nos profissionais da informação, de gerentes e engenheiros a trabalhadores...
+   491.3- 492.6 da Midi Design.
+   492.6- 498.5 Por exemplo, não é só o arquivo de jargões dos hackers que ressalta a ideia de ser um hacker.
+   498.5- 504.5 Na primeira conferência dos hackers realizada em São Francisco em 1984, Burrell Smith
+   504.5- 507.4 O hacker que está por trás do Macintosh da Apple.
+   507.4- 509.3 Define o termo da seguinte forma.
+   509.8- 514.6 É possível fazer quase tudo e ser um hacker. Há hackers carpinteiros.
+   514.6- 517.0 não está necessariamente ligado a alta tecnologia.
+   517.0- 520.0 Eu preciso ter a habilidade de gostar do que se faz.
+   520.0- 522.0 Raymond observa em seu guia.
+   522.0- 523.2 Como ser um hacker?
+   523.2- 525.2 que há pessoas que adotam postura
+   525.2- 528.3 de hacker em relações a coisas diferentes de software.
+   528.3- 530.1 como a eletrônica e a música.
+   530.1- 535.7 Na verdade, é possível encontrar hackers entre os níveis mais elevados de cientistas ou artistas.
+   535.7- 537.8 Visto por este prisma...
+   538.9- 540.3 visto por este prisma
+   540.3- 543.3 Os hackers de computação representam um exemplo excelente.
+   543.3- 549.6 de uma ética geral de trabalho, que podemos chamar de ética de trabalho dos hackers, que está ganhando espaço na sociedade virtual.
+   549.6- 553.5 na qual o papel dos profissionais de informação está se expandindo.
+   553.5- 555.4 Mas embora os...
+   556.1- 577.2 Mas, embora o chavão utilizado para expressar essa postura tenha sido criado por hackers de computadores, vale notar que é possível discorrer sobre o assunto sem nem mencionar esses hackers. O que se discute é o desafio social que, de forma geral, se opõe à ética protestante do trabalho do que impera e ainda se mostra bastante poderosa.
+   577.2- 580.3 Vejamos que tipo de forças históricas duradouras
+   580.3- 582.6 e de forte cunho social.
+   582.6- 586.5 A ética do trabalho dos hackers enfrenta esse sentido.
+   586.5- 588.0 A expressão familiar.
+   588.0- 591.9 Ética protestante do trabalho advém do famoso ensaio de Max Weber.
+   591.9- 596.3 A Ética Protestante e o Espírito do Capitalismo, em 1904.
+   596.3- 597.6 1965
+   598.2- 602.4 Weber, comece com a descrição da forma pela qual a ideia...
+   602.4- 608.4 do trabalho como dever, está enraizado no espírito capitalista que eclodiu no século XVI.
+   608.4- 612.2 Essa ideia peculiar com a qual estamos tão bem familiarizados
+   612.2- 614.9 mas que de fato representa tão pouco.
+   614.9- 619.6 é o que é mais característico da ética social da cultura capitalista.
+   619.6- 621.3 E é, de certa forma...
+   621.3- 622.7 sua base fundamental.
+   623.1- 624.3 É uma obrigação.
+   624.3- 626.0 Que um indivíduo suportar...
+   626.4- 627.3 E aí
+   627.3- 634.8 É uma obrigação que o indivíduo supostamente deve sentir e que de fato sente em relação a essa atividade profissional.
+   634.8- 636.0 indefinidamente
+   636.0- 638.5 de qual seja, e mais específicamente.
+   638.5- 639.4 E aí
+   639.9- 643.0 É uma obrigação que um indivíduo supostamente deve sentir.
+   643.0- 647.7 e que de fato sente em relação à sua atividade profissional, independente de...
+   648.3- 650.3 independentemente.
+   650.3- 651.1 E aí
+   651.1- 654.3 É uma obrigação que o indivíduo supostamente deve sentir.
+   654.3- 657.5 e que de fato sente em relação à sua atividade profissional.
+   657.5- 659.1 independentemente
+   659.1- 661.5 de qual seja, e mais especificamente,
+   661.5- 665.6 não importando se representa a utilização de capacidades individuais
+   665.6- 667.6 ou somente de seus bens materiais.
+   667.6- 669.2 na forma de capital.
+   669.2- 670.0 E aí
+   670.6- 671.9 Weber continua.
+   671.9- 684.2 É preciso ter outras coisas além do senso de responsabilidade desenvolvido. É preciso que durante o expediente o indivíduo tenha a liberdade de estar sempre calculando uma forma de ganhar seu salário com o máximo de conforto e o limite...
+   684.5- 685.3 E aí
+   685.3- 819.4 É preciso que durante o expediente o indivíduo tenha liberdade de estar sempre calculando uma forma de ganhar seu salário com o máximo de conforto e o mínimo de esforço. O trabalho, por outro lado, deve ser realizado como se ele próprio fosse seu objetivo, sua vocação. no século XVI, promove esses objetivos. O pastor protestante Richard Baxter descreve a forma purista da ética do trabalho da seguinte forma. Através da ação que Deus nos manteve e as nossas atividades, o trabalho e a ética e o fim natural do poder. E dizer, vou orar e meditar, em vez de trabalhar, é como se seu servo se recusasse a seu trabalho maior e se lançasse algo menor. Fiel à postura capitalista, Baxter aconselha os empregadores a incutir nos trabalhadores a ideia de que o trabalho deve ser feito da melhor forma possível, tratando o assunto como um problema de consciência. Fiel à postura capitalista, Baxter aconselha os empregadores a incutir nos trabalhadores a ideia de que o trabalho deve ser feito da melhor forma possível, tratando o assunto como um problema de consciência. sem obediência ao Senhor, como se ele próprio tivesse ordenado. Baxter resume essa postura referindo-se ao trabalho como um chamado, que é uma boa expressão das três atitudes básicas da ética protestante do trabalho. O trabalho deve ser visto como objetivo em si.
+   819.4- 823.1 Deve ser feito da melhor maneira possível. Deve ser encarado com um dever.
+   823.1- 825.7 Deve ser feito simplesmente porque deve ser feito.
+   825.7- 829.8 Enquanto o precursor da ética do trabalho dos hackers está na academia,
+   829.8- 835.7 Weber disse que o único precursor histórico da ética dos protestantes está no mosteiro.
+   835.7- 836.6 Obrigado.
+   837.9- 842.8 Certamente, desenvolvendo a comparação de Weber, é possível encontrar diversos pontos em comum.
+   842.8- 844.2 No século VI
+   844.6- 847.3 Por exemplo, as regras monásticas.
+   847.3- 849.3 de Benedito existe.
+   849.3- 850.0 E aí
+   850.0- 852.7 E aí
+   852.7- 865.8 E certamente se envolvendo a comparação de Weber, é possível encontrar diversos pontos em comum. No século VI, por exemplo, as regras monásticas de Benedito exigiam para os monges que considerassem um trabalho atribuir a esse comum.
+   865.8- 868.2 como um dever a ser cumprido.
+   868.2- 874.5 demonstrando aqueles que se mostravam
+   874.5- 878.0 E aí
+   878.0- 888.6 No século VI, por exemplo, as regras monásticas de Benedita exigiam que os monges considerassem o trabalho atribuído a eles como dever a ser cumprido, admoestando aqueles que se mostravam mais retraídos.
+   888.6- 889.9 em relação ao trabalho.
+   889.9- 892.4 O osso é inimigo da alma.
+   892.9- 895.3 Os monges não podem...
+   895.3- 896.0 E aí
+   896.5- 900.0 Os monges não podiam questionar as tarefas a eles destinadas.
+   900.0- 902.1 No século V...
+   902.1- 907.7 Joe Cassian, antecessor de Benedito, esclareceu essas...
+   907.7- 913.4 No século V, Joe Cassian, antecessor de Benedito, esclareceu esse aspecto.
+   913.4- 915.1 em suas regras monásticas.
+   915.1- 920.5 descrevendo em tom admirável a obediência de um monge chamado John a um superior em sua ordem.
+   920.5- 924.4 de onde devia rolar uma rocha tão grande que nenhum ser humano conseguia mover.
+   925.0- 926.3 Mais uma vez...
+   926.3- 932.7 Quando os outros estiveram ansiosos a se edificar, pelo exemplo de subediência, o superior chamou e disse
+   933.7- 936.5 role aquela pedra para cá o mais rápido que puderes.
+   936.5- 939.8 E ele imediatamente tentou com toda a sua força rolar a pedra.
+   939.8- 940.9 imensa
+   940.9- 942.8 que uma multidão de homens não conseguiu mover.
+   942.8- 948.5 De forma que não só suas roupas ficaram enxacadas com o suor do seu dorso, mas a pedra também ficou molhada.
+   948.5- 950.4 com o do seu pescoço
+   950.4- 953.2 Assim não se deve nunca considerar impossível uma ordem.
+   953.2- 954.6 por reverência ancião.
+   954.6- 957.2 e a simplicidade óbvia do seu serviço.
+   957.2- 958.4 pois acreditava
+   958.4- 961.1 Aqui no íntimo, assim eu não daria a ele uma ordem.
+   961.1- 963.4 em vão ou injustificada.
+   963.4- 964.3 E aí
+   964.3- 968.0 Esse trabalho Hércules resume a ideia central da posição dos mosteiros.
+   968.0- 971.4 segundo a qual não se devia questionar a natureza do trabalho.
+   971.4- 972.5 as regras
+   972.5- 973.9 Beneditinas
+   973.9- 977.7 explicavam que a natureza do trabalho não era de importância.
+   977.7- 982.6 e que seu próprio maior era humilhar a alma do operário, forçando-o
+   982.6- 984.9 a fazer qualquer coisa que lhe fosse ordenada.
+   985.3- 987.6 Princípio este que apreentei...
+   987.6- 988.7 E aí
+   988.7- 989.9 E aí
+   989.9- 990.7 E aí
+   990.7- 991.5 E aí
+   991.5- 992.6 E aí
+   992.6- 993.7 E aí
+   993.7- 994.6 E aí
+   994.6- 995.9 Obrigado.
+   996.5-1000.0 Esse trabalho éculo resume a ideia central da posição dos mosteiros.
+  1000.0-1002.6 segundo a qual não se devia questionar a natureza do trabalho.
+  1002.6-1010.3 As regras benedítinas explicavam que a natureza do trabalho não era de importância, que seu propósito maior era humilhar a alma do operário.
+  1010.3-1221.2 forçando-a a fazer coisas que lhe fossem ordenadas. O princípio este que aparentemente ainda rege muitas firmas. Na época medieval, esse modelo de ética protestante restringia-se aos conventos, não influenciando a igreja ou a sociedade de modo geral. Foi somente após a reforma protestante que essa linha de pensamento ultrapassou as paredes dos morceiros e difundiu-se pelo mundo. Weber, contudo, enfatiza que, embora o princípio religioso do capitalismo fundamenta-se na ética do protestante... Weber, contudo, enfatiza que embora o princípio religioso do capitalismo fundamente-se na ética do protestantismo, Weber, contudo, enfatiza que embora o princípio religioso do capitalismo fundamente-se na ética do protestantismo, esta última subitamente emancipou-se da religião e passou a funcionar segundo suas próprias leis. Parafraseando Weber através da sua famosa metáfora, ela transformou-se numa prisão religiosamente neutra, essa classificação é básica. No mundo globalizado, é possível fazer uma correlação entre a utilização das expressões éticas e a religião. protestante e amor platônico. Quando se diz que alguém tem um amor platônico por outra pessoa, isso não quer dizer que a pessoa seja adepta da filosofia de Platão, da metafísica, etc. A relação de amor platônico pode ser atribuída ao seguidor de qualquer filosofia, religião ou cultura. Da mesma forma, pode-se fazer referência à ética protestante de um indivíduo, independentemente de sua fé ou cultura. Sob essa ótica, um japonês, um ateu ou mesmo um católico devoto e conformidade com a ética protestante. Nem é preciso muito esforço para perceber a força da ética protestante ainda hoje em dia. Observações corriqueiras como quero fazer um bom trabalho ou mesmo os comentários que são sempre feitos em festas e despedidas por ocasiões da aposentadoria de algum funcionário do tipo. Ele foi sempre um funcionário dedicado, responsável, de confiança, leal. Representa um legado da ética protestante no sentido de que não é a natureza do trabalho que importa, mas o trabalho em si. A elevação do trabalho ao status de coisa mais importante na vida, da forma mais radical, aquela em que os entes queridos são deixados de lado completamente, é outro sintoma da ética protestante. Assim, o trabalho é realizado com furor e uma postura de responsabilidade, tantos que muitos têm remorso ao terem de faltar ao trabalho por notícias de doença. Visto que muitos embora a sociedade virtual divirja da sua antecessora, a sociedade industrial, em muitos aspectos significativos, a nova economia não envolve um rompimento absoluto com o capitalismo descrito por Weber. É apenas uma nova forma de capitalismo. Em seu livro, The Information Age, Castles enfatiza que o seu trabalho no sentido físico não está para acabar, apesar das previsões paradisíacas de Jeremy Hickson. Fim dos empregos.
+  1221.8-1223.0 Obrigado.
+  1224.3-1225.1 Obrigado.
+  1225.1-1226.5 E aí
+  1226.5-1228.0 E aí
+  1228.7-1231.3 E aí
+  1231.3-1242.6 Em seu livro tem Information Age. Castles enfatiza que o trabalho no sentido físico não está para acabar. Apesar das previsões paradisíacas de Jeremy...
+  1242.6-1243.6 Hickfin
+  1243.6-1253.8 em o fim dos empregos. Somos facilmente iludidos por visões de que os avanços da tecnologia irão, de alguma forma, tornar nossas vidas automaticamente menos centradas no trabalho.
+  1253.8-1264.5 Mas, a considerar os fatos empíricos que levaram ao nascer da sociedade de rede até hoje e projetando-os para o futuro, é preciso concordar com o casto sobre a natureza do padrão predominante.
+  1264.9-1269.9 O trabalho é e será até onde é possível prever o núcleo da vida dos indivíduos.
+  1270.6-1275.9 A sociedade virtual nunca existiu na ética protestante, abandonando a própria sorte.
+  1275.9-1278.5 a centralização do trabalho continua a predominar.
+  1279.0-1280.4 Do ponto de vista legal...
+  1280.4-1286.4 A natureza radical do hackerismo, em geral, consiste em propor uma postura alternativa para a sociedade de rede.
+  1286.4-1289.2 padrão que questiona a ética protestante predominantemente.
+  1289.8-1291.3 Nesse contexto...
+  1291.3-1294.9 Encontra-se o único sentido no qual os hackers são de fato crackers.
+  1294.9-1298.0 Eles tentam quebrar o cadeado da gaiola de ferro.
+  1298.0-1299.5 E aí
+  1299.5-1301.0 E aí
+  1301.0-1301.8 Obrigado.
+  1301.8-1302.7 Obrigado.
+  1302.7-1304.3 A razão de viver.
+  1304.3-1307.6 A ética protestante não vai ser abandonada de uma hora para a outra.
+  1307.6-1312.9 vai levar tempo, da mesma forma que todas as grandes mudanças culturais. A ética protestante...
+  1312.9-1317.0 está tão profundamente arraigada no subconsciente dos seres humanos
+  1317.0-1318.5 que é muitas vezes...
+  1318.5-1320.5 considerada parte da natureza humana.
+  1320.5-1321.9 Obviamente não é.
+  1321.9-1327.2 Basta dar uma olhada na postura adotada em relação ao trabalho na época anterior ao protestantismo.
+  1327.2-1329.5 Assim como a ética dos Ratchett...
+  1329.5-1330.3 Obrigado.
+  1330.3-1331.5 Obrigado.
+  1331.5-1332.5 Obrigado.
+  1332.5-1334.0 Obviamente não é.
+  1334.0-1338.8 Basta dar uma olhada na postura adotada em relação ao trabalho na época anterior ao prostituto.
+  1338.8-1339.8 E aí
+  1339.8-1340.8 E aí
+  1340.8-1353.0 Obviamente não é. Basta dar uma olhada na postura adotada em relação ao trabalho na época anterior ao Protestantismo, para ter uma boa ideia da situação. A ética do Protestantismo, assim como a ética dos Ráteis...
+  1353.9-1354.8 E aí
+  1355.7-1356.6 Obrigado.
+  1356.6-1357.5 Obrigado.
+  1357.5-1358.8 Obviamente não é.
+  1358.8-1360.8 Basta dar uma boa olhada.
+  1360.8-1366.4 na postura adotada em relação ao trabalho na época anterior ao Protestantismo, para ter uma boa ideia da situação.
+  1366.8-1369.0 A ética do protestantismo.
+  1369.0-1372.9 assim como a ética dos hackers, tem uma trajetória histórica singular.
+  1372.9-1377.8 O ponto de vista de Richard Baxter em relação ao trabalho era completamente estranho.
+  1377.8-1385.6 Estranho a igreja do período pré-protestantismo. Antes da reforma, o clero costumava...
+  1385.6-1389.1 Antes da reforma, o clero costumava...
+  1389.1-1391.6 Devotar seu tempo e assunto.
+  1391.6-1393.4 como vida após a morte.
+  1393.4-1394.6 mais ninguém
+  1394.6-1395.5 E aí
+  1395.5-1396.6 Obrigado.
+  1396.6-1403.5 Antes da reforma, o clero costumava devotar seu tempo a assuntos como vida após a morte, mas ninguém se preocupava se havia trabalho.
+  1403.5-1404.7 Depois da vida.
+  1404.7-1408.7 O trabalho não ocupava posição prepoderante na igreja.
+  1408.7-1410.4 Deus...
+  1411.8-1414.5 Deus mesmo trabalhou seis dias e descansou no sétimo.
+  1414.5-1417.8 O principal objetivo dos seres humanos também era esse, no paraíso.
+  1417.8-1424.3 Assim como aos domingos, não seria necessário trabalhar. Estar no paraíso é estar fora do escritório.
+  1424.3-1437.0 A resposta original do cristianismo para a pergunta sobre qual seria o objetivo da vida era que o objetivo da vida era o domingo. Essa afirmativa não é simplesmente uma tirada engraçada. No século...
+  1437.0-1446.8 Quinto, Agostinho discorreu sobre a vida, comparando-a às sextas-feiras, dia em que, segundo os ensinamentos da igreja, Adão e Eva pecaram e Cristo sofreu na cruz.
+  1446.8-1911.6 Agostinho escreveu que no paraíso viveremos no domingo eterno, dia em que Deus descansou e que Cristo subiu aos céus. Este será o maior do sabafo, um sabafo sem noite. A vida nada mais é do que uma longa espera pelo fim de semana. Como os padres encaravam o trabalho como uma consequência natural da desgraça, eles tomaram um cuidado excepcional ao descrever as atitudes de Adão e Eva no paraíso. suas necessidades nunca eram consideradas na forma de trabalho. Agostinho enfatiza que no Éden o trabalho digno de louvor não era árduo, não passava de mero passatempo. Os clérigos da era pré-protestantista interpretavam o trabalho árduo como punição. Na literatura visionária medieval que fala das imagens do inferno, os instrumentos de trabalho deixam claro sua real natureza, os instrumentos de tortura. Os pecadores são punidos com um martelo, cedo e ferramentas. Além disso, de acordo com essas visões, há no inferno uma tortura muito maior que a infligida fisicamente no trabalho eterno. Quando o Beato Bradão viu no século VI um trabalhador em sua visita ao além, fez imediatamente o sinal da cruz. Perceberam que tinham alcançado o ponto a partir do qual deviam abandonar todas as esperanças. Segue-se a narrativa se a sua visão. Quando fizeram a passagem através de uma pedra, ouviram um barulho de trovões nas profundezas, de golpes de marretas em ferro. Então São Bradão persignou-se, dizendo, E o pior de tudo, segundo a ótica do pensamento pré-protestantista, trabalhar não servirá de nada, será mais desprevido. E o pior de tudo, segundo a ótica do pensamento pré-protestantista, trabalhar não servirá de nada, que será mais desprezível do que jamais se poderia imaginar, o seu pior dia de trabalho na Terra. Esse tema é consolidado na apoteose do ponto de vista da era que antecede o protestantismo, a divina comédia, de Dante, concluída pouco antes de sua morte, em 1321, na qual os pecadores que devotaram suas vidas ao dinheiro, tanto perdulários quanto os miseráveis, E assim movia-se. num triste círculo, voltando de dois lados para polos opostos, para mais uma vez apregoar sua vergonha. De novo batem, voltam e rolam numa peleia eterna. Dante adaptou essa ideia da mitologia grega. No Tártaro, local para onde eram enviados os piores espécimes da raça humana, a punição mais severa é infringida ao avalento sísifo, condenada a empurrar uma gigantesca pedra para o alto de uma montanha, de onde a impé... Dante adaptou essa ideia da mitologia grega. No Tartaro, local para onde eram enviados os piores espécimes da raça humana, a punição mais severa é infringida ao avarento Sísifo. Condenado a empurrar uma gigantesca pedra para o alto de uma montanha, que é onde a pedra sempre voltava. Para Sísifo e outros pecadores no inferno de Dante, domingo a cena mas nunca vem. Eram condenados a uma eterna sexta-feira. Levando em consideração tal histórico, é possível agora entender melhor a mudança ocasionada pela postura adotada pela reforma protestante com relação ao trabalho. Em termos simbólicos, foi como se o centro de gravidade da vida passasse do domingo para sexta-feira. A ética protestante redirecionou essa ideologia de forma tão completa que trocou as posições do céu e do inferno. O trabalho por si só se tornou um objetivo na Terra. Leroy passou a achar difícil imaginar o paraíso como um lugar onde simplesmente se passa o tempo como um lazer, e o trabalho deixou de ser visto como uma forma de função infernal. Dessa forma, o clérigo Johan Casper Lavander, reformista, explicou que até no paraíso não podemos ser amençoados se não vivemos em uma ocupação. Ter uma ocupação significa ter uma vocação, um ofício, uma tarefa especial específica a realizar. o paraíso no início do século XX. O paraíso é, essencialmente, uma oficina. A ética protestante se mostrou tão poderosa que essa centralização no trabalho chegou a penetrar na imaginação das pessoas. O ótimo exemplo disso é Robson Crusoe, de Duny-Defoe, 1719. Romance escrito por um homem treinado para ser um pastor protestante. Tendo naufragado numa ilha deserta, Crusoe não levou uma vida fácil. Trabalha o tempo todo. Protestante é ortodoxo. Nem aos domingos ele descansa, embora por outro lado continue a observar a semana normal de sete dias. Após salvar um aborígene de seus inimigos, batiza-no prontamente de sexta-feira. Doutrina segundo a ética protestante e então tece elogios a ele de forma que descreve perfeitamente o trabalho ideal segundo aquela ética. Sexta-feira. Dê a ele uma tarefa em que todas as prisões do mundo é considerada a mais degradante, a de cavar um buraco e preenchê-lo com o conteúdo de um segundo, então cavar um terceiro e assim por diante. calor semelhante ao de um fornaga. Dizer simplesmente que sexta-feira não se ressentir a essa tarefa idiota não basta. Raras vezes eu vi trabalhar com tanta boa vontade. Sísifo realmente virou herói. Vida de paixão
+  1911.6-1935.3 Quando a ética dos hackers é encaixada nesse contexto histórico, é fácil ver que essa ética, compreendida não apenas como a ética dos hackers dos computadores, mas como desafio social de modo geral, assemelha-se de forma muito mais contundente à ética pré-protestante do que a ética protestante. Nesse sentido, pode-se dizer que para os hackers o objetivo da vida está mais próximo de domingo do que de sexta-feira.
+  1935.3-1955.7 Contudo, vale notar que a ética protestante não é, em última análise, igual a ética pré-protestante, cuja ideia de paraíso é viver no ócio. Os hackers desejam tornar concretas as suas paixões e estão prontos a admitir que a busca por tarefas ainda mais interessantes talvez não seja sempre assim tão fácil. Para os hackers...
+  1955.7-1983.7 Paixão descreve de forma geral o teor de suas atividades, embora sua realização talvez não seja totalmente um jogo divertido em todos os aspectos. Dessa forma, Linus Torvalds descreve seu trabalho no Linux como a combinação de um passatempo divertido e trabalho sério. O Linux foi sempre um passatempo, mas da melhor categoria, um passatempo sério. Embora sendo um passatempo sério e criativo, o hackerismo também gera trabalho pesado. Em seu guia,
+  1983.7-1986.3 Como se tornar um hacker? Raymond comenta.
+  1986.7-1993.6 Ser um hacker é muito divertido, mas ao mesmo tempo é engraçado que a atividade exige muito esforço. Esforço...
+  1993.6-2004.3 este esforço e este necessário à criação de algo maior. Além disso, os hackers estão dispostos a realizar tarefas menos interessantes, se isso for necessário para a criação do todo.
+  2004.3-2022.9 Contudo, o significado maior do objetivo final faz com que as partes mais chatas valham a pena. Raymond descreve que o trabalho árduo e a dedicação passa a ser uma espécie de jogo intenso em vez de trabalho pesado. Há uma grande diferença entre estar em estado de permanente alegria e ter encontrado uma paixão na vida cuja realização...
+  2022.9-2030.6 Dependa da realização de tarefas que não são tão agradáveis, mas que são necessárias. Fim do capítulo 1
+  2031.3-2033.3 Obrigado.
+  2033.3-2034.2 E aí
+  2034.2-2035.1 E aí
+  2035.1-2035.9 Obrigado.
+  2036.4-2040.0 E aí

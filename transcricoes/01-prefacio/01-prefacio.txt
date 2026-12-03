@@ -1,0 +1,100 @@
+A Ética dos Hackers e o Espírito da Era da Informação, de Pekka Riemannem, edição da editora Campus, leitura de Lucas Riquelme para fins acadêmicos de acessibilidade, prefácio de Linus Torvalds.
+Prefácio, o que faz o coração de um hacker bater mais rápido, também conhecido como Lady Linus, por Linus Torvalds.
+Conheci P.E.K.A. e Manuel num evento promovido pela Universidade da Califórnia em Berkeley
+Um simpósio com meio dia de duração sobre os desafios que a sociedade virtual apresenta
+Lá estavam os maiores da sociologia palestrando sobre tecnologia moderna e a sociedade
+E lá estava eu, representando o lado da tecnologia
+Bem, na verdade eu não sou o tipo de pessoa que se deixa intimidar com facilidade
+Mas aquele não era exatamente o tipo de ambiente em que eu me sentia mais à vontade
+Como as minhas teorias se encaixariam nas teorias daquela porção de sociólogos falando sobre tecnologia?
+Abre aspas
+Bem, fecha aspas
+Pensei, abre aspas
+Se haveria sociólogos falando sobre tecnologia, também poderia haver tecnólogos falando sobre sociologia
+Fecha aspas
+Na pior das hipóteses, eu nunca mais seria convidado novamente.
+O que eu tinha a perder?
+Sempre preparo as minhas palestras na véspera, e mais uma vez lá estava eu,
+tentando desesperadamente encontrar uma base para o dia seguinte.
+Depois que você encontra essa base, sua plataforma, não é assim tão difícil preparar alguns slides.
+Eu só precisava de alguma ideia.
+Finalmente concentrei minha explanação no assunto que causa uma grande comoção entre os hackers
+e nos motivos pelos quais os Linux, o discreto sistema para sinal criado por mim, tem um apelo tão forte sobre os hackers e seus valores.
+Na realidade, terminei tecendo considerações não só sobre os hackers, mas sobre as razões que movem a todos de forma geral.
+Denominei a minha ideia, do meu jeito normalmente humilde e autodepreciativo, de Lei de Linus.
+A Lei de Linus
+Segundo a Lei de Linus, os fatores que atumam como motivações podem ser classificados em três categorias fundamentais
+E o mais importante é, assim como no processo de evolução, passar de uma fase para outra ou mudar de categoria
+As categorias são, nesta ordem, sobrevivência, vida social e diversão
+A primeira etapa, a sobrevivência, é uma verdade incontestável
+Qualquer ser vivo procura a sobrevivência em primeiro lugar
+Mais as outras duas
+Tendo presumido que a sobrevivência é tida como principal força motriz
+Para chegar às outras, basta perguntar a si mesmo
+Pelo que as pessoas estariam dispostas a morrer?
+Eu diria que qualquer coisa que leve alguém a sacrificar a própria vida vale a pena
+É possível que as minhas escolhas sofram oposição ou sejam refutadas
+Mas creio que funcionam
+É certo que existem pessoas que valorizam os laços sociais mais que suas próprias vidas
+O exemplo clássico da literatura em que essa valorização é encontrada é Romeu e Julieta.
+O ideal de morrer por sua família, paz, religião, por exemplo, também reforça a ideia de que há casos em que os laços sociais podem ser mais importantes que a própria vida.
+Diversão pode parecer uma escolha meio estranha, mas o que quero dizer como diversão é mais do que simplesmente jogar Nintendo.
+É xadrez, é pintura, é o exercício mental de tentar explicar o universo. Einstein não foi obrigado a fazer seus estudos de física porque precisava sobreviver. E provavelmente seus motivos nem mesmo eram de ordem social. Para ele era tudo diversão. Diversão é algo intrescamente interessante e desafiador.
+E com certeza a busca por diversão é um desejo forte
+Você provavelmente não quer morrer de vontade de brincar com seu Nintendo
+Mas pense só na expressão
+Morrer de tédio
+Algumas pessoas certamente prefeririam morrer a ficar eternamente entediadas
+É por isso que há pessoas que pulam de aviões em perfeito estado só pela emoção
+Para afastar o tédio
+E o dinheiro?
+Seria ele também uma forma de motivação?
+Dinheiro, sem dúvida alguma
+é útil, mas muitas pessoas concordam com o dinheiro por si só, não é essencialmente
+o que move as pessoas, dinheiro dá motivação por aquilo que ele proporciona, em última
+instância, dinheiro é a ferramenta definitiva para obter o que realmente desejamos.
+Com relação ao dinheiro, é importante frisar que ele cumpra a sobrevivência, mas dificilmente
+cumpra laços sociais e diversão, sobretudo diversão com D maiúsculo, do tipo que dá
+sentido à vida.
+Não se pode descartar o impacto social do dinheiro, nem o que ele pode proporcionar.
+O dinheiro é um bem poderoso, mas unicamente por ser a ponte que conduz a motivações ainda mais essenciais.
+A lei de Linus, por si só, não se preocupa com o fato de que essas são as três coisas que motivam as pessoas,
+mas que a evolução depende da passagem da fase da sobrevivência para a vida social, e desta para a diversão.
+Sexo? Com certeza. É óbvio que o sexo faz parte da sobrevivência sem sombra de dúvidas, mas nos animais mais envolvidos já saiu do estágio de sobrevivência pura e simples inseriu-se na estrutura social.
+E para os seres humanos, o pináculo do sexo é a diversão. Comer e beber? Verifique. Guerra? Verifique. Talvez a guerra ainda não esteja lá, mas a CNN vem se empenhando nesse sentido.
+De certo, começou com sobrevivência, evoluiu como forma de manter a ordem social
+e está inexorablemente a caminho de se tornar divertimento.
+Hackers
+Tudo isso se aplica aos hackers.
+Sobreviver não é o mais importante para os hackers.
+Eles sobrevivem perfeitamente bem com os Twinkies e Joe Collar.
+Falando sério, é bem provável que a maior preocupação das pessoas que têm computador em casa
+não seja a próxima refeição ou ter um teto.
+A sobrevivência ainda é um fator de motivação, mas não é uma preocupação tão premente que chega a afastar as outras motivações.
+Um hacker é uma pessoa para quem o computador já não é um meio de sobrevivência.
+Abre parênteses.
+Eu ganho o pão de cada dia como programador.
+Fecha parênteses.
+E partiu para as outras duas etapas.
+Ele, ou ela em tese, mas que raramente ocorre na prática, usa o computador para formar laços sociais.
+O e-mail e a internet são excelentes formas de ter uma comunidade.
+Mas para um hacker, o computador também significa diversão.
+Não os jogos e nem as fotos na internet.
+O próprio computador é que é a diversão.
+Foi assim que surgiu o Linux.
+O importante não é ganhar dinheiro.
+O motivo que leva os hackers do Linux a entrar em ação
+é que eles acham isso interessante e gostam de compartilhar suas descobertas com outras pessoas.
+E a partir daí, é possível se divertir fazendo algo interessante
+também preencher a parte social.
+É assim que se produz o efeito social do Linux,
+que leva uma porção de hackers
+a trabalhar juntos
+só porque gostam do que fazem.
+Os hackers acreditam que não há
+motivação maior do que esta.
+E essa crença tem poderes muito
+maiores, que se estendem a domínios
+muito além do Linux, o que será demonstrado
+por P.E.K.A.
+Fim do prefácio.

@@ -1,0 +1,407 @@
+5.0-    8.3 A Ética dos Hackers e o Espírito da Era da Informação
+9.0-   10.2 Capítulo 2
+10.2-   14.0 Tempo é dinheiro? Tempo é dinheiro.
+14.7-   20.2 Outro aspecto central da maneira de que os hackers trabalharem é sua relação com o tempo.
+20.7-   25.7 O Linux, a internet e o PC não foram desenvolvidos no escritório durante o horário comercial.
+26.6-   28.7 Quando programou as primeiras versões do Linux,
+29.0-   35.6 geralmente Torvalds trabalhava até tarde da noite e acordava no começo da tarde para continuar seu trabalho.
+38.5-   46.0 Torvalds às vezes flanava entre codificar o Linux e brincar com o computador, ou fazer alguma outra coisa completamente diferente.
+47.3-   58.0 Essa relação de liberdade com o tempo é característica dos hackers, que apreciam esse ritmo individual de vida.
+58.9-   65.3 Em seu famoso trabalho, Weber chama a atenção para o elo fundamental entre os conceitos de trabalho e tempo,
+65.8-   70.4 incorporando uma definição peculiar de tempo em seu conceito de ética protestante do trabalho.
+70.4-   79.9 Ele cita o slogan de Benjamin Franklin,
+80.2-   81.5 Tempo é dinheiro.
+82.1-   85.6 A essência do capitalismo originou -se dessa atitude em relação ao tempo.
+87.0-   95.5 Quando refletimos sobre a relação predominantemente do tempo que a sociedade de rede apresenta,
+96.0-  101.4 fica claro que, embora sob muitos aspectos a economia atual seja bem diferente do capitalismo industrial,
+102.4-  107.2 essa mesma economia possui muitos pontos em comum com os preceitos da ética do protestantismo
+107.2-  111.0 no que diz respeito à otimização do tempo.
+112.2-  115.3 Atualmente, até mesmo as menores unidades de tempo valem dinheiro.
+119.2-  122.5 Castles discorre sobre a tendência de compressão do tempo
+122.5-  124.5 que se verifica na sociedade virtual.
+127.2-  128.3 Otimização do tempo.
+128.9-  138.5 Não é possível evitar as consequências da otimização do tempo.
+139.3-  143.3 Um bom indicador cultural de como o tempo é um assunto cada vez mais palpitante
+143.3-  145.4 é a maneira como é apresentado o noticiário.
+145.4-  157.3 A música de fundo do noticiário de economia do canal CNBC agora é mais frenética do que a da MTV e supera muitos vídeos musicais em termos de estética visual agitada.
+159.1-  165.2 E mesmo se o teor real da notícia não ficar bem claro, é possível concluir que existem motivos para a pressa.
+165.5-  180.8 Mesmo que o significado da notícia em si não seja entendido, é possível perceber que é essa economia veloz apresentada nos noticiários de negócio com o mesmo formato das reportagens sobre o tempo, que rege o ritmo de nossos atos.
+183.8-  189.0 Em ambos os casos, as informações passadas são condições do tempo, as quais temos que nos adaptar.
+189.6-  193.3 Sol em Nova Iorque e 27 graus Celsius na Nasdaq.
+193.9-  196.3 A jada de vento e precauções em Tóquio.
+196.7-  226.3 Em A Era da Informação, Castles demonstra empiricamente como a competição intensifica a economia de informação global, ou economia informacional, para ser mais exato, pois todas as economias são baseadas no novo paradigma de informação e tecnologia.
+226.3-  230.8 A expressão economia da informação será utilizada como sinônimo dessa ideia.
+233.2-  236.0 Mudanças tecnológicas ocorridas em um curto espaço de tempo
+236.2-  240.7 tornam imperativo levar novas tecnologias aos consumidores de forma rápida,
+240.8-  242.9 antes que outros concorrentes o façam.
+243.4-  247.1 Os produtos dos retardatários ficam obsoletos,
+247.5-  252.2 sendo que reações tardias às mudanças tecnológicas fundamentais são ainda piores.
+258.2-  260.5 Há exemplos excelentes da cultura da velocidade,
+260.8-  264.3 a Amazon .com, a Netscape e a Dell Computer,
+264.3-  268.1 que representam símbolos na mídia, na economia da informação.
+268.6-  272.9 Jeff Bezos, agente que se tornou fundador da Amazon .com,
+273.2-  275.8 explica a importância de seguir os avanços da tecnologia.
+278.4-  281.4 Quando algo cresce a taxa de 2 .300 % ao ano,
+281.8-  284.7 o que era o caso da internet na época da fundação da Amazon .com,
+285.7-  286.5 é preciso correr.
+287.6-  290.1 A sensação de urgência torna -se o bem mais valioso.
+290.6-  293.5 Jim Clark, fundador de três empresas de um bilhão de dólares,
+294.0-  295.5 sendo a segunda delas a Netscape,
+295.9-  298.8 escreve seu voo de Illinois ao Vale do Silício,
+298.8-  303.2 quando foi criado o browser Mosaic de vital importância para a web.
+303.4-  309.4 E quando ele percebeu a oportunidade que a web proporcionava, o relógio batia.
+309.8-  314.1 Até mesmo o voo de 3 horas e meia de Linoise a São Francisco era perda de tempo
+314.1-  320.4 e parecia brincadeira perto da lei de Moore, da aceleração constante e seus incrementos de 18 meses.
+323.2-  325.8 De acordo com a lei do fundador da Intel, Gordon Moore,
+326.1-  329.6 a eficiência dos microprocessadores dobra a cada 18 meses.
+329.6-  335.4 Em muito menos tempo, tivemos que criar um produto completamente novo, inserido no mercado.
+335.8-  345.8 A lei de Moore e os 18 meses que ele previa não seriam mais considerados,
+345.9-  350.4 e isso agora já era coisa do passado, mas sim a velocidade da luz nos cabos de fibra ótica.
+356.6-  362.5 A lei de Clark, da aceleração contínua, faz com que os produtos tecnológicos sejam produzidos de forma cada vez mais rápida.
+362.8-  368.0 O capital dos empresários bem -sucedidos no setor também tem que se mover de forma mais rápida que antes.
+368.1-  375.5 Muitas vezes os investimentos ocasionam mudanças nas metas em algumas horas, em minutos até segundos.
+376.3-  379.6 O capital não pode ficar estagnado em depósitos ou excedentes de pessoal.
+380.2-  386.8 Deve estar disponível para investimento rápido em inovações tecnológicas ou em metas que mudam a toda hora nos mercados financeiros.
+386.9-  410.0 A pressão do tempo chegou a tal ponto que a competição tecnológica e econômica consiste em prometer ao consumidor
+410.0-  414.7 que o futuro chegará a ele de forma mais rápida que chegaria por intermédio dos concorrentes.
+417.8-  423.7 Comercializam -se novas invenções tecnológicas, alegando que as mesmas trazem o futuro até o presente
+423.7-  428.0 De forma correspondente na economia, ninguém quer crescer esperando o futuro
+428.0-  433.6 Motivado pelo qual as empresas da rede valorizam -se tremendamente com ganho de tempo
+433.6-  437.2 Muitas vezes antes de perceberem suas expectativas para o futuro
+437.2-  446.6 No mundo da velocidade, mudanças bruscas no ambiente, por exemplo, mudança tecnológica
+446.6-  449.5 Uma flutação inesperada do mercado financeiro
+449.7-  453.8 podem, inclusive, causar para empresas conhecidas por sua excelência,
+454.3-  473.9 forçando -as a dispensar pessoas que realizam seu trabalho de modo irretocável.
+475.3-  479.6 Para se adaptarem às mudanças bruscas e à concorrência tecnológica e à economia acelerada,
+479.9-  483.6 é preciso que as empresas adotem modos de operações mais ágeis.
+483.6-  486.8 Isso se consegue em primeiro lugar através do trabalho em grupo.
+487.1-  492.7 No pós -fácil, Manuel Castells descreve o crescimento do número das empresas na rede.
+493.5-  499.1 Empresas .com concentram -se em suas capacidades principais e formam um grupo de colaboração
+499.1-  502.6 de acordo com suas necessidades junto a subcontratados e consultores.
+504.1-  506.4 Adquirir todas as técnicas requer tempo.
+506.7-  510.4 Empregados extras podem tornar -se uma carga pesada para o futuro.
+511.0-  515.2 As empresas na rede estão dispostas a formar alianças de projetos com seus concorrentes,
+515.2-  518.0 ao mesmo tempo que continuam a ser rivais ferrenhos.
+518.5-  522.4 Mesmo internamente, as empresas que realizavam transações eletrônicas pela web
+522.9-  527.5 consistem em unidades estanques trabalhando de maneira independente em vários projetos.
+528.0-  532.1 As pessoas são empregadas de forma mais flexível que no modelo de emprego tradicional,
+533.1-  535.0 que esta os chama de trabalhadores flexíveis.
+536.0-  539.6 O modelo virtual possibilita às empresas empregar apenas o contingente necessário
+539.6-  542.8 para um determinado projeto, que está sendo conduzido em dado momento.
+543.2-  547.5 O que significa que, no novo modelo de economia, os empregadores serão, de fato,
+547.5-  554.3 os projetos que as empresas desenvolvem dentro delas ou entre si, em vez da empresa propriamente dita.
+555.6-  560.1 Em segundo lugar, as operações da sociedade virtual são agilizadas pela otimização dos processos,
+560.3-  563.7 e que em alguns casos passou a ser chamada de reengenharia,
+564.1-  576.4 após o artigo do artigo Regenery Don't Automate Obliterate, 1990, escrito por Michael Hammer.
+576.7-  583.8 adaptar -se, a nova economia não significa simplesmente acrescentar uma página da web a um processo ultrapassado,
+584.6-  588.1 mas requer que o processo como um todo seja repensado.
+588.9-  592.7 Após a mudança, é possível que o processo venha a ser reconstruído por novas etapas.
+593.6-  599.5 Após a mudança, é possível que o processo venha a ser reconstruído por novas etapas.
+599.6-  603.9 Mas mesmo quando não é o caso, todas as etapas intermediárias e necessárias são ignoradas
+603.9-  613.2 e o tempo após a mudança é possível que o processo venha a ser constituído por novas etapas.
+613.2-  622.0 Mas mesmo quando não é o caso, todas as etapas intermediárias e desnecessárias são ignoradas e o tempo em que os produtos ficam nos depósitos é minimizado ou eliminado.
+622.5-  626.2 Na cultura da velocidade, a inércia é mil vezes pior que a herdeza.
+627.9-  633.7 Em terceiro lugar, temos um aspecto já conhecido da sociedade industrial, mas, não obstante, importante.
+633.9-  634.9 A automação.
+636.7-  641.5 É digno de nota que as notícias sobre os negócios de alta tecnologia mostrem pessoas numa linha de montagem.
+642.4-  645.9 Depois que o processo é otimizado, suas partes ainda precisam ser aceleradas pela automação.
+648.3-  657.9 Às vezes a otimização de um processo e automação ocorrem em ordem inversa, que facilmente leva à realização de tarefas desnecessárias ou de forma completamente errada.
+658.8-  680.5 Mesmo as indústrias de tecnologia de ponta ainda requerem a produção concreta, nas quais os seres humanos participam de tarefas tão pequenas quanto possível, passadas a eles de forma que o dispêndio de tempo seja mínimo.
+680.5-  692.0 Essa versão adaptada do Taylorismo, o método de utilização do tempo desenvolvido por Federick Wieselow Taylor para o capitalismo industrial, ainda sobrevive na sociedade em rede.
+694.8-  705.3 A cultura da velocidade demanda a utilização mais efetiva do horário de trabalho do profissional de informática típico da atualidade.
+705.8-  712.6 O dia de trabalho é fracionado em uma série de reuniões rápidas e ele ou ela tente ficar correndo de uma reunião para outra.
+712.9-  720.4 Não há espaço para brincadeiras, o profissional tende a otimizar seu tempo para ficar no controle da situação enquanto tenta sobreviver ao prazo final de um projeto.
+724.8-  726.5 A transformação do domingo em sexta -feira.
+727.2-  731.9 Na vera ética do protestantismo, centrada no trabalho, não havia espaço para diversão no trabalho.
+732.1-  741.6 A glorificação dessa época reflete -se no fato de que o ideal da otimização do tempo está se estendendo à vida fora do trabalho, se é que isso existe.
+741.6-  754.7 A pressão a favor da otimização do tempo da vida profissional, ou sexta -feira, se utilizando as alegorias propostas no capítulo 1, são tão fortes que começam a eliminar o outro lado da ética do protestantismo, a diversão dos domingos.
+755.2-  762.7 Após ter otimizado a vida profissional no maior grau possível, a exigência da otimização também se estende a outras atividades.
+763.0-  767.8 Até mesmo quando se tem algum tempo livre, não se está livre para ser simplesmente.
+768.0-  770.9 É preciso ser de uma forma especial.
+770.9-  777.9 Por exemplo, só um principiante relaxa sem ter tido aulas de técnicas de relaxamento.
+778.6-  783.9 O cara num hobby como tal, pura e simplesmente só porque gosta daquilo, é considerado embaraçoso.
+790.2-  795.3 A diversão, que a princípio tinha sido banida do trabalho, também foi banida do lazer.
+795.4-  797.8 E o que restou foi tempo de lazer otimizado.
+798.2-  804.2 No livro Esperando o Fim de Semana, o Itaú, e o BESQ, dá ótimo.
+805.4-  814.3 A diversão, que a princípio tinha sido banida do trabalho, também foi banida do lazer.
+814.6-  816.9 E o que restou foi tempo de lazer otimizado.
+817.4-  824.2 No livro Esperando o Fim de Semana, Whistle's Hibisky Sky dá um tempo ótimo.
+825.3-  825.9 Aaaaaaah!
+827.3-  827.8 Meu Deus!
+837.9-  842.8 A diversão, que a princípio tinha sido banida do trabalho, também foi banida do lazer.
+843.1-  845.5 E o que restou foi tempo de lazer otimizado.
+846.6-  854.3 No livro Esperando o Fim de Semana, Whistle's Hibisky Sky dá um ótimo exemplo da mudança ocorrida.
+855.1-  860.1 Costumava -se jogar tênis, agora o que se faz é trabalhar seu backhand.
+860.1-  866.9 Uma outra forma de passar tempo direcionado para o trabalho é dedicar -se à prática de habilidades importantes para o trabalho.
+876.6-  907.1 ou destacar -se da forma mais otimizada possível
+907.1-  910.2 para poder continuar nele de sua melhor forma.
+916.2-  919.7 Numa vida otimizada, o tempo de lazer assume padrões de horário de trabalho.
+920.4-  924.5 Os horários da casa são programados de forma tão metódica quanto os horários no trabalho.
+925.1-  928.7 Levar as crianças para praticar esportes, das 5h30 a 5h45.
+929.5-  931.8 Ginástica, das 5h45 a 6h60.
+933.0-  935.1 Terapia, das 6h30 a 7h20.
+935.5-  938.3 Pegar as crianças na academia, das 7h20 a 7h35.
+940.5-  943.8 Preparar comida e comer, das 7h35 a 8h.
+944.5-  946.8 Ver televisão com a família, das 8h às 11h.
+947.1-  948.5 Botar as crianças para dormir.
+949.0-  950.3 Conversar com o parceiro.
+950.4-  952.2 Das 11h às 11h35.
+952.8-  954.1 Assistir mais televisão.
+954.4-  956.5 Das 11h35 às 12h35.
+957.6-  959.4 Dar mais atenção ao parceiro.
+959.7-  960.4 Às vezes.
+961.2-  963.0 12h35 às 12h45.
+963.8-  965.4 O dia é repartido no modelo comercial.
+965.6-  968.4 Em compartimentos claramente perceptíveis.
+968.6-  974.7 Sendo que tal divisão é certamente reforçada pelos programas de televisão.
+974.7-  979.2 O tempo passado em casa é muitas vezes semelhante ao tempo passado no trabalho.
+983.1-  987.0 Correrias de reunião em reunião para conseguir administrar bem todas elas.
+987.2-  993.1 Foi assim como a mãe explicou ao entrevistador o que para ela era o novo símbolo de status de uma família.
+996.0-  998.6 Antigamente era ter uma casa ou um carro.
+998.8- 1001.5 Hoje em dia, você diz, você se acha ocupada?
+1001.9- 1004.0 Você devia ver o quanto nós somos.
+1004.0- 1017.0 Em TimeBind, a socióloga Arne Husserl Hosschild dá uma excelente descrição de o quanto os métodos comerciais de otimização de tempo invadiram os lares.
+1017.3- 1038.4 Hosschild não examina essas mudanças domésticas em relação à economia da informação, mas é fácil transportar essas mudanças para um contexto maior,
+1038.4- 1044.2 interpretando -as com adaptações às três formas de otimização do tempo utilizadas na vida comercial.
+1045.5- 1050.4 A própria casa se rendeu ao método tailorizado ou automatizado
+1050.4- 1055.5 para tornar as tarefas domésticas o mais simples e realizadas de forma mais rápida possível.
+1056.2- 1061.8 Rothschild categoricamente fala de pais inaptos em casas e jantares de encruondas
+1061.8- 1067.1 que substituíram os jantares de família temperados com alguma receita especial.
+1069.6- 1087.5 As famílias não criam o seu próprio divertimento, só acionam o controle remoto para sintonizar em algum programa de TV, que faça a socialização da família.
+1087.7- 1090.6 O sarcasmo de Rothschild é pungente.
+1091.1- 1101.9 Depois de jantar, algumas famílias ficam vendo televisão juntas, mudos e coniventes, assistindo comédias nas quais as famílias, formadas por pai, mãe e filhos, tagarelam uns com os outros.
+1101.9- 1107.7 Na administração da vida doméstica, outra estratégia comercial entra em jogo.
+1107.8- 1111.5 A internet, especialmente como fonte de serviço de terceiro.
+1111.8- 1118.0 Da entrega de comida do domicílio à creche, a contratação de produção de alimentos e de cuidados com crianças.
+1118.5- 1122.5 Rochel descreve com precisão o resultado da nova imagem da mãe.
+1122.8- 1132.5 O pai, a mãe ansiosa por encontrar tempo, está se vendo cada vez mais forçada a optar entre ser mãe ou comprar de terceiros uma versão moderna da maternidade.
+1132.5- 1143.5 Por contar com uma menor crescente de bens e serviços, ela se torna cada vez mais administradora da maternidade,
+1144.3- 1148.0 supervisionando e coordenando as peças contratadas da vida familiar.
+1148.6- 1151.3 Em terceiro lugar, vem a otimização do processo.
+1152.3- 1157.6 Mesmo em casa, o processo de cuidar de crianças é otimizado, eliminando -se as partes necessárias.
+1157.8- 1161.1 Os pais não pensam mais em passar determinada quantidade de tempo com seus filhos,
+1161.5- 1167.6 pura e simplesmente, eles se preocupam com a qualidade do tempo passado com eles.
+1168.2- 1181.7 Essa qualidade do tempo é definida claramente em termos de começo e fim.
+1181.9- 1186.0 E o decorrer de tal período de tempo é marcado por algum evento ou resultado concreto.
+1186.1- 1191.1 Por exemplo, o jogo do filho na escola ou a competição, ou um passeio ou um parque de diversões.
+1192.3- 1196.1 No tempo de qualidade, todo o tempo ocioso é minimizado ou eliminado.
+1196.3- 1199.2 Um pai que já tiver internalizado toda a cultura da velocidade,
+1199.7- 1203.5 poderá até mesmo acreditar que a própria criança também vivencia esse tipo de relacionamento
+1203.5- 1208.9 da mesma forma, ou até melhor, que um relacionamento em que o adulto tem tempo para dedicar aos filhos.
+1211.7- 1212.6 Rothschild comenta,
+1212.8- 1217.1 qualidade de tempo afasta a esperança de que programar extensos períodos de tempo juntos
+1217.1- 1219.1 para compensar toda a perca de tempo geral,
+1219.5- 1222.4 de forma que o relacionamento não venha a experimentar perda de qualidade.
+1227.3- 1228.2 Tempo flexível.
+1229.7- 1234.5 Na economia da informação, toda a vida tornou -se mais otimizada de uma forma toda especial,
+1235.3- 1238.2 e em outras épocas de forma não tão especial de trabalho.
+1238.6- 1247.0 Mas isso não é tudo. Além da otimização do tempo centralizado no trabalho, a ética protestante também significa a organização do tempo centralizado no trabalho.
+1247.5- 1253.1 A ética do protestantismo inseriu a ideia de que o horário regular de trabalho seria o centro da vida.
+1253.5- 1260.6 A auto -organização foi perdida e relegada à região dos restos do trabalho, à noite como o final do dia,
+1261.1- 1265.6 o fim de semana como o que restou da semana, e a apostadoria como o fim da vida.
+1265.6- 1272.1 No centro da vida está o trabalho regularmente repetido, que organiza todas as outras formas de utilização do tempo.
+1273.2- 1281.1 Weber escreve como, na ética do protestantismo, o trabalho regular que o trabalhador, de um modo geral, muitas vezes vê -se forçado a aceitar,
+1281.5- 1284.9 representa um estado de transição inevitável e indesejável.
+1285.8- 1294.1 Dessa forma, um indivíduo que não tem uma vocação carece de sistemática ou de caráter metódico, obrigatório no mundo do ascetismo.
+1294.8- 1309.5 Até agora, a organização do tempo não mudou muito da economia da informação.
+1309.9- 1314.5 Não obstante, apenas alguns poucos indivíduos conseguem se afastar desse ritmo irregular de trabalho.
+1316.2- 1319.9 Embora as novas tecnologias da informação cumprimam o tempo e o tornem mais flexível,
+1322.6- 1327.1 que esta chama isso de fragmentação do tempo, com tecnologias como a internet e o telefone solar,
+1327.3- 1330.9 é possível trabalhar onde e quando quisermos.
+1334.3- 1339.0 Mas essa nova flexibilidade não leva automaticamente à organização holística do tempo.
+1339.1- 1350.3 De fato, o posicionamento predominantemente na economia da informação aparentemente é que tal flexibilidade está levando ao fortalecimento da centralização no trabalho.
+1351.3- 1359.7 Mais do que nunca, os profissionais da informação estão utilizando a flexibilidade para tornar o lazer mais disponível para breves períodos de trabalho, do que o contrário.
+1360.1- 1366.7 Na prática, o bloco de tempo reservado para o trabalho ainda é centrado num dia de trabalho de, no mínimo, 8 horas.
+1366.7- 1369.6 Mas o lazer é interrompido por breves períodos de trabalho
+1369.6- 1371.5 Meia hora e televisão
+1371.7- 1372.9 Meia hora de meio
+1372.9- 1374.7 Meia hora passeando com as crianças
+1374.8- 1377.2 Entremeada com alguns telefonemas no celular
+1377.2- 1378.2 Reacionados com o trabalho
+1378.2- 1383.8 A tecnologia wireless, como por exemplo o telefone celular
+1383.8- 1385.6 Não é de fato a tecnologia da liberdade
+1385.6- 1388.4 Mas pode ser uma tecnologia da emergência
+1388.4- 1390.1 Facilmente uma chamada pelo celular
+1390.1- 1392.3 Pode transformar -se em uma chamada de emergência
+1392.3- 1393.9 E o celular passa a ser uma ferramenta
+1393.9- 1395.4 Para sobreviver nos dias de emergência
+1396.6- 1399.2 Em contrapartida a esse cenário, ironicamente
+1399.2- 1400.9 Os primeiros adeptos do telefone
+1400.9- 1404.3 tanto os tradicionais quanto os de rádio, foram profissionais de emergência,
+1404.6- 1408.8 como os policiais que precisavam responder a situações de emergência.
+1409.3- 1412.6 Aronson e Gwenbaum descrevem como, por exemplo,
+1413.1- 1415.3 os médicos têm de forma progressiva, mas constante,
+1415.8- 1418.9 assumindo a obrigação moral de estarem sempre disponíveis por telefone.
+1420.0- 1424.8 Até mesmo para o grande público, o telefone era comercializado como ferramenta de sobrevivência.
+1425.5- 1431.8 Um anúncio em 1905 descreve como o telefone poderia salvar uma vida de um dono de casa que estivesse sozinho.
+1431.8- 1442.4 A mulher moderna sabe que pode chamar o médico, ou, se houver necessidade, a polícia ou os bombeiros, em menos tempo do que leva para chamar a empregada.
+1444.4- 1453.1 Um outro ponto que a propaganda enfatiza era que um executivo poderia telefonar para a esposa para avisá -la de que iria se atrasar por causa de um assunto urgente.
+1454.1- 1460.4 Numa propaganda de 1910, um homem diz para sua esposa, vou me atrasar uma meia hora, e a mulher responde alegremente,
+1460.4- 1464.9 Tudo bem, John, texto embaixo da figura dá outras explicações.
+1465.6- 1468.9 Acontecimentos inesperados frequentemente prendem o executivo no escritório.
+1469.2- 1476.2 Com um telefone de Bell na escrivaninha e outro em casa, ele pode alcançar sua família em alguns instantes apenas.
+1476.8- 1479.6 Apenas algumas palavras e sua preocupação vai embora.
+1481.9- 1487.6 Desde que Alexandre Graham Bell, inventor do telefone, disse as primeiras palavras através do seu invento para sua assistente,
+1487.9- 1490.4 Sr. Watson, venha cá, precisa do senhor.
+1490.4- 1494.8 Em 1876, o telefone foi associado à cultura da emergência.
+1494.9- 1500.8 O paradoxo é que a melhor das tecnologias continua a nos proporcionar uma vida de situações extremas,
+1500.9- 1506.5 na qual temos que estar constantemente à disposição, reagindo às situações de emergência.
+1507.7- 1515.3 Uma forte tendência nessa direção, na imagem que a elite forma da economia da informação.
+1515.6- 1520.9 No passado, pertencia à elite, quem não precisava sair correndo de lá para cá, trabalhando o tempo todo.
+1521.0- 1524.5 Atualmente, a elite é constituída de indivíduos que estão em movimento eterno,
+1524.5- 1526.4 administrando assuntos urgentes
+1526.4- 1529.2 e esses telefones celulares tentando sobreviver a algum prazo.
+1536.8- 1538.2 Transformação da sexta em domingo
+1538.6- 1543.0 Se otimizarmos essa nova tecnologia para promover a centralização do trabalho
+1543.7- 1545.3 tecnologias como o telefone celular
+1545.3- 1549.0 poderão facilmente levar à dissolução do elo entre trabalho e lazer.
+1549.2- 1551.4 Tanto a otimização quanto a flexibilidade do tempo
+1551.4- 1554.7 farão com que os domingos se pareçam cada vez mais com as sexta -feiras.
+1554.9- 1556.6 Mas isso não é inevitável.
+1557.0- 1559.8 Os hackers otimizam o tempo para ter mais espaço para brincar.
+1560.2- 1562.5 Torvols acha que no meio do trabalho sério do Linux
+1562.5- 1570.1 sempre havia espaço para diversões e algumas experiências de programação que não tem objetivo imediato.
+1571.3- 1575.7 A mesma opinião é compartilhada pelos hackers desde o MIT na década de 1960.
+1576.7- 1583.8 Na versão dos hackers para o tempo flexível, as diferentes áreas da vida como trabalho, famílias, amigos, hobbies, etc.
+1585.2- 1591.3 são combinados de forma menos rígida, de maneira que o trabalho não está sempre nos centros das atenções.
+1591.3- 1602.3 O hacker pode se encontrar com os amigos no meio do dia para um almoço demorado ou sair com eles à noite para tomar uma cerveja e depois retomar seu trabalho no final da tarde do dia seguinte.
+1604.4- 1608.5 Às vezes esse hacker pode tirar o dia todo de folga para fazer algo completamente diferente.
+1609.2- 1620.2 Segundo o ponto de vista dos hackers, o uso de máquinas para otimizar e flexibilizar o trabalho deveria proporcionar aos seres humanos um padrão de vida cada vez menos automático, menos otimizado e rotineiro.
+1620.6- 1635.8 Raymond escreve, para agir como um hacker é preciso acreditar nisso, que as pessoas nunca deveriam ser escravas do trabalho repetitivo e imbecil, suficiente para querer jogar fora todas as partes que não prestam, não só por si mesmo, mas em nome de todos.
+1637.0- 1646.1 Quando o hacker atinge o ideal de utilização do tempo, a sexta -feira, a semana do trabalho, fica mais parecido com o domingo, ou restos da semana.
+1649.3- 1655.2 Historicamente, a liberdade para organizar o próprio tempo tem um precursor na academia, que sempre a defendeu.
+1655.9- 1664.3 Platão definiu a relação da academia com o tempo dizendo que o indivíduo livre tem esquibolo, ou seja, tempo de sobra.
+1664.9- 1669.0 Quando fala, faz de forma pausada e baixa que seu tempo lhe pertence.
+1669.4- 1673.9 Mas esquibole não significa apenas ter tempo, mas também uma certa relação com o tempo.
+1674.5- 1677.5 A pessoa que vive uma vida acadêmica pode organizar seu tempo por si só.
+1678.4- 1682.6 O indivíduo poderia combinar trabalho e lazer da forma de que melhor convivesse.
+1682.6- 1688.5 Um indivíduo poderia combinar trabalho e lazer da forma que melhor lhe conviesse.
+1689.8- 1692.8 Embora uma pessoa livre pudesse se comprometer a realizar alguns trabalhos,
+1693.0- 1694.5 ninguém seria dono do seu tempo.
+1694.8- 1697.3 Associava -se à falta de controle sobre o seu próprio tempo,
+1697.8- 1700.2 a escolhia a prisão cativeiro.
+1701.8- 1705.5 Na época que antecedeu ao protestantismo, mesmo fora da academia,
+1706.1- 1710.8 controlava -se mais o próprio tempo do que na era pós -reforma.
+1711.3- 1718.1 No livro Montsailo, Carters and Catholics and Fritville, 1294,
+1718.4- 1729.2 Em 1324, Emmanuel Leroy Ladurini retrata de forma fascinante a vida numa aldeia medieval na virada do século XVIII para o século XIX.
+1732.9- 1734.3 Os aldeões não tinham...
+1734.3- 1753.6 Emmanuel Leroy Ladurini retrata de forma fascinante a vida numa aldeia medieval na virada do século XIII para o século XIV.
+1754.8- 1758.1 Os aldeões não tinham uma maneira precisa para definir o tempo.
+1758.3- 1762.6 Ao falar disso, utilizavam expressões vagas, narrando algum fato que tivesse acontecido.
+1762.6- 1771.6 A estação em que os elmos jogam fora suas folhas, ou algo, levará o mesmo tempo que se leva para rezar dois pais nossos.
+1772.4- 1779.6 Em Montilhau, não havia necessidade de misturar o tempo de forma exata, uma vez que a vida não era administrada de acordo com horários de trabalhos regulares.
+1783.7- 1785.5 Leroy Ledruis escreve,
+1785.6- 1793.4 Os habitantes de Montilhau não temiam o trabalho pesado e se empenhavam se necessário, mas não pensavam em termos de um horário fixo e contínuo.
+1793.4- 1803.0 Para eles, o dia de trabalho era pontuado por longas pausas irregulares, e nesse tempo era possível conversar com os amigos e quem sabe apreciar um bom copo de vinho.
+1803.7- 1811.3 Com essas palavras, disse Arnold Krasik, juntei meus trastes e fui para a casa de Guilherme Maury.
+1811.5- 1815.5 E Arnold Krasik indica outras várias interrupções semelhantes.
+1816.0- 1819.4 Pierre Maury me chamou na loja onde faço sapatos.
+1819.6- 1822.6 Guilherme me mandou um bilhete pedindo que eu fosse até sua casa.
+1822.8- 1823.7 O que fiz?
+1823.7- 1826.3 Ao vir isso, larguei o que estava fazendo
+1826.3- 1833.3 Em Monsailou, em grande parte, ainda era o trabalhador e não o relógio que determinava o ritmo
+1833.5- 1837.8 Hoje em dia, o sapateiro resolve sair para tomar um copo de vinho com um amigo no meio do dia
+1837.8- 1844.2 Ele seria demitido, independentemente do número de sapatos que ele tenha produzido e da excelência do seu trabalho
+1844.2- 1848.5 Por isso que os trabalhadores de hoje em dia não gostam da mesma liberdade de administrar
+1848.5- 1851.4 Seu tempo que tinha um sapateiro ou um pastor na Idade Média
+1851.4- 1856.1 É óbvio que não se pode dar uma ideia completa do quadro de trabalho da Idade Média
+1856.1- 1861.2 sem mencionar que havia escravidão, mas, mesmo com essa concessão, naquela época,
+1861.4- 1865.0 pode -se dizer que, contanto que os objetivos razoáveis fossem atingidos,
+1865.2- 1868.8 ninguém supervisionava o uso que os trabalhadores faziam do seu tempo.
+1870.6- 1873.1 Era só nos mosteiros que a atividade era relacionada ao relógio,
+1873.2- 1882.0 e, mais uma vez, o precedente histórico da ética do protestantismo encontra suas bases nos mosteiros.
+1882.7- 1887.8 Na realidade, ao ler as regras monásticas, tem -se a impressão de que o que está lendo
+1887.8- 1891.1 é a descrição das regras contemporâneas que predominam nas empresas.
+1891.7- 1899.9 As regras dos beneditinos é um bom exemplo disso, pois ensinavam que os padrões de vida deveriam ser sempre repetidos nas mesmas horas, da mesma forma.
+1900.7- 1904.4 As horas eram sete horas oficiais canônicas, horas ofices.
+1905.4- 1907.8 Matinas, prima, nove horas.
+1908.3- 1909.4 Sexta, doze horas.
+1910.0- 1911.1 Nona, quinze horas.
+1911.6- 1912.9 Vesper, dezoito horas.
+1913.4- 1914.7 Completas e matutinas.
+1915.7- 1918.4 As horas canônicas ditavam tempo para todas as atividades.
+1919.0- 1924.0 Seguindo -as, a hora de acordar era sempre a mesma, como era a hora de dormir.
+1924.0- 1927.5 O trabalho, os estudos e as refeições eram sempre nas mesmas horas.
+1930.1- 1935.8 Segundo as regras dos beneditinos, o desvio da programação estabelecia era passível de punição.
+1936.3- 1937.6 Era proibido dormir até tarde.
+1937.8- 1941.3 É preciso tomar todas as precauções para que isso não ocorra.
+1941.9- 1943.7 Ninguém podia fazer uma pausa para um lanche.
+1944.4- 1947.1 Ninguém pode comer ou beber antes ou depois do horário estabelecido.
+1947.4- 1951.7 Eram punidos aqueles que perdessem o começo das horas oficiais sagradas.
+1952.2- 1955.2 A única exceção à exigência da obediência absoluta às horas oficiais
+1955.2- 1957.2 era quanto à hora das orações noturnas,
+1957.4- 1961.4 nas quais era possível chegar a qualquer hora durante a leitura do segundo salmo,
+1961.8- 1962.6 a hora da confusão.
+1964.6- 1969.5 A ética do protestantismo levou o relógio de dentro do mosteiro para o mundo exterior,
+1970.3- 1976.3 dando à luz o conceito de trabalho moderno e noções de local e horário de trabalho associado a ele.
+1976.8- 1981.8 Depois disso, as palavras de Franklin, em sua autobiografia, aplicavam -se a tudo.
+1982.3- 1984.7 Todas as partes do meu negócio tinham um determinado tempo.
+1984.7- 2000.4 A despeito da nova tecnologia, a economia da informação ainda é predominantemente baseada em horas oficiais, sem lugar para variações individuais.
+2001.5- 2004.9 Esse é um mundo estranho, e as mudanças não ocorreram sem forte oposição.
+2005.4- 2017.2 No artigo Time, Work Discipline and Industrial Capitalism, de 1967, o historiador social Edward Thompson define as dificuldades encontradas na transição para o trabalho industrial.
+2017.2- 2028.8 Ele chama atenção para o fato de que os agricultores na Idade Média, por exemplo, estavam acostumados aos trabalhos direcionados para determinadas tarefas, segundo a orientação predominantemente.
+2029.8- 2034.2 O essencial era concluir determinada tarefa, embora o clima impusesse os limites externos.
+2034.5- 2038.7 As tarefas dentro de tais limites poderiam ser distribuídas em conformidade com a inclinação individual.
+2039.8- 2045.2 O trabalho industrial, por outro lado, era orientado pelo tempo. O trabalho era definido pelo tempo utilizado para tal.
+2045.6- 2054.6 Foi essa ideia de definir a relação de trabalho com o tempo e não o trabalho em si só que os indivíduos da era pré -industrial achavam estranha e a qual resistiam.
+2054.8- 2067.1 A promessa interessante da nova tecnologia da informação é que ela proporcionava oportunidade a uma nova forma de trabalho orientada às tarefas.
+2067.9- 2076.9 Mas vale ressaltar que isso não se dá automaticamente.
+2076.9- 2083.3 De fato, a estranha realidade é que atualmente essa tecnologia é utilizada mais para a supervisão intensa do tempo do trabalhador
+2083.3- 2085.4 Através de mecanismos como o relógio de ponto
+2085.4- 2089.4 O absurdo da aplicação dessa tecnologia faz lembrar o mês que passei na Índia
+2089.8- 2091.7 Durante as caminhadas diárias que fazia
+2091.7- 2095.4 Comecei a prestar atenção aos garis que ficavam na esquina de manhã à noite
+2095.4- 2098.1 Embora as ruas parecessem estar sempre sujas
+2098.4- 2103.9 Quando externei um espanto e perguntei a um amigo indiano por que os chefes dos garis nunca reclamavam daquela situação
+2103.9- 2108.0 Respondeu que eu estava encarando o problema de um ponto de vista completamente falso
+2108.2- 2111.8 Erroneamente, presumir que a tarefa do gari indiano era varrer as ruas
+2111.8- 2113.2 Mas acrescentou meu amigo
+2113.2- 2115.9 O trabalho do gari não é varrer as ruas
+2115.9- 2119.1 Seu trabalho é simplesmente existir como gari
+2119.9- 2124.0 Essa expressão define como perfeição a ideologia que está por trás do relógio de ponto
+2124.0- 2127.6 Os relógios de ponto mais refinados que já vi
+2127.6- 2131.4 Tem dezenas de códigos para indicar os detalhes da vida de cada um
+2131.9- 2133.3 Num dado instante
+2133.6- 2135.5 Inclusive o funcionamento do aparelho digestivo
+2135.5- 2138.7 Que são as justificativas mais comuns para os breaks
+2138.7- 2143.4 O ritmo da criatividade
+2143.4- 2149.2 É inegável que os chefes ainda se concentram tanto nos fatores externos do trabalho como o horário local,
+2149.6- 2154.6 em vez de estimular a criatividade da qual depende o sucesso da empresa na economia da informação.
+2155.4- 2160.2 A maioria dos gerentes ainda não conseguiu alcançar a profundidade da questão quando alguém pergunta
+2160.2- 2163.7 a gente está aqui para gastar o tempo ou para fazer alguma coisa?
+2164.1- 2170.9 No começo da década de 1970, Lerz e Ernest, do Laboratório de Inteligência Artificial da Universidade de Stanford,
+2171.1- 2173.9 fez um excelente resumo da resposta que os hackers dariam a tal pergunta.
+2175.0- 2186.2 Tentamos julgar os indivíduos não pela quantidade de tempo que gastam, mas pelo que realizam após períodos relativamente longos de tempo, ou mais, ou menos, de meio ano a um ano.
+2189.7- 2203.8 Essa resposta pode ser mais bem entendida tanto do ponto puramente pragmático como ético.
+2204.4- 2212.4 A mensagem pragmática é que a maior fonte de produtividade da economia, da informação, é a criatividade,
+2212.6- 2218.4 e não é possível dar asas à criatividade na medida em que o indivíduo está constantemente apressado,
+2218.7- 2220.9 ou que trabalha regulado pelo relógio.
+2221.5- 2228.5 Por isso, inclusive por razões de cumprimento econômico, é impossível permitir brincadeiras e rasgos individuais de criatividade,
+2228.8- 2235.1 porque na economia da informação, a cultura da supervisão facilmente vai de encontro aos seus objetivos.
+2236.2- 2241.5 Claro que uma condição importante que se acrescenta é que a realização de projetos da cultura orientada a tarefas,
+2242.1- 2247.6 cronograma pré -estabelecido de projetos, não são tão curtos assim, não são prazos fatais de sobrevivência,
+2247.8- 2250.7 de forma que há algum espaço para ritmos criativos.
+2257.2- 2261.9 Mas é claro que a dimensão ética envolvida é ainda mais importante que essas considerações pragmáticas.
+2262.6- 2264.5 Estamos falando de uma vida que vale a pena.
+2265.1- 2271.0 A cultura da supervisão do horário e do trabalho não considera os adultos maduros o suficiente para tomar conta de suas próprias vidas.
+2271.7- 2276.3 Presume -se que há apenas algumas pessoas em determinada empresa ou órgão do governo
+2276.3- 2279.6 que tenham maturidade suficiente para assumirem responsabilidades por si próprios.
+2280.3- 2283.2 Também que a maioria dos adultos não tem maturidade suficiente para fazê -lo
+2283.2- 2285.9 sem a orientação contínua de pequenos grupos de autoridade.
+2286.5- 2290.3 Numa cultura dessa natureza, a maior parte dos seres humanos está condenada à obediência.
+2290.8- 2296.6 Os hackers sempre respeitaram o indivíduo, sempre se mostraram contra o autoritarismo.
+2297.0- 2299.5 Raymond define a posição dos hackers da seguinte forma.
+2300.0- 2303.4 A atitude autoritária tem que ser sempre combatida,
+2303.4- 2306.1 pois senão sufocará você e outros hackers.
+2307.4- 2309.2 A ética dos hackers também faz lembrar que,
+2309.5- 2313.6 no meio da suspensão do valor e da liberdade realizada em nome do trabalho,
+2314.2- 2316.2 essa é a nossa vida e tem de ser vivida agora.
+2316.4- 2318.1 O trabalho é uma parte da vida,
+2318.3- 2321.1 na qual também deve existir espaço para outras paixões.
+2321.6- 2325.1 É formular um modo de trabalho, não é apenas uma forma de respeitar os trabalhadores,
+2325.3- 2326.6 mas os seres humanos como tais.
+2327.4- 2329.4 Os hackers não são adeptos do provérbo,
+2329.6- 2331.4 tempo é dinheiro, mas há outro ditado,
+2332.0- 2332.8 tempo é minha vida.
+2332.8- 2340.9 E de certo, essa é a nossa vida, que deve ser vivida integralmente e não como um protótipo da versão definitiva cheia de erros.
+2342.3- 2343.5 Fim do capítulo 2.

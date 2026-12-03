@@ -1,0 +1,1155 @@
+1
+00:00:00,140 --> 00:00:10,520
+A Ética dos Hackers e o Espírito da Era da Informação, de Pekka Himinen, edição da editora Campus, leitura de Lucas e Kelvin para fins acadêmicos de acessibilidade.
+
+2
+00:00:11,540 --> 00:00:15,420
+Capítulo 1. A Ética dos Hackers no Trabalho.
+
+3
+00:00:16,379 --> 00:00:23,920
+No prefácio, Linus Torvalds disse que, para um hacker, o computador por si só já é diversão.
+
+4
+00:00:23,920 --> 00:00:33,520
+Com isso, ele quer dizer que o hacker programa porque acha a programação uma atividade intrinsecamente interessante, excitante e lúdica.
+
+5
+00:00:34,980 --> 00:00:39,540
+O princípio que rege as outras criações dos hackers é bastante semelhante a esse.
+
+6
+00:00:40,360 --> 00:00:50,340
+Torvalds não está só descrevendo seu trabalho fazendo afirmativas do tipo, os hackers que usam Linux o fazem porque acham tudo interessante.
+
+7
+00:00:51,120 --> 00:00:55,300
+Vinton Surf, por exemplo, que pode ser chamado de pai da internet
+
+8
+00:00:55,300 --> 00:00:59,200
+Faz comentários sobre o fascínio exercido pela programação
+
+9
+00:00:59,200 --> 00:01:03,660
+Existe algo surpreendentemente excitante na programação
+
+10
+00:01:04,580 --> 00:01:08,280
+Steve Wozik, criador do primeiro computador pessoal
+
+11
+00:01:08,280 --> 00:01:11,540
+Fez um comentário direto sobre as suas descobertas
+
+12
+00:01:11,540 --> 00:01:12,880
+Sobre a programação
+
+13
+00:01:12,880 --> 00:01:15,640
+Esse mundo é cheio de mistérios
+
+14
+00:01:15,640 --> 00:01:17,440
+O princípio geral é esse
+
+15
+00:01:17,440 --> 00:01:21,100
+Os hackers se programam porque os desafios da programação são interessantes.
+
+16
+00:01:21,340 --> 00:01:28,860
+Os problemas encontrados na programação causam curiosidade nos hackers e os tornam ávidos por mais conhecimento.
+
+17
+00:01:29,040 --> 00:01:32,680
+O hacker sente-se fascinado pela programação.
+
+18
+00:01:32,860 --> 00:01:34,640
+Ele recarrega suas energias.
+
+19
+00:01:35,200 --> 00:01:45,380
+Originário do MIT, na década de 1960, o hacker clássico emergiu da letargia e partiu para a programação com furor
+
+20
+00:01:45,380 --> 00:01:52,180
+e assim continuo a agir profundamente imerso na codificação, indo até altas horas de madrugada.
+
+21
+00:01:52,340 --> 00:01:57,300
+Um bom exemplo disso é a forma como a hacker irlandesa Sarah Flaneri, de 16 anos,
+
+22
+00:01:57,660 --> 00:02:02,240
+descreve seu trabalho sobre o chamado algoritmo de criptografia de Kylie Burser.
+
+23
+00:02:02,460 --> 00:02:07,520
+Eu estava ansiosa, trabalhava sem parar o dia todo até o final, e era divertido.
+
+24
+00:02:08,120 --> 00:02:10,919
+Tinha horas em que eu não queria parar nunca.
+
+25
+00:02:11,920 --> 00:02:14,180
+A atividade do hacker também é lúdica.
+
+26
+00:02:14,180 --> 00:02:21,180
+Muitas vezes tem raízes e explorações divertidas
+
+27
+00:02:21,180 --> 00:02:23,920
+Torvalds escreveu em passagens na net
+
+28
+00:02:23,920 --> 00:02:29,660
+Como o Linux começou a ganhar proporções a partir de pequenas experiências com o computador
+
+29
+00:02:29,660 --> 00:02:31,320
+Que ele tinha acabado de comprar
+
+30
+00:02:31,320 --> 00:02:36,120
+Nas mesmas mensagens, ele explicou seus motivos para desenvolver o Linux
+
+31
+00:02:36,120 --> 00:02:37,840
+Afirmando simplesmente que
+
+32
+00:02:37,840 --> 00:02:40,000
+Era divertido trabalhar com ele
+
+33
+00:02:40,000 --> 00:02:43,360
+Tim Berners-Lee, o homem por trás da web
+
+34
+00:02:43,360 --> 00:02:46,320
+também conta que sua criação começou com uma série de experiências
+
+35
+00:02:46,320 --> 00:02:48,940
+ao conectar o que ele chamava de Play Programmas.
+
+36
+00:02:50,340 --> 00:02:55,820
+O Osanic relata quantas das características dos computadores Apple vieram de um jogo
+
+37
+00:02:55,820 --> 00:03:00,500
+e os aspectos engraçados foram inseridos apenas por causa de um projeto de um brinquedo
+
+38
+00:03:00,500 --> 00:03:05,160
+que foi programar um jogo chamado Breakout e demonstrá-lo no clube.
+
+39
+00:03:05,660 --> 00:03:11,060
+Os comentários da Flannery sobre o seu próprio trabalho de tecnologia de codificação
+
+40
+00:03:11,060 --> 00:03:15,060
+evoluiu de uma alternação entre o estudo teórico sobre os teoremas
+
+41
+00:03:15,060 --> 00:03:18,000
+e a prática de programação exploratória
+
+42
+00:03:18,000 --> 00:03:21,120
+com um teorema especialmente interessante
+
+43
+00:03:21,120 --> 00:03:23,900
+eu poderia escrever um programa para dar exemplos
+
+44
+00:03:23,900 --> 00:03:25,940
+sempre que eu programava alguma coisa
+
+45
+00:03:25,940 --> 00:03:27,720
+acabava ficando horas brincando
+
+46
+00:03:27,720 --> 00:03:30,060
+em vez de ficar me arrastando no trabalho de papel
+
+47
+00:03:31,420 --> 00:03:34,200
+essa alegria muitas vezes é reflexo da vida liberal
+
+48
+00:03:34,200 --> 00:03:35,680
+levada pelos hackers
+
+49
+00:03:36,300 --> 00:03:40,660
+Sandy Lerner, por exemplo, é conhecida não só por ser uma hacker
+
+50
+00:03:40,660 --> 00:03:45,040
+por trás de roxadores de internet, mas também por cavalgar nua.
+
+51
+00:03:46,620 --> 00:03:50,280
+Richard Stallman, o guru barbado e de cabelo comprido,
+
+52
+00:03:50,620 --> 00:03:54,340
+vai a reuniões de hobby e exorciza programas comerciais das máquinas
+
+53
+00:03:54,340 --> 00:03:56,500
+que são trazidas a ele por seus seguidores.
+
+54
+00:03:57,280 --> 00:04:01,320
+Eric Raymond, conhecido defensor da cultura hacker,
+
+55
+00:04:01,720 --> 00:04:04,140
+também é conhecido por seu estilo de vida jocoso.
+
+56
+00:04:04,660 --> 00:04:07,260
+Ele é fã de jogos de interpretação ao vivo
+
+57
+00:04:07,260 --> 00:04:10,380
+e vagueia por sua cidade natal na Pensilvânia
+
+58
+00:04:10,380 --> 00:04:17,899
+e nos bosques que cercam a cidade Trajado de Eremita, senador romano ou cavaleiro do século XVII.
+
+59
+00:04:18,860 --> 00:04:32,550
+Raymond também fez um bom resumo dos princípios gerais do hacker em sua descrição da filosofia dos hackers do Unix.
+
+60
+00:04:33,390 --> 00:04:39,010
+Para se conduzir corretamente pela filosofia do Unix, é preciso ser leal à excelência.
+
+61
+00:04:39,010 --> 00:04:44,110
+É preciso acreditar que os softwares são ferramentas que valem por toda a inteligência e fanatismo.
+
+62
+00:04:44,750 --> 00:04:50,630
+O projeto de software e a sua implementação pode ser uma arte lúdica, um tipo de jogo de alto nível.
+
+63
+00:04:51,090 --> 00:04:55,410
+Se essa atitude parecer absurda ou ligeiramente embaraçosa, pare e pense.
+
+64
+00:04:55,930 --> 00:04:58,190
+Pergunte a si mesmo para refrescar a memória.
+
+65
+00:04:58,410 --> 00:05:03,090
+Por que você projeta um software em vez de fazer outras coisas para ganhar dinheiro ou passar tempo?
+
+66
+00:05:03,350 --> 00:05:07,550
+Pelo menos uma vez na vida você deve ter achado que os softwares eram uma paixão que valiam a pena.
+
+67
+00:05:08,190 --> 00:05:14,490
+Para aplicar corretamente a filosofia dos hackers, você precisa ter ou recuperar essa postura.
+
+68
+00:05:14,710 --> 00:05:20,070
+É preciso que você goste, é preciso que você jogue, é preciso que você queira explorar.
+
+69
+00:05:20,890 --> 00:05:23,590
+Ao resumir o princípio que rege as atividades de um hacker,
+
+70
+00:05:23,850 --> 00:05:28,630
+Haymuth utiliza a palavra paixão, que na teoria de Linux corresponde à diversão,
+
+71
+00:05:28,830 --> 00:05:30,510
+conforme definido no prefácio.
+
+72
+00:05:30,770 --> 00:05:33,810
+Mas a terminologia de Haymuth talvez se encaixe melhor, porque,
+
+73
+00:05:34,330 --> 00:05:38,310
+Embora ambas as palavras levem as associações que fogem do alcance desse contexto,
+
+74
+00:05:38,750 --> 00:05:41,470
+paixão transmite de forma mais intuitiva que diversão.
+
+75
+00:05:41,590 --> 00:05:48,130
+Os três níveis anteriormente descritos, a dedicação à atividade que é intrinsecamente interessante, inspiradora e lúdica.
+
+76
+00:05:48,610 --> 00:05:54,570
+A relação passional com o trabalho não é uma postura que se encontra exclusivamente entre os hackers de computador.
+
+77
+00:05:54,810 --> 00:05:59,210
+Por exemplo, o mundo acadêmico pode ser considerado seu precursor mais antigo.
+
+78
+00:05:59,210 --> 00:06:09,610
+A atitude do questionamento intelectual passional teve uma expressão semelhante a aproximadamente 2.500 anos, quando Platão, fundador da primeira academia, disse sobre a filosofia
+
+79
+00:06:10,490 --> 00:06:17,170
+Como uma luz que ilumina o caminho, quando o fogo é aceso, ela nasce na alma e alimenta-se imediatamente.
+
+80
+00:06:18,030 --> 00:06:29,250
+A mesma postura pode ser encontrada em qualquer outro segmento, entre artistas, artesões e os profissionais da informação, de gerentes e engenheiros a trabalhadores da mídia e design.
+
+81
+00:06:29,530 --> 00:06:35,130
+Por exemplo, não é só o arquivo de jargões dos hackers que ressalta a ideia de ser um hacker.
+
+82
+00:06:35,510 --> 00:06:45,950
+Na primeira conferência dos hackers realizada em São Francisco em 1984, Burrell Smith, o hacker que está por trás do Macintosh da Apple, define o termo da seguinte forma.
+
+83
+00:06:45,950 --> 00:06:49,430
+É possível fazer quase tudo e ser um hacker.
+
+84
+00:06:49,730 --> 00:06:51,310
+Há hackers carpinteiros.
+
+85
+00:06:51,490 --> 00:06:53,590
+Não está necessariamente ligada a alta tecnologia.
+
+86
+00:06:53,930 --> 00:06:56,650
+É preciso ter habilidade e gostar do que se faz.
+
+87
+00:06:57,250 --> 00:06:59,950
+Raymond observa em seu guia como ser um hacker,
+
+88
+00:07:00,190 --> 00:07:05,010
+que há pessoas que adotam postura de hacker em relações a coisas diferentes de software,
+
+89
+00:07:05,410 --> 00:07:06,810
+como a eletrônica e a música.
+
+90
+00:07:07,230 --> 00:07:12,410
+Na verdade, é possível encontrar hackers entre os níveis mais elevados de cientistas ou artistas.
+
+91
+00:07:12,410 --> 00:07:26,730
+Visto por este prisma, os hackers de computação representam um exemplo excelente de uma ética geral de trabalho, que podemos chamar de ética de trabalho dos hackers, que está ganhando espaço na sociedade virtual, na qual o papel dos profissionais de informação está se expandindo.
+
+92
+00:07:26,730 --> 00:07:37,790
+Mas embora o chavão utilizado para expressar essa postura tenha sido criado por hackers de computadores, vale notar que é possível discorrer sobre o assunto sem nem mencionar esses hackers.
+
+93
+00:07:38,090 --> 00:07:47,070
+O que se discute é o desafio social que, de forma geral, se opõe à ética protestante do trabalho do que impera e ainda se mostra bastante poderosa.
+
+94
+00:07:48,390 --> 00:07:57,570
+Vejamos que tipo de forças históricas duradouras e de forte cunho social a ética do trabalho dos hackers enfrenta nesse sentido.
+
+95
+00:07:57,870 --> 00:08:02,730
+A expressão familiar, ética protestante do trabalho, advém do famoso ensaio de Max Weber,
+
+96
+00:08:03,130 --> 00:08:08,710
+A Ética Protestante, o Espírito do Capitalismo, 1904-1905.
+
+97
+00:08:09,330 --> 00:08:16,890
+Weber começa com a descrição da forma pela qual a ideia do trabalho como dever está enraizada no espírito capitalista
+
+98
+00:08:16,890 --> 00:08:19,150
+que eclodiu no século XVI.
+
+99
+00:08:19,770 --> 00:08:23,230
+Essa ideia peculiar com a qual estamos tão bem familiarizados,
+
+100
+00:08:23,410 --> 00:08:25,810
+mas que de fato representa tão pouco,
+
+101
+00:08:26,090 --> 00:08:30,750
+é o que é mais característico da ética social da cultura capitalista
+
+102
+00:08:30,750 --> 00:08:33,669
+e é, de certa forma, sua base fundamental.
+
+103
+00:08:34,130 --> 00:08:36,909
+É uma obrigação que o indivíduo supostamente deve sentir
+
+104
+00:08:36,909 --> 00:08:39,789
+e que de fato sente em relação à sua atividade profissional,
+
+105
+00:08:40,990 --> 00:08:42,730
+independentemente de qual seja,
+
+106
+00:08:42,730 --> 00:08:48,090
+e, mais especificamente, não importando se representa a utilização de capacidades individuais
+
+107
+00:08:48,090 --> 00:08:51,690
+ou somente de seus bens materiais, na forma de capital.
+
+108
+00:08:53,250 --> 00:08:54,290
+Weber continua.
+
+109
+00:08:54,610 --> 00:08:58,370
+É preciso ter outras coisas além do senso de responsabilidade envolvido.
+
+110
+00:08:58,910 --> 00:09:02,530
+É preciso que durante o expediente o indivíduo tenha liberdade de estar sempre calculando
+
+111
+00:09:02,530 --> 00:09:06,270
+uma forma de ganhar seu salário com o máximo de conforto e o mínimo de esforço.
+
+112
+00:09:06,710 --> 00:09:13,990
+O trabalho, por outro lado, deve ser realizado como se ele próprio fosse seu objetivo,
+
+113
+00:09:15,910 --> 00:09:26,790
+Posteriormente, Weber demonstra a forma pela qual a outra principal força descrita em seu ensaio, a ética do trabalho ensinada pelos protestantes, surgidas no século XVI, promove esses objetivos.
+
+114
+00:09:27,810 --> 00:09:34,130
+O pastor protestante Richard Baxter descreve a forma purista da ética do trabalho da seguinte forma.
+
+115
+00:09:34,870 --> 00:09:42,010
+Através da ação que Deus nos manteve e as nossas atividades, o trabalho e a ética e o fim natural do poder.
+
+116
+00:09:42,010 --> 00:09:54,660
+E dizer, vou orar e meditar, em vez de trabalhar, é como se seus servos se recusassem a seu trabalho maior e se lançassem a algo menor, mais fácil.
+
+117
+00:09:55,000 --> 00:09:59,620
+Deus não gosta de ver pessoas só sentadas e meditando. Ele deseja que elas façam seu trabalho.
+
+118
+00:10:00,380 --> 00:10:14,040
+Fiel à postura capitalista, Baxter aconselha os empregadores a incutir nos trabalhadores a ideia de que o trabalho deve ser feito da melhor forma possível, tratando o assunto como um problema de consciência.
+
+119
+00:10:14,800 --> 00:10:20,300
+O bom servo a Deus deve fazer todo o serviço em obediência ao Senhor, como se ele próprio tivesse ordenado.
+
+120
+00:10:20,720 --> 00:10:24,160
+Baxter resume essa postura referindo-se ao trabalho como um chamado,
+
+121
+00:10:24,380 --> 00:10:29,040
+que é uma boa expressão das três atitudes básicas da ética protestante do trabalho.
+
+122
+00:10:29,340 --> 00:10:33,140
+O trabalho deve ser visto como objetivo em si, deve ser feito da melhor maneira possível,
+
+123
+00:10:33,520 --> 00:10:37,320
+deve ser encarado com um dever, deve ser feito simplesmente porque deve ser feito.
+
+124
+00:10:38,820 --> 00:10:41,480
+Enquanto o precursor da ética do trabalho dos hackers está na academia,
+
+125
+00:10:41,480 --> 00:10:47,260
+Weber disse que o único precursor histórico da ética dos protestantes está no mosteiro.
+
+126
+00:10:49,750 --> 00:10:54,470
+E certamente, desenvolvendo a comparação de Weber, é possível encontrar diversos pontos em comum.
+
+127
+00:10:54,670 --> 00:11:01,610
+No século VI, por exemplo, as regras monásticas de Benedita exigiam que os monges considerassem o trabalho atribuído a eles como um dever a ser cumprido,
+
+128
+00:11:02,070 --> 00:11:06,230
+admoestando aqueles que se mostravam mais retraídos em relação ao trabalho.
+
+129
+00:11:06,610 --> 00:11:08,590
+O osso é inimigo da alma.
+
+130
+00:11:08,770 --> 00:11:11,950
+Os monges não podiam questionar as tarefas a eles destinadas.
+
+131
+00:11:13,710 --> 00:11:25,150
+No século V, Joe Cassian, antecessor de Benedito, esclareceu esse aspecto em suas regras monásticas, descrevendo em tom admirável a obediência de um monge chamado John a um superior em sua ordem.
+
+132
+00:11:25,370 --> 00:11:28,990
+John devia rolar uma rocha tão grande que nenhum ser humano conseguia mover.
+
+133
+00:11:29,970 --> 00:11:37,490
+Mais uma vez, quando os outros estiveram ansiosos a se edificar, pelo exemplo de sua obediência, o superior chamou e disse,
+
+134
+00:11:37,490 --> 00:12:01,950
+John, role aquela pedra para cá o mais rápido que puderes, e ele imediatamente tentou com toda sua força rolar a pedra imensa, que uma multidão de homens não conseguiu mover, de forma que não só suas roupas ficaram encharcadas com o suor do seu dorso, mas a pedra também ficou molhada, com o do seu pescoço, assim não se deve nunca considerar impossível uma ordem, por reverência ancião e a simplicidade óbvia do seu serviço,
+
+135
+00:12:01,950 --> 00:12:07,750
+pois acreditava que, no íntimo, o ancião não daria a ele uma ordem em vão ou injustificada.
+
+136
+00:12:08,030 --> 00:12:11,530
+Esse trabalho hércule resume a ideia central da posição dos mosteiros,
+
+137
+00:12:11,830 --> 00:12:14,170
+segundo a qual não se devia questionar a natureza do trabalho.
+
+138
+00:12:14,390 --> 00:12:18,710
+As regras benedítinas explicavam que a natureza do trabalho não era de importância,
+
+139
+00:12:18,910 --> 00:12:21,810
+que seu propósito maior era humilhar a alma do operário,
+
+140
+00:12:22,110 --> 00:12:24,590
+forçando a fazer coisas que lhe fossem ordenadas,
+
+141
+00:12:24,930 --> 00:12:27,650
+princípio este que aparentemente ainda rege muitas firmas.
+
+142
+00:12:27,650 --> 00:12:36,170
+Na época medieval, esse modelo de ética protestante restringia-se aos conventos, não influenciando a igreja ou a sociedade de modo geral.
+
+143
+00:12:36,610 --> 00:12:42,310
+Foi somente após a reforma protestante que essa linha de pensamento ultrapassou as paredes dos morceiros e difundiu-se pelo mundo.
+
+144
+00:12:43,250 --> 00:12:49,470
+Weber, contudo, enfatiza que embora o princípio religioso do capitalismo fundamente-se na ética do protestantismo,
+
+145
+00:12:49,830 --> 00:12:54,470
+esta última subitamente emancipou-se da religião e passou a funcionar segundo suas próprias leis.
+
+146
+00:12:55,370 --> 00:13:03,590
+Parafraseando Weber através da sua famosa metáfora, ela transformou-se numa prisão religiosamente neutra, essa classificação é básica.
+
+147
+00:13:03,950 --> 00:13:10,870
+No mundo globalizado, é possível fazer uma correlação entre a utilização das expressões ético-protestante e amor platônico.
+
+148
+00:13:11,310 --> 00:13:19,650
+Quando se diz que alguém tem um amor platônico por outra pessoa, isso não quer dizer que a pessoa seja adepta da filosofia de Platão, da metafísica, etc.
+
+149
+00:13:20,990 --> 00:13:26,050
+A relação de amor patônico pode ser atribuída ao seguidor de qualquer filosofia, religião ou cultura.
+
+150
+00:13:26,410 --> 00:13:32,270
+Da mesma forma, pode-se fazer referência à ética protestante de um indivíduo, independentemente de sua fé ou cultura.
+
+151
+00:13:32,630 --> 00:13:40,830
+Sob essa ótica, um japonês, um ateu ou mesmo um católico devoto pode agir e muitas vezes age em conformidade com a ética protestante.
+
+152
+00:13:41,510 --> 00:13:46,250
+Nem é preciso muito esforço para perceber a força da ética protestante ainda hoje em dia.
+
+153
+00:13:46,910 --> 00:13:48,330
+Observações corriqueiras como
+
+154
+00:13:48,330 --> 00:13:49,790
+Quero fazer um bom trabalho
+
+155
+00:13:49,790 --> 00:13:53,290
+Ou mesmo os comentários que são sempre feitos em festas despedidas
+
+156
+00:13:53,290 --> 00:13:56,270
+Por ocasiões da apostadoria de algum funcionário do tipo
+
+157
+00:13:56,270 --> 00:13:58,810
+Ele foi sempre um funcionário dedicado
+
+158
+00:13:58,810 --> 00:14:01,190
+Responsável, de confiança, leal
+
+159
+00:14:01,190 --> 00:14:03,590
+Representa um legado da ética protestante
+
+160
+00:14:03,590 --> 00:14:07,050
+No sentido de que não é a natureza do trabalho que importa
+
+161
+00:14:07,050 --> 00:14:08,150
+Mas o trabalho em si
+
+162
+00:14:08,150 --> 00:14:12,590
+A elevação do trabalho ao status de coisa mais importante na vida
+
+163
+00:14:12,590 --> 00:14:14,030
+Da forma mais radical
+
+164
+00:14:14,030 --> 00:14:19,450
+aquela em que os entes queridos são deixados de lado completamente, é outro sintoma da ética protestante.
+
+165
+00:14:19,730 --> 00:14:23,990
+Assim, o trabalho é realizado com furor e uma postura de responsabilidade,
+
+166
+00:14:24,410 --> 00:14:28,130
+tantos que muitos têm remorso ao terem de faltar ao trabalho por notícias de doença.
+
+167
+00:14:28,550 --> 00:14:39,050
+Do ponto de vista histórico, o domínio constante da ética protestante não é de surpreender,
+
+168
+00:14:39,050 --> 00:14:45,930
+visto que muitos, embora a sociedade virtual divirja da sua antecessora, a sociedade industrial,
+
+169
+00:14:46,150 --> 00:14:52,870
+em muitos aspectos significativos, a nova economia não envolve um rompimento absoluto com o capitalismo descrito por Weber.
+
+170
+00:14:53,370 --> 00:14:55,910
+É apenas uma nova forma de capitalismo.
+
+171
+00:14:58,250 --> 00:15:00,310
+Em seu livro tem Information Age.
+
+172
+00:15:00,690 --> 00:15:03,810
+Castles enfatiza que o trabalho no sentido físico não está para acabar,
+
+173
+00:15:04,170 --> 00:15:09,430
+apesar das previsões paradisíacas de Jeremy Hickfen em O Fim dos Empregos.
+
+174
+00:15:09,430 --> 00:15:14,310
+Somos facilmente iludidos por visões de que os avanços da tecnologia irão, de alguma forma,
+
+175
+00:15:14,630 --> 00:15:18,030
+tornar nossas vidas automaticamente menos centradas no trabalho.
+
+176
+00:15:18,350 --> 00:15:23,630
+Mas, ao considerar os fatos empíricos que levaram ao nascer da sociedade de rede até hoje
+
+177
+00:15:23,630 --> 00:15:28,810
+e projetando-os para o futuro, é preciso concordar com o questo sobre a natureza do padrão predominante.
+
+178
+00:15:29,110 --> 00:15:33,650
+O trabalho é e será, até onde é possível prever, o núcleo da vida dos indivíduos.
+
+179
+00:15:35,420 --> 00:15:39,980
+A sociedade virtual não questiona a ética protestante, abandona a própria sorte.
+
+180
+00:15:40,500 --> 00:15:42,720
+A centralização do trabalho continua a predominar.
+
+181
+00:15:43,180 --> 00:15:50,540
+Do ponto de vista legal, a natureza radical do hackerismo, em geral, consiste em propor uma postura alternativa para a sociedade de rede,
+
+182
+00:15:50,900 --> 00:15:53,500
+o padrão que questiona a ética protestante predominantemente.
+
+183
+00:15:54,420 --> 00:15:58,840
+Nesse contexto, encontra-se o único sentido no qual os hackers são de fato crackers.
+
+184
+00:15:59,300 --> 00:16:01,920
+Eles tentam quebrar o cadeado da gaiola de ferro.
+
+185
+00:16:03,020 --> 00:16:04,320
+A razão de viver
+
+186
+00:16:04,900 --> 00:16:08,060
+A ética protestante não vai ser abandonada de uma hora para a outra.
+
+187
+00:16:08,060 --> 00:16:11,900
+vai levar tempo, da mesma forma que todas as grandes mudanças culturais.
+
+188
+00:16:12,100 --> 00:16:17,100
+A ética protestante está tão profundamente arraigada no subconsciente dos seres humanos
+
+189
+00:16:17,760 --> 00:16:20,940
+que é muitas vezes considerada parte da natureza humana.
+
+190
+00:16:21,160 --> 00:16:22,080
+Obviamente não é.
+
+191
+00:16:22,340 --> 00:16:28,260
+Basta dar uma boa olhada na postura adotada em relação ao trabalho na época anterior ao protestantismo
+
+192
+00:16:28,260 --> 00:16:29,760
+para ter uma boa ideia da situação.
+
+193
+00:16:30,140 --> 00:16:36,080
+A ética do protestantismo, assim como a ética dos hackers, tem uma trajetória histórica singular.
+
+194
+00:16:36,580 --> 00:16:45,300
+Do ponto de vista de Richard Baxter, em relação ao trabalho, era completamente estranho à igreja no período pré-protestantismo.
+
+195
+00:16:45,520 --> 00:16:53,220
+Antes da reforma, o clero costumava devotar seu tempo a assuntos como vida após a morte, mas ninguém se preocupava se havia trabalho depois da vida.
+
+196
+00:16:53,580 --> 00:16:57,180
+O trabalho não ocupava a posição prepoderante na igreja.
+
+197
+00:16:57,440 --> 00:17:00,040
+Deus mesmo trabalhou seis dias e descansou no sétimo.
+
+198
+00:17:00,220 --> 00:17:03,240
+O principal objetivo dos seres humanos também era esse, no paraíso.
+
+199
+00:17:03,240 --> 00:17:06,720
+assim como aos domingos, não seria necessário trabalhar.
+
+200
+00:17:07,119 --> 00:17:09,800
+Estar no paraíso era estar fora do escritório.
+
+201
+00:17:10,000 --> 00:17:14,880
+A resposta original do cristianismo para a pergunta sobre qual seria o objetivo da vida
+
+202
+00:17:14,880 --> 00:17:17,480
+era que o objetivo da vida era o domingo.
+
+203
+00:17:18,020 --> 00:17:21,020
+Essa afirmativa não é simplesmente uma tirada engraçada.
+
+204
+00:17:21,260 --> 00:17:27,180
+No século V, Agostinho discorreu sobre a vida, comparando-a às sextas-feiras,
+
+205
+00:17:27,380 --> 00:17:31,980
+dia em que, segundo os ensinamentos da igreja, Adão e Eva pecaram e Cristo sofreu na cruz.
+
+206
+00:17:32,560 --> 00:17:38,740
+Agostinho escreveu que no paraíso viveremos no domingo eterno, dia em que Deus descansou e que Cristo subiu aos céus
+
+207
+00:17:39,540 --> 00:17:43,620
+Este será o maior do sabafo, um sabafo sem noite
+
+208
+00:17:43,620 --> 00:17:48,720
+A vida nada mais é do que uma longa espera pelo fim de semana
+
+209
+00:17:48,720 --> 00:17:53,500
+Como os padres encaravam o trabalho como uma consequência natural da desgraça
+
+210
+00:17:53,500 --> 00:17:58,580
+Eles tomaram um cuidado excepcional ao descrever as atitudes de Adão e Eva no paraíso
+
+211
+00:17:58,580 --> 00:18:05,420
+Por isso, independentemente do que Adão e Eva faziam, suas necessidades nunca eram consideradas na forma de trabalho.
+
+212
+00:18:05,900 --> 00:18:11,220
+Agostinho enfatiza que no Éden o trabalho digno de louvor não era árduo, não passava de mero passatempo.
+
+213
+00:18:11,780 --> 00:18:17,960
+Os clérigos da era pré-protestantista interpretavam o trabalho árduo como punição.
+
+214
+00:18:18,320 --> 00:18:25,560
+Na literatura visionária medieval que fala das imagens do inferno, os instrumentos de trabalho deixam claro sua real natureza,
+
+215
+00:18:25,560 --> 00:18:29,900
+a instrumentos de tortura. Os pecadores são punidos com um martelo e o seu das ferramentas.
+
+216
+00:18:30,080 --> 00:18:36,860
+Além disso, de acordo com essas visões, há no inferno uma tortura muito maior que a infligida fisicamente o trabalho eterno.
+
+217
+00:18:37,160 --> 00:18:43,040
+Quando o Beato Bradão viu no século VI um trabalhador em sua visita ao além, fez imediatamente o sinal da cruz.
+
+218
+00:18:43,560 --> 00:18:48,200
+Percebera que tinha alcançado o ponto a partir do qual devia abandonar todas as esperanças.
+
+219
+00:18:48,640 --> 00:18:51,520
+Segue-se a narrativa, se a sua visão.
+
+220
+00:18:52,480 --> 00:18:59,740
+Quando fizeram a passagem através de uma pedra, ouviram um barulho de trovões nas profundezas, de golpes de marretas em ferro.
+
+221
+00:18:59,980 --> 00:19:06,220
+Então, o sombradão persignou-se, dizendo, ó Senhor Jesus Cristo, livrai-nos dessa ilha sinistra.
+
+222
+00:19:06,760 --> 00:19:09,240
+Imediatamente, um dos habitantes surgiu para realizar o trabalho.
+
+223
+00:19:09,560 --> 00:19:13,420
+Ele era cabeludo e horrendo, e estava enegrecido pelo fogo e fumaça.
+
+224
+00:19:13,600 --> 00:19:17,820
+Quando viu os servos de Cristo perto da ilha, sacou-o da forja, gritando, saiam, saiam.
+
+225
+00:19:18,660 --> 00:19:25,140
+Se não se conduz corretamente durante a vida, continua o pensamento, o indivíduo estará condenado a trabalhar eternamente na próxima.
+
+226
+00:19:26,400 --> 00:19:32,460
+E o pior de tudo, segundo a ótica do pensamento pré-protestantista, trabalhar não servirá de nada,
+
+227
+00:19:32,680 --> 00:19:37,560
+que será mais desprezível do que jamais se poderia imaginar, no seu pior dia de trabalho na Terra.
+
+228
+00:19:38,180 --> 00:19:45,500
+Esse tema é consolidado na apoteose do ponto de vista da era que antecede o protestantismo, a divina comédia, de Dante,
+
+229
+00:19:45,500 --> 00:19:48,880
+Concluída pouco antes de sua morte, em 1321
+
+230
+00:19:48,880 --> 00:19:51,920
+Na qual os pecadores que devoltaram suas vidas ao dinheiro
+
+231
+00:19:51,920 --> 00:19:54,940
+Tanto os perdulários quanto os miseráveis
+
+232
+00:19:54,940 --> 00:19:58,520
+São condenados a passar a eternidade empurrando enormes calhaus
+
+233
+00:20:00,840 --> 00:20:04,620
+Havia mais sombras aqui que em qualquer outro lugar acima
+
+234
+00:20:04,620 --> 00:20:07,240
+E de ambos os lados, ao som dos seus próprios gritos
+
+235
+00:20:07,240 --> 00:20:10,100
+Exaurindo os seus peitos, rolavam enormes peças
+
+236
+00:20:10,100 --> 00:20:13,800
+E quando se encontravam embaixo um de encontro ao outro
+
+237
+00:20:13,800 --> 00:20:20,460
+viravam-se para empurrar por outro caminho, para o outro lado, gritando, por que juntar de outro lado? Por que gastar?
+
+238
+00:20:21,580 --> 00:20:29,820
+E assim moviam-se num triste círculo, voltando de dois lados para polos opostos, para mais uma vez apregoar sua vergonha.
+
+239
+00:20:30,080 --> 00:20:33,360
+De novo batem, voltam e rolam numa peleia eterna.
+
+240
+00:20:35,560 --> 00:20:37,640
+Dante adaptou essa ideia da mitologia grega.
+
+241
+00:20:37,900 --> 00:20:42,280
+No Tártaro, o local para onde eram enviados os piores espécimes da raça humana,
+
+242
+00:20:42,280 --> 00:21:00,240
+A punição mais severa é infringida ao avarento Sísifo, condenado a empurrar uma gigantesca pedra para o alto de uma montanha, de onde a pedra sempre voltava. Para Sísifo e outros pecadores no inferno de Dante, o domingo acena, mas nunca vem. Eles eram condenados a uma eterna sexta-feira.
+
+243
+00:21:00,980 --> 00:21:08,680
+Levando em consideração tal histórico, é possível agora entender melhor a mudança ocasionada pela postura adotada pela reforma protestante com relação ao trabalho.
+
+244
+00:21:09,040 --> 00:21:14,880
+Em termos simbólicos, foi como se o centro de gravidade da vida passasse do domingo para sexta-feira.
+
+245
+00:21:15,200 --> 00:21:21,600
+A ética protestante redirecionou essa ideologia de forma tão completa que trocou as posições do céu e do inferno.
+
+246
+00:21:22,380 --> 00:21:26,360
+A partir do momento que o trabalho por si só se tornou objetivo na Terra,
+
+247
+00:21:26,360 --> 00:21:34,400
+Lerou passou a achar difícil imaginar o paraíso como um lugar onde simplesmente se passa o tempo como um lazer, e o trabalho deixou de ser visto como uma forma de punição infernal.
+
+248
+00:21:34,940 --> 00:21:43,400
+Dessa forma, Clare Gould Johan Casper Lavander, reformista, explicou que até no paraíso não podemos ser mensuados se não vivemos uma ocupação.
+
+249
+00:21:43,940 --> 00:21:49,420
+Ter uma ocupação significa ter uma vocação, um ofício, uma tarefa especial específica a realizar.
+
+250
+00:21:49,880 --> 00:21:55,700
+O batista William Clark Oliath resumiu esse conceito a descrever o paraíso no início do século XX.
+
+251
+00:21:55,700 --> 00:21:58,280
+O paraíso é, essencialmente, uma oficina.
+
+252
+00:21:58,840 --> 00:22:06,020
+A ética protestante se mostrou tão poderosa que essa centralização no trabalho chegou a penetrar na imaginação das pessoas.
+
+253
+00:22:06,320 --> 00:22:12,600
+Um ótimo exemplo disso é Robson Crusoe, de Danif Deffold, de 1719.
+
+254
+00:22:13,160 --> 00:22:16,660
+Romance escrito por um homem treinado para ser um pastor protestante.
+
+255
+00:22:16,900 --> 00:22:21,060
+Tendo naufragado numa ilha deserta, Crusoe não levou uma vida fácil.
+
+256
+00:22:21,260 --> 00:22:22,240
+Trabalha o tempo todo.
+
+257
+00:22:22,240 --> 00:22:29,200
+O protestante é ortodoxo. Nem aos domingos ele descansa, embora, por outro lado, continue a observar a semana normal de sete dias.
+
+258
+00:22:29,640 --> 00:22:35,360
+Após salvar um aborígene de seus inimigos, batiza-no prontamente de sexta-feira.
+
+259
+00:22:35,780 --> 00:22:43,960
+Doutrina segundo a ética protestante e, então, tece elogios a ele de forma que descreve perfeitamente o trabalho ideal, segundo aquela ética.
+
+260
+00:22:44,560 --> 00:22:49,740
+Nunca houve homem tão fiel, amoroso, sincero, servil, tão amável e dedicado.
+
+261
+00:22:50,220 --> 00:22:54,460
+Todos os seus cuidados eram para comigo, como entre uma criança e seu pai.
+
+262
+00:22:55,280 --> 00:23:03,740
+Na sátira de Michael Tornes Van Ragen, sexta-feira, a história é recontada e a conversão sexta-feira ao protestantismo é ainda mais total.
+
+263
+00:23:04,400 --> 00:23:11,280
+Proustoé decide testar sexta-feira, dando a ele uma tarefa ainda mais sissifena que o decreto real, que Cássio prescreveu.
+
+264
+00:23:13,250 --> 00:23:22,300
+Dê a ele uma tarefa em que em todas as prisões do mundo é considerada a mais degradante
+
+265
+00:23:22,300 --> 00:23:25,160
+A de cavar um buraco e preenchê-lo com o conteúdo de um segundo
+
+266
+00:23:25,160 --> 00:23:27,980
+Então cavar um terceiro e assim por diante
+
+267
+00:23:27,980 --> 00:23:30,540
+Ele dedicou a essa tarefa durante um dia inteiro
+
+268
+00:23:30,540 --> 00:23:34,140
+E o fez sobre um céu pesado e calor semelhante ao de uma fornada
+
+269
+00:23:34,740 --> 00:23:38,500
+Dizer simplesmente que sexta-feira não se ressentir dessa tarefa idiota não basta
+
+270
+00:23:38,500 --> 00:23:41,160
+Raras vezes eu vi trabalhar com tanta boa vontade
+
+271
+00:23:41,160 --> 00:23:43,340
+Se se for realmente virou herói
+
+272
+00:23:45,800 --> 00:23:46,900
+Vida de paixão
+
+273
+00:23:46,900 --> 00:23:54,820
+Quando a ética dos hackers é encaixada nesse contexto histórico, é fácil ver que essa ética, compreendida não apenas como a ética dos hackers e dos contadores,
+
+274
+00:23:55,120 --> 00:24:02,400
+mas como desafio social de modo geral, assemelha-se de forma muito mais contundente à ética pré-protestante do que a ética protestante.
+
+275
+00:24:02,600 --> 00:24:10,580
+Nesse sentido, pode-se dizer que para os hackers o objetivo da vida está mais próximo de domingo do que de sexta-feira.
+
+276
+00:24:10,580 --> 00:24:18,300
+Contudo, vale notar que a ética protestante não é, em última análise, igual a ética pré-protestante, cuja ideia de paraíso é viver no ócio.
+
+277
+00:24:18,540 --> 00:24:28,440
+Os hackers desejam tornar concretas as suas paixões e estão prontos a admitir que a busca por tarefas ainda mais interessantes talvez não seja sempre assim tão fácil.
+
+278
+00:24:29,860 --> 00:24:38,140
+Para os hackers, Paixão descreve de forma geral o teor de suas atividades, embora sua realização talvez não seja totalmente um jogo divertido em todos os aspectos.
+
+279
+00:24:38,140 --> 00:24:44,420
+Dessa forma, Linus Torvalds descreve seu trabalho no Linux como a combinação de um passatempo divertido e trabalho sério.
+
+280
+00:24:45,600 --> 00:24:50,780
+O Linux foi sempre um passatempo, mas da melhor categoria, um passatempo sério.
+
+281
+00:24:53,580 --> 00:24:57,820
+Embora sendo um passatempo sério e criativo, o hackerismo também gera trabalho pesado.
+
+282
+00:24:58,000 --> 00:25:01,520
+Em seu guia, como se tornar um hacker, Raymond comenta.
+
+283
+00:25:02,200 --> 00:25:07,800
+Ser um hacker é muito divertido, mas ao mesmo tempo é engraçado porque a atividade exige muito esforço.
+
+284
+00:25:08,740 --> 00:25:13,340
+Esforço este necessário é a criação de algo maior.
+
+285
+00:25:13,640 --> 00:25:19,000
+Além disso, os hackers estão dispostos a realizar tarefas menos interessantes, se isso for necessário para a criação do todo.
+
+286
+00:25:20,180 --> 00:25:24,880
+Contudo, o significado maior do objetivo final faz com que as partes mais chatas valham a pena.
+
+287
+00:25:25,260 --> 00:25:31,180
+Raymond descreve que o trabalho árduo e a dedicação passa a ser uma espécie de jogo intenso em vez de trabalho pesado.
+
+288
+00:25:31,180 --> 00:25:43,700
+Há uma grande diferença entre estar em estado de permanente alegria e ter encontrado uma paixão na vida cuja realização dependa da realização de tarefas que não são tão agradáveis, mas que são necessárias.
+
+289
+00:25:44,040 --> 00:25:45,600
+Fim do capítulo 1

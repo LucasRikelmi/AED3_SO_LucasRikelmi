@@ -1,0 +1,289 @@
+A Ética dos Hackers e o Espírito da Era da Informação, de Pekka Himinen, edição da editora Campus, leitura de Lucas e Kelvin para fins acadêmicos de acessibilidade.
+Capítulo 1. A Ética dos Hackers no Trabalho.
+No prefácio, Linus Torvalds disse que, para um hacker, o computador por si só já é diversão.
+Com isso, ele quer dizer que o hacker programa porque acha a programação uma atividade intrinsecamente interessante, excitante e lúdica.
+O princípio que rege as outras criações dos hackers é bastante semelhante a esse.
+Torvalds não está só descrevendo seu trabalho fazendo afirmativas do tipo, os hackers que usam Linux o fazem porque acham tudo interessante.
+Vinton Surf, por exemplo, que pode ser chamado de pai da internet
+Faz comentários sobre o fascínio exercido pela programação
+Existe algo surpreendentemente excitante na programação
+Steve Wozik, criador do primeiro computador pessoal
+Fez um comentário direto sobre as suas descobertas
+Sobre a programação
+Esse mundo é cheio de mistérios
+O princípio geral é esse
+Os hackers se programam porque os desafios da programação são interessantes.
+Os problemas encontrados na programação causam curiosidade nos hackers e os tornam ávidos por mais conhecimento.
+O hacker sente-se fascinado pela programação.
+Ele recarrega suas energias.
+Originário do MIT, na década de 1960, o hacker clássico emergiu da letargia e partiu para a programação com furor
+e assim continuo a agir profundamente imerso na codificação, indo até altas horas de madrugada.
+Um bom exemplo disso é a forma como a hacker irlandesa Sarah Flaneri, de 16 anos,
+descreve seu trabalho sobre o chamado algoritmo de criptografia de Kylie Burser.
+Eu estava ansiosa, trabalhava sem parar o dia todo até o final, e era divertido.
+Tinha horas em que eu não queria parar nunca.
+A atividade do hacker também é lúdica.
+Muitas vezes tem raízes e explorações divertidas
+Torvalds escreveu em passagens na net
+Como o Linux começou a ganhar proporções a partir de pequenas experiências com o computador
+Que ele tinha acabado de comprar
+Nas mesmas mensagens, ele explicou seus motivos para desenvolver o Linux
+Afirmando simplesmente que
+Era divertido trabalhar com ele
+Tim Berners-Lee, o homem por trás da web
+também conta que sua criação começou com uma série de experiências
+ao conectar o que ele chamava de Play Programmas.
+O Osanic relata quantas das características dos computadores Apple vieram de um jogo
+e os aspectos engraçados foram inseridos apenas por causa de um projeto de um brinquedo
+que foi programar um jogo chamado Breakout e demonstrá-lo no clube.
+Os comentários da Flannery sobre o seu próprio trabalho de tecnologia de codificação
+evoluiu de uma alternação entre o estudo teórico sobre os teoremas
+e a prática de programação exploratória
+com um teorema especialmente interessante
+eu poderia escrever um programa para dar exemplos
+sempre que eu programava alguma coisa
+acabava ficando horas brincando
+em vez de ficar me arrastando no trabalho de papel
+essa alegria muitas vezes é reflexo da vida liberal
+levada pelos hackers
+Sandy Lerner, por exemplo, é conhecida não só por ser uma hacker
+por trás de roxadores de internet, mas também por cavalgar nua.
+Richard Stallman, o guru barbado e de cabelo comprido,
+vai a reuniões de hobby e exorciza programas comerciais das máquinas
+que são trazidas a ele por seus seguidores.
+Eric Raymond, conhecido defensor da cultura hacker,
+também é conhecido por seu estilo de vida jocoso.
+Ele é fã de jogos de interpretação ao vivo
+e vagueia por sua cidade natal na Pensilvânia
+e nos bosques que cercam a cidade Trajado de Eremita, senador romano ou cavaleiro do século XVII.
+Raymond também fez um bom resumo dos princípios gerais do hacker em sua descrição da filosofia dos hackers do Unix.
+Para se conduzir corretamente pela filosofia do Unix, é preciso ser leal à excelência.
+É preciso acreditar que os softwares são ferramentas que valem por toda a inteligência e fanatismo.
+O projeto de software e a sua implementação pode ser uma arte lúdica, um tipo de jogo de alto nível.
+Se essa atitude parecer absurda ou ligeiramente embaraçosa, pare e pense.
+Pergunte a si mesmo para refrescar a memória.
+Por que você projeta um software em vez de fazer outras coisas para ganhar dinheiro ou passar tempo?
+Pelo menos uma vez na vida você deve ter achado que os softwares eram uma paixão que valiam a pena.
+Para aplicar corretamente a filosofia dos hackers, você precisa ter ou recuperar essa postura.
+É preciso que você goste, é preciso que você jogue, é preciso que você queira explorar.
+Ao resumir o princípio que rege as atividades de um hacker,
+Haymuth utiliza a palavra paixão, que na teoria de Linux corresponde à diversão,
+conforme definido no prefácio.
+Mas a terminologia de Haymuth talvez se encaixe melhor, porque,
+Embora ambas as palavras levem as associações que fogem do alcance desse contexto,
+paixão transmite de forma mais intuitiva que diversão.
+Os três níveis anteriormente descritos, a dedicação à atividade que é intrinsecamente interessante, inspiradora e lúdica.
+A relação passional com o trabalho não é uma postura que se encontra exclusivamente entre os hackers de computador.
+Por exemplo, o mundo acadêmico pode ser considerado seu precursor mais antigo.
+A atitude do questionamento intelectual passional teve uma expressão semelhante a aproximadamente 2.500 anos, quando Platão, fundador da primeira academia, disse sobre a filosofia
+Como uma luz que ilumina o caminho, quando o fogo é aceso, ela nasce na alma e alimenta-se imediatamente.
+A mesma postura pode ser encontrada em qualquer outro segmento, entre artistas, artesões e os profissionais da informação, de gerentes e engenheiros a trabalhadores da mídia e design.
+Por exemplo, não é só o arquivo de jargões dos hackers que ressalta a ideia de ser um hacker.
+Na primeira conferência dos hackers realizada em São Francisco em 1984, Burrell Smith, o hacker que está por trás do Macintosh da Apple, define o termo da seguinte forma.
+É possível fazer quase tudo e ser um hacker.
+Há hackers carpinteiros.
+Não está necessariamente ligada a alta tecnologia.
+É preciso ter habilidade e gostar do que se faz.
+Raymond observa em seu guia como ser um hacker,
+que há pessoas que adotam postura de hacker em relações a coisas diferentes de software,
+como a eletrônica e a música.
+Na verdade, é possível encontrar hackers entre os níveis mais elevados de cientistas ou artistas.
+Visto por este prisma, os hackers de computação representam um exemplo excelente de uma ética geral de trabalho, que podemos chamar de ética de trabalho dos hackers, que está ganhando espaço na sociedade virtual, na qual o papel dos profissionais de informação está se expandindo.
+Mas embora o chavão utilizado para expressar essa postura tenha sido criado por hackers de computadores, vale notar que é possível discorrer sobre o assunto sem nem mencionar esses hackers.
+O que se discute é o desafio social que, de forma geral, se opõe à ética protestante do trabalho do que impera e ainda se mostra bastante poderosa.
+Vejamos que tipo de forças históricas duradouras e de forte cunho social a ética do trabalho dos hackers enfrenta nesse sentido.
+A expressão familiar, ética protestante do trabalho, advém do famoso ensaio de Max Weber,
+A Ética Protestante, o Espírito do Capitalismo, 1904-1905.
+Weber começa com a descrição da forma pela qual a ideia do trabalho como dever está enraizada no espírito capitalista
+que eclodiu no século XVI.
+Essa ideia peculiar com a qual estamos tão bem familiarizados,
+mas que de fato representa tão pouco,
+é o que é mais característico da ética social da cultura capitalista
+e é, de certa forma, sua base fundamental.
+É uma obrigação que o indivíduo supostamente deve sentir
+e que de fato sente em relação à sua atividade profissional,
+independentemente de qual seja,
+e, mais especificamente, não importando se representa a utilização de capacidades individuais
+ou somente de seus bens materiais, na forma de capital.
+Weber continua.
+É preciso ter outras coisas além do senso de responsabilidade envolvido.
+É preciso que durante o expediente o indivíduo tenha liberdade de estar sempre calculando
+uma forma de ganhar seu salário com o máximo de conforto e o mínimo de esforço.
+O trabalho, por outro lado, deve ser realizado como se ele próprio fosse seu objetivo,
+Posteriormente, Weber demonstra a forma pela qual a outra principal força descrita em seu ensaio, a ética do trabalho ensinada pelos protestantes, surgidas no século XVI, promove esses objetivos.
+O pastor protestante Richard Baxter descreve a forma purista da ética do trabalho da seguinte forma.
+Através da ação que Deus nos manteve e as nossas atividades, o trabalho e a ética e o fim natural do poder.
+E dizer, vou orar e meditar, em vez de trabalhar, é como se seus servos se recusassem a seu trabalho maior e se lançassem a algo menor, mais fácil.
+Deus não gosta de ver pessoas só sentadas e meditando. Ele deseja que elas façam seu trabalho.
+Fiel à postura capitalista, Baxter aconselha os empregadores a incutir nos trabalhadores a ideia de que o trabalho deve ser feito da melhor forma possível, tratando o assunto como um problema de consciência.
+O bom servo a Deus deve fazer todo o serviço em obediência ao Senhor, como se ele próprio tivesse ordenado.
+Baxter resume essa postura referindo-se ao trabalho como um chamado,
+que é uma boa expressão das três atitudes básicas da ética protestante do trabalho.
+O trabalho deve ser visto como objetivo em si, deve ser feito da melhor maneira possível,
+deve ser encarado com um dever, deve ser feito simplesmente porque deve ser feito.
+Enquanto o precursor da ética do trabalho dos hackers está na academia,
+Weber disse que o único precursor histórico da ética dos protestantes está no mosteiro.
+E certamente, desenvolvendo a comparação de Weber, é possível encontrar diversos pontos em comum.
+No século VI, por exemplo, as regras monásticas de Benedita exigiam que os monges considerassem o trabalho atribuído a eles como um dever a ser cumprido,
+admoestando aqueles que se mostravam mais retraídos em relação ao trabalho.
+O osso é inimigo da alma.
+Os monges não podiam questionar as tarefas a eles destinadas.
+No século V, Joe Cassian, antecessor de Benedito, esclareceu esse aspecto em suas regras monásticas, descrevendo em tom admirável a obediência de um monge chamado John a um superior em sua ordem.
+John devia rolar uma rocha tão grande que nenhum ser humano conseguia mover.
+Mais uma vez, quando os outros estiveram ansiosos a se edificar, pelo exemplo de sua obediência, o superior chamou e disse,
+John, role aquela pedra para cá o mais rápido que puderes, e ele imediatamente tentou com toda sua força rolar a pedra imensa, que uma multidão de homens não conseguiu mover, de forma que não só suas roupas ficaram encharcadas com o suor do seu dorso, mas a pedra também ficou molhada, com o do seu pescoço, assim não se deve nunca considerar impossível uma ordem, por reverência ancião e a simplicidade óbvia do seu serviço,
+pois acreditava que, no íntimo, o ancião não daria a ele uma ordem em vão ou injustificada.
+Esse trabalho hércule resume a ideia central da posição dos mosteiros,
+segundo a qual não se devia questionar a natureza do trabalho.
+As regras benedítinas explicavam que a natureza do trabalho não era de importância,
+que seu propósito maior era humilhar a alma do operário,
+forçando a fazer coisas que lhe fossem ordenadas,
+princípio este que aparentemente ainda rege muitas firmas.
+Na época medieval, esse modelo de ética protestante restringia-se aos conventos, não influenciando a igreja ou a sociedade de modo geral.
+Foi somente após a reforma protestante que essa linha de pensamento ultrapassou as paredes dos morceiros e difundiu-se pelo mundo.
+Weber, contudo, enfatiza que embora o princípio religioso do capitalismo fundamente-se na ética do protestantismo,
+esta última subitamente emancipou-se da religião e passou a funcionar segundo suas próprias leis.
+Parafraseando Weber através da sua famosa metáfora, ela transformou-se numa prisão religiosamente neutra, essa classificação é básica.
+No mundo globalizado, é possível fazer uma correlação entre a utilização das expressões ético-protestante e amor platônico.
+Quando se diz que alguém tem um amor platônico por outra pessoa, isso não quer dizer que a pessoa seja adepta da filosofia de Platão, da metafísica, etc.
+A relação de amor patônico pode ser atribuída ao seguidor de qualquer filosofia, religião ou cultura.
+Da mesma forma, pode-se fazer referência à ética protestante de um indivíduo, independentemente de sua fé ou cultura.
+Sob essa ótica, um japonês, um ateu ou mesmo um católico devoto pode agir e muitas vezes age em conformidade com a ética protestante.
+Nem é preciso muito esforço para perceber a força da ética protestante ainda hoje em dia.
+Observações corriqueiras como
+Quero fazer um bom trabalho
+Ou mesmo os comentários que são sempre feitos em festas despedidas
+Por ocasiões da apostadoria de algum funcionário do tipo
+Ele foi sempre um funcionário dedicado
+Responsável, de confiança, leal
+Representa um legado da ética protestante
+No sentido de que não é a natureza do trabalho que importa
+Mas o trabalho em si
+A elevação do trabalho ao status de coisa mais importante na vida
+Da forma mais radical
+aquela em que os entes queridos são deixados de lado completamente, é outro sintoma da ética protestante.
+Assim, o trabalho é realizado com furor e uma postura de responsabilidade,
+tantos que muitos têm remorso ao terem de faltar ao trabalho por notícias de doença.
+Do ponto de vista histórico, o domínio constante da ética protestante não é de surpreender,
+visto que muitos, embora a sociedade virtual divirja da sua antecessora, a sociedade industrial,
+em muitos aspectos significativos, a nova economia não envolve um rompimento absoluto com o capitalismo descrito por Weber.
+É apenas uma nova forma de capitalismo.
+Em seu livro tem Information Age.
+Castles enfatiza que o trabalho no sentido físico não está para acabar,
+apesar das previsões paradisíacas de Jeremy Hickfen em O Fim dos Empregos.
+Somos facilmente iludidos por visões de que os avanços da tecnologia irão, de alguma forma,
+tornar nossas vidas automaticamente menos centradas no trabalho.
+Mas, ao considerar os fatos empíricos que levaram ao nascer da sociedade de rede até hoje
+e projetando-os para o futuro, é preciso concordar com o questo sobre a natureza do padrão predominante.
+O trabalho é e será, até onde é possível prever, o núcleo da vida dos indivíduos.
+A sociedade virtual não questiona a ética protestante, abandona a própria sorte.
+A centralização do trabalho continua a predominar.
+Do ponto de vista legal, a natureza radical do hackerismo, em geral, consiste em propor uma postura alternativa para a sociedade de rede,
+o padrão que questiona a ética protestante predominantemente.
+Nesse contexto, encontra-se o único sentido no qual os hackers são de fato crackers.
+Eles tentam quebrar o cadeado da gaiola de ferro.
+A razão de viver
+A ética protestante não vai ser abandonada de uma hora para a outra.
+vai levar tempo, da mesma forma que todas as grandes mudanças culturais.
+A ética protestante está tão profundamente arraigada no subconsciente dos seres humanos
+que é muitas vezes considerada parte da natureza humana.
+Obviamente não é.
+Basta dar uma boa olhada na postura adotada em relação ao trabalho na época anterior ao protestantismo
+para ter uma boa ideia da situação.
+A ética do protestantismo, assim como a ética dos hackers, tem uma trajetória histórica singular.
+Do ponto de vista de Richard Baxter, em relação ao trabalho, era completamente estranho à igreja no período pré-protestantismo.
+Antes da reforma, o clero costumava devotar seu tempo a assuntos como vida após a morte, mas ninguém se preocupava se havia trabalho depois da vida.
+O trabalho não ocupava a posição prepoderante na igreja.
+Deus mesmo trabalhou seis dias e descansou no sétimo.
+O principal objetivo dos seres humanos também era esse, no paraíso.
+assim como aos domingos, não seria necessário trabalhar.
+Estar no paraíso era estar fora do escritório.
+A resposta original do cristianismo para a pergunta sobre qual seria o objetivo da vida
+era que o objetivo da vida era o domingo.
+Essa afirmativa não é simplesmente uma tirada engraçada.
+No século V, Agostinho discorreu sobre a vida, comparando-a às sextas-feiras,
+dia em que, segundo os ensinamentos da igreja, Adão e Eva pecaram e Cristo sofreu na cruz.
+Agostinho escreveu que no paraíso viveremos no domingo eterno, dia em que Deus descansou e que Cristo subiu aos céus
+Este será o maior do sabafo, um sabafo sem noite
+A vida nada mais é do que uma longa espera pelo fim de semana
+Como os padres encaravam o trabalho como uma consequência natural da desgraça
+Eles tomaram um cuidado excepcional ao descrever as atitudes de Adão e Eva no paraíso
+Por isso, independentemente do que Adão e Eva faziam, suas necessidades nunca eram consideradas na forma de trabalho.
+Agostinho enfatiza que no Éden o trabalho digno de louvor não era árduo, não passava de mero passatempo.
+Os clérigos da era pré-protestantista interpretavam o trabalho árduo como punição.
+Na literatura visionária medieval que fala das imagens do inferno, os instrumentos de trabalho deixam claro sua real natureza,
+a instrumentos de tortura. Os pecadores são punidos com um martelo e o seu das ferramentas.
+Além disso, de acordo com essas visões, há no inferno uma tortura muito maior que a infligida fisicamente o trabalho eterno.
+Quando o Beato Bradão viu no século VI um trabalhador em sua visita ao além, fez imediatamente o sinal da cruz.
+Percebera que tinha alcançado o ponto a partir do qual devia abandonar todas as esperanças.
+Segue-se a narrativa, se a sua visão.
+Quando fizeram a passagem através de uma pedra, ouviram um barulho de trovões nas profundezas, de golpes de marretas em ferro.
+Então, o sombradão persignou-se, dizendo, ó Senhor Jesus Cristo, livrai-nos dessa ilha sinistra.
+Imediatamente, um dos habitantes surgiu para realizar o trabalho.
+Ele era cabeludo e horrendo, e estava enegrecido pelo fogo e fumaça.
+Quando viu os servos de Cristo perto da ilha, sacou-o da forja, gritando, saiam, saiam.
+Se não se conduz corretamente durante a vida, continua o pensamento, o indivíduo estará condenado a trabalhar eternamente na próxima.
+E o pior de tudo, segundo a ótica do pensamento pré-protestantista, trabalhar não servirá de nada,
+que será mais desprezível do que jamais se poderia imaginar, no seu pior dia de trabalho na Terra.
+Esse tema é consolidado na apoteose do ponto de vista da era que antecede o protestantismo, a divina comédia, de Dante,
+Concluída pouco antes de sua morte, em 1321
+Na qual os pecadores que devoltaram suas vidas ao dinheiro
+Tanto os perdulários quanto os miseráveis
+São condenados a passar a eternidade empurrando enormes calhaus
+Havia mais sombras aqui que em qualquer outro lugar acima
+E de ambos os lados, ao som dos seus próprios gritos
+Exaurindo os seus peitos, rolavam enormes peças
+E quando se encontravam embaixo um de encontro ao outro
+viravam-se para empurrar por outro caminho, para o outro lado, gritando, por que juntar de outro lado? Por que gastar?
+E assim moviam-se num triste círculo, voltando de dois lados para polos opostos, para mais uma vez apregoar sua vergonha.
+De novo batem, voltam e rolam numa peleia eterna.
+Dante adaptou essa ideia da mitologia grega.
+No Tártaro, o local para onde eram enviados os piores espécimes da raça humana,
+A punição mais severa é infringida ao avarento Sísifo, condenado a empurrar uma gigantesca pedra para o alto de uma montanha, de onde a pedra sempre voltava. Para Sísifo e outros pecadores no inferno de Dante, o domingo acena, mas nunca vem. Eles eram condenados a uma eterna sexta-feira.
+Levando em consideração tal histórico, é possível agora entender melhor a mudança ocasionada pela postura adotada pela reforma protestante com relação ao trabalho.
+Em termos simbólicos, foi como se o centro de gravidade da vida passasse do domingo para sexta-feira.
+A ética protestante redirecionou essa ideologia de forma tão completa que trocou as posições do céu e do inferno.
+A partir do momento que o trabalho por si só se tornou objetivo na Terra,
+Lerou passou a achar difícil imaginar o paraíso como um lugar onde simplesmente se passa o tempo como um lazer, e o trabalho deixou de ser visto como uma forma de punição infernal.
+Dessa forma, Clare Gould Johan Casper Lavander, reformista, explicou que até no paraíso não podemos ser mensuados se não vivemos uma ocupação.
+Ter uma ocupação significa ter uma vocação, um ofício, uma tarefa especial específica a realizar.
+O batista William Clark Oliath resumiu esse conceito a descrever o paraíso no início do século XX.
+O paraíso é, essencialmente, uma oficina.
+A ética protestante se mostrou tão poderosa que essa centralização no trabalho chegou a penetrar na imaginação das pessoas.
+Um ótimo exemplo disso é Robson Crusoe, de Danif Deffold, de 1719.
+Romance escrito por um homem treinado para ser um pastor protestante.
+Tendo naufragado numa ilha deserta, Crusoe não levou uma vida fácil.
+Trabalha o tempo todo.
+O protestante é ortodoxo. Nem aos domingos ele descansa, embora, por outro lado, continue a observar a semana normal de sete dias.
+Após salvar um aborígene de seus inimigos, batiza-no prontamente de sexta-feira.
+Doutrina segundo a ética protestante e, então, tece elogios a ele de forma que descreve perfeitamente o trabalho ideal, segundo aquela ética.
+Nunca houve homem tão fiel, amoroso, sincero, servil, tão amável e dedicado.
+Todos os seus cuidados eram para comigo, como entre uma criança e seu pai.
+Na sátira de Michael Tornes Van Ragen, sexta-feira, a história é recontada e a conversão sexta-feira ao protestantismo é ainda mais total.
+Proustoé decide testar sexta-feira, dando a ele uma tarefa ainda mais sissifena que o decreto real, que Cássio prescreveu.
+Dê a ele uma tarefa em que em todas as prisões do mundo é considerada a mais degradante
+A de cavar um buraco e preenchê-lo com o conteúdo de um segundo
+Então cavar um terceiro e assim por diante
+Ele dedicou a essa tarefa durante um dia inteiro
+E o fez sobre um céu pesado e calor semelhante ao de uma fornada
+Dizer simplesmente que sexta-feira não se ressentir dessa tarefa idiota não basta
+Raras vezes eu vi trabalhar com tanta boa vontade
+Se se for realmente virou herói
+Vida de paixão
+Quando a ética dos hackers é encaixada nesse contexto histórico, é fácil ver que essa ética, compreendida não apenas como a ética dos hackers e dos contadores,
+mas como desafio social de modo geral, assemelha-se de forma muito mais contundente à ética pré-protestante do que a ética protestante.
+Nesse sentido, pode-se dizer que para os hackers o objetivo da vida está mais próximo de domingo do que de sexta-feira.
+Contudo, vale notar que a ética protestante não é, em última análise, igual a ética pré-protestante, cuja ideia de paraíso é viver no ócio.
+Os hackers desejam tornar concretas as suas paixões e estão prontos a admitir que a busca por tarefas ainda mais interessantes talvez não seja sempre assim tão fácil.
+Para os hackers, Paixão descreve de forma geral o teor de suas atividades, embora sua realização talvez não seja totalmente um jogo divertido em todos os aspectos.
+Dessa forma, Linus Torvalds descreve seu trabalho no Linux como a combinação de um passatempo divertido e trabalho sério.
+O Linux foi sempre um passatempo, mas da melhor categoria, um passatempo sério.
+Embora sendo um passatempo sério e criativo, o hackerismo também gera trabalho pesado.
+Em seu guia, como se tornar um hacker, Raymond comenta.
+Ser um hacker é muito divertido, mas ao mesmo tempo é engraçado porque a atividade exige muito esforço.
+Esforço este necessário é a criação de algo maior.
+Além disso, os hackers estão dispostos a realizar tarefas menos interessantes, se isso for necessário para a criação do todo.
+Contudo, o significado maior do objetivo final faz com que as partes mais chatas valham a pena.
+Raymond descreve que o trabalho árduo e a dedicação passa a ser uma espécie de jogo intenso em vez de trabalho pesado.
+Há uma grande diferença entre estar em estado de permanente alegria e ter encontrado uma paixão na vida cuja realização dependa da realização de tarefas que não são tão agradáveis, mas que são necessárias.
+Fim do capítulo 1

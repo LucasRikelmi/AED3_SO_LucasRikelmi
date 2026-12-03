@@ -1,0 +1,79 @@
+1
+00:00:01,160 --> 00:00:16,140
+A Ética dos Hackers e o Espírito da Era da Informação, de Pekka Himanen, edição da Leitora Campus, leitura de Lucas Ekelme para Fins Acadêmicos de Acessibilidade, prefácio de Linus Torvalds.
+
+2
+00:00:17,120 --> 00:00:17,980
+Agradecimentos.
+
+3
+00:00:18,959 --> 00:00:24,260
+Foi o tema deste livro, A Ética dos Hackers, que incentivou sua elaboração.
+
+4
+00:00:24,660 --> 00:00:43,960
+O aspecto mais importante não foi a decisão de escrever um livro, foi a convicção num determinado modo de vida, do qual o livro é apenas um de seus resultados.
+
+5
+00:00:43,960 --> 00:00:52,460
+Durante o período em que esse livro foi escrito, literalmente, ou não, levamos a vida de forma apaixonada e no compasso ritmado pela liberdade.
+
+6
+00:00:53,160 --> 00:01:13,200
+Isso algumas vezes levou-nos a parar diante de grandes questões e brincar com os pensamentos sem pressa alguma.
+
+7
+00:01:13,900 --> 00:01:18,000
+Outras vezes, resultou num período de maior concentração de esforços,
+
+8
+00:01:18,220 --> 00:01:23,400
+necessária até mesmo em atividades essencialmente lúdicas, de acordo com os próprios hackers.
+
+9
+00:01:25,160 --> 00:01:29,780
+Foi um prazer trabalhar neste livro, juntamente com Linus e Manuel,
+
+10
+00:01:30,080 --> 00:01:33,080
+e descobri que nossos temas estão muito próximos uns dos outros.
+
+11
+00:01:33,440 --> 00:01:38,200
+Eu agradeço a eles e suas famílias por todo o esplêndido tempo compartilhado.
+
+12
+00:01:38,200 --> 00:01:44,540
+Gostaria também de agradecer calorosamente as demais pessoas extraordinárias com quem tive a chance de trabalhar
+
+13
+00:01:44,540 --> 00:01:48,220
+Em especial ao meu amigo Harry Gutmann
+
+14
+00:01:48,220 --> 00:01:53,100
+Que viveu intensamente o espírito do trabalho e colaborou de muitas maneiras
+
+15
+00:01:53,100 --> 00:02:00,240
+E também a equipe formidável formada por Scott Moyers, Timothy Manell e Sunshine Lucas
+
+16
+00:02:00,240 --> 00:02:03,660
+Entre outros da Random House
+
+17
+00:02:03,660 --> 00:02:11,680
+que mostrou em grande estilo como pode ser proveitosa a colaboração entre escritor e editora.
+
+18
+00:02:12,060 --> 00:02:14,680
+E finalmente gostaria de apresentar minha gratidão àqueles que amo,
+
+19
+00:02:14,880 --> 00:02:18,200
+por serem como são, o que me inspira tremendamente na vida.
+
+20
+00:02:18,700 --> 00:02:20,180
+Fim dos agradecimentos.

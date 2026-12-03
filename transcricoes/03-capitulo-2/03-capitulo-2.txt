@@ -1,0 +1,361 @@
+A Ética dos Hackers e o Espírito da Era da Informação
+Capítulo 2. Tempo é Dinheiro?
+Outro aspecto central da maneira de que os hackers trabalharem é sua relação com o tempo.
+O Linux, a internet e o PC não foram desenvolvidos no escritório durante o horário comercial.
+Quando programou as primeiras versões do Linux,
+geralmente Torvalds trabalhava até tarde da noite e acordava no começo da tarde para continuar seu trabalho.
+Torvalds às vezes flanava entre codificar o Linux e brincar com o computador, ou fazer alguma outra coisa completamente diferente.
+Essa relação de liberdade com o tempo é característica dos hackers, que apreciam esse ritmo individual de vida.
+Em seu famoso trabalho, Weber chama a atenção para o elo fundamental entre os conceitos de trabalho e tempo,
+incorporando uma definição peculiar de tempo em seu conceito de ética protestante do trabalho.
+Ele cita o slogan de Benjamin Franklin, tempo é dinheiro.
+A essência do capitalismo originou-se dessa atitude em relação ao tempo.
+Quando refletimos sobre a relação predominantemente do tempo que a sociedade de rede apresenta,
+fica claro que, embora sob muitos aspectos a economia atual seja bem diferente do capitalismo industrial,
+essa mesma economia possui muitos pontos em comum com os preceitos da ética do protestantismo.
+No que diz respeito à otimização do tempo
+Atualmente, até mesmo as menores unidades de tempo valem dinheiro
+Castles discorre sobre a tendência de compressão do tempo que se verifica na sociedade virtual
+Otimização do tempo
+Não é possível evitar as consequências da otimização do tempo
+Um bom indicador cultural de como o tempo é um assunto cada vez mais palpitante é a maneira como é apresentado o noticiário
+A música de fundo do noticiário de economia do canal CNBC agora é mais frenética do que a da MTV e supera muitos vídeos musicais em termos de estética visual agitada.
+E mesmo se o teor real da notícia não ficar bem claro, é possível concluir que existem motivos para a pressa.
+Mesmo que o significado da notícia em si não seja entendido, é possível perceber que é essa economia veloz apresentada nos noticiários de negócio com o mesmo formato das reportagens sobre o tempo, que rege o ritmo de nossos atos.
+Em ambos os casos, as informações passadas são condições do tempo, as quais temos que nos adaptar. Sol em Nova York e 27 graus Celsius na Nasdaq, rajadas de vento e precauções em Tóquio.
+Em A Era da Informação, Castles demonstra empiricamente como a competição intensifica a economia de informação global,
+ou economia informacional, para ser mais exato,
+pois todas as economias são baseadas no novo paradigma de informação e tecnologia.
+A expressão economia da informação será utilizada como sinônimo dessa ideia.
+Mudanças tecnológicas ocorridas em um curto espaço de tempo
+tornam imperativo levar novas tecnologias aos consumidores de forma rápida,
+antes que outros concorrentes o façam.
+Os produtos dos retardatários ficam obsoletos,
+sendo que reações tardias às mudanças tecnológicas fundamentais são ainda piores.
+Há exemplos excelentes da cultura da velocidade,
+a Amazon.com, a Netscape e a Dell Computer,
+que representam símbolos da mídia na economia da informação.
+Jeff Bezos, agente que se tornou o fundador da Amazon.com,
+explica a importância de seguir os avanços da tecnologia.
+Quando algo cresce a taxa de 2.300% ao ano, o que era o caso da internet na época da fundação da Amazon.com, é preciso correr.
+A sensação de urgência torna-se o bem mais valioso.
+Jim Clark, fundador de três empresas de um bilhão de dólares, sendo a segunda delas a Netscape,
+escreve seu voo de Illinois ao Vale do Silício, quando foi criado o browser Mosaic, de vital importância para a web.
+E quando ele percebeu a oportunidade que a web proporcionava, o relógio batia.
+Até mesmo o voo de 3 horas e meia de Linóis a São Francisco era perda de tempo e parecia brincadeira perto da lei de Moore,
+da aceleração constante e seus incrementos de 18 meses.
+De acordo com a lei do fundador da Intel, Gordon Moore, a eficiência dos microprocessadores se dobra a cada 18 meses.
+Em muito menos tempo, tivemos que criar um produto completamente novo, inserido no mercado.
+A lei de Moore e os 18 meses que ele previa não seriam mais considerados, e isso agora já era coisa do passado, mas sim a velocidade da luz nos cabos de fibra ótica.
+A lei de Clark da aceleração contínua faz com que os produtos tecnológicos sejam produzidos de forma cada vez mais rápida.
+O capital dos empresários bem-sucedidos no setor também tem que se mover de forma mais rápida que antes.
+Muitas vezes os investimentos ocasionam mudanças nas metas em algumas horas, minutos ou até segundos.
+O capital não pode ficar estagnado em depósitos ou excedentes de pessoal, deve estar disponível para investimento rápido em inovações tecnológicas ou em metas que mudam a toda hora nos mercados financeiros.
+A compressão do tempo chegou a tal ponto que a competição tecnológica e econômica consiste em prometer ao consumidor que o futuro chegará a ele de forma mais rápida que chegaria por intermédio dos concorrentes.
+Comercializam-se novas invenções tecnológicas, alegando que as mesmas trazem o futuro até o presente.
+De forma correspondente na economia, ninguém quer crescer esperando o futuro,
+motivado pelo qual as empresas da rede valorizam-se tremendamente com ganho de tempo,
+muitas vezes antes de perceberem suas expectativas para o futuro.
+No mundo da velocidade, mudanças bruscas no ambiente, por exemplo, mudança tecnológica
+ou uma flutuação inesperada do mercado financeiro,
+podem, inclusive, causar problemas para empresas conhecidas por sua excelência,
+forçando-as a dispensar pessoas que realizam seu trabalho de modo irretocável.
+Para se adaptarem às mudanças bruscas e à concorrência tecnológica e à economia acelerada,
+é preciso que as empresas adotem modos de operações mais ágeis,
+e isso se consegue em primeiro lugar através do trabalho em grupo.
+No pós-fácil, Manuel Castells descreve o crescimento do número das empresas na rede.
+Empresas.com concentra-se em suas capacidades principais e forma um grupo de colaboração
+de acordo com as suas necessidades junto a subcontratados e consultores.
+Adquirir todas as técnicas requer tempo.
+Empregados extras podem tornar-se uma carga pesada para o futuro.
+As empresas na rede estão dispostas a formar alianças de projetos com seus concorrentes,
+ao mesmo tempo que continuam a ser rivais ferrenhos.
+Mesmo internamente, as empresas que realizavam transações eletrônicas pela web
+consistem em unidades estanques trabalhando de maneira independente em vários projetos.
+As pessoas são empregadas de forma mais flexível que no modelo de emprego tradicional.
+Castles chama de trabalhadores flexíveis.
+O modelo virtual possibilita às empresas empregar apenas o contingente necessário
+para um determinado projeto que está sendo conduzido em dado momento,
+o que significa que, no novo modelo de economia, os empregadores serão de fato
+os projetos que as empresas desenvolvem dentro delas ou entre si.
+Em segundo lugar, as operações da sociedade virtual são agilizadas pela otimização dos processos, e que em alguns casos passou a ser chamada de reengenharia, após o artigo do artigo Reengenaring Don't Automate Obliterate, 1990, escrito por Michael Hammer.
+Para adaptar-se, a nova economia não significa simplesmente acrescentar uma página da web a um processo ultrapassado, mas requer que o processo como um todo seja repensado.
+Após a mudança, é possível que o processo venha a ser reconstruído por novas etapas, mas mesmo quando não é o caso, todas as etapas intermediárias e desnecessárias são ignoradas e o tempo em que os produtos ficam nos depósitos é minimizado ou eliminado.
+Na cultura da velocidade, a inércia é mil vezes pior que a herdeza.
+Em terceiro lugar, temos um aspecto já conhecido da sociedade industrial, mas, não obstante, importante.
+A automação.
+É digno de nota que as notícias sobre os negócios de alta tecnologia mostrem pessoas numa linha de montagem.
+Depois que o processo é otimizado, suas partes ainda precisam ser aceleradas pela automação.
+Às vezes a otimização de um processo e automação ocorrem em ordem inversa, o que facilmente leva à realização de tarefas desnecessárias ou de forma completamente errada.
+Mesmo as indústrias de tecnologia de ponta ainda requerem a produção concreta, nas quais os seres humanos participam de tarefas tão pequenas quanto possível,
+passadas a ele de forma que o dispêndio de tempo seja mínimo.
+Essa versão adaptada do Taylorismo, o método de utilização do tempo desenvolvido por Federico Wieselow-Taylor
+para o capitalismo industrial, ainda sobrevive na sociedade em rede.
+A cultura da velocidade demanda a utilização mais efetiva do horário de trabalho
+do profissional de informática típico da atualidade.
+O dia de trabalho é fracionado em uma série de reuniões rápidas
+e ele ou ela tente ficar correndo de uma reunião para outra.
+Não há espaço para brincadeiras, o profissional tende a otimizar seu tempo
+para ficar no controle da situação, enquanto tenta sobreviver ao prazo final de um projeto.
+A transformação do domingo em sexta-feira.
+Na velha ética do protestantismo, centrada no trabalho,
+não havia espaço para diversão no trabalho.
+A glorificação dessa época reflete-se no fato de que o ideal da otimização do tempo
+está se estendendo à vida fora do trabalho, se é que isso existe.
+A pressão a favor da otimização do tempo da vida profissional, ou sexta-feira, se utilizando as alegorias propostas do capítulo 1, são tão fortes que começam a eliminar o outro lado da ética do protestantismo, a diversão dos domingos.
+Após ter otimizado a vida profissional no maior grau possível, a exigência da otimização também se estende a outras atividades.
+Até mesmo quando se tem algum tempo livre, não se está livre para ser simplesmente, é preciso ser de uma forma especial.
+Por exemplo, só um principiante relaxa sem ter tido aulas de técnicas de relaxamento.
+O cara não roube como tal, pura e simplesmente só porque gosta daquilo, é considerado embaraçoso.
+A diversão, que a princípio tinha sido banida do trabalho, também foi banida do lazer, e o que restou foi tempo de lazer otimizado.
+No livro Esperando o Fim de Semana, Witzel's Hibiski Sky dá um ótimo exemplo da mudança ocorrida.
+Costumava-se jogar tênis, agora o que se faz é trabalhar seu back.
+Uma outra forma de passar tempo direcionado para o trabalho é dedicar-se a práticas de habilidades importantes para o trabalho,
+ou destacar-se da forma mais otimizada possível para poder continuar nele de sua melhor forma.
+Em uma vida otimizada, o tempo de lazer assume padrões de horário de trabalho.
+Os horários da casa são programados de forma tão metódica quanto os horários do trabalho.
+Levar as crianças para praticar esportes, das 5h30 a 5h45.
+Ginástica, das 5h45 a 6h60.
+Terapia, das 6h30 a 7h20.
+Pegar as crianças na academia, das 7h20 a 7h35.
+Preparar comida e comer, das 7h35 a 8h.
+Ver televisão com a família das 8h às 11h, botar as crianças para dormir, conversar com o parceiro das 11h às 11h35, assistir mais televisão das 11h35 às 12h35, dar mais atenção ao parceiro às vezes 12h35 às 12h45.
+O dia é repartido no modelo comercial em compartimentos claramente perceptíveis, sendo que tal divisão é certamente reforçada pelos programas de televisão.
+O tempo passado em casa é muitas vezes semelhante ao tempo passado no trabalho.
+Correrias de reunião em reunião para conseguir administrar bem todas elas.
+Foi assim que uma mãe explicou ao entrevistador o que para ela era o novo símbolo de status de uma família.
+Antigamente era ter uma casa ou um carro, hoje em dia, você diz, você se acha ocupada? Você devia ver o quanto nós somos.
+Em Time Bind, a socióloga Arlie Russell Rothschild dá uma excelente descrição de o quanto os métodos comerciais de otimização de tempo invadiram os lares.
+Rothschild não examina essas mudanças domésticas em relação à economia da informação, mas é fácil transportar essas mudanças para um contexto maior.
+interpretando-as como adaptações das três formas de otimização do tempo utilizadas na vida comercial.
+A própria casa se rendeu ao método tailorizado ou automatizado,
+para tornar as tarefas domésticas o mais simples e realizadas de forma mais rápida possível.
+Rothschild categoricamente fala de pais inaptos em casas e jantares de encruondas,
+que substituíram os jantares de família temperados com alguma receita especial.
+As famílias não criam o seu próprio divertimento, só acionam o controle remoto para sintonizar em algum programa de TV, que faça a socialização da família.
+O sarcasmo de Rothschild é pungente.
+Depois do jantar, algumas famílias ficam vendo televisão juntas, mudos e coniventes,
+assistindo comédias nas quais as famílias, formadas por pai, mãe e filhos,
+tagarelam uns com os outros.
+Na administração da vida doméstica, outra estratégia comercial entra em jogo,
+a internet, especialmente como fonte de serviço de terceiro,
+da entrega de comida domicílio à creche,
+a contratação de produção de alimentos e de cuidados com crianças.
+Roche hoje descreve com precisão o resultado da nova imagem da mãe,
+Ou o pai, a mãe ansiosa por encontrar tempo, está se vendo cada vez mais forçada a optar entre ser mãe ou comprar de terceiros uma versão moderna da maternidade.
+Por contar com uma menor crescente de bens e serviços, ela se torna cada vez mais administradora da maternidade,
+supervisionando e coordenando as peças contratadas da vida familiar.
+Em terceiro lugar, vem a otimização do processo.
+Mesmo em casa, o processo de cuidar de crianças é otimizado, eliminando-se as partes necessárias.
+Os pais não pensam mais em passar determinada quantidade de tempo com seus filhos,
+pura e simplesmente, eles se preocupam com a qualidade do tempo passado com eles.
+Essa qualidade de tempo é definida claramente em termos de começo e fim,
+e o decorrer de tal período de tempo é marcado por algum evento ou resultado concreto,
+por exemplo, o jogo do filho na escola ou a competição, ou um passeio ou um parque de diversões.
+No tempo de qualidade, todo o tempo ocioso é minimizado ou eliminado.
+Um pai que já tiver internalizado toda a cultura da velocidade,
+poderá até mesmo acreditar que a própria criança também vivencia esse tipo de relacionamento
+da mesma forma, ou até melhor, que o relacionamento em que o adulto tem tempo para dedicar aos filhos.
+Rothschild comenta, qualidade de tempo afasta a esperança de que
+programar extensos períodos de tempo juntos para compensar toda a perca de tempo geral
+de forma que o relacionamento não venha a experimentar perda de qualidade.
+Na economia da informação, toda a vida tornou-se mais otimizada de uma forma toda especial,
+e em outras épocas de forma não tão especial de trabalho.
+Mas isso não é tudo.
+Além da otimização do tempo centralizado no trabalho,
+a ética protestante também significa a organização do tempo centralizado no trabalho.
+A ética do protestantismo inseriu a ideia de que o horário regular de trabalho seria o centro da vida.
+A auto-organização foi perdida e relegada à região dos restos do trabalho, à noite como o final do dia,
+o fim de semana como o que restou da semana, e a aposentadoria como o fim da vida.
+No centro da vida está o trabalho regularmente repetido, que organiza todas as outras formas de utilização do tempo.
+Weber escreve como, na ética do protestantismo, o trabalho regular que o trabalhador, de um modo geral,
+muitas vezes vê-se forçado a aceitar.
+Representa um estado de transição inevitável e indesejável.
+Dessa forma, um indivíduo que não tem uma vocação carece de sistemática
+ou de caráter metódico, obrigatório no mundo do ascetismo.
+Até agora, a organização do tempo não mudou muito da economia da informação.
+Não obstante, apenas alguns poucos indivíduos conseguem se afastar desse ritmo irregular de trabalho.
+Embora as novas tecnologias da informação cumprimam o tempo e o torne mais flexível
+Kestel chama isso de fragmentação do tempo
+Com tecnologias como a internet e o telefone solar
+É possível trabalhar onde e quando quisermos
+Mas essa nova flexibilidade não leva automaticamente à organização holística do tempo
+De fato, o posicionamento predominantemente na economia da informação aparentemente
+é que tal flexibilidade está levando ao fortalecimento da centralização no trabalho.
+Mais do que nunca, os profissionais da informação estão utilizando a flexibilidade
+para tornar o lazer mais disponível para breves períodos de trabalho do que o contrário.
+Na prática, o bloco de tempo reservado para o trabalho ainda é centrado em um dia de trabalho de, no mínimo, 8 horas.
+Mas o lazer é interrompido por breves períodos de trabalho.
+meia hora e televisão, meia hora de e-mail, meia hora passeando com as crianças,
+entremeada com alguns telefonemas no celular reacionados com o trabalho.
+A tecnologia wireless, como por exemplo o telefone celular, não é de fato a tecnologia da liberdade,
+mas pode ser uma tecnologia da emergência.
+Facilmente uma chamada pelo celular pode transformar-se em uma chamada de emergência,
+e o celular passa a ser uma ferramenta para sobreviver nos dias de emergência.
+Em contrapartida a esse cenário, ironicamente, os primeiros adeptos do telefone,
+Tanto os tradicionais quanto os de rádio
+Foram profissionais de emergência
+Como os policiais que precisavam
+Responder a situação de emergência
+Aronson e Gwenbaum
+Descrevem como, por exemplo
+Os médicos têm de forma progressiva
+Mais constante
+Assumindo a obrigação moral
+De estarem sempre disponíveis por telefone
+Até mesmo para o grande público
+O telefone era comercializado
+Como ferramenta de sobrevivência
+Um anúncio em 1905
+Descreve como o telefone
+poderia salvar uma vida de um dono de casa que estivesse sozinho.
+A mulher moderna sabe que pode chamar o médico ou, se houver a necessidade, a polícia ou
+os bombeiros em menos tempo do que leva para chamar a empregada.
+Um outro ponto que a propaganda enfatiza era que um executivo poderia telefonar para a
+esposa para avisá-la de que iria se atrasar por causa de um assunto urgente.
+Numa propaganda de 1910, um homem diz para sua esposa, vou me atrasar uma meia hora,
+E a mulher responde alegremente, tudo bem John, o texto embaixo da figura dá outras explicações, acontecimentos inesperados frequentemente prendem o executivo no escritório, com um telefone de Bell, na escrivaninha e outro em casa, ele pode alcançar sua família em alguns instantes apenas, apenas algumas palavras e sua preocupação vai embora.
+Desde que Alexandre Graham Bell, inventor do telefone, disse as primeiras palavras através do seu invento para sua assistente,
+Sr. Watson, venha cá, precisa do senhor.
+Em 1876, o telefone foi associado à cultura da emergência.
+O paradoxo é que a melhor das tecnologias continua a nos proporcionar uma vida de situações extremas,
+na qual temos que estar constantemente à disposição, reagindo às situações de emergência.
+Há uma forte tendência nessa direção, na imagem que a elite forma da economia da informação.
+No passado, pertencia à elite, quem não precisava sair correndo de lá para cá, trabalhando o tempo todo.
+Atualmente, a elite é constituída de indivíduos que estão em movimento eterno,
+administrando assuntos urgentes nesses telefones celulares, tentando sobreviver a algum prazo.
+A transformação da cesta em domingo.
+Se otimilizarmos essa nova tecnologia para promover a centralização do trabalho,
+Tecnologias como o telefone celular poderão facilmente levar à dissolução do elo entre trabalho e lazer.
+Tanto a otimização quanto a flexibilidade do tempo farão com que os domingos se pareçam cada vez mais com as sexta-feiras.
+Mas isso não é inevitável.
+Os hackers otimizam o tempo para ter mais espaço para brincar.
+Torvalds acha que no meio do trabalho sério do Linux sempre havia espaço para diversões e algumas experiências de programação que não tem objetivo imediato.
+A mesma opinião é compartilhada pelos hackers desde o MIT, na década de 1960.
+Na versão dos hackers para o tempo flexível, as diferentes áreas da vida, como trabalho, famílias, amigos, hobbies, etc.
+São combinados de forma menos rígida, de maneira que o trabalho não está sempre no centro das atenções.
+O hacker pode se encontrar com os amigos no meio do dia para um almoço demorado,
+ou sair com eles à noite para tomar uma cerveja e, depois, retomar seu trabalho no final da tarde do dia seguinte.
+Às vezes, esse hacker pode tirar o dia todo de folga para fazer algo completamente diferente.
+Segundo o ponto de vista dos hackers, o uso de máquinas para otimizar e flexibilizar o trabalho
+deveria proporcionar aos seres humanos um padrão de vida cada vez menos automático, menos otimizado e rotineiro.
+Raymond escreve,
+Para agir como um hacker, é preciso acreditar nisso, que as pessoas nunca deveriam ser escravas do trabalho repetitivo e imbecil
+O suficiente para querer jogar fora todas as partes que não prestam, não só por si mesmo, mas em nome de todos
+Quando o hacker atinge o ideal de utilização do tempo, a sexta-feira, a semana do trabalho, fica mais parecido com o domingo, ou restos da semana
+Historicamente, a liberdade para organizar o próprio tempo tem um precursor na academia
+Platão definiu a relação da academia com o tempo dizendo que o indivíduo livre tem esquibolo, ou seja, tempo de sobra.
+Quando fala, faz de forma pausada e baixa que seu tempo lhe pertence, mas esquibole não significa apenas ter tempo, mas também uma certa relação com o tempo.
+Uma pessoa que vive uma vida acadêmica pode organizar seu tempo por si só.
+Um indivíduo poderia combinar trabalho lazer da forma que melhor lhe conviesse.
+Embora uma pessoa livre pudesse se comprometer a realizar alguns trabalhos, ninguém seria dono do seu tempo.
+Associava-se à falta de controle sobre o seu próprio tempo, a escolhia à prisão cativeiro.
+Na época que antecedeu ao protestantismo, mesmo fora da academia, controlava-se mais o próprio tempo do que na era pós-reforma.
+No livro Montsailo, Caracters and Catholics and Fratheville, 1294-1324, Emmanuel Leroy Ladurini é trato de forma fascinante a vida de uma aldeia medieval na virada do século XIII para o século XIV.
+Os aldeões não tinham uma maneira precisa para definir o tempo. Ao falar disso, utilizavam expressões vagas, narrando algum fato que tivesse acontecido.
+A estação em que os elmos jogam fora suas folhas, ou algo, levará o mesmo tempo que se leva para rezar dois pais nossos.
+Em Montailô, não havia necessidade de misturar o tempo de forma exata, uma vez que a vida não era administrada de acordo com o horário de trabalhos reculares.
+Leroy Ledruz escreve,
+Os habitantes de Montailô não temiam o trabalho pesado e se empenhavam se necessário, mas não pensavam em termos de um horário fixo e contínuo.
+Para eles, o dia de trabalho era pontuado por longas pausas irregulares, e nesse tempo era possível conversar com os amigos e, quem sabe, apreciar um bom copo de vinho.
+Com essas palavras, disse Arnaud Sincre, juntei meus trastes e fui para a casa de Guilhermette Maury.
+E Arnaud Sincre indica outras várias interrupções semelhantes.
+Pierre Maury me chamou na loja onde faço sapatos.
+E realmente me mandou um bilhete pedindo que eu fosse até sua casa
+O que fiz?
+Ao vir isso, larguei o que estava fazendo
+Em Monsailou, em grande parte, ainda era o trabalhador e não o relógio que determinava o ritmo
+Hoje em dia, se o sapateiro resolve sair para tomar um copo de vinho com um amigo no meio do dia
+Ele seria demitido
+Independentemente do número de sapatos que ele tenha produzido e da excelência do seu trabalho
+Por isso que os trabalhadores de hoje em dia não gostam da mesma liberdade de administrar
+seu tempo que tinha um sapateiro ou um pastor na Idade Média.
+É óbvio que não se pode dar uma ideia completa do quadro de trabalho da Idade Meia sem mencionar que havia escravidão.
+Mas, mesmo com essa concessão, naquela época, pode-se dizer que,
+contanto que os objetivos razoáveis fossem atingidos,
+ninguém supervisionava o uso que os trabalhadores faziam do seu tempo.
+Era só nos mosteiros que a atividade era relacionada ao relógio.
+E, mais uma vez, o precedente histórico da ética do protestantismo
+encontra suas bases nos mosteiros.
+Na realidade, ao ler as regras monásticas,
+tem-se a impressão de que o que está lendo é a descrição das regras contemporâneas
+que predominam nas empresas.
+As regras dos benedítimos é um bom exemplo disso,
+pois ensinavam que os padrões de vida deveriam ser sempre repetidos
+nas mesmas horas, da mesma forma.
+As horas eram sete horas oficiais canônicas, horas ofices.
+As horárias canônicas ditavam o tempo para todas as atividades.
+Seguindo-as, a hora de acordar era sempre a mesma, como era a hora de dormir.
+O trabalho, os estudos e as refeições eram sempre nas mesmas horas.
+Segundo as regras dos beneditinos, o desvio da programação estabelecia era passivo de punição.
+Era proibido dormir até tarde.
+É preciso tomar todas as precauções para que isso não ocorra.
+Ninguém podia fazer uma pausa para um lanche.
+Ninguém pode comer ou beber antes ou depois do horário estabelecido.
+Eram punidos aqueles que perdessem o começo das horas oficiais sagradas.
+A única exceção à exigência da obediência absoluta às horas oficiais
+era quanto à hora das orações noturnas,
+nas quais era possível chegar qualquer hora durante a leitura do 2º Salmo,
+a hora da confusão.
+A ética do protestantismo levou o relógio de dentro do mosteiro para o mundo exterior, dando à luz o conceito de trabalho moderno e noções de local e horário de trabalho associado a ele.
+Depois disso, as palavras de Franklin, em sua autobiografia, aplicavam-se a tudo.
+Todas as partes do meu negócio tinham um determinado tempo.
+A despeito da nova tecnologia, a economia da informação ainda é predominantemente baseada em horas oficiais, sem lugar para variações individuais.
+Esse é um mundo estranho, e as mudanças não ocorreram sem forte oposição.
+No artigo Time, Work Discipline and Industrial Capitalism, de 1967, o historiador social Edward Thompson define as dificuldades encontradas na transição para o trabalho industrial.
+Ele chama atenção para o fato de que os agricultores na Idade Média, por exemplo, estavam acostumados aos trabalhos direcionados para determinadas tarefas, segundo a orientação predominantemente.
+O essencial era concluir determinada tarefa, embora o clima repusesse os limites externos.
+As tarefas dentro dos digitais limites poderiam ser distribuídas em conformidade com a inclinação individual.
+O trabalho industrial, por outro lado, era orientado pelo tempo.
+O trabalho era definido pelo tempo utilizado para tal.
+Foi essa ideia de definir a relação de trabalho com o tempo e não o trabalho em si só,
+que os indivíduos da era pré-industrial achavam estranha e a qual resistiam.
+A promessa interessante da nova tecnologia da informação é que ela proporcionava oportunidade
+a uma nova forma de trabalho orientada às tarefas.
+Mas vale ressaltar que isso não se dá automaticamente
+De fato, a estranha realidade é que
+Atualmente essa tecnologia é utilizada mais para a supervisão intensa do tempo do trabalhador
+Através de mecanismos como o relógio de ponto
+O absurdo da aplicação dessa tecnologia faz lembrar o mês que passei na Índia
+Durante as caminhadas diárias que fazia
+Comecei a prestar atenção aos garis que ficavam na esquina de manhã à noite
+Embora as ruas parecessem se estar sempre sujas
+Quando externei um espanto e perguntei a um amigo indiano
+porque os chefes dos garis nunca reclamavam daquela situação
+e respondeu que eu estava encarando o problema de um ponto de vista completamente falso.
+Erroneamente, presumi que a tarefa do gari indiano era varrer as ruas.
+Mas acrescentou meu amigo, o trabalho do gari não é varrer as ruas.
+Seu trabalho é simplesmente existir como gari.
+Essa expressão define como perfeição a ideologia que está por trás do relógio de ponto.
+Os relógios de ponto mais refinados que já vi
+têm dezenas de códigos para indicar os detalhes da vida de cada um.
+num dado instante, inclusive o funcionamento do aparelho digestivo,
+que são as justificativas mais comuns para os breaks, o ritmo da criatividade.
+É inegável que os chefes ainda se concentram tanto nos fatores externos do trabalho como o horário e local,
+em vez de estimular a criatividade, da qual depende o sucesso da empresa na economia da informação.
+A maioria dos gerentes ainda não conseguiu alcançar a profundidade da questão quando alguém pergunta
+A gente está aqui para gastar o tempo ou para fazer alguma coisa?
+No começo da década de 1970, Lerz e Ernest, do Laboratório de Inteligência Artificial da Universidade de Stanford,
+fez um excelente resumo da resposta que os hackers dariam à tal pergunta.
+Tentamos julgar os indivíduos não pela quantidade de tempo que gastam, mas pelo que realizam após períodos relativamente longos de tempo,
+ou mais ou menos de meio ano a um ano.
+Essa resposta pode ser mais bem entendida, tanto do ponto puramente pragmático como ético.
+A mensagem pragmática é que a maior fonte de produtividade da economia, da informação, é a criatividade e não é possível dar asas à criatividade na medida em que o indivíduo está constantemente apressado ou que trabalha regulado pelo relógio.
+Por isso, inclusive por razões de cumprimento econômico, é impossível permitir brincadeiras e rasgos individuais de criatividade, porque na economia da informação, a cultura da supervisão facilmente vai de encontro aos seus objetivos.
+Claro que uma condição importante que se acrescenta é que a realização de projetos da cultura orientada a tarefas, cronograma pré-estabelecido de projetos, não são tão curtos assim, não são prazos fatais de sobrevivência, de forma que há algum espaço para ritmos criativos.
+Mas é claro que a dimensão ética envolvida é ainda mais importante que essas considerações pragmáticas.
+Estamos falando de uma vida que vale a pena.
+A cultura da supervisão do horário e do trabalho não considera os adultos maduros o suficiente para tomar conta de suas próprias vidas.
+Presume-se que há apenas algumas pessoas em determinada empresa ou órgão do governo que tenham maturidade suficiente para assumirem responsabilidades por si próprios.
+Também que a maioria dos adultos não tem maturidade suficiente para fazê-lo sem a orientação contínua de pequenos grupos de autoridade.
+Numa cultura dessa natureza, a maior parte dos seres humanos está condenada à obediência.
+Os hackers sempre respeitaram o indivíduo, sempre se mostraram contra o autoritarismo.
+Raymond define a posição dos hackers da seguinte forma.
+A atitude autoritária tem que ser sempre combatida, pois senão sufocará você e outros hackers.
+A ética dos hackers também faz lembrar que, no meio da suspensão do valor e da liberdade realizada em nome do trabalho,
+Essa é a nossa vida e tem de ser vivida agora.
+O trabalho é uma parte da vida, na qual também deve existir espaço para outras paixões.
+É formular um modo de trabalho, não é apenas uma forma de respeitar os trabalhadores, mas os seres humanos como tais.
+Os hackers não são adeptos do provérbio, tempo é dinheiro, mas há outro ditado, tempo é minha vida.
+E de certo, essa é a nossa vida, que deve ser vivida integralmente e não como um protótipo da versão definitiva, cheia de erros.
+Fim do capítulo 2

@@ -1,0 +1,331 @@
+A Ética dos Hackers e o Espírito da Era da Informação
+Capítulo 3
+O motivo é dinheiro
+A Ética do Dinheiro
+Como já foi visto, a ética dos hackers é uma ética de trabalho que desafia a ética predominante do protestantismo.
+É fácil concordar com os hackers na questão do desafio ao trabalho.
+Na verdade, embora a ética protestante do trabalho ainda tenha um forte apelo sobre a economia da informação,
+A ética do trabalho dos hackers parece estar se espalhando lentamente dos hackers para outras profissões da informática.
+Ao analisar o segundo aspecto principal do conceito da ética do protestantismo de Weber, a ética do dinheiro,
+a relação com o dinheiro, as reações tendem a ser mais divididas.
+Ao escrever sobre as dimensões do princípio do velho capitalismo, representado pela ética do dinheiro do protestantismo,
+Weber diz, o sun bonum desta ética.
+Seu maior bem é ganhar cada vez mais dinheiro
+Na ética do protestantismo, trabalho e dinheiro são encarados como objetivos
+A novidade da nova economia não consiste em rejeitar a velha ideia de ganhar dinheiro
+Mas, verdade seja dita, estamos vivendo na época mais capitalista de todos os tempos
+E o símbolo sagrado da tradicional luta contra o capitalismo
+que é o descanso aos domingos, começa a ser afastado.
+Tanto que a prática comercial de manter as lojas fechadas aos domingos caiu em desuso
+e os domingos estão se transformando em novas sextas-feiras.
+A mudança com relação aos domingos é também um bom sinal de uma importante mudança
+da nova economia resultante da ética do protestantismo, o domingo.
+Por ser um dia de lazer, é o dia em que a principal atividade é o consumo.
+O século XVII de Weber e a sua frugalidade puritana foram substituídos pelo consumidor onívoro do século XXI.
+Isto significa que os conflitos centrais da ética do protestantismo são agora resolvidos por novos métodos.
+Isso significa que os conflitos centrais da ética do protestantismo são agora resolvidos por novos métodos.
+O conflito surgiu devido à ocorrência simultânea da demanda por trabalho e de mais prosperidade econômica
+e da necessidade de assumir como dever qualquer espécie de trabalho.
+Contudo, se o indivíduo de fato superestima o trabalho, a maximização da renda na verdade não importa.
+Por outro lado, se o indivíduo encara o dinheiro como o seu objetivo maior, o valor do trabalho em si não importa muito, e o trabalho se torna simplesmente um meio.
+No capitalismo antigo, esse conflito era resolvido colocando o trabalho acima do dinheiro,
+comportamento este que se reflete na tendência geral de interpretar a expressão ética protestante como ética protestante do trabalho.
+Na nova economia, o trabalho é um valor autônomo, mas ainda subordinado ao dinheiro.
+É claro que ainda há quem considere o trabalho mais importante, o que pode ser percebido pela atitude da sociedade de repúdio à ociosidade.
+Mesmo em relação a pessoas abastadas e que não precisam trabalhar, entretanto vale notar que, aos poucos, o equilíbrio entre o trabalho e o dinheiro está se deslocando em favor do segundo.
+É estimulado pela maneira como o dinheiro se acumula na nova economia.
+Os resultados financeiros do trabalho produzido em uma empresa, os dividendos, estão se tornando secundários em relação ao crescimento do capital e ao acréscimo do seu valor e de suas ações.
+A relação entre trabalho, salário e capital está mudando a favor do capital.
+Esse é o resultado das opções de ações, implantação do negócio, bonificação de ações e pessoas depositando cada vez menos dinheiro no banco para investir na bolsa de valores, embora os protestantes do século XVII tenham banido as apostas, a nova economia depende dela.
+Além de fortalecer a posição do dinheiro, a nova economia também fortalece a ideia da propriedade, que é a ideia central do velho capitalismo, extrapolando essa ideia para o nível das informações, numa atitude sem precedentes.
+Na economia da informação, as empresas atingem suas metas financeiras tentando deter informações através de patentes, direitos autorais, contratos de confidencialidade e outros métodos.
+De fato, as informações são guardadas de tal forma que ao visitar uma empresa de informática, às vezes tem-se a inevitável impressão,
+provavelmente devido às intermináveis chaves que protegem as informações, que o edifício parece uma prisão de segurança máxima.
+Num contraste gritante com essa revitalizada ética protestante do dinheiro, está a abertura da ética original dos hackers de computação.
+No contraste gritante com essa revitalizada ética protestante do dinheiro, está a abertura da ética original dos hackers de computadores.
+Conforme mencionado de acordo com o arquivo de jargões dos hackers, a ética dos hackers inclui a crença de que o compartilhamento de informações é um bem positivo e poderoso,
+e que é dever moral dos hackers compartilhar suas técnicas produzindo software grátis.
+Enquanto o precursor histórico do controle do fluxo livre de informações, em sua regra, São Benedito elevava à condição de princípio uma passagem na Bíblia, que aplica-se com perfeição à empresa da nova economia.
+Guarde para si até as coisas boas. Assim, nos mosteiros, até a compulsão por liberdade de informação, curiositas era considerado um defeito.
+O precedente histórico da ética dos hackers é a ética acadêmica ou científica.
+Quando o sociólogo Robert Merton deu a famosa interpretação do desenvolvimento ético da informação cientista na Renascença,
+enfatizou que um dos seus alicerces era o comunismo, ou a ideia de que o conhecimento científico deve ser público.
+Ideia esta que a Renascença ressuscitou na ética acadêmica da primeira comunidade científica, a Academia de Platão, que se baseava na ideia de sinúzia, ações de comum acordo em que o conhecimento era livremente compartilhado.
+Mantendo-se fiéis a essa ética, muitos hackers distribuem os resultados da sua criatividade livremente, para que terceiros possam usar, testar e desenvolver.
+Isso é um fato na rede, e o Linux é outro exemplo disso.
+O Linux foi criado por um grupo de hackers que usaram seu tempo livre para trabalharem junto neles.
+E para assegurar seu desenvolvimento posterior, Torvalds copyleft o Linux desde o começo.
+Copyleft é uma forma de licenciamento desenvolvida originalmente no projeto,
+o gênio de Stallman, que garante que todos os desenvolvimentos subsequentes
+estariam disponíveis para terceiros para uso e desenvolvimento posteriores.
+Stallman aproveitou o nome de um envelope de uma carta que recebera, copyleft,
+Todos os direitos invertidos
+Dinheiro é motivo
+Em plena época em que o dinheiro, o motivo principal, levou a casos cada vez mais frequentes de sonegação de informações
+É surpreendente que os hackers assumam a posição de proporções do Linux
+No qual o dinheiro não é a força motriz
+Pelo contrário, as invenções são dadas livremente a terceiros
+No começo deste livro, Torvalds apresentou a lei de Linux para melhor explicar
+essa forma de hackerismo no contexto das razões humanas.
+Consciente dessa simplificação, Torvalds fala de três motivos essenciais,
+que ele chama de sobrevivência, vida social e diversão.
+Apenas uma breve menção é feita a sobrevivência,
+que a seu ver constitui unicamente um pré-requisito para realizações maiores.
+De acordo com o vocabulário deste livro,
+diversão, que para Torvalds corresponde à paixão,
+é a condição de ser motivado por algo intrinsecamente interessante, estimulante e alegre.
+A vida social compreende a necessidade de pertencer, de reconhecimento e amor.
+É fácil concordar que essas forças são fundamentais.
+Todos sentimos necessidade de pertencer a um grupo que nos aprove.
+Mas aprovação apenas não basta.
+Também queremos ser reconhecidos pelo que fazemos.
+E mais premente ainda está a necessidade de amar e sermos amados.
+Em outras palavras, o ser humano precisa experimentar a sensação de pertencer a um determinado grupo, de existir como um ser independente e respeitado perante a comunidade, e de ser especial para outra pessoa.
+Muitos hackers têm se manifestado nesse mesmo sentido desde a década de 1960.
+O Anos Elk, por exemplo, resumiu os elementos que motivam seus atos na palestra que deu numa formatura na Universidade da Califórnia em Berkeley em 1986.
+Tudo na vida é motivado pela busca da felicidade, e este é o meu teorema da vida.
+Uma forma simples, na verdade.
+F é igual a C multiplicado por D multiplicado por A.
+A felicidade é igual a comida, diversão e amigos.
+Verifica-se a correspondência entre a terminologia de Torvods com a de Uazanog,
+na qual comida, amigos e diversão são representados pela sobrevivência, vida social e entretenimento, respectivamente.
+Vale notar que o ponto de vista dos hackers apresenta semelhanças com as tentativas da psicologia de classificar as motivações humanas mais básicas, especialmente as cinco necessidades básicas desse início do livro Motivation and Personality, de 1954, It Solved a Psicology of Abilion, de 1962, de Abraham Meslow.
+Essa classificação geralmente é representada por uma pirâmide, cujo topo representa a necessidade mais premente e a base, as necessidades psicológicas, como as necessidades de sobreviver, que estão ultimamente relacionadas ao segundo nível, que é a necessidade da segurança, o terceiro nível diz respeito à necessidade de pertencer a um grupo social e a necessidade de amor, que está intimamente relacionada ao quarto nível, a necessidade de reconhecimento social.
+O nível mais elevado compreende a realização pessoal.
+É fácil perceber a correspondência entre a tria de D. Torvalds e o modelo de Merlot.
+Tais simplificações obviamente ignoram muitas facetas da natureza humana,
+mas, dado o alerta teórico, o modelo de Torvalds e o de Maslow
+podem lançar uma luz sobre as diferenças entre a motivação dos hackers
+e a motivação intrínseca da ética do protestantismo.
+Sobrevivência ou Preciso Ganhar na Vida
+É a resposta que a maioria das pessoas dariam ao serem consultadas sobre seus motivos para trabalhar.
+E provavelmente a resposta seria dada com um ar de surpresa, como se a mesma fosse óbvia.
+Mas o que ocorre de fato é que essas pessoas não querem dizer sobrevivência no sentido estrito, ou ter comida e etc.
+Sobrevivência segundo esses indivíduos reflete um determinado estilo de vida,
+pois os mesmos não trabalham simplesmente para sobreviver, mas para satisfazer necessidades características de uma sociedade.
+Na nossa sociedade que está impregnada da ética do protestantismo, o trabalho é realmente uma fonte de aceitação social.
+Um exemplo extremo disso verifica-se no plano de sociedade ideal elaborado por Henry St. Simon, filósofo protestante do século XIX.
+Segundo seus princípios, apenas os indivíduos que trabalham são considerados cidadãos.
+Num contraste completo em relação às sociedades ideais da antiguidade, como por exemplo a sociedade apresentada por Aristóteles em política,
+na qual apenas os indivíduos que não tinham trabalho eram computados e considerados cidadãos,
+mesmo que não envolvam interação social,
+ainda assim a citação social ocupa posição de relevo como forma de motivação,
+para o trabalho afora, é claro.
+O fato de que o trabalho representa o ganha-pão.
+É claro que, em cada tipo de trabalho, a necessidade de pertencer ao grupo
+reflete-se em circunstâncias sociais específicas daquele local de trabalho.
+na medida em que as pessoas convivem e trocam experiências tanto com colegas de trabalho quanto com clientes.
+No trabalho, pode-se fofocar, discutir seus problemas pessoais, discutir assuntos atuais
+e, se fizer um bom trabalho, ainda obter reconhecimento.
+Além disso, o local de trabalho também é um ambiente propício para o amor.
+Esses motivos sociais naturalmente já existiam antes mesmo da ética do protestantismo,
+mas o advento da ética levou a uma nova percepção dos mesmos de um modo todo peculiar.
+Sendo a vida centralizada no trabalho e regida pelos padrões éticos do protestantismo,
+o círculo de amizades fica restrito ao local de trabalho e há pouquíssimos lugares para se apaixonar.
+Basta pensar no número de pessoas que acham seu par entre colegas de trabalho
+ou pessoas que conhecem em circunstâncias associadas ao trabalho.
+E em o quão frequentes são os romances no local de trabalho.
+Com tal estilo de vida, a vida fora do local de trabalho não preenche a necessidade de pertencer a um grupo de reconhecimento ou amor vivido geralmente em casa ou no lazer.
+Por conseguinte, o ambiente de trabalho facilmente se transforma num substituto do lar.
+O que não significa que o indivíduo realiza seu trabalho num ambiente relaxado, mas que o indivíduo precisa trabalhar para satisfazer tais necessidades,
+já que tal centralização do trabalho já invadiu e anda de mãos dadas com lazer.
+Na comunidade dos hackers, o papel das razões sociais é bastante relevante, embora sobre outro aspecto.
+Sem considerar os motivos sociais, é muito difícil compreender os motivos que levam os hackers a empregar seu tempo livre no desenvolvimento de programas que são dados a terceiros posteriormente.
+Raymond comenta que os hackers são estimulados pelo poder do reconhecimento individual.
+Para os hackers, obter reconhecimento em uma comunidade que compartilha suas paixões é mais importante e proporciona mais satisfação que o dinheiro.
+Da mesma forma que estudiosos na academia.
+A diferença fundamental da ética do protestantismo é que, para os hackers, o reconhecimento individual não deve substituir a paixão.
+Pelo contrário, o reconhecimento deve resultar da paixão, da criação de algo socialmente válido para essa comunidade criativa.
+Sob a ótica da ética do protestantismo, muitas vezes verifica-se o oposto.
+As razões de cunho social servem para distrair a atenção da ideia
+de que o trabalho por si só deve envolver a realização de uma paixão.
+Consequentemente, a ênfase que a ética do protestantismo dá à socialização no trabalho
+visa o preenchimento de dois aspectos básicos,
+a falta de vida social fora dele e a ausência do elemento paixão no trabalho propriamente dito.
+A ligação que os hackers fazem entre o nível social e de paixão pelo trabalho
+É o que torna o seu modelo tão poderoso
+Os hackers percebem a importância que existe por trás
+De motivos sociais altamente satisfatórios de seu potencial
+Sob esse aspecto, verifica-se um paradoxo com a imagem estereotipada
+Do hacker como indivíduo não sociável
+Estereótipo esse que nunca foi muito verdadeiro
+Marvin Miskim, famoso pesquisador dos laboratórios
+Onde os primeiros hackers do MIT atuavam
+Ressaltou, provavelmente refletindo sobre esse mesmo fenômeno
+que, ao contrário do que se crê, os hackers são indivíduos mais sociáveis que a maioria das pessoas pensa.
+A busca empreendida pelo protestantismo, por trabalho e dinheiro,
+também se baseia nessas mesmas três categorias de razões sociais.
+Mas, como nessa busca a satisfação das necessidades sociais é ditada pelo dinheiro e pelo trabalho,
+não sendo proveniente diretamente da natureza da atividade nem de seus resultados,
+é de se esperar que o efeito não seja o mesmo.
+Sendo as razões sociais desassociadas da paixão, tais razões se associam à sobrevivência, e a existência se resume em ganhar a vida
+Na opinião de hackers como Torvalds, que propuseram a paixão e a comunhão, a vida conforme descrita acima, guiada pelos instintos mais básicos de sobrevivência, é bastante estranha
+De fato é estranho que, apesar de todos os avanços tecnológicos, essa devoção à ideia de ganhar o pão de cada dia ainda subsista.
+Não é verdade que essa formidável evolução tecnológica deveria ter levado os níveis de sobrevivência para outros superiores?
+Talvez o progresso tecnológico devesse ser visto, não como uma forma de facilitar a vida, mas de tornar a luta pela sobrevivência mais acirrada.
+Como já dizia o filósofo chinês, Lian Yiu Tuang, a partir da perspectiva da civilização governada pela ética do protestantismo,
+Em essência, civilização é a busca por comida, ao passo que o desenvolvimento é o que torna essa busca mais difícil.
+É grande a diferença que existe entre escolher uma área de atuação ou responder a um anúncio de emprego com o objetivo de aumentar a renda
+e primeiro considerar o que se quer de fato fazer na sua vida e somente depois ponderar como tornar a sua ideia financeiramente viável.
+Hackers como Torvalds acreditam que o fator organizacional fundamental não é nem o trabalho nem o dinheiro, mas a paixão e o desejo de criar, juntos a algo que seja valioso em termos sociais.
+Estruturar a vida é a questão básica e de vital importância. Se ganhar dinheiro for o objetivo principal, muitas vezes o indivíduo acaba deixando de lado o seu verdadeiro interesse, que seria na verdade o reconhecimento.
+Acrescentar outros valores quando a ideia fixa de ganhar dinheiro já está instalada
+é muito mais difícil que tornar um interesse pessoal financeiramente viável ou mesmo rentável.
+No primeiro caso, o que se faz não é especialmente interessante nem para si nem para os terceiros.
+E para vender o trabalho para terceiros, é preciso primeiramente fazê-los crer que essa tarefa
+extremamente enfadonha é, no final das contas, interessante.
+Marketing.
+Hackers capitalistas.
+A despeito das discreções acima, não se deve pensar que os hackers encaram dinheiro com aquele ar de utopia paradisíaca ou com algum tipo de aversão.
+A preocupação original dos hackers era que papel o dinheiro teria e em que ocasiões a influência do dinheiro deveria ser evitada.
+Os hackers não são ingênuos. Eles percebem que numa sociedade capitalista, ninguém consegue ser completamente livre se não tiver capital próprio o suficiente.
+O capitalista ganhou poder sobre a vida alheia através do dinheiro.
+Exatamente quando trabalha para terceiros,
+o indivíduo não consegue fundamentar seu trabalho em paixão pessoal,
+que perde o direito de imprimir seu ritmo pessoal a seu trabalho,
+perdendo o domínio sobre o ideal de abertura.
+Mas, sendo o capitalista poderoso, pode tomar suas próprias decisões.
+Há vários exemplos de hackers que elegeram o hackerismo capitalista.
+Alguns participaram da vida capitalista apenas temporariamente.
+Esses hackers tornaram-se financeiramente independentes através de ações ou opções de empresas para as quais trabalharam.
+O Anazic é um bom exemplo.
+Ao se retirar da Apple aos 29 anos, 6 anos após a sua fundação, as ações que ele detinha eram avaliadas em alguns milhares de dólares.
+Mesmo após ter vendido a seus colegas de trabalho uma parcela considerável de suas ações por um valor extraordinariamente baixo,
+pois queria distribuir a riqueza de forma mais justa dentro da empresa,
+Graças a sua independência econômica, o Anansic pôde escolher seu futuro livremente.
+Ele descreve sua vida na Apple da seguinte forma.
+Eu tenho contadores e secretários que podem tomar conta de tudo pra mim.
+Assim, eu posso empregar meu tempo fazendo coisas que gosto de fazer, como trabalhar com computadores, escolas e crianças.
+Depois que deixou a Apple, o Anansic decidiu voltar pra faculdade a fim de preencher as formalidades necessárias pra realizar seu sonho de lecionar para novas gerações de hackers.
+Ele dá aula de informática para crianças das escolas e em casa.
+Há também outros hackers que pensam que ser hacker é fundamentalmente ter a dedicação e a liberdade de organizar seu tempo e que não há nada demais em ganhar dinheiro através do capitalismo convencional, contanto que sua ética de trabalho seja realizada.
+Os melhores exemplos são a maior parte das empresas de tecnologia conhecidas.
+O grupo de jovens que fundou a Sun Microsystems em 1982, cujo objetivo era o de projetar estações de trabalho,
+era constituído por Billy Joy de Berkeley e três alunos de Stanford, entre eles o mago alemão Andreas Ente, Betelstein.
+O nome de sua empresa era a sigla formada pelas palavras Stanford University Network, na qual Batchelstein estava trabalhando.
+Batchelstein relembra a paixão que a equipe original compartilhava.
+Tínhamos uns 20 e poucos anos administrarmos uma empresa e tínhamos acabado de nos conhecer, mas certamente tínhamos uma paixão comum.
+Tanto Joy quanto Batchelstein continuaram o negócio.
+Joy continuou para navegar na Sun e Vestocene passou para outra empresa, a Cisco Systems, fabricante de roteadores para a internet.
+É através dessas empresas tecnológicas criadas por hackers que a ética dos hackers está sendo difundida em outros tipos de negócios,
+exatamente como a ética do protestantismo influenciou as empresas na sua época e tornou-se o padrão que rege o capitalismo.
+Contudo, a ideia do hackerismo conjugada ao capitalismo tradicional gera um certo desconforto.
+Os significados originais das palavras capitalismo e hacker caminham em sentidos opostos.
+O objetivo maior do capitalismo é o aumento das riquezas, o objetivo este que está afinado com a ética do protestantismo.
+A ética de trabalho dos hackers, por outro lado, concentra-se em atividades que envolvem dedicação e ritmo de trabalho individualizado.
+Embora teoricamente seja possível conciliar ambos os objetivos, o desconforto entre elas é muito deselecionado,
+solucionado na prática, deixando de lado o hackerismo e simplesmente seguindo as diretrizes da ética do protestantismo.
+Bill Gates, o inimigo número um dos hackers, é um bom exemplo disso.
+Quando fundou sua empresa em 1975, Gates era um hacker, exatamente como Joy, Wannesick ou Tolvods.
+Os computadores eram sua paixão desde a infância.
+Todo o seu tempo livre era passado no computador da empresa local de informática.
+Gates ganhou reconhecimento como hacker ao programar o primeiro intérprete da linguagem BASIC
+De programação sem acesso ao computador ao qual o destinava-se, o MITS-ELTSER
+Funcionava, juntamente com seu amigo Paul Allen
+Gates fundou a Microsoft com a intenção expressa de inicialmente criar linguagem de computador para PCs
+Esse ponto de partida, na verdade, é bem característico dos hackers
+Já que somente os hackers usam essas máquinas para programação
+No capítulo seguinte da história da Microsoft, o lucro passou a sobrepujar a paixão,
+uma vez que o hackerismo capitalista comunga do objetivo primordial da ética do protestantismo,
+representado pela maximização dos lucros.
+Essa ideia é passiva de influenciar e finalmente dominar a ética de trabalho de uma empresa.
+Quando o objetivo maior é a geração de renda por si,
+a paixão deixa de ser critério essencial para escolher o trabalho.
+Projetos são escolhidos, levando em consideração principalmente se sua maior ou menor rentabilidade.
+O reconhecimento então é determinado pela posição que o indivíduo ocupa,
+a posição dentro da organização da empresa e suas posses.
+Após a fase de implementação da Microsoft, Gates ocasionalmente descreveu seu comportamento
+em relação ao trabalho com um tom que se assemelhava mais à ética do protestantismo do que aos hackers.
+Como por exemplo, se uma pessoa não gosta de pegar no pesado e dar tudo de si, então ela está trabalhando no lugar errado
+Economia do mercado livre
+Devido aos problemas encontrados quando se combinam o hackerismo e o capitalismo em sua forma atual
+O grupo de hackers está tomando novos rumos e defendendo a nova forma de economia
+Baseado na chamada empresa de fonte aberta, que desenvolve software de modelo aberto
+Neste modelo, exemplificado por empresas de sucesso como a Red Hat, que desenvolveu o Linux
+Qualquer empresa pode aprender estudando o código-fonte de tais programas e até mesmo modificá-los fazendo seus próprios produtos.
+O mentor espiritual dessas empresas é o controvertido Richard Stallman,
+de que muitas empresas de fonte aberta preferem manter distância, devido a suas ideias extremistas.
+A abordagem de Stallman, que se abstende de qualquer tipo de comprometimento,
+pode ser percebida na canção do software gratuito que ele gravou para a rede.
+Junte-se a nós e compartilhe do software
+Vocês serão livres, hackers
+Vocês serão livres
+Quem juntar vai ganhar montanhas de dinheiro
+É verdade, hackers
+É verdade
+Mas não vai conseguir ajudar seus vizinhos
+Isso não é bom, hackers
+Isso não é bom
+Quando tivermos bastante software de graça
+Quando te clamarmos, hackers
+Quando clamarmos
+Vamos jogar fora nossas licenças podres, hackers
+Vamos mesmo
+Junte-se a nós e compartilhe do software
+Vocês serão livres, hackers
+Vocês serão livres
+Para muitas pessoas é possível que essas palavras sonhem como uma forma de comunismo, ou até mesmo de utopia.
+Todavia, visto de um outro ângulo, não se trata nem de uma coisa nem de outra.
+Não obstante o seu tom aparentemente anticapitalista, o aquilismo de Stalman não se opõe ao capitalismo dessa forma.
+Stalman diz que a palavra grátis, na expressão software grátis que ele utiliza na música, não significa senhores, mas simplesmente sem amarras.
+Stalman sugere que a ideia da interpretação deve ser no sentido do discurso livre.
+e não de cerveja grátis.
+A versão de Stalman para a ética dos hackers em relação ao dinheiro
+não se opõe a ganhar dinheiro,
+somente a ganhar dinheiro isolando informações de terceiros.
+O que ele propõe é uma nova economia de mercado livre.
+O que ele propõe é uma nova economia de mercado livre,
+no sentido muito mais amplo do que no capitalismo comum,
+mas ainda assim uma economia capitalista.
+Esse radicalismo é a parte mais difícil para muitas empresas de fonte aberta,
+que preferem fundamentar seu modelo de fonte aberta em argumentos puramente pragmáticos.
+Os programas de fonte aberta são escolhidos para determinados projetos
+tendo em vista sua menor aplicabilidade em termos técnicos e econômicos,
+caso contrário, dá-se preferência ao modelo fechado.
+Na abordagem ética de Stalman, os riscos são maiores.
+O X da questão é se a prática da restrição de informações da empresa
+é de fato eticamente sustentável.
+Ser um modelo atual não o torna um modelo certo,
+nem significa que o modelo tenha sido discutido de maneira adequada.
+Implementar determinado procedimento sem efetuar nenhuma alteração no mesmo é caso raro.
+Mesmo que tal procedimento seja satisfatório sob o ponto de vista intelectual,
+as tentativas sérias nesse sentido devem abordar questões fundamentais da era da informação.
+Inclusive, por exemplo, a relação paradoxal de dependência existente
+entre a informação restrita e a informação aberta.
+Tal paradoxo está em destaque na nossa época.
+Na verdade, se a dependência que as empresas de tecnologia têm de pesquisas
+for seriamente considerada,
+pode-se dizer que o dilema ético das empresas na nova economia da informação
+é que o sucesso capitalista só é possível na medida em que a maioria dos pesquisadores
+sejam comunistas, segundo o entendimento de Merton.
+Somente na medida em que o conhecimento científico é aberto
+é que os acréscimos secretos das informações coletivas levam a ganhos individuais significativos.
+Tal paradoxo deve-se ao fato de que a sociedade virtual não é determinada apenas pelo capitalismo,
+mas a um determinado comunismo científico.
+É bem possível que um hacker que segue os preceitos talmente proclame que o capitalismo atual
+baseia-se na exploração do comunismo científico.
+Receber informações produzidas por terceiros ao mesmo tempo e reter todas as informações produzidas é um dilema ético.
+Esse dilema piora à medida em que a era da informação avança, uma vez que uma parcela cada vez maior do valor dos produtos deriva das pesquisas subjacentes.
+Esse radicalismo da ética dos hackers ironicamente indaga se seria possível haver uma economia de mercado livre na qual a concorrência não seria fundamentada no controle das informações, mas em outros fatores.
+Uma economia na qual a concorrência se daria em outro nível, e obviamente não apenas em relação ao software, mas em outras áreas também.
+Ao responder essa pergunta, não tentamos contorná-la com uma solução fácil e errônea, chamando-a de uma nova forma de comunismo, que, como foi visto, não funcionou.
+Não se trata de comunismo. Na verdade, comunismo envolve um modelo de autoridade centralizada.
+Comunismo é uma forma de economia estatizada, o que é estranho aos hackers.
+Desta forma, a escolha de rótulo de comunismo feita por Merton para a principal característica da ética científica é infeliz, pois o que ele tem em mente com isso é totalmente diferente.
+É a divulgação de informações.
+Além disso, quando a ética de trabalho dos hackers se opõe à centralização do trabalho imposto pelo capitalismo, também se opõe ao mesmo aspecto em relação ao comunismo.
+É preciso lembrar que, a despeito das diferenças existentes, tanto o capitalismo quanto o continismo
+basiam-se historicamente na ética do protestantismo, como mencionou o sociólogo Peter Antony em The Ideology of Work.
+Todos os ingredientes identificados na ética do protestantismo por trás do capitalismo, trabalho, medidas, racionalidade, materialismo, estão presentes no comunismo,
+não como alternativas confusas para outras ideias ou para ideias a citas mais amplamente,
+mas como temas predominantes que exigem a retirada de outros.
+Visto dessa forma, não há grande diferença entre o CEO de uma empresa
+que arregaça as mangas e um trabalhador soviético.
+Ambos são campeões do trabalho.
+Capitalismo, comunismo e uma nova economia da informação
+até agora simplesmente propaga a forma de ética do protestantismo,
+que cada um considera mais pura.
+Todas as formas de ética dos hackers em relação ao dinheiro representam desafios a todos os sistemas existentes.
+A comunidade de hackers não tem uma resposta única para as questões de vulto que se apresentam.
+Começa a debater que tais questões da economia da informação propõem um grande desafio.
+Fim do capítulo 3.
