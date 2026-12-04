@@ -22,4 +22,3 @@ Regra de inclusão: **diga em voz alta tudo o que aparece no slide** (números e
 | 16 Fechamento | 4:20–4:35 | "A fome de livros não acaba de uma vez. Acaba um livro acessível de cada vez. Esse foi o meu. Obrigado." |
 | 17 Fontes | — | Deixe 2 segundos na tela, sem falar. |
 
-Obs.: no slide 10, o bloco "Sobrevivência" está com pouco contraste; fale o nome dele.

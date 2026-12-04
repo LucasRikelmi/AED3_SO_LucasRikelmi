@@ -22,8 +22,8 @@ Produzir uma versão acessível (áudio + texto sincronizado) de parte do livro 
 ├── <a href="SHA256SUMS">SHA256SUMS</a>                  # hashes de todos os arquivos
 ├── <a href="pitch">pitch/</a>
 │   ├── <a href="pitch/slides-pitch-aed3.pdf">slides-pitch-aed3.pdf</a>   # slides da apresentação
-│   ├── <a href="pitch/pitch-animado.mp4">pitch-animado.mp4</a>       # versão animada (4:50)
-│   ├── <a href="https://drive.google.com/file/d/10TdWd24-iJwsIdKoaq06UpbkRJG1akTg/view?usp=drivesdk">pitch-gravado.mp4 ↗</a>     # vídeo gravado (4:38), hospedado no Google Drive
+│   ├── <a href="pitch/pitch-animado.mp4">pitch-animado.mp4</a>       # pitch sintético, versão animada (4:55) · <a href="https://drive.google.com/file/d/1TYPOyfccAKw53E7IX93x7c5-2duos1st/view?usp=sharing">Drive ↗</a>
+│   ├── <a href="https://drive.google.com/file/d/10TdWd24-iJwsIdKoaq06UpbkRJG1akTg/view?usp=sharing">pitch-gravado.mp4 ↗</a>     # vídeo gravado (4:38), hospedado no Google Drive
 │   ├── <a href="pitch/pitch-gravado.srt">pitch-gravado.srt</a>       # legenda do vídeo gravado (Whisper, revisada)
 │   ├── <a href="pitch/edicao">edicao/</a>                 # cortes do vídeo: trechos mantidos, motivos e script
 │   └── <a href="pitch/roteiros">roteiros/</a>               # roteiros, fala com slides e fontes dos números
@@ -54,11 +54,14 @@ Cada `.srt` tem o mesmo nome do `.mp3` correspondente, então players como VLC c
 - Um arquivo só: abra o arquivo e clique no ícone de download (*Download raw file*).
 - Pelo terminal: `git clone https://github.com/LucasRikelmi/AED3_SO_LucasRikelmi.git`
 
-## Vídeo da apresentação
+## Vídeos da apresentação
 
-**[▶ Assistir ao pitch gravado (4:38) no Google Drive](https://drive.google.com/file/d/10TdWd24-iJwsIdKoaq06UpbkRJG1akTg/view?usp=drivesdk)**
+| Vídeo | Duração | Assistir |
+|---|---|---|
+| **Pitch gravado** (apresentação do autor, com legenda) | 4:38 | [▶ Abrir no Google Drive](https://drive.google.com/file/d/10TdWd24-iJwsIdKoaq06UpbkRJG1akTg/view?usp=sharing) |
+| **Pitch sintético** (versão animada, narrada) | 4:55 | [▶ Abrir no Google Drive](https://drive.google.com/file/d/1TYPOyfccAKw53E7IX93x7c5-2duos1st/view?usp=sharing) · [arquivo no repo](pitch/pitch-animado.mp4) |
 
-O vídeo (54,8 MB) fica no Drive, não no repositório. A legenda está em [`pitch/pitch-gravado.srt`](pitch/pitch-gravado.srt): baixe o vídeo, deixe os dois arquivos na mesma pasta e players como o VLC carregam a legenda sozinhos.
+O pitch gravado (54,8 MB) fica só no Drive. A legenda está em [`pitch/pitch-gravado.srt`](pitch/pitch-gravado.srt): baixe o vídeo, deixe os dois arquivos na mesma pasta e players como o VLC carregam a legenda sozinhos.
 
 A gravação original tinha 9:04. Para caber no limite de 5 min, foi editada a partir da transcrição: saíram o silêncio inicial, repetições e três frases com números imprecisos. O áudio foi normalizado para −16 LUFS. Os trechos mantidos, o motivo de cada corte e o script `ffmpeg` usado estão em `pitch/edicao/`.
 
