@@ -16,36 +16,43 @@ Produzir uma versão acessível (áudio + texto sincronizado) de parte do livro 
 
 ## Estrutura
 
-```
+<pre>
 .
-├── README.md
-├── SHA256SUMS                  # hashes de todos os arquivos
-├── pitch/
-│   ├── slides-pitch-aed3.pdf   # slides da apresentação
-│   ├── pitch-animado.mp4       # versão animada (4:50)
-│   ├── pitch-gravado.srt       # legenda do vídeo gravado (Whisper, revisada)
-│   ├── edicao/                 # cortes do vídeo: trechos mantidos, motivos e script
-│   └── roteiros/               # roteiros, fala com slides e fontes dos números
-├── ebook/                      # EPUB 3 acessível (prefácio e caps. 1 a 3)
-│   ├── a-etica-dos-hackers-acessivel-com-audio.epub  # texto + áudio sincronizado frase a frase
-│   └── a-etica-dos-hackers-acessivel-texto.epub      # só texto, leve
-├── audiobook/                  # MP3 finais, mono, 44,1 kHz, 128 kbps
-│   ├── 01-prefacio.mp3         #  7:36
-│   ├── 02-capitulo-1.mp3       # 25:46
-│   ├── 03-capitulo-2.mp3       # 34:43
-│   └── 04-capitulo-3.mp3       # 33:44 (sem cortes)
-├── transcricoes/               # saída BRUTA da ferramenta, sem edição
-│   ├── 01-prefacio/            # .txt (texto), .srt (legenda), .json (com tempos por palavra)
-│   ├── 02-capitulo-1/
-│   ├── 03-capitulo-2/
-│   └── 04-capitulo-3/
-│       └── outra-ferramenta/   # legenda gerada por outra ferramenta de IA (ver abaixo)
-├── qa/                         # relatórios de qualidade e lista de cortes por capítulo
-├── pipeline/                   # scripts de transcrição e QA (Python)
-└── extras/                     # teste inicial de gravação e versão 1 do pitch animado
-```
+├── <a href="README.md">README.md</a>
+├── <a href="SHA256SUMS">SHA256SUMS</a>                  # hashes de todos os arquivos
+├── <a href="pitch">pitch/</a>
+│   ├── <a href="pitch/slides-pitch-aed3.pdf">slides-pitch-aed3.pdf</a>   # slides da apresentação
+│   ├── <a href="pitch/pitch-animado.mp4">pitch-animado.mp4</a>       # versão animada (4:50)
+│   ├── <a href="https://drive.google.com/file/d/10TdWd24-iJwsIdKoaq06UpbkRJG1akTg/view?usp=drivesdk">pitch-gravado.mp4 ↗</a>     # vídeo gravado (4:38), hospedado no Google Drive
+│   ├── <a href="pitch/pitch-gravado.srt">pitch-gravado.srt</a>       # legenda do vídeo gravado (Whisper, revisada)
+│   ├── <a href="pitch/edicao">edicao/</a>                 # cortes do vídeo: trechos mantidos, motivos e script
+│   └── <a href="pitch/roteiros">roteiros/</a>               # roteiros, fala com slides e fontes dos números
+├── <a href="ebook">ebook/</a>                      # EPUB 3 acessível (prefácio e caps. 1 a 3)
+│   ├── <a href="ebook/a-etica-dos-hackers-acessivel-com-audio.epub">a-etica-dos-hackers-acessivel-com-audio.epub</a>  # texto + áudio sincronizado frase a frase
+│   └── <a href="ebook/a-etica-dos-hackers-acessivel-texto.epub">a-etica-dos-hackers-acessivel-texto.epub</a>      # só texto, leve
+├── <a href="audiobook">audiobook/</a>                  # MP3 finais, mono, 44,1 kHz, 128 kbps
+│   ├── <a href="audiobook/01-prefacio.mp3">01-prefacio.mp3</a>         #  7:36
+│   ├── <a href="audiobook/02-capitulo-1.mp3">02-capitulo-1.mp3</a>       # 25:46
+│   ├── <a href="audiobook/03-capitulo-2.mp3">03-capitulo-2.mp3</a>       # 34:43
+│   └── <a href="audiobook/04-capitulo-3.mp3">04-capitulo-3.mp3</a>       # 33:44 (sem cortes)
+├── <a href="transcricoes">transcricoes/</a>               # saída BRUTA da ferramenta, sem edição
+│   ├── <a href="transcricoes/01-prefacio">01-prefacio/</a>            # .txt (texto), .srt (legenda), .json (com tempos por palavra)
+│   ├── <a href="transcricoes/02-capitulo-1">02-capitulo-1/</a>
+│   ├── <a href="transcricoes/03-capitulo-2">03-capitulo-2/</a>
+│   └── <a href="transcricoes/04-capitulo-3">04-capitulo-3/</a>
+│       └── <a href="transcricoes/04-capitulo-3/outra-ferramenta">outra-ferramenta/</a>   # legenda gerada por outra ferramenta de IA (ver abaixo)
+├── <a href="qa">qa/</a>                         # relatórios de qualidade e lista de cortes por capítulo
+├── <a href="pipeline">pipeline/</a>                   # scripts de transcrição e QA (Python)
+└── <a href="extras">extras/</a>                     # teste inicial de gravação e versão 1 do pitch animado
+</pre>
 
 Cada `.srt` tem o mesmo nome do `.mp3` correspondente, então players como VLC carregam a legenda sozinhos: basta deixar os dois arquivos na mesma pasta.
+
+## Baixar tudo
+
+- Pelo site: botão verde **Code › Download ZIP**, ou direto: [main.zip](https://github.com/LucasRikelmi/AED3_SO_LucasRikelmi/archive/refs/heads/main.zip).
+- Um arquivo só: abra o arquivo e clique no ícone de download (*Download raw file*).
+- Pelo terminal: `git clone https://github.com/LucasRikelmi/AED3_SO_LucasRikelmi.git`
 
 ## Vídeo da apresentação
 
@@ -92,4 +99,4 @@ Detalhes em [`pipeline/COMO-USAR.md`](pipeline/COMO-USAR.md).
 
 ## Uso acadêmico e direitos autorais
 
-Este repositório é **privado** e foi compartilhado apenas com a professora da disciplina, para avaliação. A obra *A ética dos hackers* é protegida por direitos autorais dos autores e da editora. O áudio e as transcrições reproduzem só os trechos lidos e existem exclusivamente para fins acadêmicos e de acessibilidade, nos termos do Tratado de Marraqueche (promulgado no Brasil pelo Decreto 9.522/2018) e da Lei 9.610/1998, art. 46, I, "d". **Não redistribua este material.** O texto integral do livro não está incluído.
+Este material foi produzido para avaliação na disciplina. A obra *A ética dos hackers* é protegida por direitos autorais dos autores e da editora. O áudio e as transcrições reproduzem só os trechos lidos e existem exclusivamente para fins acadêmicos e de acessibilidade, nos termos do Tratado de Marraqueche (promulgado no Brasil pelo Decreto 9.522/2018) e da Lei 9.610/1998, art. 46, I, "d". **Não redistribua este material.** O texto integral do livro não está incluído.

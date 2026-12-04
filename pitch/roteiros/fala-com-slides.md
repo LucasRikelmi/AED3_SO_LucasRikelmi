@@ -18,7 +18,7 @@ Regra de inclusão: **diga em voz alta tudo o que aparece no slide** (números e
 | 12 Resumo | 3:10–3:30 | "O livro tem três partes. Trabalho: paixão e liberdade com o tempo. Dinheiro: conhecimento aberto, como na ciência, e motivação que vai além do lucro. Rede: liberdade de expressão, privacidade e responsabilidade com quem está excluído." |
 | 13 Sete valores | 3:30–3:45 | "E fecha com sete valores: paixão, liberdade, valor social, abertura, atividade, cuidado e criatividade. Abertura e cuidado foram o motivo deste trabalho." |
 | 14 SO | 3:45–4:00 | "E isso é Sistemas Operacionais: o Linux nasceu em 1991 como projeto pessoal e cresceu aberto, sob a GPL. Hoje roda de celular Android a supercomputador." |
-| 15 Produção | 4:00–4:20 | "Eu gravei uns 75 minutos de leitura: prefácio, capítulos 1 e 2. Transcrevi com o Whisper, umas 5.300 palavras até agora. E ele errou nomes, como Vinton Surf no lugar de Vinton Cerf: a máquina ajuda, mas precisa de revisão humana." |
+| 15 Produção | 4:00–4:20 | "Um livro a mais, em vários formatos. Gravei 1 hora e 42 minutos de audiobook: prefácio e capítulos 1, 2 e 3. O Whisper transcreveu 14.670 palavras, que um leitor de tela consegue ler. Montei dois e-books EPUB, um com o áudio sincronizado frase a frase e outro só com texto, os dois com sumário e metadados de acessibilidade. O vídeo tem legenda para pessoas surdas, e tudo está num repositório no GitHub, junto com o pipeline que revisa a transcrição. E a revisão foi necessária: o Whisper escreveu Vinton Surf no lugar de Vinton Cerf." |
 | 16 Fechamento | 4:20–4:35 | "A fome de livros não acaba de uma vez. Acaba um livro acessível de cada vez. Esse foi o meu. Obrigado." |
 | 17 Fontes | — | Deixe 2 segundos na tela, sem falar. |
 

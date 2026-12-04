@@ -15,6 +15,7 @@
 Não há número sério que dê "0,x% no Brasil". O defensável é: **"nos países em desenvolvimento, menos de 1%"** (estimativa da União Mundial de Cegos). Aplicado aos ~130 milhões de títulos, isso dá **menos de 1,3 milhão** de títulos. Diga como conta ilustrativa ("se aplicarmos essa estimativa..."), porque as duas fontes medem bases diferentes (acervo total x obras publicadas). Inventar um "0,3%" seria o ponto mais fácil de a professora derrubar.
 
 ## Dados do próprio trabalho (conferidos nos arquivos)
-- Áudios tratados e transcritos: agradecimentos 2:23, prefácio 7:36, capítulo 1 25:46 → ~35 min, ~5,3 mil palavras.
-- Capítulo 2 gravado: ~39 min brutos (ainda não tratado/transcrito nesta pasta). Total bruto ≈ 75 min.
+- Audiobook final: prefácio 7:36 + cap. 1 25:46 + cap. 2 34:43 + cap. 3 33:44 = 1h41m49s (~1h42). Agradecimentos (2:23) ficaram como teste.
+- Transcrição (Whisper, faster-whisper 1.2.1, large-v3-turbo): 1.134 + 3.936 + 5.016 + 4.584 = 14.670 palavras.
+- E-book: 2 EPUBs (com áudio sincronizado frase a frase, 1.072 trechos; e só texto), com sumário e metadados de acessibilidade. Legenda .srt do vídeo do pitch. Repositório GitHub com o pipeline de transcrição e QA.
 - Ferramenta: faster-whisper 1.2.1, modelo large-v3-turbo. Erros reais: "Pekka Riemannem/Himinen", "Vinton Surf" (Cerf), "Steve Wozik" (Wozniak), "Robson Crusoe de Danif Deffold" (Robinson Crusoé, Daniel Defoe).

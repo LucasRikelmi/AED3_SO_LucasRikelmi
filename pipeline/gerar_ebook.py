@@ -23,6 +23,9 @@ FIX = [
     (r"Steve Wozik", "Steve Wozniak"),
     (r"Robson Crusoe, de Danif Deffold", "Robinson Crusoé, de Daniel Defoe"),
     (r"\bCrusoe\b", "Crusoé"),
+    (r"Arlie Russell Rothschild", "Arlie Russell Hochschild"),
+    (r"\bKestel\b", "Castells"),
+    (r"\bVestocene\b", "Bechtolsheim"),
     (r"\b[Aa]bre aspas[,.]?\s*", "“"),
     (r"[,.]?\s*\b[Ff]echa aspas[,.]?", "”"),
     (r"\b[Aa]bre parênteses[,.]?\s*", "("),
@@ -119,7 +122,7 @@ def build(with_audio, out):
     intro = f"""<section epub:type="frontmatter" role="doc-introduction" aria-labelledby="t0">
 <h1 id="t0">Sobre esta edição acessível</h1>
 <p>Este e-book reúne o texto do <strong>prefácio e dos capítulos 1, 2 e 3</strong> de <em>A ética dos hackers e o espírito da era da informação</em>, de Pekka Himanen (prefácio de Linus Torvalds; edição brasileira da Editora Campus), na leitura em voz alta de Lucas Rikelmi.</p>
-<p>O texto <strong>não</strong> é o da edição impressa: ele foi obtido pela transcrição automática da leitura (faster-whisper, modelo large-v3-turbo), com correção apenas de nomes próprios que a ferramenta errou (por exemplo, Himanen, Vinton Cerf, Steve Wozniak, Robinson Crusoé) e das aspas e parênteses ditados. Podem restar erros de reconhecimento de fala. As transcrições brutas, sem nenhuma correção, estão no repositório, na pasta <code>transcricoes/</code>.</p>
+<p>O texto <strong>não</strong> é o da edição impressa: ele foi obtido pela transcrição automática da leitura (faster-whisper, modelo large-v3-turbo), com correção apenas de nomes próprios que a ferramenta errou (por exemplo, Himanen, Vinton Cerf, Steve Wozniak, Robinson Crusoé, Castells, Hochschild, Bechtolsheim) e das aspas e parênteses ditados. Podem restar erros de reconhecimento de fala. As transcrições brutas, sem nenhuma correção, estão no repositório, na pasta <code>transcricoes/</code>.</p>
 {"<p>Em leitores com suporte a EPUB 3 Media Overlays (por exemplo Thorium Reader, Apple Books), use a função de leitura em voz alta: o áudio gravado toca e cada frase é destacada enquanto é lida.</p>" if with_audio else "<p>Esta é a versão só com texto, leve, para qualquer leitor de e-book ou leitor de tela. Existe uma versão com o áudio gravado sincronizado ao texto.</p>"}
 <p class="nota">Material produzido exclusivamente para fins acadêmicos e de acessibilidade (AED 3, Sistemas Operacionais I, PUC Goiás, 2026/2), nos termos do Tratado de Marraqueche (Decreto 9.522/2018) e da Lei 9.610/1998, art. 46, I, "d". Não redistribua.</p>
 </section>"""
