@@ -1,0 +1,244 @@
+    0.9-   12.0 A Ética dos Hackers e o Espírito da Era da Informação, por Pekka Riminen, leitura por Lucas Riquelme para Fins Acadêmicos de Acessibilidade.
+   31.6-   39.2 Agradecimentos. Foi o tema deste livro, A Ética dos Hackers, que incentivou sua elaboração.
+   39.5-   48.9 O aspecto mais importante não foi a decisão de escrever um livro, foi a convicção de determinado modo de vida, do qual o livro é apenas um de seus resultados.
+   49.6-   53.7 Durante o período em que esse livro foi escrito, literalmente ou não,
+   53.9-   58.3 levamos a vida de forma apaixonada e no compasso ritmado pela liberdade.
+   58.5-   65.1 Isso algumas vezes levou-nos a parar diante de grandes questões e brincar com os pensamentos sem pressa alguma.
+   65.7-   69.3 Outras vezes, resultou num período de maior concentração de esforços,
+   69.6-   74.7 necessário até em atividades essencialmente lúdicas, de acordo com os próprios hackers.
+   74.7-   90.7 Foi um prazer trabalhar neste livro juntamente com Linus e Manuel, e descobrir que nossos temas estão muito próximos uns dos outros.
+   91.5-   96.5 Eu agradeço a eles e suas famílias por todo o esplêndido tempo compartilhado.
+   97.1-  106.4 Gostaria também de agradecer calorosamente as demais pessoas extraordinárias com quem tive a chance de trabalhar,
+  106.8-  114.3 em especial ao meu amigo Hernan Gutmann, que viveu intensamente o espírito do trabalho e colaborou de muitas maneiras,
+  114.3-  120.5 e também a equipe formidável formada por Scott Moyers, Timothy Manuel e Sunshine Lucas,
+  120.9-  129.6 entre outros da Random House, que mostrou em grande estilo como pode ser proveitosa a colaboração entre escritor e editora.
+  130.1-  139.1 E, finalmente, gostaria de expressar a minha gratidão àqueles que amo por serem como são,
+  139.4-  142.3 o que me inspira tremendamente na vida.
+  147.4-  149.0 Fim dos agradecimentos.
+  156.0-  157.4 A apresentação.
+  167.2-  180.8 O centro das atenções da era tecnológica é ocupado por um grupo interessante de indivíduos que chamam a si mesmos de hackers.
+  181.6-  190.4 Os hackers não são celebridades de TV, cujos nomes são amplamente reconhecidos,
+  190.7-  196.3 mas todos já ouviram falar de suas façanhas que constituem grande parte da base tecnológica da sociedade.
+  196.3-  205.4 A internet e a web, que juntas podem ser chamadas de rede, o PC e uma parcela importante dos softwares utilizados nele.
+  206.4-  214.4 O arquivo de jargões dos hackers, compilado na net, os define como indivíduos que se dedicam com entusiasmo à programação,
+  214.8-  219.7 que acreditam que o compartilhamento de informações é um bem poderoso e positivo,
+  219.7-  226.1 e que é um dever ético dos hackers compartilhar suas experiências elaborando softwares gratuitos
+  226.1-  231.5 e facilitando o acesso a informações e a recursos de computação sempre que possível.
+  232.5-  246.2 Assim se apresenta a ética dos hackers, desde que um grupo de programadores fanáticos do MIT
+  246.2-  249.1 passaram a chamar a si próprios de hackers.
+  252.3-  254.7 Assim se apresenta a ética dos hackers,
+  255.1-  257.5 desde que um grupo de programadores fanáticos do MIT
+  257.5-  262.0 passou a chamar a si próprios de hackers no início da década de 1960.
+  263.2-  265.6 Posteriormente, em meados da década de 1980,
+  266.3-  269.9 a mídia começou a aplicar o termo para designar criminosos da informática.
+  270.2-  274.7 Para evitar essa confusão com criadores de vírus e invasores de sistemas de computação,
+  274.7-  278.3 os hackers começaram a chamar-se usuários destruidores de crackers.
+  278.8-  289.0 Neste livro, observa-se esta distinção entre hackers e crackers.
+  293.0-  309.0 O meu próprio interesse inicial nos hackers era de cunho tecnológico, relacionado ao fato de que os símbolos mais impressionantes da nossa era,
+  309.0-  313.4 A rede, o PC e programas como o sistema operacional Linux
+  313.4-  317.0 Foram na verdade desenvolvidos não por empresas ou governos
+  317.0-  321.2 Mas por entusiastas que, juntamente com outros entusiastas
+  321.2-  323.4 Começaram a concretizar suas ideias
+  323.4-  325.0 Trabalhando um ritmo leve
+  325.0-  328.8 Se estiver interessado em detalhes relativos a seu desenvolvimento
+  328.8-  330.5 Consulte o apêndice
+  330.5-  333.5 Uma breve história do hackerismo na computação
+  333.5-  337.2 O que eu queria era entender a lógica dessa atividade
+  337.2-  338.6 Sua força motriz
+  339.4-  358.6 Entretanto, quanto mais refletia sobre os hackers, mais eu percebi que o aspecto mais interessante desse grupo de indivíduos era justamente o desafio que eles representavam para a nossa era
+  358.6-  364.1 Os próprios hackers sempre admitiram essa aplicação maior de sua atuação
+  364.1-  385.3 Seus arquivos de jargões chamam atenção sobretudo para o fato de que um hacker é fundamentalmente um perito ou entusiasta de qualquer área.
+  385.9-  388.8 É possível ser um hacker em astronomia, por exemplo.
+  389.4-  393.9 Nesse sentido, é possível ser hacker sem ter nada a ver com computadores.
+  394.5-  400.2 A questão principal, então, passou a ser como seria se os hackers começassem a ser analisados
+  400.2-  404.9 sob uma perspectiva mais abrangente, o que significa o desafio lançado por eles.
+  405.5-  411.6 Sob essa ótica, a palavra hacker é utilizada para descrever uma pessoa com determinada obsessão pelo trabalho,
+  412.1-  416.2 relação a essa que está ficando cada vez mais aparente na era da informação.
+  423.3-  427.4 Desse ponto de vista, a ética dos hackers é uma nova ética de trabalho,
+  427.4-  432.1 que desafia o comportamento em relação ao trabalho que tem predominado por tanto tempo,
+  432.4-  437.2 a ética protestante do trabalho, conforme explica Max Weber em seu clássico
+  437.2-  443.0 A Ética Protestante e o Espírito do Capitalismo, de 1904 e 1905.
+  443.6-  450.0 Para alguns hackers, esse tipo de ligação da ética dos hackers com Weber pode parecer a princípio um tanto estranha.
+  450.3-  455.7 É preciso ter em mente que neste livro a expressão ética dos hackers é utilizada para referir-se
+  455.7-  459.1 a assuntos que vão além do hackerismo de computador,
+  459.7-  464.4 e por isso defronta-se com forças sociais que normalmente não são consideradas
+  464.4-  466.5 em discussões que envolvem somente computadores.
+  467.7-  472.4 Assim, essa expansão da ética dos hackers também representa o desafio intelectual
+  472.4-  474.3 para os hackers de computadores.
+  476.4-  480.4 Contudo, a ética dos hackers é, acima de tudo, um desafio para a nossa sociedade
+  480.4-  482.3 e para a nossa existência.
+  483.0-  491.1 Além da ética do trabalho, o segundo aspecto desse desafio é a ética do dinheiro,
+  491.4-  495.7 um aspecto definido por Weber como outro componente da ética protestante.
+  496.0-  502.1 É certo que o compartilhamento de informações mencionado na definição de ética dos hackers
+  502.1-  506.6 não é a forma predominante pela qual os hackers ganham dinheiro.
+  507.1-  513.1 Ao contrário, um indivíduo ganha dinheiro, na maior parte dos casos, quando detém a informação.
+  514.0-  527.3 A máxima dos hackers que o principal motivo para o trabalho não deve ser o dinheiro, mas sim o desejo de criar algo de valor para a comunidade.
+  527.9-  529.4 Também não é uma atitude comum.
+  531.0-  543.9 Embora não se possa dizer que todos os hackers de computadores da atualidade compartilhem essa ética do dinheiro, ou que tal ética possa espalhar-se pela sociedade, coisa que pode-se facilmente dizer da ética do trabalho.
+  544.6-  557.7 Pode-se dizer que esse potencial ocupa uma posição de destaque na formação de nossa era, e que o debate dos hackers sobre a natureza da economia da informação poderia levar a consequências tão radicais quanto as consequências da ética do trabalho.
+  558.6-  570.7 O terceiro elemento da ética dos hackers presente desde o início e mencionado na definição
+  570.7-  574.6 facilitar o acesso às informações e a recursos de computação
+  574.6-  577.2 poderia ser chamado de ética da rede.
+  579.4-  584.5 O terceiro elemento da ética dos hackers presente desde o início e mencionado na definição
+  584.5-  588.6 facilitar o acesso às informações e a recursos de computação
+  588.6-  593.2 poderia ser chamada de ética da rede, ou netica.
+  594.0-  598.6 Ela aborda ideias como liberdade de expressão na net e acesso à net para todos.
+  599.0-  615.4 Muitos hackers apoiam apenas algumas partes dessa netica, mas em termos de significado social, ela deveria ser apoiada como um todo.
+  615.4-  623.8 O impacto desses temas ainda não foi dimensionado, mas definitivamente atinge o ponto principal dos desafios éticos da era da informação.
+  625.2-  632.3 Este livro é baseado na colaboração contínua entre três autores, colaboração esta que ocorreu de várias formas ao longo dos anos,
+  632.6-  640.3 como Manuel Castles, através de pesquisas que realizamos juntos na Califórnia, e com Linus Torvalds, de forma muito divertida.
+  640.3-  662.2 A ideia de um livro que discorresse sobre a ética dos hackers ocorreu quando nos conhecemos, no outono de 1998, quando éramos conferecionistas,
+  662.4-  668.5 convidados a um simpósio realizado pela Universidade da Califórnia em Berkeley, o tradicional domínio dos hackers.
+  668.5-  675.3 Naquela época, decidimos expandir nossas apresentações, cujos temas eram o mesmo que o deste trabalho.
+  675.8-  678.8 Decidimos que Linux começaria como representante dos hackers.
+  679.3-  684.2 Manuel apresentaria sua teoria da era da informação, que consiste no nascer da informação,
+  684.5-  689.9 o novo paradigma da tecnologia da informação e uma nova forma de sociedade, a sociedade em rede.
+  690.3-  693.7 E eu examinaria o significado social da ética dos hackers,
+  694.4-  699.0 confrontando o exemplo de Linux e a imagem de nossa era sob a ótica de Manuel.
+  699.5-  705.6 É óbvio que cada um de nós falaria por si.
+  706.3-  708.6 O livro segue o seguinte esquema no prefácio.
+  709.1-  713.7 O que faz o coração de um hacker bater mais rápido, também conhecido como Lady Linus.
+  714.3-  718.0 Linus, o autor de uma das mais famosas criações dos hackers da nossa era,
+  718.5-  721.9 o sistema profissional Linux descreve, segundo seu ponto de vista,
+  722.1-  724.8 as forças que contribuem para o sucesso do hackerismo.
+  725.0-  736.3 Manuel passou os últimos 15 anos estudando a nossa era. Estudo este que culminou num trabalho constituído por três volumes, um total de 1.500 páginas, The Information Age.
+  736.9-  753.8 No epílogo, o Informacionalismo e a Sociedade em Rede. Ele apresenta pela primeira vez os resultados de suas pesquisas, com alguns acréscimos importantes de forma acessível para os leitores de modo geral.
+  753.8-  761.5 Minha análise é colocada entre a de Linus e a de Manuel e divide-se em três partes, de acordo com os três níveis da ética dos hackers.
+  761.8-  765.8 A ética no trabalho, a ética do dinheiro e a ética da rede.
+  776.9-  783.9 Minha análise é colocada entre a de Linus e a de Manuel e divide-se em três partes, de acordo com os três níveis da ética dos hackers.
+  784.2-  787.9 A ética no trabalho, a ética do dinheiro e a ética da rede.
+  788.7-  796.9 Digressões sobre esses temas podem ser encontradas no website do livro www.hackerethic.org
+  798.1-  803.1 Os leitores que preferirem dar uma breve olhada nas bases da teoria para analisá-la em primeiro lugar,
+  803.3-  808.8 e não como uma conclusão sistemática da minha preleção, poderão consultar o pós-fácil de Manuel.
+  809.2-  811.9 Vamos, pois, aos ensinamentos de Linus.
+  821.8-  823.3 Fim da apresentação
+  829.8-  830.4 Sumário
+  834.5-  835.1 Prefácil
+  835.1-  840.2 O que faz o coração de um hacker bater mais rápido, também conhecido como a lei de Linus?
+  840.5-  841.5 Página 13
+  842.3-  843.4 Parte 1
+  843.4-  845.4 A ética no trabalho
+  845.4-  846.7 Página 17
+  848.3-  849.3 Capítulo 1
+  849.3-  851.5 A ética dos hackers no trabalho
+  851.5-  852.9 Página 19
+  860.6-  862.2 Capítulo 2
+  862.2-  863.6 Tempo é dinheiro?
+  863.9-  865.1 Página 32
+  865.1-  870.4 Parte 2
+  870.4-  872.5 A ética do dinheiro
+  872.5-  873.9 Página 49
+  877.0-  878.7 Capítulo 3
+  878.7-  882.3 O motivo é dinheiro? Página 51
+  886.1-  887.8 Capítulo 4
+  887.8-  891.5 A academia e o mosteiro? Página 66
+  891.5-  897.8 Parte 3
+  897.8-  901.0 A ética da rede? Página 41
+  904.1-  906.0 Capítulo 5
+  906.5-  908.5 Da netiqueta?
+  910.9-  912.3 Capítulo 5
+  912.3-  917.2 Da netiqueta a ética de rede? Página 43
+  917.2-  931.8 Capítulo 5. Da netiqueta à ética da rede. Página 83.
+  937.9-  944.1 Capítulo 6. O espírito do informacionalismo. Página 101.
+  948.7-  951.2 Conclusão. Página 123.
+  956.5-  961.9 Capítulo 7. Descanso. Página 125.
+  961.9-  997.5 Pós-fácil. O informacionalismo e a sociedade em rede. Página 137. Apêndice. Uma breve história do hackerismo na computação. Página 155. Notas.
+  999.2- 1001.0 Página 163
+ 1004.5- 1005.4 Bibliografia
+ 1005.4- 1007.5 Página 187
+ 1007.5- 1013.1 Os Autores
+ 1013.1- 1014.4 Página 201
+ 1014.4- 1018.9 Fim do Sumário
+ 1030.5- 1032.1 Pré-fácil
+ 1032.1- 1038.6 O que faz o coração de um hacker bater mais rápido, também conhecida como Lady Linus
+ 1038.6- 1040.6 Linus Torvalds
+ 1042.0- 1046.7 Quincy Peca e Manuel num evento promovido pela Universidade da California Berkeley,
+ 1046.7- 1052.3 um simpósio com meio-dia de duração sobre os desafios que a sociedade virtual apresenta.
+ 1052.7- 1058.2 Lá estavam os maiores da sociologia palestrando sobre tecnologia moderna e a sociedade.
+ 1061.1- 1064.5 E lá estava eu, representando o lado da tecnologia.
+ 1065.0- 1070.4 Bem, na verdade, eu não sou o tipo de pessoa que se deixa intimidar com facilidade,
+ 1070.9- 1075.9 mas aquele não era exatamente o tipo de ambiente em que eu me sentia mais à vontade.
+ 1075.9- 1082.3 Como as minhas teorias se encaixariam nas teorias daquela porção de sociólogos falando sobre tecnologia?
+ 1082.7- 1090.3 Bem, pensei, se haveria sociólogos falando sobre tecnologia, também poderia haver tecnólogos falando sobre sociologia.
+ 1090.7- 1094.2 Na pior das hipóteses, eu nunca mais seria convidado novamente.
+ 1094.6- 1095.5 O que eu tinha a perder?
+ 1096.5- 1104.3 Sempre preparo as minhas palestras na véspera, e mais uma vez lá estava eu, tentando desesperadamente encontrar uma base para o dia seguinte.
+ 1104.3- 1110.3 Depois que você encontra essa base, sua plataforma, não é assim tão difícil preparar alguns slides.
+ 1110.7- 1112.1 Eu só precisava de uma ideia.
+ 1112.8- 1117.5 Finalmente, concentrei minha explanação no assunto que causa uma grande comoção entre os hackers
+ 1117.5- 1135.4 e nos motivos pelos quais o Linux, o discreto sistema operacional criado por mim,
+ 1135.9- 1138.2 tem um apelo tão forte sobre os hackers e seus valores.
+ 1138.3- 1145.6 Na realidade, terminei tecendo considerações não só sobre os hackers, mas sobre as razões que movem a todos de forma geral.
+ 1146.3- 1152.0 Denominei a minha ideia, do meu jeito normalmente humilde e autodepreciativo, de Lei de Linus.
+ 1154.7- 1156.1 A Lei de Linus
+ 1159.3- 1165.7 Segundo a Lei de Linus, os fatores que atuam como motivações podem ser classificados em três categorias fundamentais.
+ 1165.7- 1173.1 e o mais importante é, assim como no processo de evolução, passar de uma fase para outra ou mudar de categoria,
+ 1173.6- 1180.0 as categorias são, nesta ordem, sobrevivência, vida social e diversão.
+ 1180.7- 1185.1 A primeira etapa, sobrevivência, é uma verdade incontestável.
+ 1185.4- 1189.7 Qualquer ser vivo procura sobrevivência em primeiro lugar, mas as outras duas.
+ 1190.3- 1193.9 Tendo presumido que a sobrevivência é tida como a principal força motriz,
+ 1193.9- 1196.8 Para chegar às outras, basta perguntar a si mesmo
+ 1197.6- 1200.0 Pelo que as pessoas estariam dispostas a morrer?
+ 1200.2- 1204.2 Eu diria que qualquer coisa que leve alguém a sacrificar a própria vida vale a pena
+ 1204.2- 1208.3 É possível que as minhas escolhas sofram posição ou sejam refutadas
+ 1208.3- 1209.8 Mas creio que funcionam
+ 1209.8- 1214.7 É certo que existem pessoas que valorizam os laços sociais mais que suas próprias vidas
+ 1214.7- 1219.6 O exemplo clássico da literatura em que essa valorização é encontrada é Romero e Julieta
+ 1219.6- 1221.9 O ideal de morrer por sua família
+ 1223.4- 1232.0 País, religião, por exemplo, também reforça a ideia de que há casos em que os laços sociais podem ser mais importantes que a própria vida.
+ 1237.3- 1237.8 Diversão
+ 1239.3- 1244.9 Diversão pode parecer uma escolha meio estranha, mas o que quero dizer com diversão é mais do que simplesmente jogar Nintendo.
+ 1245.4- 1252.2 É xadrez, é pintura, é o exercício mental de tentar explicar o universo.
+ 1252.5- 1256.4 Einstein não foi obrigado a fazer seus estudos de física porque precisava sobreviver.
+ 1256.4- 1260.1 E provavelmente, seus motivos nem mesmo eram de ordem social.
+ 1260.4- 1262.2 Para ele, era tudo diversão.
+ 1262.5- 1265.7 Diversão é algo intrinsecamente interessante e desafiador.
+ 1266.1- 1269.9 E com certeza, a busca por diversão é um desejo forte.
+ 1270.2- 1273.8 Você provavelmente não quer morrer de vontade de brincar com seu Nintendo,
+ 1274.2- 1276.8 mas pense só na expressão, morrer de tédio.
+ 1277.0- 1282.0 Algumas pessoas certamente prefeririam morrer a ficar eternamente entediadas.
+ 1282.2- 1286.1 É por isso que há pessoas que pulam de aviões em perfeito estado, só pela emoção.
+ 1286.4- 1287.6 para afastar o tédio.
+ 1288.8- 1289.2 E o dinheiro?
+ 1289.5- 1291.4 Seria ele também uma força de motivação?
+ 1292.0- 1294.1 Dinheiro, sem dúvida alguma, é útil,
+ 1294.4- 1296.9 mas muitas pessoas concordam que o dinheiro por si só
+ 1296.9- 1299.3 não é essencialmente o que move as pessoas.
+ 1300.0- 1302.7 Dinheiro dá motivação por aquilo que ele proporciona.
+ 1303.0- 1303.8 Em última instância,
+ 1304.2- 1307.3 dinheiro é a ferramenta definitiva para obter o que realmente desejamos.
+ 1308.2- 1309.6 Com relação ao dinheiro,
+ 1310.0- 1312.2 é importante frisar que ele cumpre a sobrevivência,
+ 1312.5- 1314.8 mas dificilmente cumpre a laços sociais e diversão,
+ 1315.4- 1319.0 sobretudo diversão com D maiúsculo, do tipo que dá sentido na vida.
+ 1319.7- 1324.5 Não se pode descartar o impacto social do dinheiro, nem o que ele pode proporcionar.
+ 1324.8- 1331.0 O dinheiro é um bem poderoso, mas unicamente por ser a ponte que conduz a motivações ainda mais essenciais.
+ 1331.8- 1337.3 A lei de Linus, por si só, não se preocupa com o fato de que essas são as três coisas que motivam as pessoas,
+ 1337.7- 1344.5 mas que a evolução depende da passagem da fase da sobrevivência para a vida social e desta para a diversão.
+ 1345.2- 1365.6 Sexo? Com certeza, é óbvio que o sexo faz parte da sobrevivência, sem sombra de dúvida, mas nos animais mais desenvolvidos já saiu do estágio da sobrevivência pura e simples inserir-se na estrutura social, e para os seres humanos o pináculo do sexo é a diversão.
+ 1365.6- 1369.4 Comer e beber? Verifique. Guerra? Verifique.
+ 1369.7- 1375.1 Talvez a guerra ainda não esteja lá, mas a CNN vem se empenhando nesse sentido.
+ 1375.5- 1380.1 De certo, começou com sobrevivência, evoluiu como forma de manter a ordem social
+ 1380.1- 1384.4 e está inexoravelmente a caminho de se tornar divertimento.
+ 1387.0- 1389.8 Hackers. Tudo isso se aplica aos hackers.
+ 1390.3- 1392.4 Sobreviver não é mais importante para os hackers.
+ 1392.4- 1398.1 Eles sobrevivem perfeitamente bem com os Twinkies e Jocola.
+ 1398.5- 1409.1 E falando sério, é bem provável que a maior preocupação das pessoas que tem computador em casa não seja a próxima à refeição ou ter um teto.
+ 1409.4- 1416.3 A sobrevivência ainda é um fator de motivação, mas não é uma preocupação tão premente que chega a afastar as outras motivações.
+ 1416.7- 1425.2 Um hacker é uma pessoa para quem o computador já não é um meio de sobrevivência.
+ 1425.8- 1428.4 Eu ganho o pão de cada dia como programador.
+ 1428.7- 1430.3 E partiu para outras etapas.
+ 1430.5- 1434.2 Ele, ou ela em tese, mas que raramente ocorre na prática,
+ 1434.7- 1437.0 usa o computador para formar laços sociais.
+ 1437.3- 1440.7 O e-mail e a internet são excelentes formas de ter uma comunidade.
+ 1441.2- 1444.5 Mas para um hacker, o computador também significa diversão.
+ 1444.7- 1447.0 Não os jogos e nem as fontes da internet.
+ 1448.8- 1451.1 Não os jogos e nem as fotos da internet.
+ 1451.4- 1453.6 O próprio computador é que é a diversão.
+ 1454.1- 1455.4 Foi assim que surgiu o Linux.
+ 1455.7- 1464.6 O importante não é ganhar dinheiro. O motivo que leva os hackers do Linux a entrarem em ação é que eles acham isso interessante e gostam de compartilhar suas descobertas com outras pessoas.
+ 1465.4- 1470.7 E a partir daí, é possível se divertir fazendo algo interessante e também preencher a parte social.
+ 1471.0- 1484.3 É assim que se produz o efeito social do Linux, que leva uma porção de hackers a trabalhar juntos só porque gostam do que fazem.
+ 1484.3- 1487.6 Os hackers acreditam que não há motivação maior do que esta.
+ 1488.5- 1495.2 E essa crença tem poderes muito maiores, que se estendem a domínios muito além do Linux, o que será demonstrado por PECA.
+ 1497.2- 1498.8 Fim do prefácio.

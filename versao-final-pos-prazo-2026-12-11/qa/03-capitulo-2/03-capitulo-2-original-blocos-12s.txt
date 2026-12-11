@@ -1,0 +1,591 @@
+0:04.9 0:06.2 Capítulo 2
+0:08.7 0:10.0 Tempo é dinheiro?
+0:13.6 0:14.9 Tempo é dinheiro
+0:17.3 0:23.7 Outro aspecto central da maneira de os hackers trabalharem é sua relação com o tempo
+0:24.0 0:30.7 O Linux, a internet e o PC não foram desenvolvidos no escritório durante o horário comercial.
+0:32.1 0:36.0 Quando programou as primeiras versões do Linux, geralmente torvam...
+0:36.0 0:41.2 Torvalds trabalhava até tarde da noite e acordava no começo da tarde para continuar seu trabalho.
+0:41.7 0:46.6 Torvalds às vezes flanava entre codificar o Linux e brincar com o computador.
+0:47.4 0:48.0 Ou fazer algum...
+0:48.0 0:50.1 uma outra coisa completamente diferente.
+0:50.5 0:54.3 Essa relação de liberdade com o tempo é característica dos hackers
+0:54.3 0:58.0 que apreciam esse ritmo individual da vida.
+1:00.0 1:05.9 Em seu famoso trabalho, Weber chama a atenção para o elo fundamental entre os conceitos de trabalho e tempo.
+1:10.4 1:11.8 Em seu famoso trabalho,
+1:12.0 1:17.3 Weber chama a atenção para o elo fundamental entre os conceitos de trabalho e tempo,
+1:18.2 1:23.2 incorporando uma definição peculiar de tempo em seu conceito de ética protestante do trabalho.
+1:24.0 1:32.6 Ele cita o slogan de Benjamin Franklin, tempo é dinheiro.
+1:33.1 1:36.0 A essência do capitalismo originou-se dessa ditadura.
+1:36.0 1:37.1 Em relação ao tempo
+1:39.4 1:41.2 Quando refletimos sobre a reação
+1:41.2 1:42.2 Predominante
+1:50.5 1:56.1 Quando refletimos sobre a relação predominante de tempo que a sociedade de rede apresenta,
+1:56.5 1:60.0 fica claro que, embora sob muitos aspectos a economia...
+2:00.0 2:02.1 seja bem diferente do capitalismo
+2:02.1 2:02.6 industrial
+2:03.5 2:06.0 essa mesma economia possui muitos pontos
+2:06.0 2:08.3 em comum com os preceitos da ética
+2:08.3 2:09.6 do protestantismo
+2:09.6 2:12.0 no que diz respeito a otimização
+2:12.0 2:17.0 do tempo. Atualmente, até mesmo as menores unidades de tempo valem dinheiro.
+2:17.8 2:23.4 Castells discorre sobre a tendência de compressão do tempo que se verifica na sociedade virtual.
+2:28.3 2:29.4 Otimização do tempo
+2:29.4 2:33.5 Não é possível evitar as consequências da otimização do tempo
+2:34.7 2:36.0 Um bom indicador
+2:36.0 2:38.3 cultural de como o tempo é usado
+2:43.5 2:45.9 um bom indicador cultural de como o tempo
+2:45.9 2:47.7 é um assunto cada vez mais popular
+2:51.1 2:55.6 um bom indicador cultural de como o tempo é um assunto cada vez mais palpitante
+2:55.6 2:57.8 é a maneira como é apresentado o noticiário
+2:58.5 2:59.9 a música de fundo
+3:03.9 3:06.2 A música de fundo do noticiário
+3:06.2 3:11.6 A música de fundo do noticiário
+3:12.0 3:21.3 A economia do canal CNBC agora é mais frenética do que o da MTV e supera muitos vídeos musicais em termos de estética visual agitada.
+3:21.8 3:24.0 E mesmo se o teor real da notícia...
+3:24.0 3:26.0 não ficar bem claro, é possível
+3:26.0 3:28.1 concluir que existem motivos para a pressa
+3:28.1 3:30.3 mesmo que o significado da notícia
+3:30.3 3:32.3 em si não seja entendido
+3:32.3 3:34.1 é possível perceber que
+3:34.1 3:35.6 essa é a economia veloz
+3:36.0 3:40.4 apresentado no noticiário de negócios, com o mesmo formato das reportagens sobre o tempo,
+3:40.9 3:42.8 que rege o ritmo de nossos atos.
+3:43.9 3:50.6 Em ambos os casos, as informações passadas são condições do tempo, as quais temos que nos adaptar.
+3:50.9 3:53.6 Sol em Nova Iorque e vinceu grau.
+3:57.7 4:03.3 Em ambos os casos, as informações passadas são condições do tempo, as quais temos que nos adaptar.
+4:03.5 4:11.2 Sol em Nova York e 27 graus Celsius. Nasdaq, rajadas de vento e precauções em Tóquio.
+4:11.8 4:23.4 Em A Era da Informação, Kestels demonstrou empiricamente como a competição intensifica a economia de informação global, ou economia informação.
+4:27.7 4:35.8 Em A Era da Informação, Kestel se demonstrou empiricamente como a competição intensifica a economia de...
+4:35.9 4:41.2 Informação global, ou economia informacional, para ser mais exato,
+4:41.4 4:45.6 pois todas as economias são baseadas no novo paradigma informação-tecnologia.
+4:45.9 4:47.8 A expressão economia...
+4:47.9 4:54.4 da informação será utilizada como sinônimo dessa ideia. Mudanças tecnológicas ocorridas
+4:54.4 4:59.6 em um curto espaço de tempo tornam imperativo levar novas tecnologias aos consumidores
+4:59.9 5:01.8 forma rápida, antes que outros
+5:01.8 5:02.8 concorrentes o façam.
+5:03.5 5:06.3 Os produtos dos retardatários
+5:06.3 5:07.2 ficam obsoletos.
+5:10.2 5:11.8 Os produtos dos
+5:11.9 5:17.0 retardatários ficam obsoletos, sendo que reações tardias às mudanças tecnológicas fundamentais
+5:17.0 5:23.1 são ainda piores. Há exemplos excelentes da cultura da velocidade. A Amazon.com
+5:23.4 5:28.9 A Netscape e a Dell Computer, que representam símbolos da mídia e da economia da informação.
+5:29.2 5:33.8 Jeff Bezos, agente que se tornou o fundador da Amazon.com.
+5:34.2 5:36.9 explica a importância de seguir os avanços da tecnologia.
+5:37.8 5:46.0 Quando algo cresce a taxa de 2300% ao ano, o que era o caso da internet na época da fundação Namus.com, é preciso correr.
+5:46.6 5:48.6 A sensação de urgência...
+5:48.8 5:50.6 Torna-se o bem mais valioso.
+5:51.7 5:55.0 Jim Clark, fundador de três empresas de um bilhão de dólares,
+5:55.5 5:57.2 sendo a segunda delas a Netscape.
+5:57.4 6:07.4 Descreve seu voo de Illinois ao Vale do Silício quando foi criado o browser Mosaic de vital importância para a web e quando ele percebeu a oportunidade que a web...
+6:11.4 6:12.6 Jim Clark.
+6:12.9 6:17.2 fundador de três empresas de um bilhão de dólares, sendo a segunda delas a Netscape.
+6:17.4 6:23.7 Escreve seu voo de Illinois ao Vale do Silício quando foi criado o browser Mosaic de vital importância para a web
+6:23.7 6:26.8 e quando ele percebeu a importância que a web proporcionava.
+6:27.6 6:33.3 O relógio batia. Até mesmo o voo de três horas e meia de Linóis a São Francisco era perda de tempo.
+6:33.6 6:39.6 E parece ser brincadeira perto da Lei de Mori, da aceleração constante e seus incrementos de 18 meses.
+6:40.7 6:42.3 De acordo com a Lei de Mori...
+6:45.4 6:52.8 De acordo com a lei do fundador da Intel, Gordon Moore, a eficiência dos microprocessadores dobra a cada 18 meses.
+6:53.4 6:54.7 Em muitos...
+7:03.3 7:08.7 Em muito menos tempo, tivemos que criar um produto completamente novo, inseri-lo no mercado.
+7:09.2 7:11.9 A lei de Moore e os 18 meses que dá...
+7:14.5 7:17.2 a Lady Moore e os 18 meses que ela previa
+7:17.2 7:18.7 não seriam mais considerados
+7:18.7 7:20.8 isso agora já era coisa do passado
+7:20.8 7:23.5 mas sim a velocidade da luz nos cabros de
+7:25.9 7:28.6 a Lady Moore e os 18 meses que ela previa
+7:28.6 7:29.8 não seriam mais considerados.
+7:30.1 7:36.1 Isso agora gera coisa do passado, mas sim a velocidade da luz nos cabos de fibra ótica.
+7:36.8 7:44.5 A lei de Clark, da aceleração contínua, faz com que os produtos tecnológicos sejam produzidos de forma cada vez mais rápida.
+7:44.8 7:47.9 O capital dos empresários bem-sucedidos no setor também...
+7:48.2 7:51.2 Tem que se mover de forma mais rápida que antes.
+7:51.5 7:57.8 Muitas vezes, os investimentos ocasionam mudanças nas metas em algumas horas, minutos ou até segundos.
+7:58.4 8:02.9 O capital não pode ficar estagnado em depósitos ou excedentes de pessoal.
+8:03.4 8:10.6 Deve estar disponível para investimentos rápidos em inovações tecnológicas ou em metas que mudam a toda hora nos mercados financeiros.
+8:14.5 8:21.0 A compressão do tempo chegou a tal ponto que a competição tecnológica e econômica consiste em prometer ao consumidor
+8:21.4 8:26.1 que o futuro chegará a ele de forma mais rápida que chegaria por intermédio dos concorrentes.
+8:29.2 8:35.0 A compreensão do tempo chegou a tal ponto que a competição tecnológica e econômica consiste em prometer ao consumidor
+8:35.0 8:39.4 que o futuro chegará a ele de forma mais rápida que chegaria por intermédio dos concorrentes.
+8:41.1 8:46.2 comercializam-se novas invenções tecnológicas alegando que as mesmas trazem o futuro até o presente.
+8:46.5 8:56.1 De forma correspondente, na economia, ninguém quer crescer esperando o futuro, motivo pelo qual as empresas da rede valorizam-se tremendamente com ganho de tempo.
+8:56.5 8:59.6 muito antes de perceberem suas expectativas para o futuro.
+9:03.3 9:11.2 No mundo da velocidade, mudanças bruscas no ambiente, por exemplo, mudança tecnológica ou uma flutuação inesperada do mercado financeiro,
+9:11.5 9:15.5 Podem, inclusive, causar problemas para empresas conhecidas por...
+9:20.9 9:28.9 No mundo da velocidade, mudanças bruscas no ambiente, por exemplo, mudanças tecnológicas ou uma flutuação inesperada do mercado financeiro,
+9:29.1 9:33.4 Podem, inclusive, causar problemas para empresas conhecidas por sua excelência,
+9:33.7 9:39.1 forçando-as a dispensar pessoas que realizam seu trabalho de modo irretocável.
+9:42.5 9:48.5 Para se adaptarem às mudanças bruscas e à concorrência tecnológica e econômica aceleradas,
+9:49.0 9:53.0 É preciso que as empresas adotem modos de operação mais ágeis.
+9:53.2 9:57.0 Isso se consegue, em primeiro lugar, através do trabalho em grupo.
+9:57.3 10:02.7 No pós-fácil, Manuel Kestels descreve o crescimento do número de empresas na rede.
+10:04.6 10:12.6 Empresas.com concentram-se em suas capacidades principais e formam um grupo de colaboração de acordo com as suas necessidades, junto com...
+10:15.5 10:20.5 Empresas.com concentram-se em suas capacidades principais e formam grupos de colaboração
+10:20.5 10:24.0 de acordo com suas necessidades junto a subcontratados e consultores.
+10:24.5 10:26.0 Adquiri todos até.
+10:30.4 10:32.9 Adquirir todas as técnicas requer tempo
+10:32.9 10:37.0 E empregados extras podem tornar-se uma carga pesada no futuro
+10:37.4 10:45.5 As empresas na rede estão dispostas a formar alianças de projetos com seus concorrentes, ao mesmo tempo em que continuam a ser rivais ferrenhos.
+10:46.0 10:49.8 Mesmo internamente, as empresas que realizam transações eletrônicas pela web
+10:49.8 10:55.5 consistem em unidades e estanques trabalhando de maneira independente em vários projetos.
+10:55.8 10:58.6 As pessoas são empregadas de forma...
+11:01.0 11:05.9 As pessoas são empregadas de formas mais flexíveis que no modelo de emprego tradicional.
+11:06.7 11:09.1 Kestels os chama de trabalhadores flexíveis.
+11:14.7 11:19.1 O modelo virtual possibilita às empresas empregar apenas o congênito.
+11:22.5 11:31.0 O modelo virtual possibilita às empresas empregar apenas o contingente necessário para um determinado projeto que está sendo conduzido em dado momento.
+11:31.4 11:36.5 O que significa que, no novo modelo da economia, os empregadores serão, de fato,
+11:39.4 11:41.5 O modelo virtual possibilita as empresas
+11:41.5 11:42.9 Empregar apenas o congito
+11:46.8 11:54.4 O modelo virtual possibilita às empresas empregar apenas o contingente necessário para determinado projeto que está sendo conduzido em dado momento.
+11:54.7 12:05.8 O que significa que, no novo modelo de economia, os empregadores serão, de fato, os projetos que as empresas desenvolvem dentro delas ou entre si, em vez da empresa propriamente dita.
+12:06.2 12:12.6 Em segundo lugar, as operações da sociedade virtual são agilizadas pela otimização dos processos.
+12:12.8 12:17.9 o que, em alguns casos, passou a ser chamado de reengenharia, após o artigo...
+12:21.0 12:30.0 Em segundo lugar, as operações da sociedade virtual são agilizadas pela otimização dos processos, o que em alguns casos passou a ser chamado de re-engenharia.
+12:30.3 12:32.0 Após o artigo
+12:32.0 12:33.8 Reengineering
+12:33.8 12:35.9 Don't Automate Obliterate
+12:35.9 12:36.7 De 1990
+12:36.7 12:39.6 Escrito por Michael Hammer
+12:41.9 12:47.6 Adaptar-se à nova economia não significa simplesmente acrescentar uma página da web a um processo atrapassado,
+12:47.8 12:51.7 mas requer que o processo como um todo seja repensado.
+12:52.2 12:57.9 Após a mudança, é possível que o processo venha a ser construído por novas etapas.
+12:58.1 13:05.6 Mas mesmo quando não é o caso, todas as etapas intermediárias desnecessárias são ignoradas e o tempo em que os produtos ficam...
+13:11.6 13:15.8 Após a mudança, é possível que o processo venha a ser construído por novas etapas.
+13:16.0 13:19.7 Mas mesmo quando não é o caso, todas as etapas intermediárias desses...
+13:24.6 13:28.8 Após a mudança, é possível que o processo venha a ser construído apenas...
+13:34.8 13:41.0 Após a mudança, é possível que o processo venha a ser construído por novas etapas, mas mesmo quando não é o caso,
+13:41.4 13:49.0 Todas as etapas intermediárias e desnecessárias são ignoradas e o tempo em que os produtos ficam nos depósitos é minimizado ou eliminado.
+13:49.2 13:53.8 Na cultura da velocidade, a inércia é mil vezes pior que a lerdeza.
+13:56.1 14:02.9 Após a mudança, é possível que o processo venha a ser construído por novas etapas, mas mesmo quando não é o caso,
+14:03.2 14:10.3 Todas as etapas intermediárias desnecessárias são ignoradas e o tempo em que os produtos ficam nos depósitos é minimizado ou eliminado.
+14:10.9 14:15.6 Na cultura da velocidade, a inércia é mil vezes pior que a lerdeza.
+14:21.6 14:30.0 E, em terceiro lugar, temos um aspecto já conhecido da sociedade industrial, mas, não obstante, importante, a automação.
+14:30.5 14:36.6 É digno de nota que notícias sobre negócios de alta tecnologia mostrem pessoas numa linha de montagem.
+14:36.9 14:40.2 Depois que o processo é otimizado, suas partes ainda...
+14:43.5 14:46.2 Depois que o processo é otimizado, suas partes saindo...
+14:50.0 14:54.8 Depois que o processo é otimizado, suas partes ainda precisam ser aceleradas pela automação.
+14:55.1 14:59.1 Às vezes, a otimização de um processo e automação ocorre em ordem.
+14:59.7 15:01.7 E aí
+15:04.4 15:08.8 Depois que o processo é otimizado, suas partes ainda precisam ser aceleradas pela automação.
+15:09.1 15:19.7 Às vezes, a otimização de um processo e a automação ocorrem em ordem inversa, o que facilmente leva à realização de tarefas desnecessárias ou de forma completamente errada.
+15:20.2 15:29.4 Mesmo as indústrias de tecnologia de ponta ainda requerem a produção concreta, nas quais os seres humanos participam em tarefas tão pequenas quanto possível.
+15:29.7 15:31.0 passados a eles
+15:31.0 15:33.2 de forma que o despente de tempo seja mínimo
+15:34.0 15:38.6 Essa versão, adaptada do taylorismo, o método de otimização do tempo,
+15:38.8 15:43.3 desenvolvido por Federick Wieselow-Taylor, para o capitalismo industrial,
+15:43.7 15:45.3 ainda sobrevive na sociedade em rede.
+15:48.3 15:49.7 Obrigado.
+15:49.9 15:59.0 A cultura da velocidade demanda a utilização mais efetiva do horário de trabalho do profissional de informática típico da atualidade.
+15:59.5 16:07.2 O dia de trabalho é fracionado em uma série de reuniões rápidas e ele ou ela tem que ficar correndo de uma reunião para outra.
+16:08.6 16:11.8 Não há espaço para brincadeiras e o profissional tende a otimizar seu tempo
+16:11.8 16:16.7 para ficar no controle da situação enquanto tenta sobreviver ao prazo final de um projeto.
+16:17.8 16:21.9 Vamos lá.
+16:24.7 16:27.2 A transformação do domingo em sexta-feira.
+16:31.7 16:33.1 Obrigado.
+16:34.0 16:39.7 Na velha ética do protestantismo, centrada no trabalho, não havia espaço para diversão no trabalho.
+16:40.1 16:50.9 A glorificação dessa época reflete-se no fato de que o ideal da otimização do tempo está se estendendo à vida fora do trabalho, se é que isso existe.
+16:51.5 16:58.1 A pressão a favor da otimização do tempo da vida profissional, ou sexta-feira, se utilizarmos as alegorias propostas no capítulo 1,
+16:58.5 17:04.9 São tão fortes que começam a eliminar o outro lado da ética do protestantismo, a diversão dos domingos.
+17:06.3 17:10.1 Após ter otimizado a vida profissional no maior grau possível,
+17:10.4 17:13.7 a exigência da otimização também se estende a outras atividades.
+17:13.9 17:16.0 Até mesmo quando se tem algum tempo livre,
+17:16.8 17:19.5 Não se está livre para ser, simplesmente.
+17:19.9 17:22.3 É preciso ser de uma forma especial.
+17:22.7 17:27.9 Por exemplo, só um principiante relaxa sem ter tido aulas de técnicas de relaxamento.
+17:28.2 17:34.2 Encarar um hobby como tal, pura e simplesmente só porque gosta daquilo, é considerado embaraçoso.
+17:38.9 17:46.0 A diversão que a princípio tinha sido banida do trabalho também foi banida do lazer e o que restou foi tempo de lazer otimizado.
+17:46.5 17:54.5 No livro Esperando o Fim de Semana, o Ítodo Risbeskai dá um ótimo exemplo da mudança ocorrida.
+17:55.0 17:60.0 Costumava-se jogar tênis, agora o que se faz é trabalhar seu backhand.
+18:00.8 18:12.2 Uma outra forma de passar tempo direcionado para o trabalho é dedicar-se à prática de habilidades importantes para o trabalho ou destacar-se da forma mais otimizada possível para poder continuar nele.
+18:12.5 18:14.0 Da sua melhor forma.
+18:21.7 18:21.8 Obrigado.
+18:23.3 18:33.8 Uma outra forma de passar tempo direcionada para o trabalho é dedicar-se à prática de habilidades importantes para o trabalho ou destacar-se da forma mais otimizada possível.
+18:34.1 18:37.4 Para poder continuar nele da sua melhor forma.
+18:41.8 18:44.4 Vamos lá.
+18:47.1 18:51.2 Numa vida otimizada, o tempo de laser assume padrões de horário de trabalho.
+18:51.5 18:56.0 Os horários da casa são programados de forma tão metódica quanto os horários no trabalho.
+18:56.5 19:00.5 Levar as crianças para praticar esportes, das 5h30 a 5h45.
+19:01.1 19:03.3 Ginástica, das 5h45 a 6h30.
+19:07.8 19:08.0 Tchau.
+19:14.8 19:16.1 Vamos lá.
+19:21.4 19:24.9 Em uma vida otimizada, o tempo de lazer assume padrões de horário de trabalho.
+19:25.1 19:29.1 Os horários da casa são programados de forma tão metódica quanto os horários do trabalho.
+19:29.9 19:40.0 levar as crianças para praticar esporte, das 5h30 a 5h45, ginástica das 5h45 a 6h, terapia das 6h30 a 7h20.
+19:41.7 19:44.8 Pegar as crianças na academia, das 7h20 às 7h35.
+19:45.5 19:49.2 Preparar a comida e comer, das 7h35 às 8h.
+19:50.3 19:54.4 Ver televisão com a família, das 8 horas às 11 horas.
+19:55.0 19:56.7 Botar as crianças para dormir.
+19:57.1 20:00.1 Conversar com o parceiro, das 11 horas às 11h35.
+20:01.0 20:04.5 Assistir mais televisão, das 11h35 às 12h35.
+20:05.0 20:10.2 Dar mais atenção ao parceiro, às vezes, 12h35, às 12h45.
+20:10.8 20:15.5 O dia é repartido num modelo comercial em compartimentos claramente perceptíveis,
+20:16.0 20:20.1 sendo que tal divisão é certamente reforçada pela programação da televisão.
+20:20.5 20:24.5 O tempo passado em casa é muitas vezes semelhante ao tempo passado no trabalho.
+20:25.0 20:28.6 Correrias de reunião em reunião para conseguir administrar bem todas elas.
+20:29.1 20:35.4 Foi assim que a mãe explicou a um entrevistador o que, para ela, era o novo símbolo de status de uma família.
+20:37.3 20:39.8 Antigamente era ter uma casa ou um carro.
+20:40.0 20:43.0 Hoje em dia, você diz, você se acha ocupada?
+20:43.2 20:45.3 Você devia ver o quanto nós somos.
+20:46.3 20:46.9 And...
+20:47.3 20:49.3 Vamos lá.
+20:50.7 20:55.7 Em Timebind, a socióloga L. Russell Rothschild
+20:56.1 21:01.9 Dá uma excelente descrição de o quanto os métodos comerciais de otimização de tempo invadiram os lares.
+21:02.3 21:04.5 Rothschild não examina essa mudança.
+21:06.6 21:10.9 Rothschild não examina essas mudanças domésticas em relação à economia da informação.
+21:11.5 21:22.4 Mas é fácil transportar essas mudanças para um contexto maior, interpretando-as como adaptações das três formas de otimização do tempo, utilizadas na vida comercial.
+21:23.8 21:33.2 A própria casa se rendeu ao método tailorizado ou automatizado para tornar as tarefas domésticas mais simples e realizadas da forma mais rápida possível.
+21:33.9 21:44.7 Rothschild categoricamente fala de pais inaptos em casas e jantares de microondas, que substituíram os jantares de família temperados com alguma receita especial.
+21:46.0 21:51.1 As famílias não criam seu próprio divertimento, só acionam o controle remoto para sintonizar.
+21:53.8 22:02.1 As famílias não criam seu próprio divertimento, só acionam o controle remoto para sintonizarem em algum programa de TV que faça uma socialização da família.
+22:02.9 22:06.7 O sarcasmo de Rothschild é pungente.
+22:06.9 22:10.7 Depois do jantar, algumas famílias ficam vendo televisão juntas.
+22:10.9 22:12.1 Depois do jantar...
+22:16.3 22:18.3 Os sarcálogos...
+22:21.1 22:23.6 Os sarcálogos...
+22:26.0 22:28.2 os sarcasmos
+22:30.8 22:34.3 O sarcasmo de Rothschild é pungente.
+22:34.5 22:37.8 Depois de jantar, algumas famílias ficam vendo televisão juntas.
+22:38.1 22:44.8 mudos e coniventes, assistindo comédias nas quais as famílias, formadas por pai, mãe e filhos,
+22:45.3 22:47.8 tagarelam uns com os outros.
+22:50.7 22:56.3 Na administração da vida doméstica, outra estratégia comercial entra em jogo, a internet.
+22:57.2 23:02.7 especialmente como fonte de serviço de terceiros, da entrega de comida a domicílio a creche,
+23:03.1 23:06.1 a contratação de produção de alimentos e de cuidados com crianças.
+23:06.5 23:11.4 Rothschild descreve com precisão o resultado da nova imagem da mãe, ou pai.
+23:11.9 23:21.2 A mãe, ansiosa por encontrar tempo, está se vendo cada vez mais forçada a optar entre ser mãe ou comprar de terceiros uma versão moderna da maternidade.
+23:21.7 23:28.9 Por contar com um menu crescente de bens e serviços, ela torna-se cada vez mais a administradora da maternidade.
+23:29.2 23:33.8 supervisionando e coordenando as peças contratadas da vida familiar.
+23:36.1 23:39.3 Em terceiro lugar, vem a otimização do processo.
+23:39.7 23:43.2 Mesmo em casa, o processo de cuidar de crianças é otimizado,
+23:43.6 23:45.8 eliminando-se as partes desnecessárias.
+23:46.0 23:49.8 Os pais não pensam mais em passar determinada quantidade de tempo com seus filhos.
+23:50.0 23:54.8 Puro e simplesmente, eles se preocupam com a qualidade do tempo passado com eles.
+23:59.4 24:03.1 Essa qualidade do tempo é definida claramente em termos de comércio.
+24:05.6 24:09.1 Essa qualidade do tempo é definida claramente em...
+24:11.9 24:20.8 Essa qualidade do tempo é definida claramente em termos de começo e fim, e o decorrer de tal período de tempo é marcado por algum evento ou resultado concreto.
+24:21.0 24:26.9 Por exemplo, o jogo do filho na escola, ou a competição, ou um passeio a um parque de diversões.
+24:27.3 24:31.3 No tempo de qualidade, todo o tempo ocioso é minimizado ou eliminado.
+24:31.6 24:40.5 Um pai que já tiver internalizado toda a cultura da velocidade poderá até mesmo acreditar que a própria criança também vivencia esse tipo de relacionamento da mesma forma.
+24:40.8 24:45.7 ou até melhor, que um relacionamento em que o adulto tem tempo para dedicar aos filhos.
+24:46.2 24:51.2 Rothschild comenta, qualidade de tempo afasta a esperança de que programar...
+24:51.5 24:56.5 extensos períodos de tempo juntos possa compensar toda a perca de tempo geral,
+24:56.9 25:00.6 de forma que o relacionamento não venha a experimentar perda de qualidade.
+25:05.3 25:07.2 Tempo flexível.
+25:10.5 25:15.6 Na economia de informação, toda a vida tornou-se mais otimizada, de uma forma toda especial.
+25:16.1 25:20.0 E, em outras épocas, de forma não tão especial de trabalho.
+25:20.9 25:22.1 Mas isso não é tudo.
+25:22.4 25:29.5 Além da otimização do tempo centralizado no trabalho, a ética protestante também significa a organização do tempo centralizado no trabalho.
+25:30.0 25:35.7 Acho que do protestantismo inseriu a ideia de que o horário regular de trabalho seria o centro da vida.
+25:36.0 25:42.1 A auto-organização foi perdida e relegada à região dos restos do trabalho, à noite como final do dia.
+25:42.4 25:47.9 O fim de semana como o que restou da semana e a aposentadoria como o fim da vida.
+25:48.3 25:54.7 No centro da vida está o trabalho regularmente repetido, que organiza todas as outras formas de utilização do tempo.
+25:55.1 25:58.4 Weber descreve como, na ética do protetano...
+26:00.8 26:09.5 Weber descreve como, na ética do protestantismo, o trabalho regular que o trabalhador, de um modo geral, muitas vezes vê-se forçado a aceitar.
+26:09.8 26:13.0 representa um estado de transição inevitável e desejável.
+26:13.5 26:22.7 Dessa forma, um indivíduo que não tem uma vocação carece de sistemática, ou do caráter metódico, obrigatório no mundo do ascetismo.
+26:24.2 26:25.2 Vamos lá.
+26:28.8 26:30.4 Vamos lá.
+26:39.7 26:44.4 Até agora, a organização do tempo não mudou muito na economia da informação.
+26:44.8 26:50.3 Não obstante, apenas alguns poucos indivíduos conseguem se afastar desse ritmo regular de trabalho.
+26:50.7 26:55.7 embora as novas tecnologias da informação comprimam o tempo e o tornem mais flexível.
+26:56.4 26:58.9 Castos chama isso de fragmentação do tempo.
+26:59.2 27:04.7 Com tecnologias como a internet e o telefone celular, é possível trabalhar onde e quando quisermos.
+27:08.7 27:14.1 Mas essa nova flexibilidade não leva automaticamente a uma nova organização holística do tempo.
+27:14.3 27:16.9 De fato, o posicionamento é predominantemente.
+27:19.5 27:22.4 De fato, o posicionamento predominante.
+27:23.8 27:34.2 De fato, o posicionamento predominante na economia da informação, aparentemente, é que tal flexibilidade está levando ao fortalecimento da centralização do trabalho.
+27:34.8 27:43.5 Mais do que nunca, os profissionais da informação estão utilizando a flexibilidade para tornar o lazer mais disponível para breves períodos de trabalho do que o contrário.
+27:43.7 27:50.6 Na prática, o bloco de tempo reservado para o trabalho ainda é centrado num dia de trabalho de, no mínimo, 8 horas.
+27:51.0 27:56.9 Mas o lazer é interrompido por breves períodos de trabalho, meia hora e televisão, meia hora de meio.
+27:57.2 28:03.3 meia hora passeando com as crianças, entremeada com alguns telefonemas no celular relacionado com o trabalho.
+28:06.5 28:07.3 Vamos lá.
+28:14.0 28:16.6 Vamos lá.
+28:21.4 28:23.4 Tchau.
+28:32.7 28:34.5 a tecnologia
+28:34.5 28:35.1 wireless
+28:35.1 28:38.2 a tecnologia
+28:38.2 28:38.9 wireless
+28:40.5 28:49.7 A tecnologia wireless, como por exemplo o telefone celular, não é de fato a tecnologia da liberdade, mas pode ser uma tecnologia da emergência.
+28:50.5 28:54.2 Facilmente, uma chamada pelo solar pode transformar-se em uma chamada de emergência,
+28:54.3 28:58.0 e o solar passa a ser uma ferramenta para sobreviver nos dias de emergência.
+28:58.3 29:03.7 Em contrapartida a esse cenário, ironicamente, os primeiros adeptos do telefone
+29:04.0 29:08.4 tantos tradicionais quanto os de rádio, foram profissionais da emergência,
+29:08.6 29:11.5 como policiais que precisavam responder a situações de emergência.
+29:12.0 29:22.6 Aronson e Grebal descrevem como, por exemplo, os médicos têm, de forma progressiva, mas constante, assumido a obrigação moral de estarem sempre disponíveis por telefone.
+29:23.0 29:28.2 Até mesmo para o grande público, o telefone era comercializado como ferramenta de sobrevivência.
+29:30.1 29:36.8 Um anúncio de 1905 descreve como o telefone poderia salvar a vida de uma dona de casa que estivesse sozinha.
+29:41.8 29:50.5 A mulher moderna sabe que pode chamar o médico ou se over necessidade, a polícia ou os bombeiros em menos tempo do que leva para chamar a empregada.
+29:51.7 30:00.2 Um outro ponto que a propaganda enfatiza era que um executivo poderia telefonar para a esposa para avisá-la de que iria se atrasar por causa de um assunto urgente.
+30:03.1 30:04.5 Obrigado.
+30:05.3 30:09.0 Numa propaganda de 1910, um homem disse para sua esposa,
+30:09.2 30:13.1 vou me atrasar numa meia hora, e a mulher responde alegreatemente,
+30:13.8 30:14.4 tudo bem, John?
+30:18.4 30:19.8 Obrigado.
+30:26.0 30:29.6 Numa propaganda de 1910, o homem disse para sua esposa
+30:29.6 30:31.4 Vou me atrasar uma meia hora
+30:31.4 30:33.0 A mulher responde
+30:33.0 30:33.7 Alegretamente
+30:34.8 30:37.2 Vamos lá.
+30:38.2 30:43.5 Numa propaganda de 1910, o homem disse para sua esposa, vou me atrasar uma meia hora.
+30:43.7 30:46.7 E a mulher responde alegremente, tudo bem John?
+30:47.2 30:50.6 O texto embaixo da figura dá outras explicações.
+30:51.6 30:55.3 Acontecimentos inesperados frequentemente prendem o executivo no escritório.
+30:55.6 30:57.7 Com o telefone da Bel, a escrivaninha...
+30:58.0 31:03.1 e outro em casa, ele pode alcançar sua família em alguns instantes, apenas.
+31:04.2 31:07.0 Apenas algumas palavras e sua preocupação vai embora.
+31:10.0 31:11.9 Deixo que elas...
+31:16.7 31:20.7 Numa propaganda de 1910, um homem disse para sua esposa
+31:21.0 31:22.7 Vou me atrasar uma meia hora.
+31:23.0 31:25.0 E a mulher responde alegremente.
+31:25.2 31:26.2 Tudo bem, John.
+31:26.6 31:29.5 O texto embaixo da figura dá outras explicações.
+31:30.0 31:34.2 Acontecimentos inesperados frequentemente prendem um executivo no escritório.
+31:34.5 31:41.5 Com o telefone da Bel, na escrivaninha e outro em casa, ele pode alcançar sua família em alguns instantes, apenas.
+31:42.9 31:45.4 Apenas algumas palavras e sua preocupação vai embora.
+31:49.2 31:51.2 Desde que a lista...
+31:52.4 31:56.7 Desde que Alexander Graham Bell, inventor do telefone,
+31:57.1 32:00.3 disse as primeiras palavras através do seu invento para seu assistente,
+32:00.5 32:03.6 Sr. Watson, venha cá, preciso do senhor.
+32:04.4 32:08.5 Em 1876, o telefone foi associado à cultura da emergência.
+32:08.9 32:14.5 O paradoxo é que a melhor das tecnologias continua a nos proporcionar uma vida de situações extremas.
+32:14.7 32:20.4 na qual temos de estar constantemente à disposição, reagindo a situações de emergência.
+32:20.8 32:26.5 Há uma forte tendência nessa direção, a imagem que a elite forma da economia da informação.
+32:26.8 32:29.0 No passado, pertence à elite.
+32:29.5 32:33.7 Quem não precisava sair correndo de lá para cá, trabalhando o tempo todo?
+32:34.1 32:38.9 Atualmente, a elite é constituída de indivíduos que estão em movimento eterno,
+32:39.0 32:40.9 administrando assuntos urgentes.
+32:41.2 32:44.5 em seus telefones celulares e tentando sobreviver a algum prazo.
+32:49.8 32:52.4 A transformação da sexta-feira em domingo.
+32:55.0 32:55.1 Vamos lá.
+33:02.7 33:04.3 Vamos lá.
+33:08.7 33:13.9 Se utilizarmos essa nova tecnologia para promover a centralização no trabalho,
+33:14.2 33:20.7 Tecnologias como o telefone celular poderão facilmente levar à dissolução do elo entre trabalho e lazer.
+33:21.9 33:23.0 Tanto a mente.
+33:27.4 33:34.3 Tanto a otimização quanto a flexibilidade do tempo farão com que os domingos se pareçam cada vez mais com as sextas-feiras.
+33:35.0 33:40.8 Mas isso não é inevitável. Os hackers otimizam o tempo para ter mais espaço para brincar.
+33:41.2 33:44.8 Torvalds acha que no meio do trabalho sério do Linux...
+33:45.0 33:52.3 Sempre havia espaço para diversão e algumas experiências de programação que não tem objetivo imediato.
+33:57.7 34:02.9 A mesma opinião é compartilhada pelos hackers desde o MIT, na década de 1960.
+34:03.9 34:14.2 Na versão dos hackers para o tempo flexível, as diferentes áreas da vida, como trabalho, família, amigos, hobbies e etc, são combinadas de forma menos rígida.
+34:14.7 34:18.2 De maneira que o trabalho não está sempre no centro das atenções.
+34:18.7 34:23.5 Um hacker pode se encontrar com os amigos no meio do dia para um almoço demorado
+34:23.5 34:26.3 ou sair com eles à noite para tomar uma cerveja e...
+34:26.8 34:29.8 Depois, retomar seu trabalho no fim.
+34:31.8 34:34.1 um hacker pode se encontrar com seus amigos
+34:38.2 34:40.3 um hacker pode se encontrar com seus amigos
+34:40.3 34:42.0 no meio do dia para um almoço demorado
+34:42.0 34:44.5 ou sair com eles à noite para tomar uma cerveja
+34:44.5 34:45.7 e depois
+34:46.9 34:48.3 retomar seu trabalho no final
+34:52.9 34:57.1 Um hacker pode se encontrar com seus amigos no meio do dia para um almoço demorado
+34:57.1 34:58.6 Ou sair com eles a...
+35:01.6 35:05.4 Um hacker pode se encontrar com seus amigos no meio do dia para um almoço demorado
+35:05.4 35:08.0 Ou sair com eles à noite para tomar uma cerveja
+35:08.0 35:10.8 E depois é tomar seu trabalho no final da parte
+35:11.4 35:12.9 no dia seguinte.
+35:13.3 35:16.8 Às vezes, esse hacker pode tirar o dia todo de folga
+35:16.8 35:18.4 para fazer algo completamente diferente.
+35:19.1 35:22.8 segundo o ponto de vista dos hackers.
+35:23.3 35:32.8 O uso de máquinas para otimizar e flexibilizar o tempo deveria proporcionar aos seres humanos um padrão de vida cada vez menos automático, menos otimizado.
+35:33.0 35:34.0 e rotineiro.
+35:34.2 35:35.5 Raymond escreve
+35:35.5 35:38.8 Para agir como hacker, é preciso acreditar nisso,
+35:39.0 35:42.9 que as pessoas nunca deveriam ser escravas do trabalho repetitivo imbecil.
+35:43.3 35:50.7 O suficiente para querer jogar fora as partes que não prestam, não só por si mesmo, mas em nome de todos.
+35:51.5 35:53.4 Quando o hacker atinge o ideal,
+35:56.2 36:06.3 Quando o hacker atinge o ideal de utilização de tempo, a sexta-feira, semana de trabalho, fica mais parecida com o domingo, os restos da semana.
+36:08.3 36:14.1 Historicamente, a liberdade para organizar o próprio tempo tem um precursor na academia, que sempre a defendeu.
+36:14.5 36:19.2 Platão definiu a relação da academia com o tempo dizendo que um indivíduo
+36:20.7 36:22.6 Platão.
+36:27.0 36:35.0 Platão definiu a relação da academia com o tempo dizendo que um indivíduo livre tem esquiole, ou seja, tempo de sobra.
+36:35.3 36:40.2 Quando fala, o faz de forma pausada e baixa, e seu tempo lhe pertence.
+36:40.4 36:45.6 Mas esse roll não significa apenas ter tempo, mas também uma certa relação com o tempo.
+36:45.9 36:49.7 Uma pessoa que vive uma vida acadêmica poder organizar seu tempo por si só.
+36:50.1 36:55.4 O indivíduo poderia combinar trabalho e lazer da forma que melhor lhe conviesse.
+36:55.6 36:59.3 Embora uma pessoa livre pudesse se comprometer a realizar alguns trabalhos,
+36:59.5 37:00.9 ninguém seria dono do seu tempo.
+37:01.3 37:04.8 Associava-se a falta de controle sobre seu próprio tempo,
+37:05.1 37:07.6 as que rolia a prisão, cativeira.
+37:09.7 37:15.7 Associava-se à falta de controle sobre seu próprio tempo, as que rolha à prisão, cativeiro.
+37:18.8 37:19.9 Na época que eu...
+37:21.7 37:26.3 Na época que antecedeu o protestantismo, mesmo fora da academia,
+37:26.8 37:31.2 controlava-se mais o próprio tempo do que na era pós-reforma.
+37:31.3 37:32.1 No livro
+37:32.4 37:39.0 Montalou, caters and católics in a French village, 1294.
+37:41.8 37:43.0 No livro
+37:43.0 37:44.1 Montai Lowe
+37:44.1 37:47.1 Cater's and Catholics in a French Village
+37:47.1 37:48.8 De 1904
+37:48.8 37:49.6 Em 2000
+37:50.9 37:53.1 no livro
+37:53.1 37:53.9 Monsai Low
+37:54.4 38:01.2 Catars and Catholics in French Village, 1294-1324.
+38:01.8 38:11.1 Emmanuel Leroy Ladurin retrata de forma fascinante a vida numa aldeia medieval na virada do século XIII.
+38:12.6 38:16.6 Vamos lá.
+38:18.2 38:24.2 No livro Muntilow, Cathers and Catholics in a French Village, de 19...
+38:26.6 38:34.0 No livro Montilou, Caterers and Catholics in a French Village, 1294.
+38:34.7 38:36.0 1324
+38:36.0 38:38.4 Emanuel Leroy, Leatherwine
+38:39.0 38:45.6 retrata de forma fascinante a vida numa aldeia medieval na virada do século XIII para o século XIV.
+38:45.9 38:49.3 Os aldeões não tinham uma maneira precisa para definir o tempo.
+38:50.1 38:52.1 ao falar disso
+38:52.1 38:52.7 utilizava
+38:54.9 39:00.4 Ao falar disso, utilizavam expressões vagas, narrando algum fato que tivesse acontecido.
+39:02.2 39:05.2 A estação em que os elmos jogam fora suas folhas.
+39:05.6 39:10.8 ou que algo levara o mesmo tempo que se leva para rezar dois pais nossos.
+39:11.3 39:15.6 Em Montai Low, não havia necessidade de mensurar o tempo de forma exata,
+39:16.1 39:20.0 uma vez que a vila não era administrada de acordo com os horários de trabalhos regulares.
+39:24.2 39:26.2 Leroy, Leroy Luiz, escreve
+39:26.6 39:31.2 Os habitantes de Montalou não terminam o trabalho pesado e se empenhavam se necessário,
+39:31.3 39:34.4 mas não pensavam em termos de um horário fixo e contínuo.
+39:34.6 39:38.7 Para eles, o dia de trabalho era pontuado por longas pausas irregulares.
+39:39.0 39:44.3 E, nesse tempo, era possível conversar com os amigos e quem sabe apreciar um bom copo de vinho.
+39:44.8 39:51.6 Com essas palavras, disse Arnald Sikri, juntei meus trastes e fui para a casa de Guilherme Maury.
+39:52.0 39:54.4 E Arnald Sikri indica...
+39:55.6 40:00.4 E Arnold Sincre indica várias interrupções semelhantes.
+40:01.4 40:04.4 Pierre Mauri me chamou na loja onde faço sapatos.
+40:05.6 40:09.6 Guilhermete me mandou um bilhete pedindo que eu fosse até sua casa, o que eu fiz.
+40:10.2 40:12.6 Ao ver isso, larguei o que estava fazendo.
+40:16.1 40:21.1 Em Muntailou, em grande parte, ainda era o trabalhador e não o relógio que determinava o ritmo.
+40:21.4 40:32.2 Hoje em dia, se o sapateiro resolve sair para tomar um copo de vinho com um amigo no meio do dia, ele seria demitido, independentemente do número de sapatos que ele tenha produzido e da excelência do seu trabalho.
+40:32.8 40:37.9 É por isso que os trabalhadores de hoje em dia não gozam da mesma liberdade de administrar seu tempo
+40:38.0 40:40.9 que tinha um sapateiro ou um pastor na Idade Média.
+40:41.3 40:45.9 É óbvio que não se pode dar uma ideia completa do quadro do trabalho da Idade Média
+40:45.9 40:48.6 sem mencionar que havia escravidão, mas...
+40:48.7 40:52.2 Mesmo com essa concessão, naquela época, pode-se dizer que,
+40:52.3 40:54.6 contanto que os objetivos razoáveis fossem atingidos,
+40:55.0 40:58.1 ninguém supervisionava o uso que os trabalhadores faziam do seu tempo.
+40:59.4 41:02.3 Era só nos mosteiros que a atividade era relacionada ao relógio.
+41:02.5 41:05.9 E, mais uma vez, o precedente histórico da ética do protestantismo
+41:06.4 41:09.0 encontra suas bases nos mosteiros.
+41:09.4 41:12.8 Na realidade, ao ler as regras monásticas,
+41:13.2 41:19.1 tem-se a impressão de que o que se está lendo é a descrição das regras contemporâneas que predominam nas empresas.
+41:19.6 41:21.0 As regras do...
+41:22.1 41:27.8 As regras dos beneditinos é um bom exemplo disso, pois ensinavam que o padre...
+41:31.0 41:39.8 As regras dos beneditinos é um bom exemplo disso, pois ensinavam que os padrões de vida deveriam ser sempre repetidos nas mesmas horas da mesma forma.
+41:40.1 41:42.8 As horas eram sete horas oficiais canônicas.
+41:43.1 41:44.1 Horas ofices.
+41:44.9 41:45.8 Matina.
+41:48.2 41:49.6 Matinas
+41:50.2 41:59.9 Prima, 9h. Sexta, 12h. Nona, 15h. Vésper, 18h. Completas e matutinas.
+42:02.1 42:10.9 As horas canônicas ditavam um tempo para todas as atividades, seguindo-as, a hora de acordar era sempre a mesma como era a hora de dormir.
+42:11.2 42:14.9 O trabalho, os estudos e as refeições eram sempre nas mesmas horas.
+42:16.8 42:21.8 Segundo as regras dos benedictinos, o desvio da programação estabelecida era passivo de punição.
+42:22.2 42:23.8 Era proibido dormir até tarde.
+42:24.6 42:28.6 É preciso tomar todas as precauções para que isso não ocorra.
+42:30.6 42:34.2 É preciso tomar todas as precauções para que isso não ocorra.
+42:34.5 42:36.7 Ninguém podia fazer uma pausa para o lanche.
+42:37.2 42:40.5 Ninguém pode comer ou beber antes ou depois do horário estabelecido.
+42:43.9 42:48.3 Eram punidos aqueles que perdessem o começo das horas oficiais sagradas.
+42:50.5 42:54.3 A única exceção à exigência de obediência absoluta às horas oficiais
+42:54.3 42:56.5 era quanto à hora das orações noturnas,
+42:56.7 43:00.7 nas quais era possível chegar a qualquer hora durante a leitura do segundo salmo.
+43:00.9 43:01.9 Hora da Confução.
+43:09.4 43:13.2 A única exceção é a exigência de obediência absoluta às obras oficiais.
+43:13.4 43:20.2 Era quanto à hora das orações noturnas, nas quais era possível chegar a qualquer hora durante a leitura do segundo salmo.
+43:20.8 43:23.4 Hora da confusão.
+43:26.9 43:30.9 A única exceção à exigência de obediência absoluta às horas oficiais
+43:31.1 43:36.8 Era quanto a hora das orações noturnas, nas quais era possível chegar a qualquer hora durante a leitura do segundo salmo.
+43:37.4 43:39.1 Hora da confusão.
+43:42.7 43:47.5 A ética do Protestantismo levou o relógio de dentro do mosteiro para o mundo exterior.
+43:47.9 43:53.2 dando à luz o conceito de trabalhador moderno e noções de local e horário de trabalho associados a ele.
+43:53.6 43:59.1 Depois disso, as palavras de Franklin, em sua autobiografia, aplicavam-se a tudo.
+43:59.3 44:02.6 Todas as partes do meu negócio tinham um determinado tempo.
+44:02.9 44:11.2 A despeito da nova tecnologia, a economia da informação ainda é predominantemente baseada em horas oficiais, sem lugar para variações individuais.
+44:12.2 44:16.6 Esse é um mundo estranho, e as mudanças não ocorreram sem forte oposição.
+44:16.9 44:22.5 No artigo Time, Work, Discipline and Industrial Capitalism, de 1967,
+44:23.2 44:28.9 O historiador social Edward Thompson define as dificuldades encontradas na transição para o trabalho industrial.
+44:29.3 44:33.6 Ele chama atenção para o fato de que os agricultores na Idade Média, por exemplo,
+44:34.0 44:37.1 estavam acostumados ao trabalho direcionado para determinadas tarefas.
+44:37.3 44:39.0 Segundo a orientação predominante também,
+44:39.9 44:43.0 Segunda orientação predominante...
+44:45.1 44:48.2 Segunda orientação predominante...
+44:50.3 44:52.7 Segunda orientação, predominantemente.
+44:54.2 44:57.5 Segundo a orientação predominante,
+44:57.9 45:00.3 O essencial era concluir determinada tarefa.
+45:00.5 45:05.2 Embora o clima impusesse os limites externos, as tarefas dentro de tais limites
+45:05.2 45:08.9 poderão ser distribuídas em conformidade com a inclinação individual.
+45:09.4 45:12.7 O trabalho industrial, por outro lado, era orientado pelo tempo.
+45:12.9 45:15.6 O trabalho era definido pelo tempo utilizado para tal.
+45:15.9 45:21.1 Foi essa ideia de definir a relação do trabalho com o tempo e não o trabalho em si, só.
+45:21.4 45:25.5 que os indivíduos da era pré-industrial achavam estranha e a qual resistiam.
+45:28.1 45:34.9 A promessa interessante da nova tecnologia da informação é que ela proporcionava a oportunidade de uma nova forma de trabalho.
+45:35.2 45:39.2 orientada a tarefas. Mas vale ressaltar que isso não se dá automaticamente.
+45:39.6 45:47.2 De fato, a estranha realidade é que, atualmente, essa tecnologia é utilizada mais para a supervisão intensa do tempo do trabalhador,
+45:47.3 45:49.5 através de mecanismos como o relógio de ponto,
+45:49.8 45:53.9 O absurdo da aplicação dessa tecnologia faz lembrar o mês que passei na Índia.
+45:54.4 46:03.7 Durante as caminhadas diárias que fazia, comecei a prestar atenção aos garis que ficavam nas esquinas de manhã à noite, embora as ruas parecessem estar sempre sujas.
+46:04.1 46:13.9 Quando externei meu espanto e perguntei a um amigo indiano por que os chefes dos garis nunca reclamavam daquela situação, ele respondeu que eu estava encarando o problema de um ponto de vista completamente falso.
+46:14.8 46:19.0 Erroneamente, presumi que a tarefa do gari indiano era varrer as ruas, mas a criança também é meu amigo.
+46:19.3 46:21.0 O trabalho do gari não é varrer a...
+46:24.7 46:31.2 Erroneamente, presumi que a tarefa do gari indiano era varrer as ruas, mas acreditou meu amigo, o trabalho do gari não é varrer as ruas.
+46:31.8 46:34.1 Seu trabalho é simplesmente existir como garim.
+46:36.4 46:41.1 Essa expressão define como perfeição a ideologia que está por trás do relógio de ponto.
+46:41.3 46:43.8 Os relógios de pontos mais refinados que já vi
+46:44.1 46:48.3 Tem dezenas de códigos para indicar os detalhes da vida de cada um num dado instante,
+46:48.6 46:53.3 inclusive o funcionamento do aparelho digestivo, que são as indicativas mais comuns para os breaks.
+46:57.9 46:59.8 o ritmo da criatividade.
+47:00.6 47:07.0 É inegável que os chefes ainda se concentram tanto nos fatores externos do trabalho como no horário local.
+47:07.4 47:12.5 em vez de estimular a criatividade da qual depende o sucesso da empresa na economia da informação.
+47:12.7 47:18.3 A maioria dos gerentes ainda não conseguiu alcançar a profundidade da questão quando alguém pergunta.
+47:18.6 47:22.2 A gente está aqui para gastar o tempo ou para fazer alguma coisa?
+47:22.5 47:24.5 No começo da década de 1970...
+47:24.7 47:29.0 Lee Ernest, do Laboratório de Inteligência Artificial da Universidade de Stanford,
+47:29.4 47:33.6 fez um excelente resumo da resposta que os hackers dariam a tal pergunta.
+47:33.9 47:37.6 Tentamos julgar os indivíduos não pela quantidade de tempo que gastam,
+47:37.8 47:41.0 mas pelo que realizam após períodos relativamente longos de tempo,
+47:41.3 47:43.4 ou mais ou menos de meio.
+47:43.8 47:45.4 Ano a um ano.
+47:47.4 47:49.3 Essa resposta pode ser...
+47:49.3 47:52.6 Essa resposta...
+47:52.6 47:56.8 Pode ser mais bem entendida, tanto do ponto puramente pragmático como ético.
+47:57.2 48:04.6 A mensagem pragmática é que a maior fonte de produtividade da economia...
+48:04.6 48:06.7 informação é a criatividade, e não é
+48:06.7 48:08.6 possível dar asas à criatividade na medida
+48:08.6 48:10.9 em que o indivíduo está constantemente apressado
+48:10.9 48:13.1 ou que trabalha regulado pelo relógio.
+48:13.1 48:14.7 Por isso, inclusive por razões
+48:14.7 48:16.1 de cunho puramente econômico,
+48:16.6 48:18.4 é importante permitir brincadeiras
+48:18.4 48:20.2 e rasgos individuais de criatividade
+48:20.2 48:22.2 porque na economia da informação
+48:22.2 48:24.3 a cultura da supervisão facilmente
+48:24.3 48:25.7 vai de encontro aos seus objetivos
+48:25.7 48:28.3 claro que uma condição importante
+48:28.6 48:39.6 Na realização de projetos da cultura orientada a tarefas, cronogramas pré-estabelecidos de projetos não são tão curtos assim, não são prazos fatais de sobrevivência, de forma que algum tempo...
+48:43.2 48:52.4 Claro, que uma condição importante que se acrescenta é que, na realização de projetos da cultura orientada a tarefas, cronogramas pré-estabelecidos de projetos não são tão curtos assim.
+48:52.6 48:54.8 não são prazos fatais da sobrevivência,
+48:55.1 48:57.9 de forma que há algum espaço para ritmos criativos.
+48:59.3 49:01.8 Mas é claro que a dimensão ética envolvida
+49:01.8 49:04.6 é ainda mais importante que essas considerações pragmáticas.
+49:04.6 49:06.9 Estamos falando de uma vida que vale a pena.
+49:07.1 49:13.2 A cultura da supervisão do horário do trabalho não considera os adultos maduros o suficiente para tomar conta de suas próprias vidas.
+49:13.5 49:16.6 Presume-se que há apenas algumas pessoas...
+49:16.6 49:18.2 determinada empresa ou órgão do governo
+49:18.2 49:20.4 que tenham maturidade suficiente para assumirem
+49:20.4 49:21.8 responsabilidades por si próprios.
+49:22.1 49:24.3 E também que a maioria dos adultos não tem
+49:24.3 49:24.6 maturidade.
+49:27.1 49:28.5 Presume-se que apenas
+49:31.8 49:40.0 Presume-se que há apenas algumas pessoas em determinada empresa ou órgão do governo que tenham maturidade suficiente para assumirem responsabilidades por si próprios.
+49:40.6 49:45.2 também que a maioria dos adultos não tem maturidade suficiente para fazê-lo sem orientação
+49:45.2 49:50.0 contínua de pequenos grupos de autoridade. Numa cultura dessa natureza, a maior parte
+49:50.0 49:52.1 dos seres humanos está condenada à obediência.
+49:52.6 49:57.5 Os hackers sempre respeitaram o indivíduo, sempre se mostraram contra o autoritarismo.
+49:58.0 50:00.4 Raymond define a posição dos hackers da seguinte forma.
+50:00.7 50:04.6 A atitude autoritária tem que ser sempre combatida, pois...
+50:04.6 50:06.8 Se não, sufocará você e outros hackers.
+50:08.5 50:10.7 A ética dos hackers também faz lembrar que,
+50:11.6 50:15.7 no meio da suspensão do valor e da liberdade realizada em nome do trabalho,
+50:16.4 50:16.6 essa é a sua ideia.
+50:16.6 50:18.4 a nossa vida e tem que ser vivida agora.
+50:18.9 50:20.2 O trabalho é uma parte da vida,
+50:20.5 50:22.8 na qual também deve existir espaço para outras paixões.
+50:24.7 50:26.3 Reformular o modo de trabalho
+50:26.3 50:28.4 não é apenas uma forma de respeitar os trabalhadores.
+50:28.6 50:30.4 mas os seres humanos como tais.
+50:30.6 50:33.2 Os hackers não são adeptos do provérbio
+50:33.2 50:35.0 tempo é dinheiro, mas é outro ditado,
+50:35.2 50:36.1 tempo é minha vida.
+50:36.3 50:38.6 E de certo, essa é a nossa vida,
+50:38.7 50:40.4 que deve ser vivida integralmente.
+50:40.6 50:43.8 e não como um protótipo da versão definitiva cheia de erros.
+50:46.4 50:48.0 Fim do capítulo 2
+50:52.6 50:52.6 Obrigado.

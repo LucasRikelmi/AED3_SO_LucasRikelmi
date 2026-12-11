@@ -3,6 +3,12 @@
 Trabalho da AED 3 de **Sistemas Operacionais I (CMP2351)**, PUC Goiás, 2026/2.
 Autor: **Lucas Rikelmi** (trabalho individual).
 
+> **Entregue no prazo (03/12/2026):** tudo o que está na raiz deste repositório, descrito abaixo: prefácio e capítulos 1 a 3 (audiobook, transcrições, QA, e-book), pitch, slides e scripts. Esses arquivos não foram alterados depois do prazo.
+>
+> **Complementado após o prazo (11/12/2026):** a pasta [`versao-final-pos-prazo-2026-12-11/`](versao-final-pos-prazo-2026-12-11/) traz a **versão final**: o livro inteiro regravado (abertura ao apêndice, 13 arquivos, 4 h 55 min), transcrições brutas (faster-whisper `large-v3-turbo`), QA de cada corte, e-books EPUB 3 nas edições bruta e corrigida (os dois com áudio, de 102 MB, estão na [Release](https://github.com/LucasRikelmi/AED3_SO_LucasRikelmi/releases/tag/versao-final-2026-12-11)). Detalhes no [README da pasta](versao-final-pos-prazo-2026-12-11/README.md).
+>
+> **Jogo temático:** *Rumo ao Domingo*, sobre os temas do livro. [Jogar](https://lucasrikelmi.github.io/rumo-ao-domingo/) · [repositório](https://github.com/LucasRikelmi/rumo-ao-domingo).
+
 ## Livro
 
 *A ética dos hackers e o espírito da era da informação*, Pekka Himanen.

@@ -1,0 +1,446 @@
+0:00.0 A CIDADE NO BRASIL
+0:04.5 Capítulo 4
+0:09.5 Academia e o Mosteiro
+0:14.6 O modelo aberto.
+0:20.2 Na ética do dinheiro original dos hackers, o posicionamento que rege a nova economia
+0:25.8 que visa a obtenção do lucro racional e, sistematicamente, segundo a descrição de Weber, para o espírito do antigo capitalismo,
+0:34.1 que ainda se aplica aos nossos tempos.
+0:43.2 Vamos lá.
+0:46.7 Na ética do dinheiro original dos hackers, o posicionamento que rede a nova economia, que visa a obtenção do lucro racional e sistematicamente, segundo a descrição de Weber,
+0:57.4 para o espírito do antigo capitalismo, que ainda se aplica aos nossos tempos,
+1:01.5 é desafiado pelo modelo aberto, no qual o hacker dá sua criação livremente para terceiros,
+1:06.9 para que possam usá-la, testá-la e desenvolvê-la.
+1:10.7 Para os hackers do MIT, essa ideia era também um elemento de definição, na medida em que definia um elemento da ética dos hackers como a relação dos hackers com o trabalho.
+1:21.2 Mas, hoje em dia...
+1:22.5 O arquivo de jargões diz que o ideal de abertura é aceito entre os hackers, amplamente, mas não é um ônibus.
+1:31.8 Vamos lá.
+1:39.2 Para os hackers do MIT,
+1:41.7 Essa ideia era também um elemento de definição, na medida em que definia um elemento da ética dos hackers como a relação dos hackers com o trabalho.
+1:50.2 Mas, hoje em dia, o arquivo de jargões diz que o ideal de abertura é aceito entre os hackers, amplamente.
+1:57.2 Mas não é uma unanimidade.
+2:05.5 Vamos lá.
+2:15.2 Para os hackers do MIT, essa ideia era também um elemento de definição.
+2:20.4 na medida em que definiam um elemento da ética dos hackers, como a relação dos hackers com o trabalho.
+2:26.8 Mas, hoje em dia, o arquivo de jargões diz que o ideal de abertura é aceito entre os hackers amplamente, mas não é uma unanimidade.
+2:41.1 Embora, do ponto de vista deste livro, os argumentos éticos do...
+2:50.1 Obrigado.
+2:53.5 Embora, do ponto de vista deste livro, os argumentos éticos do hackerismo sejam os mais interessantes e importantes.
+3:00.7 Existe também um aspecto mais pragmático que também é significativo e fascinante.
+3:05.9 As atividades dos hackers têm como máximas a paixão e a liberdade de agir, entretanto, a essas máximas...
+3:13.1 Pode-se acrescentar um aspecto mais prático de que, na era da informação, as novas informações são criadas mais efetivamente, se introduzidos o elemento lúdico...
+3:23.6 e a possibilidade de trabalhar segundo o rito.
+3:30.7 Vamos lá.
+3:35.6 As atividades dos hackers têm como máximas a paixão e a liberdade de agir.
+3:40.7 Entretanto, a essas máximas pode-se acrescentar um aspecto mais prático de que, na era da informação, as novas informações são criadas mais efetivamente, se introduzidos.
+3:51.2 o elemento lúdico e a possibilidade de trabalhar segundo o ritmo individual de cada um.
+3:57.7 Pode-se igualmente dizer que o modelo aberto não só se justifica do ponto de vista ético, mas também é muito poderoso na prática.
+4:05.3 De fato, o arquivo de jargões também diz que ele é um poderoso bem positivo.
+4:10.7 Vale atentar para o ideal de abertura dos hackers a partir dessa perspectiva.
+4:16.5 O desenvolvimento da rede é um bom exemplar de abertura.
+4:19.6 Mas o projeto Linux, que de longe já bateu o ideal de abertura, é um exemplo ainda melhor.
+4:25.2 Depois que esse modelo poderoso for entendido, o modelo que este, aliás, tornou possível a rede e o Linux, será possível aplicá-lo a outras áreas.
+4:35.8 Vamos lá.
+4:43.5 Obrigado.
+4:47.4 O desenvolvimento da rede é um bom exemplo de abertura, mas o projeto Linux, que de longe
+4:52.6 já bateu o ideal de abertura, é um exemplo ainda melhor.
+4:56.1 Depois que este modelo poderoso for entendido, modelo este que, aliás, tornou possível a rede e o Linux, será possível aplicá-lo a outras áreas.
+5:09.9 Torvalds começou a trabalhar no Linux em 1991.
+5:13.6 quando era aluno da Universidade de Helsinki.
+5:16.3 Depois que começou a se interessar por problemas apresentados por sistemas operacionais,
+5:21.1 Turbos importou para seu computador doméstico o sistema Minix.
+5:25.1 semelhante ao UNIX, elaborado pelo professor de informática Andrew.
+5:29.4 Tannenbaum, de nacionalidade holandesa, através do estudo e de sua utilização como ferramenta de desenvolvimento, acabou por desenvolver seu próprio sistema.
+5:40.4 Uma característica essencial do trabalho de Torvalds foi o envolvimento de outras pessoas desde o início do projeto.
+5:45.9 Em 25 de agosto de 1991, ele divulgou na rede...
+5:50.2 Uma mensagem cujo assunto era, o que você mais gostaria de ter no Minix?
+5:55.9 anunciando que estava elaborando um sistema operacional gratuito
+5:59.5 e recebeu várias ideias em resposta.
+6:02.1 Muitas pessoas...
+6:05.6 Vamos lá.
+6:08.9 Ele recebeu várias ideias em resposta, e muitas pessoas inclusive se dispuseram a testar o programa.
+6:14.3 A primeira versão do sistema operacional foi lançada disponibilizada na rede na forma de código-fonte em setembro de 1991.
+6:22.6 Vamos lá.
+6:27.8 A versão seguinte, mais desenvolvida, foi disponibilizada no começo de outubro, Torvalds.
+6:34.4 fez um convite mais direto para que outras pessoas se juntassem a ele no desenvolvimento do novo sistema.
+6:39.5 No mensagem divulgada na rede, ele pedia dicas de fontes de informação.
+6:43.6 Ele as obteve e o desenvolvimento ficou ainda mais rápido.
+6:46.8 Um mês depois, outros programadores tinham aderido.
+6:49.9 Desde essa época, a rede de trabalho do Linux cresceu surpreendentemente.
+6:54.6 Milhares de programadores participaram do desenvolvimento do Língua.
+7:05.0 Vamos lá.
+7:08.3 Milhares de programadores participaram do desenvolvimento Linux, e esse número ainda está crescendo.
+7:13.3 Há milhões de usuários. Número este que também está crescendo.
+7:16.8 Qualquer pessoa pode participar de seu desenvolvimento e também utilizá-lo gratuitamente.
+7:22.1 Para coordenar o desenvolvimento do seu trabalho, os hackers do Linux utilizam todas as ferramentas disponíveis da rede.
+7:29.1 e-mail, catálogo de endereço, grupos de estudo, servidores e páginas da web.
+7:35.1 O desenvolvimento também foi dividido em módulos independentes,
+7:38.3 nos quais os grupos de hackers
+7:40.5 criaram versões que concorrem entre si.
+7:43.2 Um grupo composto por Turbos e alguns outros hackers
+7:46.4 decidiram qual destas versões será incorporada à versão desenvolvida do Linux.
+7:51.1 E, é claro, a estrutura modular também se...
+8:00.6 Obrigado.
+8:02.9 Um grupo composto por torvos e alguns outros hackers decidiram qual dessas versões será incorporada à versão desenvolvida do Linux.
+8:11.1 E, é claro, a estrutura modular...
+8:13.9 também se desenvolve gradualmente.
+8:16.5 Contudo, o grupo do Torvalds não detém uma posição de autoridade permanente.
+8:21.1 O grupo mantém sua autoridade somente na medida em que sua escolha reflete as escolhas contempladas pela comunidade hacker.
+8:27.4 Caso a escolha do grupo se mostre...
+8:34.4 Caso a escolha do grupo se mostre medíocre, a comunidade hacker passa a desenvolver o
+8:38.4 projeto de acordo com sua própria orientação, ultrapassando os líderes originais.
+8:45.9 Para controlar o desenvolvimento contínuo do Linux, foram feitas publicações divididas em duas séries.
+8:51.0 Nas versões estáveis de uso seguro para qualquer usuário, o Y do número da versão XYZ é constante.
+8:58.8 Por exemplo, versão 1.0.0.
+9:01.7 Ao passo que, nas versões desenvolvidas destinadas a programadores,
+9:06.3 O valor de Y é o valor de Y da versão estável mais uma unidade.
+9:10.6 Por exemplo, a versão estável 1.0.0, desenvolvida mas ainda não testada, e a versão desenvolvida 1.1.0.
+9:19.9 O valor de x é incrementado somente quando a alteração substancial é implementada na versão.
+9:25.6 Quando da elaboração deste livro, a versão mais recente disponível é a de número 2.4.0.
+9:32.7 Surpreendentemente, esse modelo simplificado funcionou muito bem na administração do desenvolvimento Linux.
+9:39.0 No conhecido ensaio The Cathedral and the Bazaar, publicado originalmente na rede,
+9:45.4 Raymond definiu a diferença entre o modelo aberto do Linux e o modelo fechado.
+9:50.0 preferido pela maioria das empresas, comparando-os ao bazar e a catedral.
+9:55.2 Embora ele próprio seja um tecnólogo, Raymond chama atenção para o fato de que a verdadeira inovação do Unix não foi de cunho técnico.
+10:06.9 Embora ele próprio seja um tecnólogo, Raymond chama atenção para o fato de que a verdadeira inovação do Linux não foi de cunho técnico, mas sim social.
+10:15.8 haja vista a forma totalmente inovadora e completamente aberta em termos sociais,
+10:20.8 segundo a qual foi desenvolvido.
+10:22.8 Segundo sua própria definição, foi a mudança da catedral para o bazar.
+10:27.1 Vamos lá.
+10:31.7 Raymond define a catedral como um modelo no qual um indivíduo ou um grupo reduzido de pessoas
+10:37.2 Planeja tudo com antecipação e, então, realiza seus planos de acordo com suas possibilidades.
+10:43.6 O desenvolvimento é realizado a portas fechadas e apenas o resultado final é liberado.
+10:49.4 No modelo do Bazar, por outro lado, a idealização é aberta a todos e as ideias são entregues para que terceiros as testem desde o princípio.
+10:57.5 Amo muito simples.
+11:03.2 A multiplicidade de pontos de vista é importante.
+11:07.3 Quando ideias são disseminadas na sua etapa inicial,
+11:10.4 torna-se possível melhorá-las através de acréscimos e críticas de terceiro,
+11:14.6 ao passo que a Catedral é apresentada em sua forma final,
+11:17.3 e suas fundações não podem ser alteradas.
+11:20.4 No bazar, pode-se tentar abordar as indiferenças, e quando alguém tem uma ideia brilhante, os outros a adotam e a desenvolvem.
+11:30.9 Obrigado.
+11:33.6 De modo geral, esse modelo de fonte aberta pode ser descrito da seguinte forma.
+11:38.4 Tudo começa quando existe um problema ou objetivo que um indivíduo considere significativo.
+11:43.5 É possível que essa pessoa venha resolver o problema por si só.
+11:46.7 Solução 0.1.1, utilizando a numeração do Linux.
+11:50.9 No modelo aberto, o indivíduo que recebe a versão pode utilizar livremente, testá-la e desenvolvê-la.
+11:56.5 Isso só é possível se as informações que levaram a solução, a fonte, tiverem sido passadas junto com ela.
+12:03.0 No modelo da fonte aberta, a obtenção...
+12:11.5 O modelo da fonte aberta
+12:15.9 Vamos lá.
+12:19.2 No modelo de fonte aberta, a obtenção desses direitos gera duas obrigações.
+12:24.1 Esses mesmos direitos têm de ser transferidos quando a versão original da solução, ou sua versão desenvolvida.
+12:29.8 0.1.2 for compartilhada, e aqueles que contribuírem para ela deverão sempre receber os créditos
+12:36.5 quando uma das versões for compartilhada.
+12:40.2 Vamos lá.
+12:45.5 Tudo isso é um processo compartilhado, no qual os participantes se movimentam gradualmente, ou às vezes, através de saltos.
+12:55.0 Vamos lá.
+13:02.5 Tudo isso é um processo compartilhado, no qual os participantes se movimentam gradualmente, ou às vezes através de saltos.
+13:09.9 e ligações. A passagem, digamos, de uma versão 0.y.z para uma versão...
+13:15.8 1.y.z para versões mais avançadas.
+13:19.3 Na prática, é claro, os projetos seguem esse modelo idealizado em maior ou menor escala.
+13:30.0 A academia e o mosteiro.
+13:35.5 Outra metáfora possível para um modelo de fonte aberta é, novamente, a academia,
+13:40.4 a qual tal modelo assemelha-se ainda mais diretamente do que a catedral.
+13:45.0 O cientista também.
+13:51.6 Os cientistas também divulgam seu trabalho abertamente para que ele seja utilizado, testado e desenvolvido por terceiros.
+13:58.9 Suas pesquisas são baseadas na ideia de um processo aberto que se autocorrigem.
+14:03.9 Robert Merton também considerava essa ideia de autocorreção um marco.
+14:07.8 enfatizando-a como uma pedra angular da ética científica enquanto abertura.
+14:13.7 Ele a denominou de ceticismo organizado.
+14:17.5 Historicamente, é uma continuação da Sinusia da Academia de Platão,
+14:22.3 que também incluía a ideia de abordar a...
+14:31.4 E a dois minutos.
+14:36.4 Ele a denominou de ceticismo organizado.
+14:39.5 Historicamente, é uma continuação da Sinusia, da Academia de Platão.
+14:43.1 que também incluía a ideia de abordar a verdade através do diálogo crítico.
+14:47.2 A ética científica gera um modelo no qual as teorias são desenvol...
+14:53.6 Vamos lá.
+14:57.1 A ética científica gera um modelo no qual as teorias são desenvolvidas coletivamente,
+15:02.5 seus defeitos são percebidos e gradualmente eliminados por meio de críticas de toda a comunidade científica.
+15:08.7 É claro que os cientistas também elegeram esse modelo por motivos éticos, mas também porque ele demonstrou que é a forma mais bem sucedida de criar conhecimentos científicos.
+15:19.2 Toda a compreensão que temos da natureza baseia-se nesse modelo acadêmico ou científico.
+15:24.5 O motivo pelo qual o modelo original de ponte aberta dos hackers funciona...
+15:28.8 Tão efetivamente parece dever-se ao fato de que, além de os hackers o utilizarem para concretizar suas paixões e estarem motivados pelo mero reconhecimento,
+15:39.1 Tal modelo se ajusta a um modelo aberto acadêmico ideal, que, historicamente, é o mais bem adaptado para a criação de informações.
+15:46.7 Sob um ponto de vista mais abrangente,
+15:49.9 Vamos lá.
+15:55.0 Vamos lá.
+15:58.9 Sobre um ponto de vista mais abrangente, pode-se dizer que no modelo acadêmico o ponto de partida também é um problema, um objetivo no qual um indivíduo tem um interesse pessoal.
+16:09.3 Então, o indivíduo acha a sua solução particular, embora em muitos casos a mera consolidação do problema ou a sua proclamação por si só já seja interessante.
+16:19.0 Segundo a ética acadêmica, qualquer um pode utilizar, criticar e desenvolver essa solução.
+16:24.6 Mais importante que qualquer resultado final é a informação ou cadeia de argumentos subjacentes
+16:30.0 que produziu a solução.
+16:32.8 Não basta simplesmente publicar que i é igual a mc².
+16:38.1 Justificativas empíricas e teóricas também são necessárias.
+16:41.4 Contudo, a ética científica não envolve apenas direitos, ela também tem duas obrigações fundamentais.
+16:47.8 As fontes devem ser sempre mencionadas, o plágio é considerado repugnante sobre o ponto de vista da ética.
+16:54.2 E a nova solução não deve ser mantida em segredo, mas publicada novamente em benefício da comunidade científica.
+17:00.4 O cumprimento dessas duas obrigações não é exigido por lei, mas pelas poderosas sanções morais internas da comunidade científica.
+17:08.1 Seguindo esse modelo, as pesquisas normais da física, por exemplo,
+17:11.3 são alimentadas continuamente por novas informações, versões atualizadas.
+17:15.3 agregadas a descobertas anteriores, e após testar esses novos dados, a comunidade científica os adota como parte do corpo e seu conhecimento, versão estável.
+17:24.8 Raras vezes, porém, ocorre uma mudança de paradigma, para usar a expressão que o filósofo de ciências
+17:31.1 Thomas Kuh introduziu em seu livro A Estrutura das Revoluções Científicas.
+17:37.3 Sobre um ponto de vista mais abrangente, só houve três paradigmas da pesquisa na física, a física de Aristóteles,
+17:44.5 e Ptolomeu, a física newtoniana clássica e a física de Einstein e Heisenberg,
+17:51.1 baseada na teoria da relatividade na mecânica quântica.
+17:55.0 Vista sobre essas óticas, teorias atuais são versões 3.0.
+18:07.0 Vista sob essas óticas, as teorias atuais são versões 3.y.z.
+18:12.5 Muitos físicos já chamam a versão 4, que creem ser iminente, de teoria de tudo.
+18:17.7 Os hackers de computadores não antecipam a chegada da versão 4.0.0 com muita ansiedade.
+18:26.3 O oposto a esse modelo acadêmico aberto dos hackers pode ser dominado de modelo fechado, que não só permite o acesso a...
+18:38.4 Moda.
+18:43.9 O oposto a esse modelo acadêmico aberto dos hackers pode ser denominado de modelo fechado,
+18:49.0 que não só permite o acesso apenas restrito a informações,
+18:56.7 O oposto a esse modelo acadêmico aberto dos hackers pode ser denominado de modelo fechado.
+19:01.3 que não só permite acesso restrito às informações, mas que é também ditado.
+19:09.2 Obrigado.
+19:12.3 O oposto a esse modelo acadêmico aberto dos hackers pode ser denominado de modelo fechado,
+19:17.3 que não só permite o acesso apenas restrito às informações, mas que é também ditatorial.
+19:23.0 Numa empresa construída nos moldes do mosteiro
+19:26.3 É a autoridade que estabelece as metas e elege o grupo de pessoas que deverá implementá-las.
+19:31.4 Depois que o grupo tiver concluído a fase de testes, caberá aos outros aceitarem o resultado como se apresenta.
+19:38.7 Qualquer outro tipo de utilização é denominado uso não autorizado.
+19:42.6 É possível, mais uma vez, aplicar a metáfora do mosteiro, que é resumida de forma bastante apropriada pela regra monástica de São Basílio, o Grande, do século IV.
+19:53.8 Ninguém precisa preocupar-se com o método de administração do superior.
+19:58.5 O modelo fechado não permite iniciativa e crítica, atos que poderiam tornar uma atividade mais criativa e autocorretiva.
+20:07.2 Foi mencionado que os hackers opõem-se à hierarquia por razões éticas, uma vez que a hierarquia facilmente leva a casos em que os indivíduos passam por situações humilhantes.
+20:15.9 Também creem que a ausência de hierarquia é o método mais efetivo.
+20:19.8 Do ponto de vista de uma empresa tradicional, isso parece bastante insensato.
+20:24.2 Como é que essa estrutura poderia funcionar?
+20:26.7 Não seria aconselhável esboçar um organograma para os indivíduos que desenvolveram a rede e o Linux?
+20:32.7 É curioso notar que o mesmo pode ser dito em relação à ciência.
+20:36.3 Como é que Einstein chegou a E igual a MC ao quadrado?
+20:40.2 no meio do caos de grupos de cientistas que se organizaram sozinhos.
+20:44.7 Será que a ciência não deveria funcionar melhor com a hierarquia clara,
+20:48.8 encabeçada pelo CEO da ciência?
+20:51.0 com um chefe de divisão para cada disciplina?
+20:55.2 Tanto cientistas quanto hackers aprenderam na prática que a ausência de estruturas force
+20:59.6 é uma das razões que torna esse modelo tão poderoso.
+21:02.8 Os hackers e os cientistas só têm de concretizar suas paixões e trabalhar em grupo com os outros indivíduos com quem compartilham.
+21:13.1 Os hackers e os cientistas só tendem a concretizar suas paixões
+21:16.8 e trabalhar em grupo com outros indivíduos com quem as compartilham.
+21:20.5 Esse espírito difere claramente do espírito encontrado em empresas e governos.
+21:25.4 Nos órgãos do governo, a ideia de autoridade subsiste muito mais forte
+21:31.5 Vamos lá.
+21:34.8 Nos órgãos do governo, a ideia de autoridade subsiste muito mais forte que em empresas.
+21:40.7 Para os hackers, um método típico utilizado pelo governo para realizar intermináveis reuniões
+21:45.5 Organizar incontáveis comitês, minutar estratégias enfadonhas e etc.
+21:50.7 É, no mínimo, um sofrimento tão grande.
+21:53.2 quanto fazer propaganda para justificar uma ideia antes de começar a criá-la.
+21:58.0 Cientistas e hackers também irritados quando as universidades são transformadas em uma burocracia governamental.
+22:04.4 ou em um mosteiro.
+22:06.5 Entretanto, a relativa falta de estruturas não significa que elas mesmas não existam.
+22:11.5 A despeito do aparente caos, o hackeirismo não sobrevive num estado de anarquia, nem a ciência.
+22:17.5 Os projetos dos hackers e dos cientistas têm pessoas que os guiam, como Torvalds, cuja tarefa é a de ajudar a determinada direção.
+22:27.0 Tchau.
+22:35.2 Os projetos dos hackers e dos cientistas têm pessoas que os guiam.
+22:38.8 como Torvalds, cuja tarefa é a de ajudar a determinar a direção e dar suporte à criatividade dos outros.
+22:45.3 Além disso, tanto o modelo acadêmico quanto o modelo dos hackers têm uma estrutura especial.
+22:50.0 As pesquisas são abertas a qualquer indivíduo.
+22:52.4 Contudo, na prática, as contribuições que são incluídas em publicações científicas de renome
+22:57.3 são selecionadas por um grupo pequeno de árbitros.
+23:00.5 Ainda assim, esse modelo é projetado para garantir que os árbitros sejam escolhidos pela verdade e não o contrário.
+23:07.5 Similarmente ao que ocorre com o grupo de árbitros da academia.
+23:11.3 O grupo de árbitros dos hackers que trabalham na rede só mantém sua posição enquanto sua escolha corresponderá à escolha de toda a comunidade.
+23:22.0 Se o grupo de árbitros não conseguir fazê-lo, a comunidade os atrapassa e cria novos...
+23:30.8 Se o grupo de árbitros não conseguir fazê-lo, a comunidade os atrapassa e cria novos canais.
+23:35.6 Isso significa que, no fundo, o status de autoridade está aberto a qualquer pessoa e baseia-se em...
+23:43.9 Se o grupo de árbitros não conseguir fazê-lo, a comunidade os atrapassa e cria novos canais.
+23:49.1 Isso significa que, no fundo, o status de autoridade está aberto a qualquer pessoa e baseia-se exclusivamente em realizações.
+23:56.5 Ninguém consegue assumir o controle permanentemente, ninguém assume um cargo no qual o trabalho não possa ser revisto por um companheiro, como as criações de terceiros.
+24:09.3 O modelo de aprendizagem dos hackers.
+24:13.7 Vamos lá.
+24:17.5 Nem preciso dizer que a academia exerceu grande influência muito tempo antes que houvesse hackers de computadores.
+24:24.7 Por exemplo, a partir do século XIX, cada item de tecnologia industrial,
+24:29.6 eletricidade, telefone, televisão, etc.,
+24:33.2 não poderia ser concebido sem a teoria científica que a corroborasse.
+24:36.9 A última revolução industrial marcou a transição para uma sociedade que contava com os resultados científicos.
+24:43.2 Os hackers chamam a atenção para o fato de que, na era da informação,
+24:47.3 Mais importante que os resultados científicos é o modelo acadêmico aberto, que permite a obtenção desses resultados.
+24:54.4 Essa
+25:01.9 Essa visão é central.
+25:03.6 Na realidade, ela é tão importante que assim.
+25:10.0 Essa visão é central.
+25:11.8 Na realidade, ela é tão importante que a segunda grande razão para o processo pragmático do modelo dos hackers
+25:18.4 parece ser o fato de que o aprendizado dos hackers
+25:21.8 É modelado da mesma forma que o desenvolvimento de um novo software, que, na verdade, pode ser visto como a fronteira do seu aprendizado coletivo.
+25:29.8 Assim, seu modelo de aprendizado tem a mesma força do modelo de desenvolvimento.
+25:34.5 O processo típico de aprendizagem dos hackers começa quando um problema interessante é estabelecido.
+25:39.5 O hacker, então, se lança em busca da possível solução utilizando para tanto diversas fontes e, depois, submete seu resultado a exaustivos testes.
+25:49.7 Aprender cada vez mais.
+25:55.1 aprender cada vez mais sobre determinado assunto
+25:58.0 torna-se uma obsessão para o hacker.
+26:00.0 A princípio, Linus Torvalds,
+26:02.0 o autodidata, aprendeu a programar
+26:04.2 computadores no computador herdado
+26:06.0 do seu avô.
+26:06.8 Ele criava problemas para si mesmo e descobria...
+26:10.2 do que ele precisava para resolvê-los.
+26:12.6 Muitos hackers aprenderam a programar dessa maneira...
+26:16.2 informal, perseguindo suas próprias paixões.
+26:19.7 A capacidade que muitas crianças possuem de aprender problemas intricados de programação
+26:24.6 demonstra a importância da paixão no processo de aprendizagem.
+26:28.5 Em contraposição ao ritmo lento,
+26:31.0 a quem seus contemporâneos são submetidos em escolas tradicionais.
+26:36.0 Posteriormente, o sistema operacional de Torvalds foi gerado a partir das explorações no processador do PC que ele comprou em 1991.
+26:44.8 Exatamente como um hacker, experiência simples como um problema...
+26:54.3 Exatamente como um hacker, experiência simples como um programa que tinha acabado de testar os aspectos do programador escrevendo A ou B aos poucos.
+27:03.2 foi se transformando no projeto de um programa para leitura de News Group na rede
+27:08.1 e, depois, da ambiciosa ideia de todo um sistema operacional.
+27:12.5 Mas, embora Torvo seja um programador autodidata no sentido de que ele adquiriu seus conhecimentos básicos sem ter tido aulas do assunto,
+27:20.9 Ele não aprendeu tudo sozinho.
+27:23.0 Para se familiarizar com sistemas operacionais, por exemplo, ele estudou os códigos fontes do sistema Minix.
+27:29.0 de Tannenbaum, bem como várias outras fontes de informação fornecidas pela comunidade de hackers.
+27:34.4 Desde o começo, numa atitude típica de um hacker,
+27:38.2 Ele nunca pensou duas vezes antes de pedir ajuda em relação a assuntos nos quais seus conhecimentos ainda eram limitados.
+27:47.2 Obrigado.
+27:52.0 Um aspecto bem característico do modelo de aprendizagem dos hackers reside no fato de que o conhecimento de um hacker ensina a outro.
+28:02.2 Tchau, tchau.
+28:10.5 Um aspecto bem característico do modelo de aprendizagem dos hackers reside no fato de que o conhecimento de um hacker ensina a outro.
+28:17.5 Quando um hacker estuda o código fonte de um programa, não é raro esse hacker desenvolver ainda mais esse código e, dessa forma, outras pessoas podem aprender com seu trabalho.
+28:27.0 Quando um hacker verifica fontes de informação na rede, ele muitas vezes agrega informações úteis a partir de suas próprias experiências.
+28:34.5 Forma-se uma discussão contínua, crítica e crescente em relação a diversos problemas.
+28:40.2 O mérito de participar dessas discussões é simplesmente adquirir reconhecimento.
+28:46.1 O modelo aberto de aprendizagem dos hackers pode ser denominado de academia da rede.
+28:51.6 Esse ambiente de aprendizagem, que está em um processo contínuo de evolução, foi criado pelos próprios aprendizes e possui muitas vantagens.
+28:59.5 No mundo dos hackers, os professores ou aqueles indivíduos que montam as fontes de informação
+29:04.2 são muitas vezes aqueles indivíduos que acabaram de aprender algo.
+29:07.9 Isso é vantajoso, pois, muitas vezes, alguém que acabou de estudar determinado assunto
+29:12.5 está mais apto a ensiná-lo do que um perito.
+29:15.3 Para que um assunto em estudo já não é tão novo assim e que de certo já...
+29:27.2 Isso é vantajoso, pois, muitas vezes, alguém que acabou de estudar determinado assunto está mais apto a ensiná-lo do que um perito.
+29:34.7 para que um assunto em estudo já não é tão novo assim
+29:37.8 e que de certo já não tem mais aquele feeling de como os novatos pensam.
+29:42.2 Para um perito, colocar-se no lugar de um aprendiz frequentemente é criar níveis de simplificação a que ele resiste por motivos intelectuais.
+29:49.8 Além disso, em muitos casos, pode ocorrer de um perito não achar necessariamente atraente a ideia de ensinar matérias básicas.
+29:56.7 É o passo que um aluno novo talvez ache a experiência bastante compensadora.
+30:01.2 já que ele não terá a obrigação de assumir a posição de instrutor e, geralmente, não tem muitas oportunidades de utilizar seus talentos.
+30:08.3 devido a sua própria natureza.
+30:10.0 O processo de ensino também requer uma análise abrangente do assunto.
+30:14.1 Se o indivíduo está realmente apto a ensinar,
+30:16.5 então a matéria deve ser bastante clara para ele.
+30:18.9 Enquanto...
+30:22.6 Enquanto preparo o material, é preciso atentar para possíveis perguntas e oposições.
+30:28.9 Mais uma vez, esse modelo dos hackers se assemelha à Academia de Platão, na qual os alunos não eram vistos como a meta dos ensinamentos, mas sim como companheiros na aprendizagem.
+30:39.8 Sinete.
+30:46.4 Mais uma vez, esse modelo dos hackers se assemelha à Academia de Platão.
+30:50.8 na qual os alunos não eram vistos como a meta dos ensinamentos,
+30:54.0 mas sim como companheiros na aprendizagem.
+30:57.0 Cineteses.
+30:57.9 Sob a ótica da academia, o objetivo central de ensino era fortalecer a capacidade dos alunos de fazer perguntas, desenvolver linhas de raciocínio e fazer críticas.
+31:07.8 Consequentemente, o professor é chamado metama...
+31:15.7 Consequentemente, o professor era chamado metaforicamente de parteiro, alcoviteiro e mestre de cerimônias de banquetes.
+31:24.2 Os professores não competirem a tarefa de incutir conhecimento na cabeça dos alunos, mas sim auxiliar.
+31:33.2 Tchau.
+31:37.9 Aos professores, não competir a tarefa de incutir conhecimentos na cabeça dos alunos,
+31:42.6 mas sim auxiliá-los a dar vida às suas próprias ideias.
+31:48.3 Na comunidade dos hackers, os peritos se veem como alunos que agem como pragas, parteiros e simposiastes perante outros...
+31:59.0 Vamos lá.
+32:03.3 Na comunidade dos hackers, os peritos se veem como alunos que agem como pragas, parteiros e simpotiardes perante outras pessoas graças a...
+32:12.3 a seu profundo conhecimento.
+32:23.3 Academia da Rede
+32:30.0 O preceito da academia original e o modelo dos hackers
+32:34.0 Resumido pelas ideias de Platão, de que ninguém deve aprender na condição de escravo,
+32:39.0 é totalmente diferente do modelo do mosteiro.
+32:41.7 Escola, cujo espírito foi resumido pela regra monástica de São Beneditino.
+32:48.0 Cabe ao mestre falar e ensinar e ao discípulo ficar em silêncio e escutar.
+32:52.8 A ironia dessas palavras é que a academia tende a modelar sua estrutura de aprendizagem
+32:57.2 no modelo monástico de dar e receber.
+33:00.5 Ironia é esta que se acentua quando se verifica que a academia começou a construir...
+33:05.8 uma universidade virtual, resultando numa escola computadorizada.
+33:11.1 Supunha-se que a revolução científica do século XVII
+33:16.3 Tchau.
+33:21.0 Supunha-se que a revolução científica do século XVII
+33:24.0 seria equivalente ao abandono da escola e sua substituição pela ciência.
+33:28.5 que continuaria em busca de conhecimento.
+33:31.8 Entretanto, a universidade preservou o modelo de ensino das escolas e sua hierarquia,
+33:36.2 seguindo seu próprio vocabulário.
+33:38.0 Reitor, por exemplo, significava originalmente encarregado de um mosteiro.
+33:43.6 A revolução científica ocorreu há 400 anos, mas ainda não está bem consolidada em nossas universidades como base para o aprendizado baseado em pesquisas.
+33:54.9 Parece insólito que os métodos de ensino das escolas possam ser capazes de produzir indivíduos modernos capazes de pensar de forma independente e de criar novas formas de conhecimento.
+34:05.9 O significado maior do modelo de aprendizado dos hackers faz lembrar do potencial contido na ideia original
+34:11.5 de considerar o desenvolvimento acadêmico e o modelo de aprendizado dos hackers idênticos.
+34:17.4 Essa ideia também poderia ser utilizada para criar uma academia virtual generalizada,
+34:22.2 na qual todo material de estudo poderia ser livremente utilizado, criticado e desenvolvido por todos.
+34:29.2 Tchau, tchau.
+34:33.2 Se inscreva no canal.
+34:41.9 Parece insólito que os métodos de ensino das escolas
+34:45.6 possam ser capazes de produzir indivíduos modernos capazes de pensar de forma independente
+34:50.1 e de criar novas formas de conhecimento.
+34:53.7 O significado maior do modelo de aprendizado dos hackers faz lembrar do potencial contido na ideia original de considerar o desenvolvimento acadêmico e o modelo de aprendizado dos hackers idênticos.
+35:05.1 Essa ideia também poderia ser utilizada para criar uma academia virtual generalizada,
+35:09.2 na qual todo material de estudo poderia ser livremente utilizado, criticado e desenvolvido por todos.
+35:15.4 aperfeiçoando o material existente em novas direções.
+35:18.9 O trabalho em grupo poderia dar mais subsídios para o estudo dos assuntos em voga.
+35:23.8 Os membros do grupo de trabalho seriam movidos por suas paixões por vários assuntos e pelo mero reconhecimento de suas contribuições.
+35:31.6 É lógico que a expansão e o desenvolvimento contínuo desse material, bem como sua discussão e exame,
+35:37.5 seria também a única forma que a academia virtual teria de dar crédito aos estudos e...
+35:42.3 Fazer juiz a esse espírito.
+35:44.2 Os créditos deveriam ir para aqueles que comprovam seu valor perante toda a comunidade.
+35:49.2 A leitura do material à moda dos hackers, visando a criticá-lo e aperfeiçoá-lo, ou seja,
+35:57.0 Com vistas a realizar algo e buscar motivação, conduz muito mais ao aprendizado do que simplesmente ler.
+36:04.4 A academia virtual segue o modelo dos hackers ao estabelecer uma importante ligação entre o estudante e o princípio.
+36:12.4 A academia virtual segue o modelo dos hackers ao estabelecer uma importante ligação entre o estudante principiante e o pesquisador mais avançado da matéria.
+36:22.0 Ao tornarem-se pesquisadores desde o começo,
+36:24.2 discutindo assuntos com outros pesquisadores e, posteriormente, estudando diretamente as publicações em suas áreas,
+36:30.7 os alunos estariam aprendendo.
+36:35.8 Na academia virtual, cada evento de aprendizagem
+36:39.5 Caminharia no sentido de enriquecer o aprendizado de todos os outros aprendizes.
+36:44.8 Sozinho ou na companhia de outros, o aprendiz acrescentaria sua colaboração ao material compartilhado.
+36:50.4 Esse modelo difere do atual, no qual o aluno começa, passa por testes isoladamente e nunca chega a aproveitar os pontos de vista de terceiros.
+37:00.0 E o que é ainda pior, o examinador praticamente descarta todos os pontos de vista individuais.
+37:06.8 Esse tipo de comportamento é tão absurdo quanto seria, por exemplo, se toda uma geração de pesquisadores resolvesse jogar fora
+37:14.2 Todos os resultados obtidos.
+37:16.1 Ah, então E é igual a MC ao quadrado?
+37:19.5 E daí? Lixo.
+37:20.9 Deixar que a próxima geração tentasse por sua conta.
+37:24.1 Nem preciso dizer que a implementação de ideia com uma academia virtual constitui um grande desafio,
+37:29.8 uma vez que se faz necessária uma estrutura de criação coletiva de material para o aprendizado.
+37:34.7 Numa situação em que os materiais de estudo são criados, desenvolvidos e disseminados em novas direções, são criadas versões concorrentes.
+37:42.7 É sempre assim com os hackers e com as áreas de pesquisa.
+37:46.6 Os hackers solucionam problemas desenvolvendo os chamados sistemas concorrentes.
+37:50.8 que ajuda a verificar como as versões concorrentes diferem das versões existentes umas das outras.
+37:56.4 Falando em um nível mais teórico, é possível resolver o problema através de árbitros, com a ajuda de versões concorrentes de sistemas.
+38:03.4 Um grupo de árbitros auto-organizados pode tomar decisões entre versões concorrentes e combinar ideias, se necessário.
+38:13.5 Depois que os hackers lembraram o significado do modelo acadêmico, seria estranho continuar a aplicar o método de fornecer resultados àqueles que estão aprendendo.
+38:21.8 sem fazer com que os mesmos busquem as raízes do conhecimento através do modelo acadêmico.
+38:26.9 o qual se baseia num processo coletivo de apresentação de problemas,
+38:30.5 questionamento dos mesmos e a exploração das possíveis soluções.
+38:34.0 Um processo comandado pela paixão e pelo reconhecimento de contribuições valiosas em termos sociais,
+38:39.3 o ponto central do modelo acadêmico, não são...
+38:48.8 Depois que os hackers relembraram
+38:52.8 Vamos lá, vamos lá.
+39:02.5 Depois que os hackers relembraram o significado do modelo acadêmico,
+39:06.1 seria estranho continuar a aplicar o método de fornecer resultados àqueles que estão aprendendo.
+39:11.4 sem fazer com que os mesmos busquem as raízes do conhecimento através do modelo acadêmico.
+39:16.3 o qual se baseia no processo coletivo de apresentação de problemas,
+39:19.8 questionamento dos mesmos e exploração das possíveis soluções.
+39:23.5 um processo comandado pela paixão e pelo reconhecimento de contribuições valiosas em termos sociais.
+39:29.0 O ponto central do modelo acadêmico não são as contribuições individuais, mas as do modelo acadêmico em si.
+39:38.6 o modelo social.
+39:42.8 É óbvio que o fato de...
+39:47.8 É óbvio que o fato de esta aplicação mais ampla ser considerada inerente ao modelo dos hackers
+39:53.5 não significa que devemos esperar que os governos ou instituições as implementem.
+39:58.2 Um aspecto de suma importância no hackerismo é que a mesma procura tem sempre em mente
+40:04.3 que resultados de grandes proporções podem ser obtidos pela cooperação direta das pessoas.
+40:09.7 E a única coisa que limita os resultados é a nossa imaginação.
+40:12.9 O modelo aberto dos hackers, por exemplo, poderia ser transformado em um modelo social,
+40:17.2 que pode ser batizado de modelo de fonte aberta, através do qual seria anunciado.
+40:22.2 Tenho uma ideia, posso contribuir com o X para implementá-la.
+40:25.7 Espero adesões.
+40:27.0 Embora essa ideia de modelo aberto também envolva ação física,
+40:30.2 A rede poderia ser utilizada como modelo efetivo para reunir fosters e, posteriormente, disseminar e explorar ainda mais essa ideia.
+40:38.2 Eu poderia, por exemplo, anunciar na rede que estou disposto a, ocasionalmente, ajudar pessoas idosas a cuidar de suas coisas.
+40:46.1 Posso anunciar que permitam que crianças venham brincar na nossa casa depois da aula.
+40:50.2 Ou que eu poderia levar o cachorro dos vizinhos para passear durante a semana.
+40:53.8 Talvez esse modelo se mostrasse...
+40:55.3 mais eficaz se fosse imposta a condição de que a pessoa que tivesse recebido a ajuda
+41:00.0 deveria igualmente se comprometer a ajudar outra pessoa.
+41:03.0 A rede poderia ser.
+41:07.2 A rede pode ser utilizada como meio para organizar recursos locais.
+41:11.7 Aos poucos, outras pessoas irão aderir à ideia, realizar grandes feitos de cunho social e irão gerar ideias ainda maiores.
+41:19.2 ocorreria um processo de autoalimentação, como no modelo dos hackers de computadores.
+41:24.3 Vimos que o modelo dos hackers pode criar grandes resultados no ciberespaço, sem que os governos da empresa interfiram.
+41:31.2 Resta saber quais serão as grandes realizações alcançadas com a cooperação direta das pessoas.
+41:42.0 Fim do capítulo 4

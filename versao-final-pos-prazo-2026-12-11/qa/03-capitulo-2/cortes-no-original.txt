@@ -1,0 +1,103 @@
+Cortes aplicados no áudio original (capitulo02-novaleitura.m4a, 50:53.3, gravado 09/12/2026) -> final 34:39.1
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo, beam 5) e numa varredura do áudio final em janelas de 3 s (pipeline/win.py), que achou
+2 falsos inícios que a primeira passada escondia (1:24 e 47:57 do original). Ponto de corte: mínimo de energia entre
+o fim de uma palavra e o início da seguinte. Cada emenda de erro conferida transcrevendo 5 s antes e depois.
+Conferência só por transcrição e sinal (energia), sem audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   0:06.5 -> 0:13.2  "Tempo é dinheiro?" (título lido 2 vezes; mantida a 2ª)
+   1:00.1 -> 1:10.3  "Em seu famoso trabalho, Weber chama a atenção..." (1ª leitura)
+   1:23.7 -> 1:28.5  "Cita o slogan de Benja..." (falso início)
+   1:37.5 -> 1:50.1  "Quando refletimos sobre a reação predominante" ("reação" lido errado)
+   2:34.2 -> 2:50.8  "Um bom indicador cultural de como o tempo é usado / ...é um assunto cada vez mais popular" (2 tentativas)
+   2:58.0 -> 3:09.9  "A música de fundo..." (2 falsos inícios)
+   3:43.1 -> 3:57.2  "Em ambos os casos... Sol em Nova York e vinte e..." (1ª leitura)
+   4:11.3 -> 4:27.4  "Em A Era da Informação, Castells demonstrou... economia informação" (1ª leitura)
+   5:03.3 -> 5:10.1  "Os produtos dos retardatários ficam obsoletos." (1ª leitura)
+   5:50.9 -> 6:11.0  "Jim Clark, fundador... a oportunidade que a web..." (1ª leitura)
+   6:39.8 -> 6:44.8  "De acordo com a Lei de Moore..." (falso início)
+   6:53.3 -> 7:02.6  "Em muitos..." (falso início)
+   7:09.2 -> 7:25.7  "A lei de Moore e os 18 meses que..." + 2ª tentativa até "cabros de"
+   8:10.9 -> 8:29.1  "A compressão do tempo chegou a tal ponto..." (1ª leitura)
+   9:00.1 -> 9:20.4  "No mundo da velocidade... conhecidas por..." (1ª leitura)
+  10:03.2 -> 10:15.2 "Empresas.com concentram-se... formam um grupo... junto com..." (1ª leitura)
+  10:24.3 -> 10:29.8 "Adquiri todos até." (falso início)
+  10:55.7 -> 11:00.4 "As pessoas são empregadas de forma..." (falso início)
+  11:09.5 -> 11:46.1 "O modelo virtual... congênito" + 2ª leitura + "...congito" (3 tentativas)
+  12:05.9 -> 12:20.9 "Em segundo lugar... após o artigo..." (1ª leitura)
+  12:52.1 -> 13:55.7 "Após a mudança, é possível..." (4 tentativas; mantida a 5ª)
+  14:36.8 -> 15:04.1 "Depois que o processo é otimizado..." (3 tentativas, "ocorre em ordem. E aí")
+  18:00.5 -> 18:22.8 "Uma outra forma de passar tempo... da sua melhor forma." (1ª leitura)
+  18:38.0 -> 19:20.7 "Numa vida otimizada... Ginástica, das 5h45 às 6h30" (1ª leitura) + pausa
+  21:02.2 -> 21:06.1 "Rothschild não examina essa mudança." (1ª leitura)
+  21:45.0 -> 21:53.2 "As famílias não criam... para sintonizar." (1ª leitura)
+  22:02.3 -> 22:30.5 "O sarcasmo de Rothschild..." + "Depois do jantar" x2 + "Os sarcálogos" x2 + "os sarcasmos"
+  23:55.3 -> 24:11.4 "Essa qualidade do tempo é definida claramente em termos de comércio" + 2ª tentativa
+  25:54.8 -> 26:00.1 "Weber descreve como, na ética do protetan..." (falso início)
+  27:14.3 -> 27:23.5 "De fato, o posicionamento é predominantemente" + "o posicionamento predominante" (2 tentativas)
+  28:03.5 -> 28:40.2 "a tecnologia wireless" x2 (falsos inícios) + pausa longa antes
+  30:00.6 -> 31:16.5 "Numa propaganda de 1910..." (3 leituras; a 3ª com "Deixo que elas..."; mantida a 4ª)
+  31:46.0 -> 31:51.7 "Desde que a lista..." (falso início)
+  33:21.3 -> 33:26.8 "Tanto a mente." (falso início)
+  34:18.4 -> 35:01.2 "Um hacker pode se encontrar com seus amigos..." (4 tentativas; mantida a 5ª)
+  35:51.3 -> 35:56.0 "Quando o hacker atinge o ideal," (falso início)
+  36:14.4 -> 36:26.9 "Platão definiu... um indivíduo" + "Platão." (falsos inícios)
+  37:01.1 -> 37:09.5 "Associava-se à falta de controle... cativeira" (1ª leitura)
+  37:16.2 -> 37:21.6 "Na época que eu..." (falso início)
+  37:31.3 -> 38:25.9 "No livro Montaillou..." (4 tentativas do título/datas; mantida a 5ª)
+  38:49.5 -> 38:54.6 "ao falar disso utiliza..." (falso início)
+  39:51.9 -> 39:55.5 "E Arnaud Sicre indica..." (falso início)
+  41:19.5 -> 41:30.6 "As regras do..." + "As regras dos beneditinos... que o padre..." (2 tentativas)
+  41:44.6 -> 41:48.4 "Matina." (falso início de "Matinas")
+  42:24.1 -> 42:30.4 "É preciso tomar todas as precauções..." (1ª leitura)
+  42:48.9 -> 43:26.6 "A única exceção... Hora da confusão" (2 leituras; mantida a 3ª)
+  44:37.1 -> 44:54.1 "Segundo a orientação predominante também" + 3 tentativas
+  46:14.0 -> 46:24.0 "Erroneamente... a criança também é meu amigo... não é varrer a..." (1ª leitura)
+  47:45.7 -> 47:51.1 "Essa resposta pode ser..." (falso início)
+  47:57.0 -> 48:00.7 "A mensagem pragm..." (falso início)
+  48:26.1 -> 48:42.7 "claro que uma condição importante na realização... de forma que algum tempo..." (1ª leitura)
+  49:13.5 -> 49:31.5 "Presume-se que há apenas algumas pessoas... não tem maturidade" + "Presume-se que apenas"
+
+Pausas longas encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa). Nas pausas o Whisper inventa
+"Vamos lá.", "Obrigado.", "Tchau." e "E aí": não há fala nelas, só silêncio ou ruído baixo.
+   2:24.6 -> 2:27.3  pausa (4.7s -> 2.0s)
+   9:40.2 -> 9:41.6  pausa (3.4s -> 2.0s)
+  14:16.7 -> 14:20.7 pausa (6.1s -> 2.0s)
+  15:46.4 -> 15:49.0 pausa+ruido (4.6s -> 2.0s)
+  16:17.9 -> 16:23.8 pausa+ruido (7.8s -> 2.0s)
+  16:28.3 -> 16:33.1 pausa+ruido (6.8s -> 2.0s)
+  17:35.3 -> 17:38.0 pausa (4.7s -> 2.0s)
+  20:46.2 -> 20:49.8 pausa+ruido (4.9s -> 1.4s)
+  22:49.0 -> 22:49.8 pausa (2.8s -> 2.0s)
+  25:02.0 -> 25:04.4 pausa+ruido (4.5s -> 2.0s)
+  25:08.0 -> 25:09.6 pausa+ruido (3.3s -> 1.8s)
+  26:23.2 -> 26:38.8 pausa+ruido (17.0s -> 1.4s)
+  27:05.1 -> 27:07.8 pausa+ruido (4.1s -> 1.4s)
+  29:37.8 -> 29:40.9 pausa (5.0s -> 2.0s)
+  32:45.5 -> 32:49.5 pausa+ruido (5.4s -> 1.4s)
+  32:53.5 -> 33:07.8 pausa+ruido (16.4s -> 2.0s)
+  33:53.3 -> 33:56.8 pausa+ruido (5.5s -> 2.0s)
+  39:20.5 -> 39:23.3 pausa+ruido (4.2s -> 1.4s)
+  40:13.6 -> 40:15.1 pausa (3.6s -> 2.0s)
+  42:41.5 -> 42:43.0 pausa (3.5s -> 2.0s)
+  43:40.2 -> 43:41.8 pausa (3.6s -> 2.0s)
+  45:26.6 -> 45:27.2 pausa (2.6s -> 2.0s)
+  46:54.6 -> 46:57.0 pausa (4.4s -> 2.0s)
+  50:44.9 -> 50:45.5 pausa (2.6s -> 2.0s)
+
+Início e fim do arquivo:
+   0:00.0 -> 0:03.2  ruído antes de "Capítulo 2"
+  50:49.2 -> fim     "Obrigado"/ruído após "Fim do capítulo 2"
+
+Total: 52 trechos de erro cortados, 24 pausas encurtadas, 1 corte no início e 1 no final.
+
+Pontos duvidosos MANTIDOS (sem versão limpa para trocar; conferir ouvindo):
+  0:35.6 orig / 0:25.6 final  "geralmente Tor... Torvalds trabalhava" (possível gaguejo curto no nome; corte no meio da palavra seria arriscado)
+  39:24 orig / 25:35 final  "Le Roy... Le Roy Ladurie escreve" (o Whisper ouve o sobrenome repetido; pode ser só a pronúncia)
+  0:47 orig / 0:37 final  "ou fazer algum... outra coisa" (hesitação de 0,1 s; soa como leitura contínua no sinal)
+
+Ruído de fundo (piso por minuto do arquivo final, percentil 5): -52 a -54 dBFS na maior parte; -39 a -45 dBFS nos
+primeiros 4 min do final e -44 a -34 dBFS de 31:00 a 34:39 do final (48:00-50:53 do original). Esses dois trechos têm
+chiado/zumbido bem mais alto que o resto (o ganho de ~10 dB para chegar a -19 LUFS também sobe o ruído). Não foi aplicada
+redução de ruído, como no capítulo 1.

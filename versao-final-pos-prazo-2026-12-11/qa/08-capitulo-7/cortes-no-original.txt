@@ -1,0 +1,88 @@
+Cortes aplicados no áudio original (capitulo07-refeito.m4a, 31:02.7, gravado 11/12/2026) -> final 22:20.0
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo, beam 5), conferidos em janelas de 3 s no original, e numa varredura do áudio final inteiro
+em janelas de 3 s. A revisão da transcrição final achou 1 falso início a mais (orig. 28:06, "do ponto de vista de um ativo"), já cortado;
+depois disso a varredura não achou releitura restante.
+Ponto de corte: mínimo de energia entre o fim de uma palavra e o início da seguinte. Cada emenda de erro conferida transcrevendo 5 s antes e depois (qa/emendas-5s.txt).
+Conferência só por transcrição e sinal (energia), SEM audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   0:34.3 -> 1:08.2  "Podemos agora resumir os sete valores da ética dos hackers..." lido 3x; fica a 3ª
+   2:01.7 -> 2:13.6  "Os hackers não organizam sua vida... continuamente otimizados, mas" interrompido e relido
+   2:38.3 -> 3:00.2  "Na ética do dinheiro dos hackers, discutido no ca..." interrompido e relido
+   3:38.8 -> 3:58.7  "Embora grande parte do desenvolvimento tecnológico..." lido 3x (1 falso início); fica a 3ª
+   4:11.6 -> 4:28.5  "incluindo símbolos de nosso tempo... não existiriam sem hackers..." relido
+   4:37.8 -> 4:46.5  "Como vimos, um terceiro crucial aspecto... em relação a re..." relido
+   5:13.4 -> 5:40.4  "Cuidar significa aqui a preocupação com o próximo..." lido 3x; fica a 3ª
+   5:54.2 -> 5:59.1  "Isso inclui o objetivo de levar todos os pa..." relido
+   6:15.5 -> 6:20.4  "Esses ainda são os desafios..." relido
+   6:46.8 -> 6:58.1  "Tal nível apareceu ao longo de todo este livro..." lido 2x; fica a 2ª
+   7:45.6 -> 7:52.2  "Nossa... se..." falso início antes de "Na sua atitude"
+   9:04.2 -> 9:12.5  "Na era do pré-protestantismo, Santo Agostinho ocu..." relido
+   9:57.1 -> 10:46.6 "Considerando o trabalho como um valor intrínseco... Milton indaga..." lido 2x com tropeço ("Milton e Daga"); fica a 2ª
+  10:58.2 -> 11:08.7 "Em Paraíso Perdido, épico protestante do século XVII, Milton indaga-se..." relido
+  11:31.5 -> 11:44.0 "Não é..." falso início de "Na evolução da ética do protestantismo"
+  12:19.5 -> 12:29.0 "O trabalho oferece uma resposta. O significado da vida é soldar..." interrompido e relido
+  12:42.0 -> 13:03.5 "Quando você está trabalhando, ninguém precisa acordar..." + "Quantos?" relido
+  14:52.7 -> 15:02.1 "Primeiro. Abertura da reunião. Deus abriu a reunião e deu boa..." interrompido e relido
+  15:53.5 -> 16:12.4 "Quarto, outros assuntos. Ficou decidido trocar os bolinhos por rosquinhas..." lido 3x; fica a 3ª
+  18:12.0 -> 18:23.2 "Segundo, criação da luz" lido 2x; fica a 2ª
+  19:19.3 -> 19:47.3 "O Criador do mundo, doravante Deus, e as demais partes... concordaram nesses dias" lido 3x; fica a 3ª
+  20:14.1 -> 20:24.0 "Arrependimento e penitência devem ser concluídos no prazo acordado. A duração da vida de cá..." relido
+  20:29.8 -> 20:38.2 "Segundo. Deus concede aos seres humanos a graça composta." relido
+  22:03.2 -> 22:16.3 "Deus reserva-se o direito de torturá-los... por toda..." relido
+  22:38.9 -> 22:43.0 "Quais querem..." falso início de "Quaisquer conflitos"
+  25:01.6 -> 25:17.1 "O resultado dessa atitude pode ser observado... primeiro milênio e meio" relido
+  26:36.2 -> 27:00.4 "Hackers querem fazer algo significativo... aquele em que..." + "Ao mesmo tempo que evitam fazer..." interrompidos e relidos
+  27:03.8 -> 27:16.2 "ao mesmo tempo que evitam atividades... quanto aquele..." interrompido e relido; fica a última leitura a partir de "ao mesmo tempo"
+  28:06.7 -> 28:11.8 "do ponto de vista de um ativo" falso início de "Do ponto de vista de uma vida significativa"
+  30:08.5 -> 30:12.5 "E elas..." falso início de "E ele fica tão entusiasmado"
+
+Pausas longas encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa). Nas pausas o Whisper inventa
+"Vamos lá.", "Obrigado.", "Tchau.", "Amém.", "Aleluia." e "E aí": não há fala nelas, só silêncio ou ruído baixo.
+   0:10.8 -> 0:13.0  pausa+ruido (2.9s -> 0.7s)
+   0:16.7 -> 0:18.3  pausa+ruido (3.0s -> 1.4s)
+   1:23.2 -> 1:24.5  pausa+ruido (3.1s -> 1.7s)
+   8:32.9 -> 8:37.2  pausa (6.3s -> 2.0s)
+  13:10.9 -> 13:15.5 pausa+ruido (6.6s -> 2.0s)
+  14:15.8 -> 14:22.2 pausa+ruido (8.4s -> 2.0s)
+  15:11.5 -> 15:15.4 pausa (5.9s -> 2.0s)
+  16:40.5 -> 16:51.8 pausa+ruido (13.3s -> 2.0s)
+  17:42.5 -> 17:44.8 pausa+ruido (3.0s -> 0.7s)
+  18:06.1 -> 18:08.2 pausa (4.1s -> 2.0s)
+  18:42.4 -> 18:43.2 pausa (2.7s -> 2.0s)
+  18:47.5 -> 18:48.9 pausa (3.4s -> 2.0s)
+  19:00.4 -> 19:01.6 pausa (3.2s -> 2.0s)
+  19:14.7 -> 19:17.3 pausa+ruido (3.9s -> 1.2s)
+  20:51.1 -> 20:52.3 pausa (3.2s -> 2.0s)
+  21:14.2 -> 21:16.4 pausa+ruido (3.6s -> 1.4s)
+  22:28.5 -> 22:31.4 pausa (4.9s -> 2.0s)
+  22:59.6 -> 23:00.1 pausa (2.5s -> 2.0s)
+  23:11.3 -> 23:16.1 pausa+ruido (5.7s -> 0.8s)
+  24:07.8 -> 24:12.3 pausa+ruido (5.2s -> 0.7s)
+  24:18.7 -> 24:20.7 pausa+ruido (2.7s -> 0.7s)
+  25:50.4 -> 25:52.4 pausa+ruido (3.3s -> 1.4s)
+  25:56.7 -> 25:57.7 pausa (3.0s -> 2.0s)
+  26:27.5 -> 26:28.9 pausa (3.4s -> 2.0s)
+  27:55.0 -> 27:56.5 pausa+ruido (3.3s -> 1.7s)
+  29:23.2 -> 29:23.9 pausa (2.7s -> 2.0s)
+  30:51.9 -> 30:54.2 pausa (4.2s -> 2.0s)
+
+Início e fim do arquivo:
+   0:00.0 -> 0:01.5  silêncio antes de "Conclusão"
+  30:58.3 -> fim     silêncio/ruído após "Fim do capítulo 7"
+
+Total: 30 trechos de erro cortados, 27 pausas encurtadas, 1 corte no início (silêncio) e 1 no final.
+
+Pontos duvidosos para ouvir (tempos do ÁUDIO FINAL, m:ss). Conferência só por transcrição e sinal, sem audição:
+  2:37  emenda "uma parte significativa dele, | incluindo símbolos de nosso tempo": a frase da 1ª leitura foi mantida até "dele" e emendada na releitura que começa em "Incluindo"; conferir se a entonação ficou natural.
+  4:33  "Deus ex machina, or The True Computerist" lido como "Orte Trich Compuixas" (pronúncia, não é releitura; mantido).
+  4:58  emenda depois de "quando criou o mundo": cortado um "Nossa... se..." murmurado antes de "Na sua atitude".
+  8:28  "Da mesma forma, como vive-se, porque esta é a única alternativa": o "como" pode ser um tropeço; mantido (é curto e não há releitura).
+ 10:39  "Quarto, outros assuntos... rosquinhas... bem recebidas" foi lido 3x; ficou a 3ª. Conferir se o "Quarto" não ficou cortado no começo.
+ 12:23  "Segundo, criação da luz" lido 2x com pausa longa; ficou a 2ª. Emenda colada no fim de "Primeiro, criação do céu e da terra".
+ 13:13  contrato: "O Criador do mundo, doravante Deus..." lido 3x; ficou a 3ª. O "o" antes de "Criador" é muito curto (~40 ms) e o corte foi posto pela energia, não pela transcrição: conferir se ele não sumiu.
+ 19:40  cortado "do ponto de vista de um ativo" (falso início) antes de "Do ponto de vista de uma vida significativa". Achado só na revisão da transcrição final.
+ 21:37  cortado "E elas..." antes de "E ele fica tão entusiasmado": conferir se o "E" de "E ele" ficou inteiro.
+
+Observação sobre a transcrição bruta (não editada, regra do trabalho): nomes próprios saem errados ("Pitchman"/"Pittman", "Ligfoot", "Wihem Schneider", "Justin Mercher", "Orte Tri Compustias") e há palavras trocadas ("ósseo" por "ócio", "Acredar" por "a saber"). O áudio está correto nesses pontos.

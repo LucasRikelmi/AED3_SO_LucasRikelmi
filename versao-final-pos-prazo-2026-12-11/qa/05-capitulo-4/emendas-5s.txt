@@ -1,0 +1,39 @@
+0:10.9 (orig 17.1) O modelo aberto || Na ética do dinheiro original dos hackers, o posicionamento que rege a nova economia
+0:35.3 (orig 70.7) para terceiros, para que possam usá -la, testá -la e desenvolvê -la. || Para os hackers do MIT, essa ideia era também um elemento de definição.
+0:57.7 (orig 157.4) hackers amplamente, mas não é uma unanimidade. Embora, || do ponto de vista deste livro, os argumentos éticos do hackerismo sejam
+1:10.1 (orig 185.8) Existe também um aspecto mais pragmático que também é significativo e fascinante. || As atividades dos hackers têm como máximas a paixão e a liberdade.
+1:51.3 (orig 256.1) Vale atentar para o ideal de abertura dos hackers a partir dessa perspectiva. || O desenvolvimento da rede é um bom exemplo de abertura, mas o projeto Linux...
+3:01.6 (orig 360.1) Minix, anunciando que estava elaborando um sistema operacional gratuito. || Ele recebeu várias ideias em resposta, e muitas pessoas inclusive se dispuseram a testar
+3:42.3 (orig 414.4) Desde essa época, a rede de trabalho do Linux cresceu surpreendentemente || Milhares de programadores participaram do desenvolvimento do Linux E esse número ainda está crescendo
+4:17.2 (orig 463.1) nos quais os grupos de hackers criaram versões que concorrem entre si. || Um grupo composto por torvols e alguns outros hackers decidiram qual...
+4:41.8 (orig 507.3) somente na medida em que sua escolha reflete as escolhas contempladas pela comunidade hacker. || Caso a escolha do grupo se mostre medíocre, a comunidade hacker passa a desenvolver o projeto de acordo
+6:01.2 (orig 595.0) preferido pela maioria das empresas, comparando -os ao bazar e à catedral. || Embora ele próprio seja um tecnólogo, Raymond chama atenção para o fato de que a verdadeira
+6:47.9 (orig 657.3) aberta a todos e as ideias são entregues para que terceiros as testem desde o princípio. || A multiplicidade de pontos de vista é importante. Quando ideias
+7:42.4 (orig 722.8) informações que levaram a solução, a fonte, tiverem sido passadas junto com ela. || No modelo de fonte aberta, a obtenção desses direitos gera duas obrigações.
+8:02.5 (orig 759.0) deverão sempre receber os créditos quando uma das versões for compartilhada. || Tudo isso é um processo compartilhado, no qual os participantes se movimentam gradualmente.
+8:40.5 (orig 824.6) academia, a qual tal modelo assemelha -se ainda mais diretamente do que a catedral. || Os cientistas também divulgam seu trabalho abertamente para que ele seja utilizado.
+9:02.8 (orig 853.5) como uma pedra angular da ética científica, enquanto abertura. || Ele a denominou de ceticismo organizado. Historicamente, é uma continuação da...
+9:13.8 (orig 887.1) Academia de Platão, que também incluía a ideia de abordar a verdade através do diálogo crítico. || A ética científica gera um modelo no qual as teorias são desenvolvidas e coletivas.
+10:03.4 (orig 946.4) acadêmico ideal, que historicamente é o mais bem adaptado para a criação de informações. || Sobre um ponto de vista mais abrangente, pode -se dizer que no modelo acadêmico
+11:59.7 (orig 1074.8) baseada na teoria da relatividade e na mecânica quântica. || Vista sob essas óticas, as teorias atuais são versões 3 .y .mx.
+12:16.1 (orig 1103.1) Os hackers de computadores não antecipam a chegada da versão 4 .0 .0 com muita ansiedade. || O oposto a esse modelo acadêmico aberto dos hackers pode ser denominado de modelo fechado.
+14:07.0 (orig 1262.8) prática que a ausência de estruturas force é uma das razões que torna esse modelo tão poderoso. || Os hackers e os cientistas só tendem a concretizar suas paixões de trabalhar em grupo
+14:19.3 (orig 1285.3) Esse espírito difere claramente do espírito encontrado em empresas e governos. || Nos órgãos do governo, a ideia de autoridade subsiste muito mais forte...
+15:02.0 (orig 1337.2) A respeito do aparente caos, o hackerismo não sobrevive num estado de anarquia, nem a ciência. || Os projetos dos hackers e dos cientistas têm pessoas que os guiam, como o Torvalo.
+15:46.0 (orig 1398.5) A rede só mantém sua posição enquanto sua escolha corresponderá à escolha de toda a comunidade. || Se o grupo de árbitros não conseguir fazê -lo, a comunidade os atrapassa e cria novos canais.
+16:50.6 (orig 1493.9) científicos é um modelo acadêmico aberto, que permite a obtenção desses resultados. || Essa visão é central. Na realidade, ela é tão importante que a segunda...
+17:30.5 (orig 1549.3) Para tanto, diversas fontes e, depois, submete seu resultado a exaustivos testes. || Aprender cada vez mais sobre determinado assunto torna -se uma obsessão para o hacker.
+18:20.0 (orig 1604.2) gerado a partir das explorações no processador do PC que ele comprou em 1990. || Exatamente como um hacker, experiência simples como um programa que tinha acabado de testar.
+19:10.4 (orig 1664.5) vezes antes de pedir ajuda em relação a assuntos nos quais seus conhecimentos ainda eram limitados. || Um aspecto bem característico do modelo de aprendizagem dos hackers reside no fato de
+20:07.6 (orig 1747.8) que montam as fontes de informação, são muitas vezes aqueles indivíduos que acabaram de aprender algo. || Isso é vantajoso, pois, muitas vezes, alguém que acabou de estudar determinado assunto
+20:59.0 (orig 1818.4) o assunto. Se o indivíduo está realmente apto a ensinar, então a matéria deve ser bastante clara pra ele. || Enquanto preparo o material, é preciso atentar para possíveis perguntas
+21:05.3 (orig 1828.6) o material, é preciso atentar para possíveis perguntas e oposições. || Mais uma vez, esse modelo dos hackers se assemelha à Academia de Platão.
+21:27.2 (orig 1867.8) dos alunos de fazer perguntas, desenvolver linhas de raciocínio e fazer críticas. || Consequentemente, o professor era chamado metaforicamente de parteiro.
+21:36.1 (orig 1884.1) Arteiro, Alcoviteiro e Mestre de Cerimônia de Banquetes. || Aos professores, não competia a tarefa de incutir conhecimentos na cabeça dos alunos.
+21:45.0 (orig 1906.4) na cabeça dos alunos, mas sim auxiliá -los a dar vida às suas próprias ideias. || Na comunidade dos hackers, os peritos se veem como alunos que agem como pragas,
+22:41.3 (orig 1991.0) Uma universidade virtual, resultando numa escola computadorizada. || Supunha -se que a revolução científica do século XVII seria equivalente
+23:15.5 (orig 2034.5) em nossas universidades como base para o aprendizado baseado em pesquisas. || Parece insólito que os métodos de ensino das escolas possam ser capaz de fazer
+24:37.2 (orig 2163.6) Algo e buscar motivação conduz muito mais ao aprendizado do que simplesmente ler. || A academia virtual segue o modelo dos hackers ao estabelecer um importante...
+26:35.6 (orig 2291.6) tomar decisões entre versões concorrentes e combinar ideias, se necessário. || Depois que os hackers relembraram o significado do modelo acadêmico, seria estranho quando
+27:12.0 (orig 2380.7) modelo acadêmico em si, o modelo social, é || óbvio que o fato de esta aplicação mais ampla ser considerada inegável.
+28:27.7 (orig 2462.8) de que a pessoa que tivesse recebido a ajuda deveria igualmente se comprometer a ajudar outra pessoa. || A rede pode ser utilizada como um meio para organizar recursos locais.

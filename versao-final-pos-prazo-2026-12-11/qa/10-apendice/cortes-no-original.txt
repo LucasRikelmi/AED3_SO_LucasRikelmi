@@ -1,0 +1,54 @@
+Cortes aplicados no áudio original (apêndice.m4a, 19:52.3, gravado 11/12/2026) -> final 16:08.7
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo, beam 5), conferidos em janelas de 3 s no original, e numa varredura do áudio final inteiro
+em janelas de 3 s. A transcrição final foi lida inteira antes da varredura;
+a varredura não achou releitura restante (qa/10-apendice-final-varredura-3s.txt).
+Ponto de corte: mínimo de energia entre o fim de uma palavra e o início da seguinte. Cada emenda de erro conferida transcrevendo 5 s antes e depois (qa/emendas-5s.txt).
+Conferência só por transcrição e sinal (energia), SEM audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   1:01.5 -> 1:13.1  "Agora eu os lhe digo" interrompido e relido
+   2:29.2 -> 2:43.7  "Nos últimos anos, o Linux atrai... como um dos maiores" relido
+   2:58.9 -> 3:05.8  "O que dis... Que distingue..." falsos inícios de "O que distingue o Linux"
+   5:23.7 -> 5:27.2  "O grande pringuin..." tropeço antes de "O grande pinguim que viste"
+   5:46.2 -> 5:53.1  "E o peixe que o pinguim devora... que nada sobe" interrompido; a releitura trocou "o pinguim que o peixe devora". Emenda: 1ª leitura até "nada" + "sob todos os sistemas da Terra" da 2ª
+   6:43.1 -> 6:52.8  "Stallman, que começou no AI Lab do MIT... daquele primeiro ne..." relido
+   8:04.9 -> 8:18.8  "Entretanto, a extensão e o significado desse estímulo governamental exa..." lido 3x; fica a 3ª
+   9:18.6 -> 9:25.9  "Hoje em dia é conhecido como a Internet Engineering Task Force. Funciona dentro da internet" relido
+  11:01.2 -> 11:10.7 "Por trás de um aparente descaso... permaneceu insuperável em sua visão sobre a web" relido
+  11:20.4 -> 11:24.8 "A web é mais que uma criação social" relido
+  12:05.4 -> 12:15.5 "Quando isso se expandiu" + "Quando o grupo se expandiu... Internet Societal e chave" relidos; fica a 3ª
+  12:38.2 -> 12:50.5 "À medida em que profissionais... ou juntamente... Companhias" relido
+  12:58.9 -> 13:09.5 "Como posso fazer para que a web seja minha? Enquanto isso, Tim estava perguntando. Como posso fazer para que a web se..." relido
+  14:27.6 -> 14:34.2 "Constra... constra..." falsos inícios de "Contrastando"
+  15:29.4 -> 15:31.3 "Peter Simons" relido como "Peter Samson"
+  15:55.2 -> 16:00.2 "O avanço final do computador foi o nosso impossível por..." relido
+  16:32.8 -> 16:43.5 "Para avaliar a importância... máquinas de tamanho de geleiras" relido
+  16:53.7 -> 17:11.2 "Os CEOs das maiores empresas... Thomas Watson, presidente da IBM" relido
+  18:12.9 -> 18:34.0 "Nelson é mais conhecido... e de fato ele é o..." lido 3x; fica a 3ª
+  19:24.7 -> 19:34.7 "O computador que ele criou, o melhor estilo hacker... estão conosco" relido
+
+Pausas longas encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa). Nas pausas o Whisper inventa
+"Vamos lá.", "Obrigado.", "Tchau.", "Amém.", "Aleluia." e "E aí": não há fala nelas, só silêncio ou ruído baixo.
+   0:19.6 -> 0:22.3  pausa+ruido (3.4s -> 0.7s)
+   0:42.8 -> 0:43.3  pausa (2.5s -> 2.0s)
+   2:08.4 -> 2:10.3  pausa+ruido (2.7s -> 0.8s)
+   3:57.4 -> 3:59.7  pausa (4.3s -> 2.0s)
+   7:30.4 -> 7:35.2  pausa+ruido (6.2s -> 1.4s)
+   8:54.9 -> 8:55.5  pausa (2.6s -> 2.0s)
+  19:43.4 -> 19:44.4 pausa (3.0s -> 2.0s)
+
+Início e fim do arquivo:
+   0:00.0 -> 0:11.4  silêncio antes de "Apêndice"
+  19:48.1 -> fim     silêncio/ruído após "Fim do apêndice"
+
+Total: 20 trechos de erro cortados, 7 pausas encurtadas, 1 corte no início e 1 no final.
+
+Pontos duvidosos para ouvir (tempos do ÁUDIO FINAL, m:ss). Conferência só por transcrição e sinal, sem audição:
+  0:00  os 11,4 s antes de "Apêndice" foram removidos (o Whisper ouviu ali "O que é isso?" / "Vamos lá", fala fora do texto ou alucinação em ruído).
+  2:16  cortados os falsos inícios "O que dis... Que distingue..." antes de "O que distingue o Linux": conferir se o "O que" ficou inteiro.
+  4:48  EMENDA NO MEIO DA FRASE: a 1ª leitura ("E o peixe que o pinguim devora é todo o código licenciado que nada sobe") parou no fim e a releitura saiu trocada ("E o pinguim que o peixe devora"). Ficou a 1ª leitura até "nada" + "sob todos os sistemas da Terra" da 2ª. Ponto escolhido testando 5 pares de cortes; conferir entonação. Se soar mal, a alternativa é regravar só essa frase.
+  6:01  "Em homenagem." com pausa de ~3 s antes de "às suas origens": mantido (é uma leitura só, só pausada).
+  6:54  "Em Inventing the Internet" lido hesitante (o Whisper ouve "em vetim... tem internet"): não há releitura clara, mantido.
+ 10:08  "no verdadeiro estilo corporativo": não houve releitura, mas confira com o livro se a palavra é essa.
+ 12:57  emenda "Peter Simons" -> "Peter Samson": conferir se não sobrou pedaço do "Simons".

@@ -1,0 +1,90 @@
+Cortes aplicados no áudio original (capitulo05-releitura.m4a, 51:39.0, gravado 10/12/2026) -> final 41:08.0
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo, beam 5), conferidos em janelas de 3 s no original, e numa varredura do áudio final inteiro
+em janelas de 3 s, que não achou releitura restante.
+Ponto de corte: mínimo de energia entre o fim de uma palavra e o início da seguinte. Cada emenda de erro conferida transcrevendo 5 s antes e depois (qa/emendas-5s.txt).
+Conferência só por transcrição e sinal (energia), SEM audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   2:35.1 -> 2:54.8  "Esse foi o primeiro aplicativo para PC, que fez com..." lido 3x; fica a 3ª
+   3:23.8 -> 3:48.2  "A empresa, também denominada Lotus, construída por Kapor em torno da..." interrompido e relido
+   6:50.9 -> 6:59.9  "A EFF define a si mesma como organizações sem fins lucrativos" relido
+   8:22.5 -> 8:39.7  "Liberdade de expressão e privacidade foram ide..." interrompido e relido
+   8:48.9 -> 9:06.4  "A necessidade de organizações de hackers... vem tentando explorar" relido
+   9:26.2 -> 9:31.4  "Na defesa da liberdade de expressão e de privação..." relido
+   9:39.2 -> 9:46.5  "Além da EFF, há um grande número de outros grupos de hackers engajados" relido
+   9:53.8 -> 9:59.0  "Dois exemplos disso são um grupo holandês chamado..." relido
+  11:30.4 -> 11:46.0 "É óbvio que eles tentam adquirir o controle... graças à sua estrutura..." interrompido e relido
+  12:02.5 -> 12:15.8 "E os hackers que criaram esse meio de comunicação... ajudaram a..." interrompido e relido
+  12:55.9 -> 13:12.5 "Foi isso que ocorreu na Iugoslávia, onde o presidente Slobodan Milosevic" lido 3x; fica a 3ª
+  14:44.4 -> 14:49.5 "por fossem da..." falso início de "Por força da iniciativa"
+  17:31.3 -> 17:36.0 "Que o Mendy defendia o..." falso início de "que realmente defendia"
+  18:58.2 -> 19:20.7 "A cooperação entre a XS4ALL e a B92... confiscou seus transmissões" relido
+  20:28.8 -> 20:41.9 "As pessoas que permanecerem no país precisam se manter atualizadas..." relido
+  22:27.3 -> 23:05.7 "Nas negociações dirigidas pelo presidente da Finlândia, Martti Ahtisaari..." lido 3x com "Os relatórios plenina..." e "Nasdaqu..."; fica a 3ª
+  25:07.9 -> 25:20.6 "Entretanto, não há motivos para considerá-la" lido 3x; fica a 3ª
+  29:11.7 -> 29:17.6 "Depois disso, é possível identificar..." relido
+  29:35.5 -> 29:44.0 "Além disso, é possível saber quem visita páginas sobre cachorro, determinado artista" relido
+  30:04.7 -> 30:12.8 "já que tais anúncios não pertencem realmente à página... O anunciante também..." relido
+  30:53.4 -> 31:06.7 "Mensagens enviadas a newsgroups são outra forma de informações" relido
+  31:40.2 -> 31:43.9 "Quanto mais eletrônica torna-se nossa era" relido
+  33:47.3 -> 34:00.3 "Na era da eletrônica, o portão do mosteiro... é que..." interrompido e relido
+  34:13.1 -> 34:23.8 "Durante a entrevista de emprego... E o candidato tem que pegar..." relido
+  34:52.2 -> 35:18.2 "Muitas empresas instalam softwares que observam o uso..." lido 3x ("o uso que se assuntou"); fica a 3ª
+  35:42.2 -> 36:08.1 "Os hackers há muito tempo chamam a atenção..." lido 3x; fica a 3ª
+  36:58.3 -> 37:08.0 "Muitos hackers abominam... Não importam se..." relido
+  37:15.8 -> 37:21.1 "A relação de emprego não dá o direito de violar." interrompido e relido
+  38:03.2 -> 38:22.1 "Para proteger a privacidade eletrônica..." lido 3x ("o governo se desaprovou"); fica a 3ª
+  38:48.0 -> 38:58.9 "Ironizando a lei, um hacker tatuou... um beta de criptografia" relido
+  39:19.1 -> 39:45.7 "Grupos de hackers tiveram importante participação na flexibilização de tais restrições..." lido 5x; fica a 5ª
+  42:00.1 -> 42:09.4 "Quando se trata de minorias raciais, políticas, sexuais..." + "quando se fala" relido
+  42:50.8 -> 42:53.8 "além de proteger a..." interrompido e relido
+  43:06.4 -> 43:21.3 "Historicamente, a rede, como expressão dos hackers... dois posicionamentos" relido
+  44:35.4 -> 44:48.8 "No começo da década de 1980, o sociólogo e filósofo francês Jean Baudrillard ressaltou..." relido
+  45:02.6 -> 45:13.5 "Ele percebeu que a TV tinha atingido um ponto... Não restando a respeito..." relido
+  46:05.3 -> 46:17.9 "Um fator relevante para que os meios de comunicação convencionais procurem expandir seus abraços na rede" relido
+  46:33.6 -> 46:40.1 "O objetivo, então, é utilizar a tecnologia para aumentar a segmentação do público" relido ("direcionado")
+  47:54.2 -> 48:11.5 "O surgimento da sociedade virtual... ilusão geral. Propaganda." relido
+  49:07.0 -> 49:15.0 "pelo contrário, embora agora sejam menores... quando o cenário..." interrompido e relido
+  49:53.3 -> 50:11.8 "Não é que os sociólogos do lazer estejam errados..." relido
+  51:10.1 -> 51:18.3 "Os hackers, por outro lado, utilizam seus momentos de lazer, domingo..." relido
+
+Pausas longas encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa). Nas pausas o Whisper inventa
+"Vamos lá.", "Obrigado.", "Tchau.", "Amém.", "Aleluia." e "E aí": não há fala nelas, só silêncio ou ruído baixo.
+   0:07.9 -> 0:11.5  pausa+ruido (5.5s -> 2.0s)
+   0:18.7 -> 0:21.4  pausa+ruido (4.1s -> 1.4s)
+   0:25.6 -> 0:26.9  pausa+ruido (3.4s -> 2.0s)
+   0:36.7 -> 0:38.5  pausa+ruido (2.5s -> 0.7s)
+   1:19.1 -> 1:20.5  pausa (3.4s -> 2.0s)
+  10:21.9 -> 10:26.0 pausa+ruido (5.4s -> 1.3s)
+  10:32.2 -> 10:36.7 pausa+ruido (6.5s -> 2.0s)
+  12:25.9 -> 12:28.8 pausa+ruido (4.4s -> 1.6s)
+  15:53.4 -> 15:56.1 pausa+ruido (4.0s -> 1.4s)
+  16:28.5 -> 16:29.6 pausa (3.1s -> 2.0s)
+  17:03.7 -> 17:05.5 pausa+ruido (3.8s -> 2.0s)
+  24:03.6 -> 24:15.2 pausa+ruido (13.5s -> 1.9s)
+  24:57.1 -> 24:58.2 pausa+ruido (3.1s -> 2.0s)
+  27:09.3 -> 27:14.5 pausa+ruido (6.4s -> 1.3s)
+  27:32.5 -> 27:37.0 pausa+ruido (5.2s -> 0.7s)
+  29:55.9 -> 29:56.9 pausa (3.0s -> 2.0s)
+  43:02.4 -> 43:03.7 pausa+ruido (2.6s -> 1.4s)
+  47:06.7 -> 47:20.2 pausa+ruido (14.8s -> 1.4s)
+
+Início e fim do arquivo:
+   0:00.0 -> 0:03.4  silêncio e ruído baixo antes de "Parte 3 A ética da rede"
+  51:33.8 -> fim     ruído e silêncio após "Fim do capítulo 5"
+
+Total: 42 trechos de erro cortados, 18 pausas encurtadas, 1 corte no início e 1 no final.
+
+Pontos duvidosos (para OUVIR; tempos do áudio FINAL, original entre parênteses):
+  0:06-0:15 (0:12-0:25): "Capítulo 5. Da netiqueta à ética da rede" e, depois de uma pausa, "Netiqueta e ética da rede".
+     Mantido como título + subtítulo (palavras diferentes). Se for o título lido 2x, cortar a 2ª.
+  5:03-5:10 (6:01-6:09): "Entre os cofundadores da EFF estava o ..." nome inaudível para o Whisper ("Onazic"). Uma leitura só, mantida.
+  8:24-8:31 (10:31-10:39): depois do subtítulo "Liberdade de expressão: o caso de Kosovo" há a frase "Todos já têm muito o que fazer."
+     Ouvida em todas as janelas, então é fala real. Mantida; confira no livro se é texto ou comentário fora da leitura.
+  19:11-19:30 (23:37-23:57): título do estudo de Dorothy Denning lido em inglês e em português ("Activism, Hacktivism and
+     Cyberterrorism" / "Ativismo, hacktivismo e ciberterrorismo"), com tropeço no meio. Mantido; não havia leitura limpa separada.
+  31:37-31:45 (39:46-39:54): 5ª e última leitura de "Grupos de hackers tiveram importante participação na flexibilização de tais
+     restrições legais": o Whisper ouve "instituições"/"decisões" nesta leitura. Era a única que chegou até o fim da frase.
+  19:38 e 37:46 do final (24:03 e 47:07 do original): pausas de 13,5 s e 14,8 s (Whisper ouvia "Vamos lá"/"Amém") encurtadas para ~1,4-2 s.
+  Removido no início: 3,4 s de silêncio. Removido no fim: silêncio depois de "Fim do capítulo 5" (não há fala depois).

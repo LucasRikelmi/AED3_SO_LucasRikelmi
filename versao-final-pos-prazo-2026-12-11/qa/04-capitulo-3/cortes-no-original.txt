@@ -1,0 +1,99 @@
+Cortes aplicados no áudio original (capítulo 03- nova gravação.m4a, 43:23.0, gravado 09/12/2026) -> final 29:30.1
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo, beam 5) e numa varredura do áudio final em janelas de 3 s, que não achou releitura restante.
+Ponto de corte: mínimo de energia entre o fim de uma palavra e o início da seguinte. Cada emenda de erro conferida transcrevendo 5 s antes e depois.
+Conferência só por transcrição e sinal (energia), sem audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   0:25.6 -> 1:10.1  "Como já foi visto...": 4 leituras/falsos inícios ("predominantemente", "um ético"), fica a 5ª
+   1:18.7 -> 1:57.8  "É fácil concordar...": leitura interrompida ("dos ra..."), ruído, 2 tentativas; fica a última
+   2:50.7 -> 2:55.8  "mas, verdade seja dito" relido
+   4:02.0 -> 4:14.7  "Contudo, se o indivíduo..." interrompido ("maximização, contudo") e relido
+   4:23.0 -> 4:30.4  "Por outro lado, se o indivíduo encara um dinheiro com um..." + "Por outro lado..."
+   4:52.2 -> 5:10.4  "Na nova economia, o trabalho é um valor" lido 3x; fica a 3ª, completa
+   5:16.4 -> 5:30.4  "É claro que ainda há quem..." ("repúduo") + "É claro." relidos
+   5:56.2 -> 6:59.8  "Os resultados financeiros..." lido 4x com interrupções e ruído; fica a última leitura completa
+   7:33.4 -> 8:42.7  "Além de fortalecer a posição do dinheiro..." lido 6x; fica a última
+   9:24.7 -> 9:35.0  "Um contraste gritante com essa..." falso início
+  10:14.2 -> 11:07.2 "Assim, nos mosteiros... comunidade científica" lido, interrompido, ruído e falso início; fica a releitura
+  11:57.9 -> 12:12.7 "O Linux foi criado..." ("junto neles") + falso início
+  12:51.8 -> 13:14.2 "Em plena época em que o dinheiro..." interrompido ("um projeto das...") + tentativa com "casas"
+  14:06.3 -> 14:22.5 "vida social compreende a necessidade de pertencer de" falso início
+  15:31.1 -> 15:39.9 "Verifica-se a correspondência entre..." 2 falsos inícios
+  15:51.0 -> 16:00.5 "Vale notar... de classificação" relido
+  16:23.0 -> 16:32.6 "Essa classificação... a base nas necessidades" relido
+  17:07.5 -> 17:26.1 "Tais simplificações... e a motivação" interrompido e relido
+  18:52.0 -> 19:18.9 "Mesmo que não envolva interação social..." lido, tentativa com "os povos"; fica a 3ª
+  19:48.2 -> 19:52.2 "O trabalho pode se fofocar, discutir com..." falso início
+  20:05.5 -> 20:28.4 "Esses motivos sociais..." ("dizeram") lido 3x; fica a 4ª
+  20:49.8 -> 21:20.4 "Basta pensar no número de pessoas..." lido 2x + ruído; fica a 3ª
+  23:14.6 -> 23:23.9 "Consequentemente... visa preencher" relido
+  23:46.5 -> 23:48.4 "Os hackers..." falso início
+  24:06.1 -> 24:15.1 "Marvin Minsky... ressaltou" interrompido e relido
+  24:56.7 -> 25:07.3 "sendo as razões sociais dissociadas... Tais razões se associam" + "Senda da..."; fica a releitura
+  25:34.2 -> 25:37.8 "Não é verdade que essa forma..." falso início
+  26:21.5 -> 26:27.9 "Hackers como Torvalds acreditam que o fator organiza..." falso início
+  27:54.2 -> 28:22.1 "A preocupação original dos hackers..." 4 tentativas; fica a 5ª
+  28:52.3 -> 28:58.6 "mas, sendo o capitalista poderoso, pode se tornar..." relido
+  29:07.2 -> 29:14.2 "Alguns participam... Esses hackers estão num..." relido
+  32:15.7 -> 32:26.5 "Embora teoricamente... seguindo as direito" relido
+  33:17.2 -> 33:23.9 "Esse ponto de partida... somente os hackers..." relido
+  33:39.4 -> 33:40.8 "uma vez que o hacker..." falso início
+  35:38.0 -> 36:02.4 estrofe da canção ("Quem juntar vai ganhar montanhas de dinheiro... Isso não é bom") lida 2x; fica a 2ª
+  36:26.1 -> 36:40.9 "Para muitas pessoas... soem como um from" relido
+  37:21.2 -> 37:27.2 "O que ele propõe é uma nova economia de mercado livre" relido
+  37:53.3 -> 37:58.8 "caso contrário da preferência" relido
+  38:16.7 -> 38:22.4 "Se o modelo atual não torna o modelo correto" relido
+  39:13.2 -> 39:21.3 "Somente na medida... os acréscimos se acréscimos" relido
+  39:29.5 -> 39:38.7 "Tal paradoxo deve ser o fato... um determinado..." relido
+  39:54.8 -> 40:03.1 "Receber informações... é um dinâmico" relido
+  40:46.7 -> 40:53.5 "Ao responder essa pergunta..." falso início
+  41:03.5 -> 41:05.2 "Na verdade, o Kunu..." falso início
+  42:08.3 -> 42:23.9 "mas como temas predominantes..." 3 tentativas
+  42:28.7 -> 42:35.6 "Visto dessa forma... o seu de uma empresa que arregasse... trabalhador adorador" relido
+
+Pausas longas encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa). Nas pausas o Whisper inventa
+"Vamos lá.", "Obrigado.", "Tchau.", "Tchau, tchau." e "E aí": não há fala nelas, só silêncio ou ruído baixo.
+   0:05.0 -> 0:06.6  pausa+ruido (2.9s -> 1.4s)
+   0:09.6 -> 0:13.6  pausa+ruido (5.4s -> 1.4s)
+   0:16.9 -> 0:18.1  pausa+ruido (2.6s -> 1.4s)
+   0:21.3 -> 0:22.7  pausa (3.5s -> 2.0s)
+  12:43.6 -> 12:49.0 pausa+ruido (7.4s -> 2.0s)
+  14:56.5 -> 14:59.0 pausa+ruido (3.5s -> 1.0s)
+  18:15.8 -> 18:16.3 pausa (2.5s -> 2.0s)
+  19:31.7 -> 19:32.9 pausa (3.2s -> 2.0s)
+  21:58.9 -> 22:12.2 pausa+ruido (14.4s -> 1.2s)
+  22:59.6 -> 23:01.4 pausa+ruido (3.2s -> 1.4s)
+  24:32.1 -> 24:34.5 pausa (4.4s -> 2.0s)
+  26:40.4 -> 26:42.9 pausa+ruido (3.8s -> 1.4s)
+  27:21.6 -> 27:38.6 pausa+ruido (18.9s -> 2.0s)
+  27:42.8 -> 27:44.0 pausa (3.2s -> 2.0s)
+  30:14.9 -> 30:16.8 pausa+ruido (3.9s -> 2.0s)
+  30:22.2 -> 30:24.3 pausa+ruido (3.4s -> 1.4s)
+  31:49.6 -> 31:50.9 pausa (3.3s -> 2.0s)
+  33:32.4 -> 33:33.7 pausa (3.3s -> 2.0s)
+  34:12.9 -> 34:15.1 pausa+ruido (3.7s -> 1.4s)
+  34:33.0 -> 34:35.0 pausa (4.0s -> 2.0s)
+  34:38.0 -> 34:43.1 pausa+ruido (6.4s -> 1.4s)
+  35:26.7 -> 35:28.6 pausa (3.9s -> 2.0s)
+  35:33.1 -> 35:33.8 pausa (2.7s -> 2.0s)
+  38:03.0 -> 38:05.6 pausa (4.6s -> 2.0s)
+  40:20.8 -> 40:25.6 pausa+ruido (6.7s -> 1.9s)
+  41:26.9 -> 41:29.5 pausa (4.6s -> 2.0s)
+  43:09.0 -> 43:12.8 pausa+ruido (4.5s -> 0.7s)
+
+Início e fim do arquivo:
+   0:00.0 -> 0:01.6  ruído antes de "Parte 2"
+  43:15.9 -> fim     ruído e "E assim ficou pronto" após "Fim do capítulo 3"
+
+Total: 46 trechos de erro cortados, 27 pausas encurtadas, 1 corte no início e 1 no final.
+
+Pontos duvidosos MANTIDOS (para ouvir):
+  0:00-0:13 do final: "Parte 2 / A ética do dinheiro / Capítulo 3 / O motivo é dinheiro / A ética do dinheiro": "A ética do dinheiro"
+     aparece 2 vezes. Mantido porque a gravação antiga do cap. 3 também lê o subtítulo depois do título do capítulo.
+  6:42 do final (12:50 do original): "Dinheiro é um motivo" é subtítulo de seção (na gravação antiga: "Dinheiro é motivo").
+  5:18 do final: a primeira leitura de "Assim, nos mosteiros ... Academia de Platão" (10:14-11:07 do original) era completa até
+     "primeira comunidade científica"; foi cortada porque foi relida inteira em seguida. Se preferir a primeira, ela está no original.
+  23:57-24:09 do final: estrofe da canção lida 2 vezes no original; ficou só a 2ª. A gravação antiga lê a estrofe 1 vez.
+  29:24-29:27 do final: pausa antes de "Fim do capítulo 3" ficou curta (0,7 s) porque havia ruído nela.
+  Removido no final: "E assim ficou pronto" (fala baixa depois de "Fim do capítulo 3").

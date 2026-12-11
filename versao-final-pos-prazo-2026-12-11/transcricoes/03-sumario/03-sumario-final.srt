@@ -1,0 +1,80 @@
+1
+00:00:01,120 --> 00:00:01,660
+Sumário
+
+2
+00:00:03,780 --> 00:00:04,320
+Prefácio
+
+3
+00:00:04,320 --> 00:00:09,440
+O que faz o coração de um hacker bater mais rápido, também conhecido como a lei de Linus.
+
+4
+00:00:09,800 --> 00:00:10,720
+Página 13
+
+5
+00:00:11,500 --> 00:00:15,800
+Parte 1. A ética no trabalho. Página 17.
+
+6
+00:00:16,900 --> 00:00:22,040
+Capítulo 1. A ética dos hackers no trabalho. Página 19.
+
+7
+00:00:24,100 --> 00:00:28,260
+Capítulo 2. Tempo é dinheiro? Página 32.
+
+8
+00:00:29,650 --> 00:00:34,690
+Parte 2. A ética do dinheiro. Página 49.
+
+9
+00:00:35,950 --> 00:00:41,370
+Capítulo 3. O motivo é dinheiro? Página 51.
+
+10
+00:00:43,060 --> 00:00:48,040
+Capítulo 4. A Academia e o Mosteiro. Página 66.
+
+11
+00:00:49,780 --> 00:00:53,020
+Parte 3. A Ética da Rede.
+
+12
+00:00:53,750 --> 00:01:00,510
+Capítulo 5. Da netiqueta à ética da rede. Página 83.
+
+13
+00:01:02,600 --> 00:01:08,800
+Capítulo 6. O Espírito do Informacionalismo. Página 101.
+
+14
+00:01:10,000 --> 00:01:13,360
+Conclusão, página 123.
+
+15
+00:01:15,000 --> 00:01:20,820
+Capítulo 7. Descanso. Página 125.
+
+16
+00:01:23,520 --> 00:01:30,900
+Pós-Fácil, o Informacionalismo e a Sociedade em Rede, página 137
+
+17
+00:01:34,070 --> 00:01:41,030
+Apêndice, uma breve história do hackerismo na computação, página 155.
+
+18
+00:01:41,850 --> 00:01:52,030
+Notas. Página 163. Bibliografia. Página 187.
+
+19
+00:01:53,740 --> 00:01:56,200
+Os autores, p. 201
+
+20
+00:01:57,800 --> 00:01:59,180
+Fim do sumário
+

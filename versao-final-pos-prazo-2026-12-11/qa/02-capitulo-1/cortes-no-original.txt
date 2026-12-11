@@ -1,0 +1,67 @@
+Cortes aplicados no áudio original (capitulo01-novaleitura.m4a, 35:47, gravado 09/12/2026) -> final 25:28
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo) e conferidos por janelas de 3 s (pipeline/win.py) nos trechos duvidosos.
+Conferência só por transcrição e sinal (energia), sem audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   0:43.7 -> 1:03.0  "Vinton Surf... facinho... Existe algo surpreendentemente." (1ª leitura, "fascínio" errado)
+   2:58.2 -> 3:15.3  "O Wozniak relata..." (1ª leitura; mantida a 2ª)
+   3:47.1 -> 3:57.0  "Com um teorema especialmente interessante, eu poderia escrever." + "com o teorema" (tropeço)
+   4:34.2 -> 4:55.2  "Eric Raymond, conhecido de..." + 2 tentativas da frase
+   5:24.6 -> 5:38.1  "para ser conduzido." + "Para se conduzir corretamente... é preciso ser..." (falsos inícios)
+   5:56.4 -> 6:07.8  "Se essa atitude parecer absurda... Pergunte a si mesmo. Para..." (1ª leitura)
+   6:27.0 -> 6:31.8  "Para aplicar corretamente," (falso início)
+   8:09.4 -> 8:21.5  "Na primeira conferência dos hackers... Burl Smith... por trás do..." (1ª leitura)
+   8:44.9 -> 10:00.1 "Raymond observa em seu guia..." (3 tentativas) + ANÚNCIO DE CARRO DE SOM ao fundo ("Atenção, moradores...") + pausa
+  10:14.7 -> 10:35.7 "Visto por este prisma... papel dos profissionais..." + "visto por esse prisma" (1ª leitura)
+  11:01.4 -> 11:15.3 "O que se discute é o desafio social..." (1ª leitura)
+  12:09.0 -> 12:21.0 "É uma obrigação que o indivíduo... atividades profissionais." (1ª leitura)
+  12:52.3 -> 12:58.2 "O trabalho, por outro lado, deve ser realizado como se..." (falso início)
+  13:04.0 -> 13:25.9 "Posteriormente, Weber demonstra..." (3 tentativas, "ultra-principal força escrita")
+  13:36.9 -> 14:01.4 "O pastor protestante Richard Baxter..." (3 tentativas, "É através da ação de...", "Rick...")
+  14:31.6 -> 15:05.7 "Feu a postura capitalista, Baxter..." + "Um bom servador." + 2ª tentativa incompleta
+  15:43.4 -> 16:17.4 "Enquanto o precursor... Deber disse... da E..." + 2 leituras com "monasteiro"/"moço"
+  17:07.7 -> 17:34.7 "Mas, uma vez, quando ouviram um..." + 3 tentativas de "Mais uma vez, quando outros estiverem..."
+  18:14.4 -> 18:25.7 "Este trabalho Hércules resume..." + "Esse trabalho Hércules resume a ideia." (1ª e 2ª)
+  19:15.0 -> 19:21.4 "Parafraseando Weber através de sua..." (falso início)
+  19:45.8 -> 20:08.4 "A relação de amor platônico... Ou um mesmo católico devoto pode nem agir." (1ª leitura)
+  20:14.2 -> 20:19.4 "Da mesma forma, podem..." (falso início)
+  21:22.4 -> 21:26.6 "Do ponto de vista histórico," (repetido)
+  22:37.0 -> 22:41.5 "Do ponto de vista geral, a natureza..." (falso início)
+  22:53.4 -> 22:57.8 "Nesse contexto," (repetido)
+  23:53.0 -> 24:00.3 "Antes da reforma, o clero... como a vi..." (falso início)
+  24:08.9 -> 24:13.3 "O trabalho não ocupava posição preponderante." (sem "na igreja"; repetido)
+  25:29.0 -> 25:36.5 "Os clérigos da era pré-porta..." + "os clérigos da era" (falsos inícios)
+  25:43.5 -> 25:47.2 "na literatura visionária medieval que fala das atividades." (lido errado, relido)
+  26:01.4 -> 26:04.4 "Além disso, de acordo com essa..." (falso início)
+  26:11.6 -> 26:17.2 "Quando Beato Brandão viu, no século VI, o trabalho do..." (1ª leitura)
+  27:52.0 -> 27:56.5 "e quando se encontrava o embatinho de um um" (tropeço)
+  28:49.4 -> 29:04.2 "Levando em consideração tal histórico..." (2 tentativas)
+  30:22.0 -> 30:32.0 "Tendo naufragado de uma ilha deserta, Crusoé não levou..." (1ª leitura)
+  30:44.3 -> 31:15.2 "após salvar uma aborigine" + releitura de "protestante ortodoxo, nem aos domingos..." + "Após salvar... batiza... tece elogios... o trabalho" (1ª leitura)
+  31:53.4 -> 31:58.5 "Crusoé decide testar Sexta-feira." (falso início)
+  32:41.5 -> 33:13.1 "Quando a ética dos hackers encaixada... assim, ministra" + 2ª tentativa até "pré-prote..."
+  34:22.6 -> 34:26.6 "Em seu guia... Como tornar-se um hacker?" (falso início)
+  34:59.6 -> 35:12.8 "Há uma grande diferença... e de... ter encontrado... que não são..." (1ª leitura)
+
+Pausas longas sem fala encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa):
+   0:05.7 -> 0:07.9  pausa+ruido
+   2:00.2 -> 2:01.5  pausa
+   5:15.3 -> 5:16.2  pausa
+   6:44.5 -> 6:54.9  pausa
+  23:06.9 -> 23:07.7 pausa
+  23:11.2 -> 23:12.8 pausa
+  31:39.7 -> 31:41.9 pausa+ruido
+  35:26.7 -> 35:29.3 pausa+ruido
+
+Final do arquivo:
+  35:32.8 -> fim     2º "Fim do capítulo 1" + "Tchau"
+
+Total: 39 trechos de erro cortados, 8 pausas encurtadas, 1 corte no final.
+
+Pontos duvidosos MANTIDOS (sem versão limpa para trocar; conferir ouvindo):
+  27:11 orig / 19:04 final  "segundo a ética do pensamento pré-pensado, protestantista" (tropeço em "pré-protestantista", sem releitura)
+  35:22.9 orig / 25:20 final  "tarefas que não se... são tão agradáveis" (tropeço curto)
+  32:08 orig / 22:55 final  "dê a ele uma tarefa que em todas as prisões..." (pode ser o texto do livro ou um tropeço)
+  10:00-10:50 orig / ~6:41-7:30 final  piso de ruído um pouco mais alto logo após o anúncio do carro de som (sem fala transcrita do anúncio)
+  Piso de ruído da versão final: -49,8 dBFS (o ganho de ~10,5 dB para chegar a -19 LUFS subiu o chiado; no 00-agradecimentos ficou -52,6).

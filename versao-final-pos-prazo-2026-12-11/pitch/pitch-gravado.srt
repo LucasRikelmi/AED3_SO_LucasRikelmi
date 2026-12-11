@@ -1,0 +1,287 @@
+1
+00:00:00,000 --> 00:00:04,280
+Muito prazer, boa tarde, eu me chamo Lucas Rikelmi, e este é o meu pitch concernente
+
+2
+00:00:04,280 --> 00:00:10,740
+a AED 3, no qual eu realizei um trabalho de acessibilidade com relação ao livro A Ética
+
+3
+00:00:10,740 --> 00:00:15,090
+dos Hackers, perfeito, de Pekka Himanen.
+
+4
+00:00:15,450 --> 00:00:22,170
+Nesta imagem a gente pode conceber, segundo a estimativa do próprio Google, a existência
+
+5
+00:00:22,170 --> 00:00:28,930
+de cerca de aproximadamente 130 milhões de livros ao total existentes no mundo.
+
+6
+00:00:28,930 --> 00:00:38,010
+Então imagine, você tem os seus gostos, você gosta de ler ação, você gosta de ler um livro de romance, suspense.
+
+7
+00:00:39,490 --> 00:00:44,610
+E para você, é muito fácil você pegar, pesquisar, comprar um livro.
+
+8
+00:00:45,250 --> 00:00:52,170
+Agora imagine, você ter esses gostos, você ser uma pessoa que gosta desses tipos de diferentes citações,
+
+9
+00:00:52,670 --> 00:00:56,390
+esses diferentes setores literários, esses diferentes estilos literários,
+
+10
+00:00:56,390 --> 00:01:02,170
+e você está limitado por essa questão de adaptação à acessibilidade.
+
+11
+00:01:02,450 --> 00:01:08,230
+Nisso, o meu trabalho, nesse oceano, ele é como uma gota, obviamente.
+
+12
+00:01:08,670 --> 00:01:13,610
+De 130 milhões, um audiobook não é um número tão significativo.
+
+13
+00:01:13,750 --> 00:01:18,890
+Porém, isso traz um respiro e funciona até como forma de iniciativa.
+
+14
+00:01:19,010 --> 00:01:23,990
+Porque hoje pode ser um livro, amanhã pode ser dois, quatro, oito.
+
+15
+00:01:23,990 --> 00:01:28,150
+A OMPI, que é a organização responsável concernente a leitura no mundo,
+
+16
+00:01:29,250 --> 00:01:35,770
+ela diz que essa pendência, essa ausência, ela tem um nome, ela se chama fome de livros.
+
+17
+00:01:36,090 --> 00:01:39,010
+Então, a gente tem as métricas, fontes oficiais,
+
+18
+00:01:39,590 --> 00:01:42,590
+então a gente tem que, das obras que são publicadas,
+
+19
+00:01:42,990 --> 00:01:46,010
+menos de 10% elas chegam em um formato acessível.
+
+20
+00:01:46,450 --> 00:01:49,410
+Então, menos de 10%, é um número muito baixo.
+
+21
+00:01:50,110 --> 00:01:53,150
+E nos países em desenvolvimento, como o caso do Brasil, esse número é ainda menor,
+
+22
+00:01:53,150 --> 00:01:55,090
+ele chega a menos de 1%
+
+23
+00:01:55,090 --> 00:01:57,130
+sendo que essas pessoas
+
+24
+00:01:57,130 --> 00:01:59,130
+elas representam uma fatia enorme
+
+25
+00:01:59,130 --> 00:01:59,650
+da sociedade
+
+26
+00:02:01,090 --> 00:02:03,090
+enfim, dados do Censo
+
+27
+00:02:03,090 --> 00:02:05,090
+da OMS apontam que existem cerca de
+
+28
+00:02:05,090 --> 00:02:07,310
+2,2 bilhões de pessoas
+
+29
+00:02:07,310 --> 00:02:08,950
+no mundo com algum tipo de deficiência visual
+
+30
+00:02:08,950 --> 00:02:11,370
+já existe lei vigente
+
+31
+00:02:11,370 --> 00:02:12,930
+para isso, contudo
+
+32
+00:02:12,930 --> 00:02:15,570
+essa lei não é aplicada
+
+33
+00:02:15,570 --> 00:02:17,090
+então a gente tem o Tratado de
+
+34
+00:02:17,090 --> 00:02:18,650
+Marraqueche, a gente tem
+
+35
+00:02:18,650 --> 00:02:20,650
+a Lei Brasileira de Inclusão
+
+36
+00:02:20,650 --> 00:02:22,790
+faltam iniciativas para realmente focar em prática
+
+37
+00:02:22,790 --> 00:02:24,970
+esse projeto. Então, da minha parte eu fiz
+
+38
+00:02:24,970 --> 00:02:26,590
+como se tem um audiobook
+
+39
+00:02:26,590 --> 00:02:28,010
+é quase nada, perto de 130
+
+40
+00:02:28,530 --> 00:02:30,710
+milhões de livros, mas
+
+41
+00:02:30,710 --> 00:02:32,870
+pra pessoa que tiver interesse
+
+42
+00:02:32,870 --> 00:02:34,790
+em ler, é um audiobook a mais, né
+
+43
+00:02:34,790 --> 00:02:36,910
+se cada um fizesse um audiobook
+
+44
+00:02:36,910 --> 00:02:38,570
+e tudo mais, teria diversos já
+
+45
+00:02:38,570 --> 00:02:40,710
+e da mesma forma do modelo
+
+46
+00:02:40,710 --> 00:02:43,110
+open source, então cada um contribuiu com pouco
+
+47
+00:02:43,110 --> 00:02:44,830
+e sem custo
+
+48
+00:02:44,830 --> 00:02:47,050
+então eu peguei o livro A Ética dos Hackers
+
+49
+00:02:47,050 --> 00:02:48,030
+que está aqui, né
+
+50
+00:02:48,970 --> 00:02:50,110
+A Ética dos Hackers
+
+51
+00:02:51,090 --> 00:03:00,370
+Eu fiz a priori, no momento dessa gravação, eu fiz a transcrição, fiz a leitura, transcrição para o audiobook dos três primeiros capítulos
+
+52
+00:03:00,370 --> 00:03:04,230
+Pretendo realizar a posteriori dos capítulos restantes
+
+53
+00:03:04,230 --> 00:03:11,710
+E Linus, esse livro basicamente, ele vai falar dos fatos primordiais que Linus aponta
+
+54
+00:03:11,710 --> 00:03:19,810
+Como a questão da paixão, que o hacker em si não é só quem invade o sistema, ele tem uma paixão por aquilo
+
+55
+00:03:20,530 --> 00:03:28,510
+O autor em si, o autor, ele contrasta a ética hacker com a ética protestante, né?
+
+56
+00:03:28,610 --> 00:03:34,530
+Ele faz essa comparação com o trabalho como dever, a questão da frase típica do tempo é dinheiro
+
+57
+00:03:34,530 --> 00:03:38,430
+e o ócio como sendo algo suspeito, né? Algo que não pode acontecer.
+
+58
+00:03:38,890 --> 00:03:42,830
+Então a gente tem os principais valores aqui, que são a questão da paixão, da liberdade, valor social,
+
+59
+00:03:43,370 --> 00:03:45,830
+abertura, atividade, cuidado e criatividade.
+
+60
+00:03:46,190 --> 00:03:49,490
+E como que a gente relaciona isso com a matéria de sistemas operacionais, né?
+
+61
+00:03:49,810 --> 00:03:56,190
+Linus, em 91, trabalhou no principal sistema operacional open source, hoje em dia como projeto pessoal.
+
+62
+00:03:56,970 --> 00:04:04,710
+Então, a licença que ele utilizava, permitia que você mexesse no sistema, desde que você mantesse ele open source.
+
+63
+00:04:05,530 --> 00:04:10,810
+Então, hoje, inclusive, ele é o sistema utilizado pela esmagadora maioria dos celulares Android.
+
+64
+00:04:11,230 --> 00:04:18,590
+Então, a criatividade dele, a liberdade dele, trouxeram muitos frutos que a gente utiliza até hoje.
+
+65
+00:04:18,590 --> 00:04:22,810
+E, a priori, eu vou tentar concluir a leitura dos outros quatro
+
+66
+00:04:22,810 --> 00:04:24,370
+E jogar também no repositório GitHub
+
+67
+00:04:24,370 --> 00:04:26,190
+Um livro acessível de cada vez
+
+68
+00:04:26,190 --> 00:04:28,370
+Eu fiz minha parte, nossos colegas vão fazer a deles
+
+69
+00:04:28,370 --> 00:04:30,510
+E eu acredito que com isso a gente pode contribuir
+
+70
+00:04:30,510 --> 00:04:33,670
+Para tornar e incluir cada vez mais
+
+71
+00:04:33,670 --> 00:04:36,250
+Essas pessoas que são tão desassistidas pela sociedade
+
+72
+00:04:36,250 --> 00:04:37,250
+Muito obrigado

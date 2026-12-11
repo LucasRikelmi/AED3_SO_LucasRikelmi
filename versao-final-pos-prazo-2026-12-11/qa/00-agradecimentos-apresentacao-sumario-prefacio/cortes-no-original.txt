@@ -1,0 +1,52 @@
+Cortes aplicados no áudio original (agradecimentos-apresentação-sumario-prefacio.m4a, 25:05)
+Tempos em m:ss.s do ORIGINAL. Cada erro foi conferido ouvindo-se por janelas de 3 s / trechos entre pausas (pipeline/win.py e chunks.py).
+
+Erros de leitura (versão errada removida, versão correta mantida):
+  1:36.9 -> 1:40.7   "Gostaria também." (falso início)
+  2:09.7 -> 2:14.1   "E, finalmente," (falso início)
+  2:47.1 -> 2:54.1   "O centro das atenções da era tecnológica..." (1ª leitura)
+  3:01.3 -> 3:04.7   "Os hackers não se consideram..." (falso início)
+  3:51.6 -> 4:12.4   "Assim se apresenta a ética dos hackers..." (1ª leitura tropeçada)
+  4:38.6 -> 4:44.4   "Neste livro, observe... desculpa, desculpa"
+  4:53.2 -> 5:01.6   "O meu próprio interesse inicial..." (1ª leitura)
+  5:39.3 -> 5:47.8   "Entretanto, quanto mais refletia..." (1ª tentativa)
+  6:03.9 -> 6:16.0   "Seus arquivos de jargões..." (1ª leitura, "período" no lugar de "perito")
+  8:02.6 -> 8:05.3   "Além da ética do..." (falso início)
+  8:33.8 -> 8:39.7   "A máxima dos hackers..." (1ª tentativa)
+  9:18.2 -> 9:39.9   "O terceiro elemento..." (1ª leitura, sem "ou nética")
+  9:59.0 -> 10:07.5  "Muitos hackers apoiam..." (1ª leitura interrompida)
+ 10:40.6 -> 10:51.5  "A ideia de um livro... quando éramos con..." (1ª leitura)
+ 11:39.4 -> 11:42.7  "É óbvio que cada um..." (falso início)
+ 12:16.6 -> 12:21.4  "No epílogo, o informa..." (falso início)
+ 12:34.2 -> 12:57.1  "Minha análise é colocada..." + "Digressões" tropeçado (1ª leitura)
+ 14:13.4 -> 14:19.4  Sumário: ruído/murmúrio sem fala entre "Página 19" e "Capítulo 2"
+ 14:59.9 -> 15:24.4  Sumário: "Página 41" (errado; Parte 3 fica entre as págs. 66 e 83) + 2 tentativas de "Capítulo 5, Da netiqueta..."
+ 16:05.0 -> 16:13.9  Sumário: "Pós-fácio, o informa..." (falso início)
+ 18:32.5 -> 18:45.5  "Finalmente, concentrei minha explanação..." (1ª leitura)
+ 20:47.1 -> 20:49.7  "é o exercício" (falso início)
+ 22:37.9 -> 22:42.4  "E para os seres humanos o pi..." (falso início)
+ 23:18.4 -> 23:21.5  "E falando sério." (repetido em seguida)
+ 23:36.6 -> 23:41.6  "Um hacker é uma pessoa para quem..." (falso início)
+ 24:04.5 -> 24:09.0  "Não os jogos e nem as fontes" (lido "fontes"; repetido como "fotos")
+ 24:31.3 -> 24:38.3  "É assim que se produz o efeito social..." (1ª leitura)
+
+
+Pausas com ruído de página virando / papel (09/12, 2ª rodada): 13 pausas sem fala com ruído
+(curto, sem tom, com muito agudo) encurtadas para ~2 s. A maior, entre a abertura e "Agradecimentos", tinha 19 s:
+  0:13.0 -> 0:30.2
+  1:16.7 -> 1:23.0
+  2:23.3 -> 2:26.6
+  2:30.0 -> 2:32.6
+  2:39.0 -> 2:46.7
+  4:49.9 -> 4:52.2
+  6:57.2 -> 7:02.5
+ 13:32.9 -> 13:41.0
+ 13:51.4 -> 13:53.4
+ 14:52.5 -> 14:55.7
+ 16:42.0 -> 16:43.5
+ 16:55.2 -> 16:56.8
+ 16:59.9 -> 17:06.2
+
+Total: 27 erros. Pausas: 18 + 13 silêncios >= 3,5 s encurtados para ~2 s (sem fala).
+Pós-processamento: mono 44,1 kHz, MP3 128 kbps, loudnorm -18 LUFS, limitador -2,5 dBFS.
+Lista exata em segundos (inclui pausas): cuts.json

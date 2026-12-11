@@ -1,0 +1,50 @@
+import json
+d=json.load(open('orig.json')); W=[w for s in d for w in s['words']]
+E=[(155.59,175.40,'"Esse foi o primeiro aplicativo para PC, que fez com..." lido 3x; fica a 3ª'),
+(207.40,228.39,'"A empresa, também denominada Lotus, construída por Kapor em torno da..." interrompido e relido'),
+(411.0,420.3,'"A EFF define a si mesma como organizações sem fins lucrativos" relido'),
+(512.5,520.2,'"Liberdade de expressão e privacidade foram ide..." interrompido e relido'),
+(529.0,546.6,'"A necessidade de organizações de hackers... vem tentando explorar" relido'),
+(566.87,571.8,'"Na defesa da liberdade de expressão e de privação..." relido'),
+(579.3,586.6,'"Além da EFF, há um grande número de outros grupos de hackers engajados" relido'),
+(593.8,599.7,'"Dois exemplos disso são um grupo holandês chamado..." relido'),
+(691.6,706.5,'"É óbvio que eles tentam adquirir o controle... graças à sua estrutura..." interrompido e relido'),
+(723.0,735.9,'"E os hackers que criaram esse meio de comunicação... ajudaram a..." interrompido e relido'),
+(776.0,792.8,'"Foi isso que ocorreu na Iugoslávia, onde o presidente Slobodan Milosevic" lido 3x; fica a 3ª'),
+(884.43,889.8,'"por fossem da..." falso início de "Por força da iniciativa"'),
+(1051.7,1056.6,'"Que o Mendy defendia o..." falso início de "que realmente defendia"'),
+(1138.3,1160.8,'"A cooperação entre a XS4ALL e a B92... confiscou seus transmissões" relido'),
+(1228.9,1242.3,'"As pessoas que permanecerem no país precisam se manter atualizadas..." relido'),
+(1347.4,1385.8,'"Nas negociações dirigidas pelo presidente da Finlândia, Martti Ahtisaari..." lido 3x com "Os relatórios plenina..." e "Nasdaqu..."; fica a 3ª'),
+(1508.2,1521.2,'"Entretanto, não há motivos para considerá-la" lido 3x; fica a 3ª'),
+(1751.8,1757.9,'"Depois disso, é possível identificar..." relido'),
+(1775.6,1784.1,'"Além disso, é possível saber quem visita páginas sobre cachorro, determinado artista" relido'),
+(1804.8,1813.4,'"já que tais anúncios não pertencem realmente à página... O anunciante também..." relido'),
+(1858.3,1867.1,'"Mensagens enviadas a newsgroups são outra forma de informações" relido'),
+(1900.3,1904.5,'"Quanto mais eletrônica torna-se nossa era" relido'),
+(2027.6,2040.7,'"Na era da eletrônica, o portão do mosteiro... é que..." interrompido e relido'),
+(2053.1,2064.0,'"Durante a entrevista de emprego... E o candidato tem que pegar..." relido'),
+(2092.2,2118.6,'"Muitas empresas instalam softwares que observam o uso..." lido 3x ("o uso que se assuntou"); fica a 3ª'),
+(2142.4,2168.7,'"Os hackers há muito tempo chamam a atenção..." lido 3x; fica a 3ª'),
+(2219.2,2228.3,'"Muitos hackers abominam... Não importam se..." relido'),
+(2235.9,2241.3,'"A relação de emprego não dá o direito de violar." interrompido e relido'),
+(2285.1,2302.3,'"Para proteger a privacidade eletrônica..." lido 3x ("o governo se desaprovou"); fica a 3ª'),
+(2328.7,2339.6,'"Ironizando a lei, um hacker tatuou... um beta de criptografia" relido'),
+(2359.7,2385.9,'"Grupos de hackers tiveram importante participação na flexibilização de tais restrições..." lido 5x; fica a 5ª'),
+(2520.5,2529.9,'"Quando se trata de minorias raciais, políticas, sexuais..." + "quando se fala" relido'),
+(2570.86,2574.48,'"além de proteger a..." interrompido e relido'),
+(2587.9,2601.6,'"Historicamente, a rede, como expressão dos hackers... dois posicionamentos" relido'),
+(2675.4,2688.9,'"No começo da década de 1980, o sociólogo e filósofo francês Jean Baudrillard ressaltou..." relido'),
+(2702.8,2714.1,'"Ele percebeu que a TV tinha atingido um ponto... Não restando a respeito..." relido'),
+(2765.3,2778.2,'"Um fator relevante para que os meios de comunicação convencionais procurem expandir seus abraços na rede" relido'),
+(2793.6,2800.4,'"O objetivo, então, é utilizar a tecnologia para aumentar a segmentação do público" relido ("direcionado")'),
+(2879.8,2891.8,'"O surgimento da sociedade virtual... ilusão geral. Propaganda." relido'),
+(2947.02,2955.69,'"pelo contrário, embora agora sejam menores... quando o cenário..." interrompido e relido'),
+(2993.4,3012.3,'"Não é que os sociólogos do lazer estejam errados..." relido'),
+(3070.2,3078.6,'"Os hackers, por outro lado, utilizam seus momentos de lazer, domingo..." relido')]
+out=[]
+for B,S,desc in E:
+  b=min(W,key=lambda w:abs(w[1]-B)); s=min(W,key=lambda w:abs(w[1]-S))
+  print(f"{B:8.2f}->{b[1]:8.2f} {b[0]:12} | {S:8.2f}->{s[1]:8.2f} {s[0]}")
+  out.append([b[1],s[1],desc])
+json.dump(out,open('plan/erros.json','w'),ensure_ascii=False)

@@ -1,0 +1,1844 @@
+1
+00:00:00,000 --> 00:00:03,400
+Parte 3. A ética da rede.
+
+2
+00:00:04,700 --> 00:00:06,940
+Capítulo 5
+
+3
+00:00:06,940 --> 00:00:09,420
+Da Anetiqueta
+
+4
+00:00:09,420 --> 00:00:10,680
+A Ética da Rede
+
+5
+00:00:12,750 --> 00:00:14,850
+Netiqueta e Ética da Rede
+
+6
+00:00:17,090 --> 00:00:23,910
+Além do trabalho dos hackers e da ética do dinheiro, a ética dos hackers apresenta ainda um terceiro aspecto,
+
+7
+00:00:26,700 --> 00:00:32,800
+Essa expressão refere-se à relação entre os hackers e as redes de sociedade em rede.
+
+8
+00:00:33,100 --> 00:00:44,020
+E é aplicada num sentido mais abrangente que a expressão netiqueta, que diz respeito aos princípios de boas maneiras que devem ser observados na comunicação na rede.
+
+9
+00:00:44,350 --> 00:00:52,370
+Por exemplo, evite críticas severas, leia o arquivo com as perguntas mais frequentes antes de enviar a mensagem, etc.
+
+10
+00:00:53,100 --> 00:01:02,260
+Mais uma vez, nem todos os hackers compartilham dos elementos da ética da rede, mas ainda assim, esses elementos estão unidos no seu contexto social.
+
+11
+00:01:02,550 --> 00:01:05,090
+e na sua relação com a ética dos hackers.
+
+12
+00:01:07,340 --> 00:01:14,320
+A primeira parte da anética dos hackers consiste na relação dos hackers com meios como a rede, por exemplo.
+
+13
+00:01:14,750 --> 00:01:22,050
+embora seja possível afirmar que a posição dos hackers em relação a esses meios seja a mesma desde a década de 1960.
+
+14
+00:01:22,850 --> 00:01:30,870
+Quando teve origem anética dos hackers, tal ética da rede foi recentemente reformulada e recebeu um formato mais consistente.
+
+15
+00:01:31,400 --> 00:01:33,960
+Um momento delicado ocorreu em 1990.
+
+16
+00:01:34,550 --> 00:01:37,970
+quando os hackers Mitch Carpour e John Perry Barlow
+
+17
+00:01:37,970 --> 00:01:42,730
+constituíram a Electronic Frontier Foundation em São Francisco,
+
+18
+00:01:43,050 --> 00:01:44,770
+visando a promover...
+
+19
+00:01:44,800 --> 00:01:47,100
+os direitos fundamentais do ciberespaço.
+
+20
+00:01:47,820 --> 00:01:51,340
+Berlow, uma criança com a cultura da década de 1960,
+
+21
+00:01:51,840 --> 00:01:54,600
+costumava escrever músicas para a banda de rock
+
+22
+00:01:54,950 --> 00:02:00,690
+Grateful Dead, e tornou-se pioneiro dos movimentos dos direitos do ciberespaço.
+
+23
+00:02:00,950 --> 00:02:11,270
+Ele foi o primeiro a aplicar o termo cyberspaço, criado por William Gibson do romance Neuromancer, de sua autoria, a todas as redes eletrônicas.
+
+24
+00:02:11,700 --> 00:02:20,820
+Kepler teve um papel importante no desenvolvimento dos PCs, criando, em 1982, o Lotus, um software de planilha eletrônica.
+
+25
+00:02:21,550 --> 00:02:30,330
+Esse foi o primeiro aplicativo para PC que fez com que uma generalização funcionasse de forma mais fácil que anteriormente, o que o tornou um marco importante.
+
+26
+00:02:30,800 --> 00:02:36,440
+No despontar dos PCs, o nome Lotus evoca fatos sobre o passado de Kepor.
+
+27
+00:02:36,800 --> 00:02:45,160
+tendo atuado como consultor de saúde mental, formado em psicologia e, posteriormente, na qualidade de instrutor de meditação transcendental.
+
+28
+00:02:45,450 --> 00:02:49,330
+Kerpor tinha interesse pelos métodos orientais de reflexão.
+
+29
+00:02:50,000 --> 00:02:59,060
+A empresa, também denominada Lotus, construída por Kapor em torno de seu software, transformou-se rapidamente na maior empresa de software do mundo.
+
+30
+00:02:59,580 --> 00:03:00,140
+Entretanto,
+
+31
+00:03:00,300 --> 00:03:05,340
+À medida que suas convicções de hacker foram tomando um cunho cada vez mais empresarial,
+
+32
+00:03:05,780 --> 00:03:10,600
+Kerpo começou a sentir-se alienado, tendo deixado o negócio após quatro anos.
+
+33
+00:03:10,900 --> 00:03:16,480
+Segundo suas próprias palavras, ele começou a se sentir estranho, então resolveu sair, simplesmente.
+
+34
+00:03:16,950 --> 00:03:22,550
+As coisas que eram de fato importantes para tocar o negócio, pareciam cada vez menos importantes para mim.
+
+35
+00:03:23,300 --> 00:03:32,420
+Tanto para Barrow quanto para Carport, os direitos fundamentais do ciberespaço, como a liberdade de expressão e a privacidade, eram assuntos de extrema relevância.
+
+36
+00:03:32,700 --> 00:03:38,340
+O fator que impulsionou a Electronic Frontier Foundation foi a suspeita levantada pelo FBI
+
+37
+00:03:38,340 --> 00:03:40,360
+de que tanto Berlow quanto Karpel...
+
+38
+00:03:40,550 --> 00:03:51,050
+Tinham em mãos códigos fontes roubados, em outras palavras, eles foram acusados de serem hackers, melhor dizendo, crackers, sendo que ambos foram visitados pela FBI.
+
+39
+00:03:51,650 --> 00:04:02,670
+A suspeita era infundada, mas Barry e Carple sentiam que os legisladores e as pessoas que aplicavam a lei não entendiam em que consistia a atividade dos hackers.
+
+40
+00:04:03,050 --> 00:04:04,650
+e o que era o ciberespaço.
+
+41
+00:04:04,870 --> 00:04:07,670
+Um exemplo disso é que o agente que visitou Berlow
+
+42
+00:04:07,670 --> 00:04:09,670
+sabia muito pouco sobre computadores
+
+43
+00:04:09,670 --> 00:04:11,630
+e chamou de neoprotise
+
+44
+00:04:11,850 --> 00:04:18,390
+grupo de crackers que havia roubado o código-fonte, quando na realidade o grupo se chamava-se Nuprometeus.
+
+45
+00:04:19,800 --> 00:04:27,180
+Berlow e Karpur poderiam muito bem ter dispensado os visitantes com dar de ombros, mas em vez disso, começaram a preocupar-se com os visitantes.
+
+46
+00:04:27,200 --> 00:04:35,380
+com o fato de que a falta de visão poderia, em última instância, levar à regulamentação do uso do cyberspaço de maneira totalitária.
+
+47
+00:04:35,600 --> 00:04:39,540
+enfraquecendo a liberdade de expressão e a liberdade cultuada pelos hackers.
+
+48
+00:04:40,200 --> 00:04:43,240
+Ironicamente, o agente do FBI que havia visitado Berlow,
+
+49
+00:04:43,680 --> 00:04:45,680
+um defensor da lei e da ordem capitalista,
+
+50
+00:04:46,150 --> 00:04:54,990
+Era, por acaso, homônimo do pastor protestante Richard Baxter, visto por Weber como representante mais puro da ética do protestantismo.
+
+51
+00:04:55,400 --> 00:04:57,900
+quase como se esse encontro tivesse sido planejado.
+
+52
+00:04:58,220 --> 00:05:02,320
+A metáfora do confronto entre a ética do protestantismo e a ética dos hackers.
+
+53
+00:05:04,050 --> 00:05:09,670
+Entre os cofundadores da FFF estava o Onazic.
+
+54
+00:05:09,900 --> 00:05:12,540
+Joe Gilmour e Stuart Branch.
+
+55
+00:05:12,860 --> 00:05:14,980
+Gilmour é conhecido pelo suporte que dá.
+
+56
+00:05:15,250 --> 00:05:18,370
+a tecnologia de codificação para a proteção da privacidade.
+
+57
+00:05:18,610 --> 00:05:24,230
+Por seu slogan, a rede trata a censura como algo nocivo e passa por cima dela.
+
+58
+00:05:25,530 --> 00:05:30,370
+Máxima é essa que seguiu ao seu fundador de grupos na internet
+
+59
+00:05:30,800 --> 00:05:32,800
+que não se sujeitam a qualquer controle.
+
+60
+00:05:33,200 --> 00:05:36,500
+Berlow criou o The Wally Earth Catalog.
+
+61
+00:05:37,050 --> 00:05:45,010
+E sua participação na história da atividade dos hackers é significativa, por ter escrito o primeiro artigo sobre o assunto na Rolling Stone.
+
+62
+00:05:45,450 --> 00:05:51,970
+em 1972, e por ter organizado a primeira Conferência dos Hackers em São Francisco em 1984.
+
+63
+00:05:52,900 --> 00:05:59,020
+A EFF define a si mesma como organização sem fins lucrativos de interesse público.
+
+64
+00:05:59,250 --> 00:06:05,930
+para protestar pela liberdade civil fundamental, inclusive privacidade e liberdade de expressão.
+
+65
+00:06:06,150 --> 00:06:08,330
+no âmbito dos computadores e da internet.
+
+66
+00:06:08,670 --> 00:06:15,570
+Na prática, a EFF contribuiu para a vitória inesperada da Communication Decene Act.
+
+67
+00:06:15,950 --> 00:06:22,930
+Lei de respeito às comunicações, entre outras medidas, aprovada pelo Congresso dos Estados Unidos em 1997.
+
+68
+00:06:24,200 --> 00:06:29,360
+Lei esta que trata de criar um tipo de autoridade para a censura da internet.
+
+69
+00:06:29,680 --> 00:06:31,400
+A FF...
+
+70
+00:06:31,600 --> 00:06:40,620
+Também teve papel relevante ao defender o uso de tecnologias potentes de criptografia anteriormente declaradas ilegais nos Estados Unidos.
+
+71
+00:06:41,150 --> 00:06:45,190
+Antes que essa lei fosse alternada, a EFF, através de Gilmer,
+
+72
+00:06:45,730 --> 00:06:49,430
+constituiu Death Cracker, capaz de invadir a chamada proteção Death.
+
+73
+00:06:49,800 --> 00:06:54,720
+utilizada na codificação de algumas operações bancárias e envios de e-mail pela internet.
+
+74
+00:06:55,550 --> 00:07:02,710
+A ideia era demonstrar que os métodos de criptografia autorizados nos Estados Unidos não eram capazes de proteger a privacidade.
+
+75
+00:07:03,100 --> 00:07:13,900
+Hackers conscientes chamam atenção para o fato de que a tecnologia de codificação não deve apenas satisfazer as necessidades dos governos e empresas, mas também proteger os indivíduos contra os governos.
+
+76
+00:07:15,870 --> 00:07:24,330
+Liberdade de expressão e privacidade foram ideais importantes defendidos pelos hackers e a rede foi desenvolvida de acordo com eles.
+
+77
+00:07:24,850 --> 00:07:29,490
+Há necessidade de organizações de hackers, como a EFF,
+
+78
+00:07:29,700 --> 00:07:35,400
+surgiu quando, na década de 1990, governos e empresas começaram a demonstrar
+
+79
+00:07:35,400 --> 00:07:38,160
+grande interesse pela rede e, desde então,
+
+80
+00:07:38,650 --> 00:07:43,850
+Vem tentando explorá-la em direção oposta à dos ideais dos hackers.
+
+81
+00:07:44,650 --> 00:07:51,950
+Na defesa da liberdade de expressão e da privacidade, o mundo dos hackers é tipicamente descentralizado.
+
+82
+00:07:52,200 --> 00:07:59,180
+Além da EFF, há um grande número de outros grupos de hackers engajados em atividades semelhantes.
+
+83
+00:07:59,850 --> 00:08:11,730
+Dois exemplos disso são o chamado grupo holandês XS4 All e o Witness, que reportam crimes contra a humanidade usando as ferramentas do ciberespaço.
+
+84
+00:08:11,850 --> 00:08:17,910
+Esses hackers unem forças em grupos temáticos, como a Global Internet Liberty Campaign,
+
+85
+00:08:18,470 --> 00:08:21,490
+Campanha Global para a Liberdade na Internet.
+
+86
+00:08:22,650 --> 00:08:27,390
+Liberdade de expressão, o caso de Kosovo.
+
+87
+00:08:29,320 --> 00:08:31,160
+Todos já têm muito o que fazer.
+
+88
+00:08:31,400 --> 00:08:36,140
+Nos países ditos desenvolvidos, onde a liberdade de expressão e a privacidade
+
+89
+00:08:36,140 --> 00:08:40,140
+são considerados direitos fundamentais, são feitas, entretanto,
+
+90
+00:08:40,300 --> 00:08:45,340
+inúmeras e repetidas tentativas de restringir tais direitos no ciberespaço.
+
+91
+00:08:45,900 --> 00:08:50,740
+Todavia, no resto do mundo, esses direitos nem ao menos são reconhecidos de forma clara.
+
+92
+00:08:51,050 --> 00:08:55,530
+De acordo com sensor.gov, sem internet and press freedom,
+
+93
+00:08:55,950 --> 00:09:00,410
+De 2002, num estudo publicado pelo Centro de Pesquisas Freedom House,
+
+94
+00:09:00,650 --> 00:09:08,970
+Cerca de dois terços dos países no mundo e quatro quintos da população mundial não tem liberdade de expressão desde o começo dos anos 2000.
+
+95
+00:09:10,250 --> 00:09:21,570
+Ao serem controlados dessa forma, os poderes são capazes de monitorar a mídia, especialmente os meios de comunicação tradicionais e centralizados como a imprensa, o rádio e a televisão.
+
+96
+00:09:22,720 --> 00:09:31,540
+É óbvio que eles tentam adquirir controles sobre a rede, mas, na prática, isso é especialmente difícil, graças à sua estrutura descentralizada.
+
+97
+00:09:31,850 --> 00:09:38,310
+Por isso, a rede tornou-se um meio importante para a liberdade individual de expressão nas sociedades totalitárias.
+
+98
+00:09:38,750 --> 00:09:48,230
+E os hackers que criaram esses meios de comunicação, de e-mails a grupos, a chats e a web, ajudaram dissidentes de várias partes do mundo com o seu uso.
+
+99
+00:09:49,250 --> 00:09:57,330
+A crise de Kosovo, em 1999, é um exemplo excelente de tais tentativas, visto também em muitos outros países.
+
+100
+00:09:57,700 --> 00:10:04,020
+A censura é frequentemente um aviso de que outras formas de violação dos direitos humanos estão a caminho.
+
+101
+00:10:04,350 --> 00:10:11,370
+E o que ocorre é que depois de implementada, a censura só permitirá que versões oficiais dos fatos sejam divulgadas.
+
+102
+00:10:11,750 --> 00:10:15,890
+além de impedir a disseminação de qualquer espécie de crítica.
+
+103
+00:10:16,450 --> 00:10:22,330
+Foi isso que ocorreu na Iugoslávia, onde o presidente Slobodan Milosevic
+
+104
+00:10:22,750 --> 00:10:31,890
+Foi pouco a pouco apertando o cerco em redor da mídia, enquanto a maioria dos servos do país acelerava a limpeza étnica na província de Kosovo.
+
+105
+00:10:32,150 --> 00:10:35,770
+na qual a maioria dos albaneses almejava a independência.
+
+106
+00:10:36,150 --> 00:10:40,090
+A situação fica complicada quando a liberdade de expressão é limitada.
+
+107
+00:10:40,270 --> 00:10:47,050
+Então o exército sérvio em Kosovo executava homens, estuprava mulheres e levou ao exílio cidades inteiras.
+
+108
+00:10:47,400 --> 00:10:54,960
+De recém-nascidos a idosos, os meios de comunicação oficiais da Iugoslábia proclamavam que tudo ia às mil maravilhas no país.
+
+109
+00:10:55,400 --> 00:11:00,680
+Esse procedimento se manteve até os últimos momentos de Milosevic no poder.
+
+110
+00:11:01,250 --> 00:11:12,430
+Depois que ele interferiu nos resultados das eleições, enquanto milhares de pessoas protestavam no centro de Belgrado, a TV Sérvia transmitia replays dos Jogos Olímpicos e música clássica.
+
+111
+00:11:12,850 --> 00:11:18,390
+Os meios de comunicação não podiam relatar as atrocidades e as vozes dos oponentes eram silenciadas.
+
+112
+00:11:18,850 --> 00:11:22,110
+Durante as incursões aéreas da OTAN,
+
+113
+00:11:22,400 --> 00:11:28,160
+cujo objetivo era dar fim aos massacres, os meios de comunicação tradicionais da Iugoslávia
+
+114
+00:11:28,160 --> 00:11:30,380
+foram praticamente tomados pelo governo.
+
+115
+00:11:30,850 --> 00:11:35,490
+A academia também foi silenciada, pois é o reduto tradicional da liberdade de expressão.
+
+116
+00:11:35,950 --> 00:11:43,450
+As palavras de São Basílio, ninguém deve demonstrar curiosidade sobre o que está sendo feito, refletia a política do governo.
+
+117
+00:11:44,300 --> 00:11:47,720
+A internet, contudo, conseguiu divulgar as notícias.
+
+118
+00:11:48,300 --> 00:11:54,560
+Por força da iniciativa da EFF, um servidor denominado Anomizer.com,
+
+119
+00:11:54,800 --> 00:12:00,920
+deu aos habitantes de Kosovo a oportunidade de enviar mensagens de tal forma que as autoridades não conseguiam rastrear.
+
+120
+00:12:01,200 --> 00:12:06,800
+Contudo, as mensagens mais conhecidas sobre a guerra foram transmitidas na forma de e-mails diretos.
+
+121
+00:12:07,150 --> 00:12:11,590
+Um exemplo disso foi o e-mail entre a dona, uma garota albanesa de 16 anos,
+
+122
+00:12:12,050 --> 00:12:16,810
+e Finnegan Helmion, aluno de Berkeley High School, na Califórnia.
+
+123
+00:12:17,150 --> 00:12:20,410
+A verdadeira identidade de Adona não foi revelada por motivo de segurança.
+
+124
+00:12:20,830 --> 00:12:22,030
+Adona escreveu.
+
+125
+00:12:24,260 --> 00:12:32,940
+Oi Finnegan, uma noite na semana passada estávamos rodeados pela polícia e pelas forças armadas, e se não fosse pelos observadores da OSC,
+
+126
+00:12:33,200 --> 00:12:35,200
+Só Deus sabe quantas vítimas haveria.
+
+127
+00:12:35,460 --> 00:12:37,260
+Meu apartamento também foi cercado.
+
+128
+00:12:37,660 --> 00:12:39,420
+Não dá pra descrever o medo que a gente sente.
+
+129
+00:12:39,700 --> 00:12:45,180
+No dia seguinte, alguns metros do meu apartamento mataram o jornalista albanês Enver Marco.
+
+130
+00:12:45,800 --> 00:12:50,760
+Há alguns dias antes, uma bomba explodiu no centro da cidade, um lugar frequentado por jovens.
+
+131
+00:12:52,650 --> 00:12:54,890
+Em outra ocasião, ela escreveu,
+
+132
+00:12:55,370 --> 00:12:57,550
+Nem sei mais quantas pessoas foram mortas.
+
+133
+00:12:57,690 --> 00:12:59,950
+A gente só vê os nomes nos obituários e jornais.
+
+134
+00:13:00,130 --> 00:13:01,890
+Eu não quero acabar sendo estuprada.
+
+135
+00:13:02,150 --> 00:13:04,510
+Aos pedaços como aqueles que foram massacrados.
+
+136
+00:13:04,750 --> 00:13:09,370
+O que eu queria mesmo é que ninguém no mundo tivesse que passar pelo que estamos passando.
+
+137
+00:13:09,630 --> 00:13:13,210
+Você não faz ideia da sorte que tem por ter uma vida normal.
+
+138
+00:13:13,600 --> 00:13:18,600
+Todos nós queremos ser livres e ter uma vida normal como vocês, com direitos e não sermos oprimidos.
+
+139
+00:13:19,160 --> 00:13:22,960
+Finnegan, estou contando a você como eu e meus amigos nos sentimos em relação à guerra.
+
+140
+00:13:24,980 --> 00:13:28,740
+Um pouco antes das incursões aéreas na OTAN, a dona enviou essa mensagem.
+
+141
+00:13:30,260 --> 00:13:33,560
+Querido Fini, estou escrevendo a você agora da varanda.
+
+142
+00:13:33,760 --> 00:13:35,640
+Dá pra ver pessoas correndo com malas.
+
+143
+00:13:35,850 --> 00:13:37,270
+E ouço alguns disparos.
+
+144
+00:13:37,450 --> 00:13:40,350
+Um vilarejo próximo da minha cidade está completamente cercado.
+
+145
+00:13:40,950 --> 00:13:43,130
+Arrumei minha mala com algumas coisas necessárias.
+
+146
+00:13:43,350 --> 00:13:44,890
+Roupas, documentos e dinheiro.
+
+147
+00:13:45,110 --> 00:13:45,950
+Para emergência.
+
+148
+00:13:46,200 --> 00:13:50,720
+Nos últimos dias, novas tropas, tanques e soldados entraram em Kosovo.
+
+149
+00:13:51,080 --> 00:13:54,320
+Ontem, parte da minha cidade foi cercada e houve alguns tiros.
+
+150
+00:13:54,500 --> 00:13:57,080
+Estou sobressaltada, aguardando notícias.
+
+151
+00:13:58,850 --> 00:14:07,190
+O controle exercido pelo governo de Milosevic baseava-se na restrita Lei das Informações Públicas, de 1998.
+
+152
+00:14:08,250 --> 00:14:14,310
+que permitia que as autoridades fechassem os meios de comunicação segundo seu próprio critério e com força bruta.
+
+153
+00:14:14,700 --> 00:14:23,460
+Em março de 1999, por exemplo, a polícia sérvia matou Atilus Bajan Kjeldami, defensor dos direitos humanos e seus dois filhos.
+
+154
+00:14:24,250 --> 00:14:28,210
+que realmente defendia o jornal albanês que a polícia tinha fechado.
+
+155
+00:14:29,700 --> 00:14:40,480
+Cuva Avija, editor de dois jornais independentes e que, segundo a televisão do governo, apoiava as incursões aéreas da OTAN, foi abatido em frente à sua casa no dia 11 de abril de 1999.
+
+156
+00:14:41,450 --> 00:14:44,930
+Dezenas de jornalistas foram presos, torturados ou exilados.
+
+157
+00:14:45,300 --> 00:14:52,960
+O meio de comunicação de oposição mais influente da Iugoslávia, a estação de rádio B92, tem problemas constantes com as autoridades.
+
+158
+00:14:53,300 --> 00:15:01,640
+Em 27 de novembro de 1992, durante a manifestação contra o governo, seu sinal sofreu interferência e foi tirado do ar no dia 3 de dezembro.
+
+159
+00:15:01,800 --> 00:15:08,060
+Quando isso ocorreu, XS4A ofereceu a ajuda B92, repassando suas transmissões através da rede.
+
+160
+00:15:08,340 --> 00:15:12,180
+A tecnologia de transmissão de som foi fornecida pela Real Audio.
+
+161
+00:15:12,500 --> 00:15:14,060
+da Real Networks
+
+162
+00:15:14,060 --> 00:15:15,780
+financiada por Kapor
+
+163
+00:15:16,300 --> 00:15:18,760
+A Voice of America, entre outras.
+
+164
+00:15:19,380 --> 00:15:22,740
+Transmitiu o sinal recebido através da rede para a Iugoslávia.
+
+165
+00:15:23,160 --> 00:15:25,780
+Depois que sua censura mostrou-se inócua,
+
+166
+00:15:26,200 --> 00:15:30,100
+O governo permitiu que a B92 retomasse suas transmissões de áudio.
+
+167
+00:15:31,240 --> 00:15:35,360
+A ideologia da XS4UAL está expressa em seu nome.
+
+168
+00:15:35,520 --> 00:15:40,060
+O acesso à rede deve estar disponível para todos, já que a rede é um meio de liberdade de expressão.
+
+169
+00:15:40,300 --> 00:15:46,060
+XS-4A afirma que está pronta a militar na política e que não tem processos.
+
+170
+00:15:46,500 --> 00:15:54,980
+A cooperação entre a XS-4A e a B-92 foi retomada no começo da Guerra de Kosovo, em 24 de março de 1999.
+
+171
+00:15:55,850 --> 00:16:02,670
+quando o ministro das telecomunicações na Iugoslávia fechou mais uma vez a rádio e confiscou seus transmissores.
+
+172
+00:16:03,050 --> 00:16:08,890
+Vera Merrick, editor-chefe da rádio, foi preso e liberado no mesmo dia, sem maiores explicações.
+
+173
+00:16:09,130 --> 00:16:12,750
+No dia 2 de abril, o diretor da rádio, Sasa Mikovic,
+
+174
+00:16:12,950 --> 00:16:17,870
+Foi demitido e as autoridades nomearam um novo diretor e impediram novas diretrizes.
+
+175
+00:16:18,300 --> 00:16:24,460
+Com a ajuda da XS4A, os editores originais da B92 conseguiram continuar suas transmissões.
+
+176
+00:16:24,750 --> 00:16:30,810
+novamente através da rede, e as estações de rádio do exterior mais uma vez transmitiram o sinal de volta para a Iugoslávia.
+
+177
+00:16:31,250 --> 00:16:34,610
+A vitória da B92 sobre o governo foi especialmente importante,
+
+178
+00:16:34,790 --> 00:16:38,190
+pois a rádio tornou-se símbolo da crítica independente na Ingloslávia.
+
+179
+00:16:38,500 --> 00:16:45,880
+A defesa da liberdade de imprensa escrita por Magic no começo da guerra expressa com perfeição o que estava em risco.
+
+180
+00:16:46,650 --> 00:16:51,450
+Como representante da imprensa livre, estou a par da necessidade das informações.
+
+181
+00:16:51,730 --> 00:16:54,190
+Não importa de qual lado o conflito da pessoa esteja.
+
+182
+00:16:54,650 --> 00:17:02,930
+As pessoas que permanecem no país precisam se manter atualizadas sobre o que é discutido no cenário internacional, tanto quanto sobre o que está ocorrendo internamente.
+
+183
+00:17:03,400 --> 00:17:07,260
+Os que estão de fora devem saber da verdade sobre o que está acontecendo aqui.
+
+184
+00:17:07,880 --> 00:17:12,260
+Entretanto, tudo o que ouvimos são propagandas de guerra e até mesmo a retórica ocidental,
+
+185
+00:17:12,520 --> 00:17:14,920
+em vez de fatos completos e não censurados.
+
+186
+00:17:15,150 --> 00:17:18,990
+No final da guerra, a organização Witness treinou quatro...
+
+187
+00:17:19,350 --> 00:17:23,150
+com os ovários para documentar abusos aos direitos humanos em vídeo digital.
+
+188
+00:17:23,490 --> 00:17:29,070
+Então, o material visual foi transmitido para fora do país por meio de um laptop e telefonia via satélite, através da internet.
+
+189
+00:17:29,500 --> 00:17:32,760
+O material foi colocado à disposição do Tribunal Internacional de Crimes de Guerra.
+
+190
+00:17:33,120 --> 00:17:34,180
+A witness...
+
+191
+00:17:34,200 --> 00:17:40,400
+fundada em 1992, acredita no Poder das Imagens, na reportagem da violação dos direitos humanos.
+
+192
+00:17:40,700 --> 00:17:46,300
+e definiu seu trabalho como a exploração da tecnologia do vídeo e o treinamento de seu uso para tal finalidade.
+
+193
+00:17:46,800 --> 00:17:55,880
+Nosso objetivo é equipar os defensores dos direitos humanos com as ferramentas necessárias para registrar, transmitir e divulgar os abusos aos direitos humanos que,
+
+194
+00:17:56,150 --> 00:17:58,870
+De outra forma, não seriam percebidos ou punidos.
+
+195
+00:17:59,050 --> 00:18:03,950
+Seu fundador, o músico e pioneiro da cyber-arte, Peter Gabriel,
+
+196
+00:18:04,300 --> 00:18:11,060
+Colocou dessa forma, a verdade não tem fronteiras, as informações precisam ser públicas e a tecnologia é a chave para isso.
+
+197
+00:18:11,850 --> 00:18:19,810
+Além desses grupos de hackers, até mesmo os grupos mais tradicionais passaram para o lado da era da internet, na época dos conflitos de Kosovo.
+
+198
+00:18:19,910 --> 00:18:20,670
+O New World
+
+199
+00:18:21,200 --> 00:18:26,180
+que coordina organizações civis e sua parceira, a Old Star News,
+
+200
+00:18:26,500 --> 00:18:30,640
+criou um banco de dados de fugitivos para ajudar as pessoas a encontrando parentes e amigos.
+
+201
+00:18:31,050 --> 00:18:39,730
+Até mesmo nas negociações de paz, que naturalmente foram determinadas, acima de tudo, por fatores humanos e não tecnológicos, a nova tecnologia teve um papel simbólico.
+
+202
+00:18:39,950 --> 00:18:48,250
+Nas negociações dirigidas pelo presidente da Finlândia, Martin Atiasari, e pelo ex-primeiro-ministro russo, Viktor Cheromirdan,
+
+203
+00:18:48,500 --> 00:18:52,780
+A primeira minuta do tratado foi escrita através de um telefone móvel com acesso à internet.
+
+204
+00:18:53,450 --> 00:19:00,470
+Os relatórios preliminares das negociações foram enviados aos representantes de diferentes países através...
+
+205
+00:19:00,600 --> 00:19:02,120
+em forma de arquivo de texto.
+
+206
+00:19:02,320 --> 00:19:06,320
+Dessa forma, justifica-se chamar na Guerra de Kosovo de a Primeira Guerra da Internet,
+
+207
+00:19:06,820 --> 00:19:11,040
+assim como a Guerra do Vietnã foi chamada de a Primeira Guerra da Televisão.
+
+208
+00:19:11,250 --> 00:19:14,530
+Inclusive, uma pequena parte da guerra foi realizada pela internet.
+
+209
+00:19:14,770 --> 00:19:18,230
+Os crackers que apoiavam lados diferentes lançaram seus próprios ataques,
+
+210
+00:19:18,450 --> 00:19:19,710
+conforme descreveu Dorothy.
+
+211
+00:19:20,090 --> 00:19:22,370
+E Dennings, em seu estudo Activism,
+
+212
+00:19:22,700 --> 00:19:26,360
+Reactivismo em ciberterrorismo, ativismo...
+
+213
+00:19:26,700 --> 00:19:30,400
+hacker-tivismo e ciberterrorismo do ano 2000.
+
+214
+00:19:30,620 --> 00:19:34,160
+Os crackers sérvios interviram no servidor da OTAN,
+
+215
+00:19:34,260 --> 00:19:36,660
+alguns dias após a guerra ter começado.
+
+216
+00:19:39,290 --> 00:19:46,450
+Um cracker californiano contra-atacou entrando nas páginas da web do governo iugoslavo.
+
+217
+00:19:46,800 --> 00:19:51,540
+Os crackers se dividiram de acordo com seus pontos de vista em relação ao conflito.
+
+218
+00:19:51,750 --> 00:19:57,250
+Crackers russos e chineses atacando os Estados Unidos e crackers americanos albaneses.
+
+219
+00:19:57,500 --> 00:19:59,780
+e da Europa Ocidental atacaram os sérvios.
+
+220
+00:19:59,960 --> 00:20:04,980
+Alguns crackers do leste europeu, inclusive, criaram vírus com mensagens contrárias à OTAN.
+
+221
+00:20:05,400 --> 00:20:08,980
+Depois que a guerra acabou, os meios de comunicação divulgaram boatos
+
+222
+00:20:09,200 --> 00:20:14,140
+falsos, de que o presidente Clinton teria aprovado um plano para utilizar os crackers
+
+223
+00:20:14,140 --> 00:20:18,560
+para operações como, por exemplo, invadir as contas bancárias de MiloCivic.
+
+224
+00:20:20,520 --> 00:20:26,720
+É preciso admitir que, de modo geral, a influência exercida pela internet na guerra foi praticamente relevante,
+
+225
+00:20:27,080 --> 00:20:29,120
+muito menos na realização da mesma.
+
+226
+00:20:29,940 --> 00:20:35,360
+Entretanto, não há motivos para considerá-la como uma entidade separada dos outros meios de comunicação,
+
+227
+00:20:35,540 --> 00:20:37,680
+no que diz respeito à liberdade de expressão.
+
+228
+00:20:37,900 --> 00:20:41,200
+já que todos os meios são interligados nas suas esferas de influência.
+
+229
+00:20:41,320 --> 00:20:45,340
+Como canal receptivo, a internet ainda não é um meio de comunicação de massa,
+
+230
+00:20:45,620 --> 00:20:48,100
+mas é preciso fazer duas observações nesse sentido.
+
+231
+00:20:48,350 --> 00:20:54,410
+A primeira é que a internet pode ser, em determinadas circunstâncias, um canal receptivo de valor inestimável.
+
+232
+00:20:54,700 --> 00:21:01,040
+pois, através dela, o público pode ter acesso a informações que, de outra forma, não teria devido à censura do governo.
+
+233
+00:21:01,600 --> 00:21:09,020
+É assim que muitas pessoas recebem informações e imagens dos países totalitários, onde o governo as impede de recebê-las.
+
+234
+00:21:09,650 --> 00:21:17,290
+Em segundo lugar, a rede não tem necessariamente que ser um canal receptivo de informações, com influência sobre o grande público.
+
+235
+00:21:17,850 --> 00:21:24,670
+Ela pode ser uma ferramenta eficaz de produção na criação de reportagens que podem ser disseminadas através da mídia tradicional.
+
+236
+00:21:25,170 --> 00:21:28,870
+É preciso ter em mente que a rede fornece as ferramentas necessárias ao jornalista.
+
+237
+00:21:29,150 --> 00:21:38,370
+Mesmo os repórteres e editores empregados pelos meios de comunicação tradicionais escrevem, gravam vídeos e transmitem suas histórias utilizando essas ferramentas.
+
+238
+00:21:39,250 --> 00:21:47,050
+quando os computadores, as telecomunicações e os meios de comunicação convencionais unem forças através da rede
+
+239
+00:21:47,050 --> 00:21:50,510
+e quando o computador, o telefone e a câmera são fundidos
+
+240
+00:21:50,700 --> 00:21:52,680
+num diminuto dispositivo eletrônico,
+
+241
+00:21:53,460 --> 00:21:58,080
+torna-se possível transmitir reportagens destinadas aos meios de comunicação de grande porte.
+
+242
+00:21:58,300 --> 00:22:04,320
+O usuário da rede no futuro possivelmente não operará em um nível técnico e jornalístico comparável ao daqueles profissionais.
+
+243
+00:22:04,550 --> 00:22:10,830
+mas esses defeitos são contrabalanceados quando o indivíduo está no local dos acontecimentos e experimenta os eventos em primeira mão.
+
+244
+00:22:11,050 --> 00:22:12,350
+o que foi visto em Kosovo.
+
+245
+00:22:12,430 --> 00:22:14,510
+Foi só uma amostra do que a atividade dos hackers
+
+246
+00:22:14,510 --> 00:22:16,930
+junto com os meios de comunicação é capaz.
+
+247
+00:22:18,000 --> 00:22:22,080
+Privacidade ou onisciência eletrônica.
+
+248
+00:22:24,070 --> 00:22:26,710
+A rede talvez seja um meio de liberdade de expressão
+
+249
+00:22:26,710 --> 00:22:28,430
+Mas também pode ser transformada
+
+250
+00:22:28,430 --> 00:22:29,430
+Num meio de vigilância
+
+251
+00:22:30,390 --> 00:22:33,250
+Tradicionalmente, muitos hackers trabalham para evitar esse tipo de atitude,
+
+252
+00:22:33,510 --> 00:22:35,490
+defendendo a privacidade no ciberespaço.
+
+253
+00:22:36,530 --> 00:22:40,750
+Recentemente, os governos e empresas tentaram violar a privacidade de diversas maneiras.
+
+254
+00:22:40,950 --> 00:22:45,030
+Em alguns países, tem havido discussões sobre a chamada porta dos fundos da Rit.
+
+255
+00:22:45,250 --> 00:22:48,590
+que os governos poderiam utilizar para vigilância quando achasse necessário.
+
+256
+00:22:49,000 --> 00:22:54,820
+ou mesmo automaticamente para supervisionar constantemente os e-mails e os padrões dos browsers da web.
+
+257
+00:22:55,200 --> 00:23:04,680
+Vigilância automática baseia-se em programas que analisam o conteúdo das mensagens e acessos à web e reportam casos duvidosos a um agente de supervisão humana.
+
+258
+00:23:04,900 --> 00:23:13,680
+Nesse sentido, a diferença entre os países desenvolvidos e os países em desenvolvimento é que nos primeiros as táticas a serem utilizadas ainda estão sendo discutidas.
+
+259
+00:23:13,950 --> 00:23:18,230
+Ao passo que, nos segundos, tais artifícios são utilizados sem qualquer discussão preliminar.
+
+260
+00:23:18,500 --> 00:23:25,020
+Dessa forma, os provedores de acesso à internet na Arábia Saudita são obrigados a manter um diário das atividades dos usuários na web.
+
+261
+00:23:25,250 --> 00:23:30,650
+e enviar um alerta automático aos usuários sempre que eles tentarem acessar sites ou páginas da web proibidas.
+
+262
+00:23:30,950 --> 00:23:34,670
+para mostrar-lhes que eles estão, de fato, sendo vigiados.
+
+263
+00:23:35,010 --> 00:23:37,810
+Nos países envolvidos, pelo menos em tempos de paz,
+
+264
+00:23:38,290 --> 00:23:40,990
+as empresas são uma ameaça maior à privacidade do que o governo.
+
+265
+00:23:41,350 --> 00:23:44,330
+Embora as empresas não consigam acessar os bancos de dados,
+
+266
+00:23:44,700 --> 00:23:48,180
+dos provedores de acesso à internet da mesma forma que os governos,
+
+267
+00:23:48,380 --> 00:23:51,780
+elas conseguem deduzir informações semelhantes de outras formas.
+
+268
+00:23:53,000 --> 00:23:57,500
+Enquanto está no navegador pela web, o browser de um usuário e os servidores da internet
+
+269
+00:23:57,500 --> 00:24:00,960
+trocam informações que identificam usuários, os chamados cookies.
+
+270
+00:24:01,700 --> 00:24:10,460
+Isso, por si só, não torna possível descobrir os dados pessoais do usuário, mas permite verificar quantas vezes o usuário X visita aquela página em particular.
+
+271
+00:24:11,150 --> 00:24:22,090
+Depois disso, é possível identificar X, pelo menos a princípio, assim que a pessoa libera informações pessoais a qualquer website que obtenha tais informações e as vendas terceiras.
+
+272
+00:24:22,450 --> 00:24:28,230
+Depois disso, X ganha um nome, sexo, idade, endereço, endereço na internet, etc.
+
+273
+00:24:28,990 --> 00:24:33,710
+Além disso, é possível saber quem visita páginas sobre cachorro, determinada artista pop,
+
+274
+00:24:33,950 --> 00:24:35,770
+páginas de pornografia, etc.
+
+275
+00:24:36,310 --> 00:24:39,470
+E, a partir desses dados, analisar os interesses dos indivíduos.
+
+276
+00:24:41,450 --> 00:24:48,110
+Algumas empresas especializaram-se em coletar tais informações, colocando anúncios em grande número de páginas da web.
+
+277
+00:24:48,750 --> 00:24:54,470
+Já que tais anúncios não pertencem realmente à página, mas são fornecidos pelo servidor do anunciante.
+
+278
+00:24:54,650 --> 00:24:59,350
+O anunciante pode trocar informações de identificação com o browser do usuário.
+
+279
+00:24:59,700 --> 00:25:03,540
+O principal objetivo desses anúncios, ou mais precisamente, links espiões,
+
+280
+00:25:03,740 --> 00:25:07,240
+é recolher informações sobre os padrões dos browsers dos indivíduos.
+
+281
+00:25:07,550 --> 00:25:11,670
+O padrão de vida das pessoas são as ações de mercado dessas empresas.
+
+282
+00:25:12,000 --> 00:25:16,060
+A abrangência dos mapas de padrões de vida gerados a partir dessas informações
+
+283
+00:25:16,060 --> 00:25:19,800
+depende do número de páginas de espiãs que a empresa consegue manter
+
+284
+00:25:20,200 --> 00:25:23,600
+e na quantidade de informações sobre seus visitantes ou clientes
+
+285
+00:25:23,600 --> 00:25:28,560
+que as empresas que estão por trás do círculo de espionagem estão dispostas a vender.
+
+286
+00:25:28,950 --> 00:25:35,150
+Mensagens enviadas a News Groups são outra fonte de informações sobre o padrão de vida de cada usuário.
+
+287
+00:25:35,600 --> 00:25:43,940
+Elas são mais fáceis de analisar, já que basicamente todas as mensagens enviadas a new groups são permanentemente salvas em algum lugar e abertas à leitura.
+
+288
+00:25:45,850 --> 00:25:56,630
+Uma quantidade surpreendente de informações pode ser coletada através da simples observação de que grupos de indivíduos participaram e analisando a linguagem de suas mensagens.
+
+289
+00:25:57,150 --> 00:26:02,190
+Na era da eletrônica, usuários constantemente deixam rastros eletrônicos em vários bancos de dados.
+
+290
+00:26:04,530 --> 00:26:09,690
+Quanto mais eletrônica torna-se nossa era, mais vestígios podem ser encontrados.
+
+291
+00:26:09,950 --> 00:26:14,490
+Assim, à medida que os computadores, telefones e os meios de comunicação convergem,
+
+292
+00:26:14,870 --> 00:26:17,630
+até mesmo os programas de televisão que as pessoas assistem,
+
+293
+00:26:17,790 --> 00:26:20,170
+as estações de rádio que sintonizam em seus carros,
+
+294
+00:26:20,350 --> 00:26:25,210
+E os artigos que leem nos jornais online podem ser registrados em banco de dados eletrônicos.
+
+295
+00:26:25,670 --> 00:26:30,350
+Através da prestadora de serviços telefônicos móveis, é possível saber com precisão sua localização.
+
+296
+00:26:30,950 --> 00:26:35,170
+Com esse tipo de informação, é possível criar uma imagem bem detalhada de um indivíduo.
+
+297
+00:26:36,140 --> 00:26:41,340
+À medida que cresce o número de vestígios eletrônicos, a imagem do indivíduo torna-se cada vez mais precisa.
+
+298
+00:26:41,940 --> 00:26:43,000
+Mesmo no dia de hoje,
+
+299
+00:26:43,250 --> 00:26:48,330
+Todas as operações bancárias e de cartão de crédito são registradas no banco de dados da empresa do cartão de crédito.
+
+300
+00:26:48,450 --> 00:26:54,170
+Se uma pessoa usa um cartão de crédito de cortesia, as operações realizadas também são registradas no banco de dados da empresa.
+
+301
+00:26:54,600 --> 00:27:02,500
+A moeda eletrônica do futuro, seja utilizada através do computador, do celular, do aparelho de televisão ou de outro tipo de aparelho,
+
+302
+00:27:03,020 --> 00:27:06,040
+preservará esse tipo de informação de forma cada vez mais abrangente.
+
+303
+00:27:06,300 --> 00:27:13,040
+Nos casos mais detalhados, os bancos de dados listarão todos os produtos comprados por cada indivíduo durante toda a vida.
+
+304
+00:27:13,240 --> 00:27:16,840
+É fácil perceber como se torna possível criar um perfil detalhado de um indivíduo.
+
+305
+00:27:18,420 --> 00:27:23,740
+O conhecimento específico do padrão de vida de um indivíduo é do interesse das empresas por dois motivos principais.
+
+306
+00:27:24,440 --> 00:27:26,640
+Primeiramente, esse tipo de conhecimento facilita o marketing.
+
+307
+00:27:26,950 --> 00:27:34,890
+Por exemplo, quando se sabe que uma pessoa tem um cachorro, ela receberá propaganda de produtos para cães na sua TV digital, nos intervalos dos programas.
+
+308
+00:27:35,100 --> 00:27:37,940
+Se essa pessoa tiver enviado, por exemplo, uma mensagem com título
+
+309
+00:27:37,940 --> 00:27:41,800
+Os gatos que se dane, não receberá propagandas de produtos para gatos.
+
+310
+00:27:42,050 --> 00:27:49,010
+Ou, se sabe-se que a pessoa adora doce, ela receberá mensagem no seu telefone móvel de uma loja de doces da vizinhança.
+
+311
+00:27:49,800 --> 00:27:52,820
+Em segundo lugar, esse perfil detalhado
+
+312
+00:27:53,050 --> 00:27:56,150
+possibilita a pesquisa dos padrões de vida dos trabalhadores
+
+313
+00:27:56,450 --> 00:27:58,050
+e de candidatos a empregos.
+
+314
+00:27:58,310 --> 00:28:01,890
+O armazenamento dos atos dos indivíduos em meios eletrônicos
+
+315
+00:28:01,890 --> 00:28:05,330
+significa, em última instância, que nenhum ato será desconhecido.
+
+316
+00:28:05,850 --> 00:28:12,010
+Na área da eletrônica, o portão do mosteiro é guardado por um São Pedro armado com computador.
+
+317
+00:28:12,250 --> 00:28:18,190
+Sendo que a única diferença que ele guarda com Deus onisciente é que esse São Pedro não perdoa.
+
+318
+00:28:18,550 --> 00:28:24,610
+Durante a entrevista de emprego, toda a vida do candidato é levantada e o candidato tem de pagar por todos os seus pecados.
+
+319
+00:28:24,890 --> 00:28:29,310
+Aos seis anos você criticou um colega pela rede de uma maneira politicamente incorreta.
+
+320
+00:28:29,550 --> 00:28:32,570
+Aos 14 anos, você visitou sites pornográficos.
+
+321
+00:28:32,710 --> 00:28:37,390
+Aos 18 anos, você confessou numa sala de chat que experimentou drogas.
+
+322
+00:28:38,450 --> 00:28:46,810
+O número crescente de empresas também exerce, muitas vezes sem anunciar, vigilância sobre o comportamento eletrônico dos seus empregados.
+
+323
+00:28:47,250 --> 00:28:53,150
+Muitas empresas instalam softwares que observam o uso que seus funcionários fazem de seus e-mails da web.
+
+324
+00:28:53,390 --> 00:28:57,110
+Se um funcionário utiliza linguagem própria, por exemplo, expressões de raiva,
+
+325
+00:28:57,400 --> 00:29:04,220
+Com quem o funcionário está em contato, se com a concorrência, se visita sites de reputação duvidosa, sites pornográficos.
+
+326
+00:29:04,550 --> 00:29:10,750
+Até mesmo o teor das conversas telefônicas pode ser controlado de forma semelhante utilizando tecnologia de reconhecimento de voz.
+
+327
+00:29:11,300 --> 00:29:20,560
+Os hackers, há muitos chamam a atenção para o fato de que a manutenção da privacidade não é, de forma alguma, uma dádiva da era da eletrônica, mas ao contrário.
+
+328
+00:29:20,750 --> 00:29:23,350
+Requer mais proteção consciente do que nunca.
+
+329
+00:29:23,950 --> 00:29:28,870
+Muito tempo foi gasto discutindo as pressões exercidas por governos e empresas sobre privacidade.
+
+330
+00:29:29,050 --> 00:29:33,330
+Para garantir sua privacidade, alguns hackers, inclusive, recorreram.
+
+331
+00:29:33,800 --> 00:29:39,040
+simbolicamente as soluções alternativas para evitar invasões indesejáveis.
+
+332
+00:29:39,350 --> 00:29:47,490
+Eric Raymond, por exemplo, não usa cartão de banco, pois opõe-se ao modo como a operação técnica de tal sistema registra todas as operações financeiras.
+
+333
+00:29:49,840 --> 00:29:58,660
+Tecnicamente, seria possível que dar um modelo no qual as operações individuais não transmitiriam informações pessoais e a empresa ainda conseguiria cobrar do cartão certo.
+
+334
+00:29:59,200 --> 00:30:00,580
+É a questão de escolha.
+
+335
+00:30:01,480 --> 00:30:05,080
+Muitos hackers abominam qualquer tipo de violação dos limites individuais,
+
+336
+00:30:05,300 --> 00:30:08,800
+não importa se tais violações ocorrem durante o expediente ou fora dele.
+
+337
+00:30:09,300 --> 00:30:12,960
+A relação de emprego não dá o direito de violar o território alheio.
+
+338
+00:30:13,360 --> 00:30:19,060
+A anedota zen de Nanyu Hillis sobre testes de personalidade dá um bom exemplo de como os hackers...
+
+339
+00:30:19,400 --> 00:30:25,260
+sentem-se a respeito da avidez dos empregadores para analisar pessoas de forma cada vez mais precisa,
+
+340
+00:30:25,880 --> 00:30:27,440
+utilizando toda sorte de recurso.
+
+341
+00:30:27,900 --> 00:30:38,160
+Um discípulo de outra facção, certa vez virou-se para Drescher, um pesquisador do laboratório de AI de Minskin, enquanto ele fazia sua refeição matinal e disse
+
+342
+00:30:38,550 --> 00:30:42,830
+Gostaria que você fizesse esse teste de personalidade, pois quero que você fique contente.
+
+343
+00:30:43,330 --> 00:30:48,030
+Drescher pegou o pedaço de papel que lhe era oferecido e o colocou na torradeira dizendo
+
+344
+00:30:48,500 --> 00:30:50,680
+Gostaria que a torradeira também ficasse contente.
+
+345
+00:30:51,700 --> 00:30:57,380
+Para proteger a privacidade eletrônica, muitos hackers defenderam o uso de tecnologias poderosas de criptografia,
+
+346
+00:30:57,680 --> 00:31:03,200
+as quais os governos desaprovam, já que métodos sólidos de criptografia garantem a privacidade autêntica.
+
+347
+00:31:03,450 --> 00:31:09,050
+As leis norte-americanas sobre exportações de armamentos antigamente classificavam tais tecnologias
+
+348
+00:31:09,750 --> 00:31:13,290
+que usa uma chave com mais de 64 bits como armas.
+
+349
+00:31:13,670 --> 00:31:16,450
+Assim, sua venda passou a ser duramente regulamentada.
+
+350
+00:31:17,910 --> 00:31:23,270
+Ironizando a lei, um hacker tatuou em seu braço esquerdo o método de criptografia denominado RSA.
+
+351
+00:31:23,800 --> 00:31:25,760
+classificado de
+
+352
+00:31:25,760 --> 00:31:28,140
+criptografia poderosa em três linhas curtas
+
+353
+00:31:28,140 --> 00:31:29,780
+acompanhadas conforme manda a lei
+
+354
+00:31:30,100 --> 00:31:37,060
+Os seguintes dizeres, alerta, esse homem é uma arma, leis federais proíbem a transferência desse homem para estrangeiros.
+
+355
+00:31:37,500 --> 00:31:44,760
+Grupos de hackers tiveram importante participação na flexibilização de tais instituições legais no começo dos anos 2000.
+
+356
+00:31:45,250 --> 00:31:54,930
+Um dos grupos mais importantes no desenvolvimento de metodologias de criptografia é o Cyberpunks, fundado por Joe Gilmore, Tim May e Eric Huggies.
+
+357
+00:31:55,150 --> 00:32:00,970
+Seus objetivos são resumidos no Manifesto dos Cyberpunks, escrito por Huggies em 1993.
+
+358
+00:32:02,100 --> 00:32:04,800
+Precisamos defender nossa própria privacidade
+
+359
+00:32:04,800 --> 00:32:06,140
+Se quisermos tê-la
+
+360
+00:32:06,140 --> 00:32:08,200
+Precisamos nos reunir e criar sistemas
+
+361
+00:32:08,200 --> 00:32:10,560
+Que permitam a realização de operações anônimas
+
+362
+00:32:10,850 --> 00:32:17,870
+As pessoas defendem a suprevacidade há séculos através de sussurros, escuridão, envelopes, portas fechadas.
+
+363
+00:32:18,200 --> 00:32:20,860
+apertos de mãos secretos e mensageiros.
+
+364
+00:32:21,060 --> 00:32:23,660
+A tecnologia do passado não garantia muita privacidade,
+
+365
+00:32:23,860 --> 00:32:25,760
+mas a tecnologia eletrônica, sim.
+
+366
+00:32:26,160 --> 00:32:26,580
+Nós?
+
+367
+00:32:26,900 --> 00:32:30,780
+cyberpunks, nos dedicamos a construir sistemas anônimos.
+
+368
+00:32:30,940 --> 00:32:33,460
+Estamos defendendo nossa privacidade com criptografia,
+
+369
+00:32:33,700 --> 00:32:38,100
+com sistemas de envio de mensagens anônimos, assinaturas digitais e dinheiro eletrônico.
+
+370
+00:32:38,450 --> 00:32:46,690
+Em seu manifesto Privacy, Technologic and the Open Society, Privacidade, Tecnologia e Sociedade Abertas,
+
+371
+00:32:46,900 --> 00:32:54,100
+De 1991, Joe Gilmore fantasia ainda mais sobre como seria uma sociedade erigida sobre os princípios dos hackers.
+
+372
+00:32:55,150 --> 00:32:59,730
+E se pudéssemos construir uma sociedade onde nunca fossem colhidas informações,
+
+373
+00:33:00,150 --> 00:33:06,350
+onde você pudesse pagar para alugar uma fita de vídeo sem deixar o número do seu cartão de crédito ou do banco.
+
+374
+00:33:06,650 --> 00:33:10,090
+onde você pudesse provar que está habilitada de G sem dar seu nome,
+
+375
+00:33:10,410 --> 00:33:15,650
+onde você pudesse enviar e receber mensagens sem revelar o local físico onde você se encontra.
+
+376
+00:33:16,150 --> 00:33:18,290
+como uma caixa postal eletrônica.
+
+377
+00:33:18,490 --> 00:33:20,390
+Esse é o tipo de sociedade que eu quero construir.
+
+378
+00:33:21,100 --> 00:33:27,980
+Os hackers trabalham para encontrar soluções técnicas que tornaram possível o respeito à privacidade na era da eletrônica.
+
+379
+00:33:28,160 --> 00:33:29,840
+Os cyberpunks...
+
+380
+00:33:30,150 --> 00:33:32,870
+Não estão sós nessa empreitada.
+
+381
+00:33:33,030 --> 00:33:41,030
+O primeiro servidor operacional anônimo que permitiu o envio de mensagens a newsgroups sem revelar suas identidades, conhecido como remailer,
+
+382
+00:33:41,250 --> 00:33:49,370
+Foi criado pelo hacker finlandês Johan Helges, sendo ele próprio membro da minoria finlandesa que fala sueco.
+
+383
+00:33:49,590 --> 00:33:51,590
+Ele fala sobre a necessidade de tal servidor.
+
+384
+00:33:52,200 --> 00:34:03,000
+Quando se trata de minorias, raciais, políticas, sexuais, etc., sempre há casos em que as pessoas que pertencem a essas minorias querem discutir assuntos importantes para elas sem se identificar.
+
+385
+00:34:03,400 --> 00:34:08,480
+Em outro contexto, acrescenta, os remailings tornam possível a discussão de assuntos delicados.
+
+386
+00:34:08,750 --> 00:34:12,570
+como a violência em casa, a brutalidade nas escolas e os direitos humanos
+
+387
+00:34:12,570 --> 00:34:15,770
+de forma anônima e confidencial na internet.
+
+388
+00:34:16,300 --> 00:34:20,900
+No futuro, a privacidade não será apenas uma questão ética, mas também tecnológica.
+
+389
+00:34:21,060 --> 00:34:27,180
+A implementação tecnológica de redes eletrônicas tem um grande impacto sobre o direito individual à privacidade.
+
+390
+00:34:27,450 --> 00:34:32,810
+A ética virtual dos hackers de defesa da privacidade tornou-se um trabalho de união de forças.
+
+391
+00:34:33,500 --> 00:34:40,520
+Além de proteger a rede, sua influência tem de ser exercida em outras redes que armazenam detalhes sobre a vida das pessoas.
+
+392
+00:34:44,770 --> 00:34:51,270
+Historicamente, a rede, como expressão dos hackers, tem uma terceira dimensão que não é frequentemente vinculada à ideia da ética dos hackers.
+
+393
+00:34:51,600 --> 00:34:57,320
+embora seja claramente relacionada aos dois posicionamentos anteriormente mencionados sobre os meios de comunicação.
+
+394
+00:34:57,800 --> 00:35:03,120
+Além das ideias de liberdade de expressão e privacidade, os hackers valorizam as atividades individuais.
+
+395
+00:35:03,800 --> 00:35:11,540
+Na realidade, atividade é a palavra que resume com perfeição a ideia que une os três elementos que compõem a ética da rede dos hackers.
+
+396
+00:35:11,950 --> 00:35:18,370
+Liberdade de expressão é um meio de tornar-se um membro ativo da sociedade, recebendo e articulando diversos pontos de vista.
+
+397
+00:35:18,550 --> 00:35:22,170
+A privacidade protege a atividade ao criar um estilo de vida pessoal.
+
+398
+00:35:22,500 --> 00:35:27,500
+pois a vigilância é utilizada para persuadir os indivíduos a adotar determinados padrões
+
+399
+00:35:27,500 --> 00:35:30,840
+ou a negar a legitimidade de seus padrões de vida.
+
+400
+00:35:31,050 --> 00:35:34,390
+na medida em que os mesmos desviam-se das normas padrão.
+
+401
+00:35:34,650 --> 00:35:39,710
+As atividades que o próprio indivíduo desenvolve concentram-se na realização de um desejo pessoal
+
+402
+00:35:39,710 --> 00:35:43,010
+em vez de encorajá-lo a ser um mero receptor passivo.
+
+403
+00:35:44,160 --> 00:35:52,760
+A respeito dessa última observação, a natureza da mídia convencional, especialmente da televisão, que faz de seu usuário um mero receptor, é muito diferente.
+
+404
+00:35:53,100 --> 00:35:58,400
+Ela procura transmitir que, através de si, será possível tomar um caminho só de ida para o céu.
+
+405
+00:35:58,800 --> 00:36:03,780
+No começo da década de 1980, o sociólogo e filósofo francês Jean...
+
+406
+00:36:04,200 --> 00:36:05,820
+Baurui Lerge
+
+407
+00:36:05,820 --> 00:36:08,080
+ressaltou que a televisão com o receptor
+
+408
+00:36:08,080 --> 00:36:10,340
+teve origem quando os shows
+
+409
+00:36:10,340 --> 00:36:12,140
+introduziram o riso enlatado.
+
+410
+00:36:12,650 --> 00:36:17,830
+Ele percebeu que a TV tinha atingido um ponto em que o show fazia tanto papel de apresentador e público,
+
+411
+00:36:18,470 --> 00:36:21,970
+não restando ao telespectador nada além de puro divertimento.
+
+412
+00:36:22,200 --> 00:36:30,940
+Embora muitas vezes a rede seja chamada de realidade virtual, atualmente o telespectador frequentemente experimenta situações virtuais, no sentido de serem irreais.
+
+413
+00:36:31,650 --> 00:36:37,630
+Da forma como se apresenta, assistir à televisão evoca a sensação de que não se pode assistir nada pior.
+
+414
+00:36:38,050 --> 00:36:45,190
+A sensação de irrealidade aumenta ainda mais pela maneira óbvia pela qual a televisão tornou-se parte da economia.
+
+415
+00:36:45,450 --> 00:36:48,990
+Cada vez mais os emissores de televisão operam em bases puramente comerciais,
+
+416
+00:36:49,150 --> 00:36:52,030
+visando a oferir lucros como qualquer outra empresa.
+
+417
+00:36:52,400 --> 00:36:57,620
+Só o que importa são os índices de audiência, pois os mesmos permitem que a TV venda comerciais.
+
+418
+00:36:57,800 --> 00:37:03,640
+Os programas tornam-se basicamente propaganda e, aos espectadores, cabe apenas elevar o preço do tempo.
+
+419
+00:37:04,000 --> 00:37:09,620
+Um fator relevante para que os meios de comunicação convencionais procurem expandir essas operações na rede
+
+420
+00:37:09,620 --> 00:37:14,980
+é o fato de que as novas tecnologias permitem coletar informações detalhadas sobre os usuários.
+
+421
+00:37:15,350 --> 00:37:19,590
+o que possibilita a venda de propaganda direcionada de modo mais preciso.
+
+422
+00:37:20,090 --> 00:37:25,190
+O objetivo, então, é utilizar a tecnologia para aumentar a segmentação do público direcionado.
+
+423
+00:37:25,650 --> 00:37:32,510
+Já que a televisão tem uma relação tão estreita com o capitalismo, é também dominada pela ética do protestantismo em larga escala.
+
+424
+00:37:32,800 --> 00:37:40,780
+Essa correlação ilumina os assuntos discutidos anteriormente a respeito da ameaça da liberdade de expressão e da privacidade, inserindo-a...
+
+425
+00:37:40,900 --> 00:37:45,440
+no contexto de outro confronto entre a ética do protestantismo e a ética dos hackers.
+
+426
+00:37:46,900 --> 00:37:56,960
+A característica comercial da mídia tanto impede quanto concentra-se em regiões ou assuntos pouco interessantes, o que leva a violações de privacidade.
+
+427
+00:37:57,450 --> 00:38:07,590
+Mas ainda, pode-se argumentar que, se nossas vidas não fossem determinadas pela ética de trabalho do protestantismo, os indivíduos não tolerariam o que a TV tem oferecido atualmente.
+
+428
+00:38:07,850 --> 00:38:14,490
+Somente depois que o trabalho consumir toda a energia e as pessoas estiverem cansadas demais para apreciar a busca de suas paixões,
+
+429
+00:38:14,750 --> 00:38:20,170
+é que se submeterão passivamente ao estado receptivo propício para assistir à televisão.
+
+430
+00:38:20,650 --> 00:38:31,130
+O surgimento da sociedade virtual não traz, por si só, nenhum motivo que leve a crer na ilusão geral propagada e livros como O Fim do Emprego, de Jeremy Hickfim.
+
+431
+00:38:31,400 --> 00:38:35,660
+De acordo com Rick Finn, o papel do trabalho em nossas vidas diminuiria
+
+432
+00:38:35,660 --> 00:38:39,660
+e nossa energia poderia ser mais concentrada em atividade de lazer.
+
+433
+00:38:39,900 --> 00:38:42,220
+Na verdade, nas duas últimas décadas,
+
+434
+00:38:42,500 --> 00:38:45,500
+O tempo de trabalho não diminuiu, mas tornou-se mais longo.
+
+435
+00:38:45,850 --> 00:38:56,830
+Qualquer reivindicação no sentido de reduzir a jornada de trabalho só se justifica comparando-se a sociedade com a sociedade industrial do século XIX, na qual chegava-se ao extremo de 12 horas de trabalho.
+
+436
+00:38:57,150 --> 00:39:00,310
+mas não no contexto histórico ou cultural mais complexo.
+
+437
+00:39:00,550 --> 00:39:04,910
+Além disso, a mera duração do trabalho não fornece um ponto de comparação abrangente.
+
+438
+00:39:05,110 --> 00:39:08,170
+É preciso lembrar de que as reduções das jornadas de trabalho
+
+439
+00:39:08,170 --> 00:39:11,570
+sempre foram feitas ao custo da otimização maior das horas restantes.
+
+440
+00:39:11,900 --> 00:39:15,720
+Jornada menor não significa absolutamente que as pessoas estejam trabalhando menos.
+
+441
+00:39:16,560 --> 00:39:20,840
+Pelo contrário, embora agora sejam menores que na sociedade industrial,
+
+442
+00:39:21,100 --> 00:39:27,600
+Quando o cenário era o pior possível, as jornadas de trabalho foram otimizadas de forma a exigirem mais do indivíduo do que anteriormente.
+
+443
+00:39:27,900 --> 00:39:38,380
+Jornada de trabalho menores não significa diminuição de trabalho ou centralização do mesmo, quando os mesmos resultados ou até mesmo resultados mais significativos têm de ser alcançados em um período de tempo menor.
+
+444
+00:39:38,950 --> 00:39:46,110
+Em seu livro Closing the Iron Cage, The Scientific Manage of the Work and Lazury, o sociólogo
+
+445
+00:39:46,350 --> 00:39:53,950
+Ed Andrew analisa como a natureza do trabalho, guiada pela ética do protestantismo, leva a um estilo de vida passivo de outra forma.
+
+446
+00:39:54,500 --> 00:40:01,060
+Não é que os sociólogos de lazer estejam errados ao pensar que muitos trabalhadores sejam incapazes de se divertir fora do trabalho.
+
+447
+00:40:01,400 --> 00:40:08,900
+Mas é que a incapacidade de se divertir é o efeito do transbordamento do trabalho administrado externamente.
+
+448
+00:40:09,250 --> 00:40:12,570
+Quando o indivíduo no trabalho é tratado como receptor passivo,
+
+449
+00:40:12,950 --> 00:40:16,590
+verifica-se um estímulo no sentido de reduzir o lazer ao divertimento passivo.
+
+450
+00:40:16,800 --> 00:40:18,960
+sem espaço para as partes ativas.
+
+451
+00:40:19,200 --> 00:40:23,020
+De acordo com o Andrew, somente quando o modelo ativo de trabalho for alcançado,
+
+452
+00:40:23,350 --> 00:40:25,030
+É que o lazer ativo também não será.
+
+453
+00:40:25,710 --> 00:40:28,150
+Somente quando os indivíduos passarem a direcionar seu trabalho
+
+454
+00:40:28,150 --> 00:40:32,570
+é que serão capazes de tornarem-se criadores ativos durante o período de lazer.
+
+455
+00:40:32,950 --> 00:40:36,770
+A falta de paixão durante o período de lazer é uma tragédia dupla.
+
+456
+00:40:37,000 --> 00:40:39,720
+quando é resultado da falta de paixão durante o trabalho.
+
+457
+00:40:40,000 --> 00:40:44,820
+Nesse caso, a centralização da vida nas sextas-feiras é realizada de forma mais absurda.
+
+458
+00:40:45,000 --> 00:40:47,580
+supervisionados em seu trabalho externamente.
+
+459
+00:40:47,680 --> 00:40:52,260
+As pessoas esperam a sexta-feira para ter mais tempo para ver televisão e se divertir externamente.
+
+460
+00:40:53,000 --> 00:41:03,280
+Os hackers, por outro lado, utilizam seus momentos de lazer, domingo, como oportunidade de realizar paixões pessoais em vez daquelas que buscam alcançar em seu trabalho.
+
+461
+00:41:04,300 --> 00:41:06,560
+Fim do capítulo 5.
+
