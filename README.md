@@ -3,7 +3,7 @@
 Trabalho da AED 3 de **Sistemas Operacionais I (CMP2351)**, PUC Goiás, 2026/2.
 Autor: **Lucas Rikelmi** (trabalho individual).
 
-> **Entregue no prazo (03/12/2026):** tudo o que está na raiz deste repositório, descrito abaixo: prefácio e capítulos 1 a 3 (audiobook, transcrições, QA, e-book), pitch, slides e scripts. Esses arquivos não foram alterados depois do prazo.
+> **Entrega da AED (03/12/2026):** tudo o que está na raiz deste repositório, descrito abaixo: prefácio e capítulos 1 a 3 (audiobook, transcrições, QA, e-book), pitch, slides e scripts. O link do repositório foi enviado antes das 18h de 03/12. Os arquivos subiram no mesmo dia, depois desse horário: o envio principal às 19h48, e às 21h32 e 21h57 entraram ajustes nos slides, no pitch animado, nos e-books e no `SHA256SUMS` (horários de Brasília, conferíveis no histórico de commits). Depois das 21h57 de 03/12, na raiz, só mudaram este `README.md` e a linha dele no `SHA256SUMS` (em 11 e 12/12, para apontar a versão final). Áudios, transcrições, e-books, pitch, slides e scripts entregues estão como no envio.
 >
 > **Complementado após o prazo (11/12/2026):** a pasta [`versao-final-pos-prazo-2026-12-11/`](versao-final-pos-prazo-2026-12-11/) traz a **versão final**: o livro inteiro regravado (abertura ao apêndice, 13 arquivos, 4 h 55 min), transcrições brutas (faster-whisper `large-v3-turbo`), QA de cada corte, e-books EPUB 3 nas edições bruta e corrigida (os dois com áudio, de 102 MB, estão na [Release](https://github.com/LucasRikelmi/AED3_SO_LucasRikelmi/releases/tag/versao-final-2026-12-11)). Detalhes no [README da pasta](versao-final-pos-prazo-2026-12-11/README.md).
 >
@@ -12,7 +12,7 @@ Autor: **Lucas Rikelmi** (trabalho individual).
 ## Livro
 
 *A ética dos hackers e o espírito da era da informação*, Pekka Himanen.
-Prefácio de Linus Torvalds, posfácio de Manuel Castells. Edição brasileira: Editora Campus. <!-- confira no exemplar: ano e tradutor(a) -->
+Prefácio de Linus Torvalds, posfácio de Manuel Castells. Edição brasileira: Rio de Janeiro, Editora Campus, 2001.
 
 Trechos gravados na entrega do prazo: **prefácio e capítulos 1, 2 e 3** (cerca de 1 h 42 min de áudio). Livro completo (4 h 55 min) na [versão final pós-prazo](#versão-final-completa-adicionada-após-o-prazo).
 
@@ -151,4 +151,4 @@ Detalhes em [`pipeline/COMO-USAR.md`](pipeline/COMO-USAR.md).
 
 ## Uso acadêmico e direitos autorais
 
-Este material foi produzido para avaliação na disciplina. A obra *A ética dos hackers* é protegida por direitos autorais dos autores e da editora. O áudio e as transcrições reproduzem só os trechos lidos e existem exclusivamente para fins acadêmicos e de acessibilidade, nos termos do Tratado de Marraqueche (promulgado no Brasil pelo Decreto 9.522/2018) e da Lei 9.610/1998, art. 46, I, "d". **Não redistribua este material.** O texto integral do livro não está incluído.
+Este material foi produzido para avaliação na disciplina. A obra *A ética dos hackers* é protegida por direitos autorais dos autores e da editora. O áudio e as transcrições existem exclusivamente para fins acadêmicos e de acessibilidade, nos termos do Tratado de Marraqueche (promulgado no Brasil pelo Decreto 9.522/2018) e da Lei 9.610/1998, art. 46, I, "d". **Não redistribua este material.** A raiz traz só os trechos entregues no prazo (prefácio e capítulos 1 a 3). A pasta [`versao-final-pos-prazo-2026-12-11/`](versao-final-pos-prazo-2026-12-11/) traz o livro inteiro em áudio e as **transcrições completas** (abertura ao apêndice; sem notas, bibliografia e "Os autores"), geradas automaticamente a partir da leitura.
