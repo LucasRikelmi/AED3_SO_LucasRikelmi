@@ -14,18 +14,61 @@ Autor: **Lucas Rikelmi** (trabalho individual).
 *A ética dos hackers e o espírito da era da informação*, Pekka Himanen.
 Prefácio de Linus Torvalds, posfácio de Manuel Castells. Edição brasileira: Editora Campus. <!-- confira no exemplar: ano e tradutor(a) -->
 
-Trechos gravados: **prefácio e capítulos 1, 2 e 3** (cerca de 1 h 42 min de áudio).
+Trechos gravados na entrega do prazo: **prefácio e capítulos 1, 2 e 3** (cerca de 1 h 42 min de áudio). Livro completo (4 h 55 min) na [versão final pós-prazo](#versão-final-completa-adicionada-após-o-prazo).
 
 ## Objetivo
 
 Produzir uma versão acessível (áudio + texto sincronizado) de parte do livro para pessoas com deficiência visual, baixa visão, dislexia ou que preferem ouvir. Nos países em desenvolvimento, menos de 1% dos livros publicados chega em formato acessível (estimativa da União Mundial de Cegos, citada pela OMPI). Fontes em [`pitch/roteiros/fontes-numeros.md`](pitch/roteiros/fontes-numeros.md).
+
+## Versão final completa (adicionada após o prazo)
+
+Depois da entrega de 03/12, o livro foi regravado inteiro e finalizado em 11/12/2026. Tudo está na pasta [`versao-final-pos-prazo-2026-12-11/`](versao-final-pos-prazo-2026-12-11/), separada dos arquivos entregues no prazo:
+
+| O quê | Onde |
+|---|---|
+| Audiolivro completo (13 MP3, 4 h 55 min) | [`versao-final-pos-prazo-2026-12-11/audiobook/`](versao-final-pos-prazo-2026-12-11/audiobook/) |
+| Transcrição completa (bruta, faster-whisper `large-v3-turbo`) | [`transcricao-completa.txt`](versao-final-pos-prazo-2026-12-11/transcricoes/transcricao-completa.txt) · [por arquivo](versao-final-pos-prazo-2026-12-11/transcricoes/) |
+| E-books só texto (bruto e corrigido) | [`versao-final-pos-prazo-2026-12-11/ebook/`](versao-final-pos-prazo-2026-12-11/ebook/) |
+| E-books com áudio sincronizado (102 MB cada) | [Release `versao-final-2026-12-11`](https://github.com/LucasRikelmi/AED3_SO_LucasRikelmi/releases/tag/versao-final-2026-12-11) |
+| Relatórios de edição e conferência | [`versao-final-pos-prazo-2026-12-11/qa/`](versao-final-pos-prazo-2026-12-11/qa/) |
+| Como foi feito (modelo, durações, revisão) | [README da pasta](versao-final-pos-prazo-2026-12-11/README.md) |
+| **Jogo temático *Rumo ao Domingo*** | [▶ Jogar](https://lucasrikelmi.github.io/rumo-ao-domingo/) · [repositório](https://github.com/LucasRikelmi/rumo-ao-domingo) |
 
 ## Estrutura
 
 <pre>
 .
 ├── <a href="README.md">README.md</a>
-├── <a href="SHA256SUMS">SHA256SUMS</a>                  # hashes de todos os arquivos
+├── <a href="SHA256SUMS">SHA256SUMS</a>                  # hashes dos arquivos entregues no prazo
+├── <a href="versao-final-pos-prazo-2026-12-11">versao-final-pos-prazo-2026-12-11/</a>   # ★ ADICIONADA APÓS O PRAZO (11/12/2026): versão final, livro completo
+│   ├── <a href="versao-final-pos-prazo-2026-12-11/README.md">README.md</a>                      # histórico, modelo de transcrição, durações, revisão
+│   ├── <a href="versao-final-pos-prazo-2026-12-11/SHA256SUMS">SHA256SUMS</a>
+│   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook">audiobook/</a>                     # 13 MP3 finais (mono, 128 kbps), 4:55:06 no total
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/01-agradecimentos-final.mp3">01-agradecimentos-final.mp3</a> #  1:55  abertura e agradecimentos
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/02-apresentacao-final.mp3">02-apresentacao-final.mp3</a>   #  8:19  apresentação
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/03-sumario-final.mp3">03-sumario-final.mp3</a>        #  2:00  sumário
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/04-prefacio-final.mp3">04-prefacio-final.mp3</a>       #  7:08  prefácio
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/05-capitulo-1-final.mp3">05-capitulo-1-final.mp3</a>     # 25:28
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/06-capitulo-2-final.mp3">06-capitulo-2-final.mp3</a>     # 34:39
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/07-capitulo-3-final.mp3">07-capitulo-3-final.mp3</a>     # 29:30
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/08-capitulo-4-final.mp3">08-capitulo-4-final.mp3</a>     # 29:03
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/09-capitulo-5-final.mp3">09-capitulo-5-final.mp3</a>     # 41:08
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/10-capitulo-6-final.mp3">10-capitulo-6-final.mp3</a>     # 38:08
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/11-capitulo-7-final.mp3">11-capitulo-7-final.mp3</a>     # 22:20
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/audiobook/12-posfacio-final.mp3">12-posfacio-final.mp3</a>       # 39:19  posfácio
+│   │   └── <a href="versao-final-pos-prazo-2026-12-11/audiobook/13-apendice-final.mp3">13-apendice-final.mp3</a>       # 16:09  apêndice
+│   ├── <a href="versao-final-pos-prazo-2026-12-11/ebook">ebook/</a>                         # EPUB 3 só texto, edições bruta e corrigida
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/ebook/a-etica-dos-hackers-bruto-texto.epub">a-etica-dos-hackers-bruto-texto.epub</a>      # transcrição pura
+│   │   ├── <a href="versao-final-pos-prazo-2026-12-11/ebook/a-etica-dos-hackers-corrigido-texto.epub">a-etica-dos-hackers-corrigido-texto.epub</a>  # nomes próprios corrigidos
+│   │   └── <a href="https://github.com/LucasRikelmi/AED3_SO_LucasRikelmi/releases/tag/versao-final-2026-12-11">com áudio sincronizado ↗</a>          # os 2 EPUBs com áudio (102 MB cada) estão na Release
+│   ├── <a href="versao-final-pos-prazo-2026-12-11/transcricoes">transcricoes/</a>                  # saída BRUTA (faster-whisper large-v3-turbo), .txt/.srt/.json por arquivo
+│   │   └── <a href="versao-final-pos-prazo-2026-12-11/transcricoes/transcricao-completa.txt">transcricao-completa.txt</a>       # as 13 transcrições juntas, na ordem do livro
+│   ├── <a href="versao-final-pos-prazo-2026-12-11/qa">qa/</a>                            # cortes feitos, pontos duvidosos, varreduras e emendas
+│   ├── <a href="versao-final-pos-prazo-2026-12-11/pipeline">pipeline/</a>                      # scripts das regravações e gerador dos EPUBs
+│   └── <a href="versao-final-pos-prazo-2026-12-11/pitch">pitch/</a>                         # cópia do pitch + vídeo gravado reduzido
+│
+│   ── abaixo: arquivos ENTREGUES NO PRAZO (03/12/2026), sem alteração ──
+│
 ├── <a href="pitch">pitch/</a>
 │   ├── <a href="pitch/slides-pitch-aed3.pdf">slides-pitch-aed3.pdf</a>   # slides da apresentação
 │   ├── <a href="pitch/pitch-animado.mp4">pitch-animado.mp4</a>       # pitch sintético, versão animada (4:55) · <a href="https://drive.google.com/file/d/1TYPOyfccAKw53E7IX93x7c5-2duos1st/view?usp=sharing">Drive ↗</a>
