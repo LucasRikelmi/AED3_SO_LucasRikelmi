@@ -1,10 +1,10 @@
 # A ética dos hackers — versão final, inserida após o prazo da AED 3 (SO I, PUC Goiás, 2026/2)
 
-Leitura em voz alta, por Lucas Rikelmi, de *A ética dos hackers e o espírito da era da informação* (Pekka Himanen, prefácio de Linus Torvalds, posfácio de Manuel Castells; Editora Campus). **Livro completo**, da abertura ao apêndice, em 13 arquivos, um por item do livro.
+Leitura em voz alta, por Lucas Rikelmi, de *A ética dos hackers e o espírito da era da informação* (Pekka Himanen, prefácio de Linus Torvalds, posfácio de Manuel Castells; Rio de Janeiro: Editora Campus, 2001). **Livro completo**, da abertura ao apêndice, em 13 arquivos, um por item do livro.
 
 ## Histórico da entrega
 
-- **No prazo da AED 3 (03/12/2026):** foram entregues o prefácio e os capítulos 1 a 3 (áudio, transcrição, QA e e-book desses trechos), o pitch e os slides. Esses arquivos estão na raiz do repositório e não foram alterados.
+- **No prazo da AED 3 (03/12/2026):** foram entregues o prefácio e os capítulos 1 a 3 (áudio, transcrição, QA e e-book desses trechos), o pitch e os slides. Esses arquivos estão na raiz do repositório; o link foi enviado antes das 18h e os arquivos subiram entre 19h48 e 21h57 de 03/12 (ver o README da raiz). Depois disso, na raiz, só mudaram o `README.md` e a linha dele no `SHA256SUMS`.
 - **Depois do prazo (09 a 11/12/2026, pasta inserida em 11/12):** o livro inteiro foi regravado e finalizado: abertura, agradecimentos, apresentação, sumário, prefácio, capítulos 1 a 7, posfácio e apêndice. É o conteúdo desta pasta, que substitui os áudios de 03/12 como versão final.
 
 ## Jogo temático
@@ -130,7 +130,7 @@ Mesmo material da entrega de 03/12: `slides-pitch-aed3.pdf`, `pitch-animado.mp4`
 
 ## Integridade
 
-`SHA256SUMS` cobre todos os arquivos, inclusive os dois EPUBs da Release. Dentro desta pasta: `sha256sum -c --ignore-missing SHA256SUMS` (ou baixe os EPUBs da Release para `ebook/` e use `sha256sum -c SHA256SUMS`). Observação: o armazenamento de arquivos do projeto pode inserir um manifesto de procedência (ID3/C2PA) nos MP3; se o hash de um MP3 não bater depois de baixado, compare a duração e o áudio decodificado antes de concluir que o arquivo mudou.
+`SHA256SUMS` cobre todos os arquivos, inclusive os dois EPUBs da Release. Dentro desta pasta: `sha256sum -c --ignore-missing SHA256SUMS` (ou baixe os EPUBs da Release para `ebook/` e use `sha256sum -c SHA256SUMS`).
 
 ## Uso acadêmico e direitos autorais
 
