@@ -1,0 +1,461 @@
+Parte 3. A ética da rede.
+Capítulo 5
+Da Anetiqueta
+A Ética da Rede
+Netiqueta e Ética da Rede
+Além do trabalho dos hackers e da ética do dinheiro, a ética dos hackers apresenta ainda um terceiro aspecto,
+Essa expressão refere-se à relação entre os hackers e as redes de sociedade em rede.
+E é aplicada num sentido mais abrangente que a expressão netiqueta, que diz respeito aos princípios de boas maneiras que devem ser observados na comunicação na rede.
+Por exemplo, evite críticas severas, leia o arquivo com as perguntas mais frequentes antes de enviar a mensagem, etc.
+Mais uma vez, nem todos os hackers compartilham dos elementos da ética da rede, mas ainda assim, esses elementos estão unidos no seu contexto social.
+e na sua relação com a ética dos hackers.
+A primeira parte da anética dos hackers consiste na relação dos hackers com meios como a rede, por exemplo.
+embora seja possível afirmar que a posição dos hackers em relação a esses meios seja a mesma desde a década de 1960.
+Quando teve origem anética dos hackers, tal ética da rede foi recentemente reformulada e recebeu um formato mais consistente.
+Um momento delicado ocorreu em 1990.
+quando os hackers Mitch Carpour e John Perry Barlow
+constituíram a Electronic Frontier Foundation em São Francisco,
+visando a promover...
+os direitos fundamentais do ciberespaço.
+Berlow, uma criança com a cultura da década de 1960,
+costumava escrever músicas para a banda de rock
+Grateful Dead, e tornou-se pioneiro dos movimentos dos direitos do ciberespaço.
+Ele foi o primeiro a aplicar o termo cyberspaço, criado por William Gibson do romance Neuromancer, de sua autoria, a todas as redes eletrônicas.
+Kepler teve um papel importante no desenvolvimento dos PCs, criando, em 1982, o Lotus, um software de planilha eletrônica.
+Esse foi o primeiro aplicativo para PC que fez com que uma generalização funcionasse de forma mais fácil que anteriormente, o que o tornou um marco importante.
+No despontar dos PCs, o nome Lotus evoca fatos sobre o passado de Kepor.
+tendo atuado como consultor de saúde mental, formado em psicologia e, posteriormente, na qualidade de instrutor de meditação transcendental.
+Kerpor tinha interesse pelos métodos orientais de reflexão.
+A empresa, também denominada Lotus, construída por Kapor em torno de seu software, transformou-se rapidamente na maior empresa de software do mundo.
+Entretanto,
+À medida que suas convicções de hacker foram tomando um cunho cada vez mais empresarial,
+Kerpo começou a sentir-se alienado, tendo deixado o negócio após quatro anos.
+Segundo suas próprias palavras, ele começou a se sentir estranho, então resolveu sair, simplesmente.
+As coisas que eram de fato importantes para tocar o negócio, pareciam cada vez menos importantes para mim.
+Tanto para Barrow quanto para Carport, os direitos fundamentais do ciberespaço, como a liberdade de expressão e a privacidade, eram assuntos de extrema relevância.
+O fator que impulsionou a Electronic Frontier Foundation foi a suspeita levantada pelo FBI
+de que tanto Berlow quanto Karpel...
+Tinham em mãos códigos fontes roubados, em outras palavras, eles foram acusados de serem hackers, melhor dizendo, crackers, sendo que ambos foram visitados pela FBI.
+A suspeita era infundada, mas Barry e Carple sentiam que os legisladores e as pessoas que aplicavam a lei não entendiam em que consistia a atividade dos hackers.
+e o que era o ciberespaço.
+Um exemplo disso é que o agente que visitou Berlow
+sabia muito pouco sobre computadores
+e chamou de neoprotise
+grupo de crackers que havia roubado o código-fonte, quando na realidade o grupo se chamava-se Nuprometeus.
+Berlow e Karpur poderiam muito bem ter dispensado os visitantes com dar de ombros, mas em vez disso, começaram a preocupar-se com os visitantes.
+com o fato de que a falta de visão poderia, em última instância, levar à regulamentação do uso do cyberspaço de maneira totalitária.
+enfraquecendo a liberdade de expressão e a liberdade cultuada pelos hackers.
+Ironicamente, o agente do FBI que havia visitado Berlow,
+um defensor da lei e da ordem capitalista,
+Era, por acaso, homônimo do pastor protestante Richard Baxter, visto por Weber como representante mais puro da ética do protestantismo.
+quase como se esse encontro tivesse sido planejado.
+A metáfora do confronto entre a ética do protestantismo e a ética dos hackers.
+Entre os cofundadores da FFF estava o Onazic.
+Joe Gilmour e Stuart Branch.
+Gilmour é conhecido pelo suporte que dá.
+a tecnologia de codificação para a proteção da privacidade.
+Por seu slogan, a rede trata a censura como algo nocivo e passa por cima dela.
+Máxima é essa que seguiu ao seu fundador de grupos na internet
+que não se sujeitam a qualquer controle.
+Berlow criou o The Wally Earth Catalog.
+E sua participação na história da atividade dos hackers é significativa, por ter escrito o primeiro artigo sobre o assunto na Rolling Stone.
+em 1972, e por ter organizado a primeira Conferência dos Hackers em São Francisco em 1984.
+A EFF define a si mesma como organização sem fins lucrativos de interesse público.
+para protestar pela liberdade civil fundamental, inclusive privacidade e liberdade de expressão.
+no âmbito dos computadores e da internet.
+Na prática, a EFF contribuiu para a vitória inesperada da Communication Decene Act.
+Lei de respeito às comunicações, entre outras medidas, aprovada pelo Congresso dos Estados Unidos em 1997.
+Lei esta que trata de criar um tipo de autoridade para a censura da internet.
+A FF...
+Também teve papel relevante ao defender o uso de tecnologias potentes de criptografia anteriormente declaradas ilegais nos Estados Unidos.
+Antes que essa lei fosse alternada, a EFF, através de Gilmer,
+constituiu Death Cracker, capaz de invadir a chamada proteção Death.
+utilizada na codificação de algumas operações bancárias e envios de e-mail pela internet.
+A ideia era demonstrar que os métodos de criptografia autorizados nos Estados Unidos não eram capazes de proteger a privacidade.
+Hackers conscientes chamam atenção para o fato de que a tecnologia de codificação não deve apenas satisfazer as necessidades dos governos e empresas, mas também proteger os indivíduos contra os governos.
+Liberdade de expressão e privacidade foram ideais importantes defendidos pelos hackers e a rede foi desenvolvida de acordo com eles.
+Há necessidade de organizações de hackers, como a EFF,
+surgiu quando, na década de 1990, governos e empresas começaram a demonstrar
+grande interesse pela rede e, desde então,
+Vem tentando explorá-la em direção oposta à dos ideais dos hackers.
+Na defesa da liberdade de expressão e da privacidade, o mundo dos hackers é tipicamente descentralizado.
+Além da EFF, há um grande número de outros grupos de hackers engajados em atividades semelhantes.
+Dois exemplos disso são o chamado grupo holandês XS4 All e o Witness, que reportam crimes contra a humanidade usando as ferramentas do ciberespaço.
+Esses hackers unem forças em grupos temáticos, como a Global Internet Liberty Campaign,
+Campanha Global para a Liberdade na Internet.
+Liberdade de expressão, o caso de Kosovo.
+Todos já têm muito o que fazer.
+Nos países ditos desenvolvidos, onde a liberdade de expressão e a privacidade
+são considerados direitos fundamentais, são feitas, entretanto,
+inúmeras e repetidas tentativas de restringir tais direitos no ciberespaço.
+Todavia, no resto do mundo, esses direitos nem ao menos são reconhecidos de forma clara.
+De acordo com sensor.gov, sem internet and press freedom,
+De 2002, num estudo publicado pelo Centro de Pesquisas Freedom House,
+Cerca de dois terços dos países no mundo e quatro quintos da população mundial não tem liberdade de expressão desde o começo dos anos 2000.
+Ao serem controlados dessa forma, os poderes são capazes de monitorar a mídia, especialmente os meios de comunicação tradicionais e centralizados como a imprensa, o rádio e a televisão.
+É óbvio que eles tentam adquirir controles sobre a rede, mas, na prática, isso é especialmente difícil, graças à sua estrutura descentralizada.
+Por isso, a rede tornou-se um meio importante para a liberdade individual de expressão nas sociedades totalitárias.
+E os hackers que criaram esses meios de comunicação, de e-mails a grupos, a chats e a web, ajudaram dissidentes de várias partes do mundo com o seu uso.
+A crise de Kosovo, em 1999, é um exemplo excelente de tais tentativas, visto também em muitos outros países.
+A censura é frequentemente um aviso de que outras formas de violação dos direitos humanos estão a caminho.
+E o que ocorre é que depois de implementada, a censura só permitirá que versões oficiais dos fatos sejam divulgadas.
+além de impedir a disseminação de qualquer espécie de crítica.
+Foi isso que ocorreu na Iugoslávia, onde o presidente Slobodan Milosevic
+Foi pouco a pouco apertando o cerco em redor da mídia, enquanto a maioria dos servos do país acelerava a limpeza étnica na província de Kosovo.
+na qual a maioria dos albaneses almejava a independência.
+A situação fica complicada quando a liberdade de expressão é limitada.
+Então o exército sérvio em Kosovo executava homens, estuprava mulheres e levou ao exílio cidades inteiras.
+De recém-nascidos a idosos, os meios de comunicação oficiais da Iugoslábia proclamavam que tudo ia às mil maravilhas no país.
+Esse procedimento se manteve até os últimos momentos de Milosevic no poder.
+Depois que ele interferiu nos resultados das eleições, enquanto milhares de pessoas protestavam no centro de Belgrado, a TV Sérvia transmitia replays dos Jogos Olímpicos e música clássica.
+Os meios de comunicação não podiam relatar as atrocidades e as vozes dos oponentes eram silenciadas.
+Durante as incursões aéreas da OTAN,
+cujo objetivo era dar fim aos massacres, os meios de comunicação tradicionais da Iugoslávia
+foram praticamente tomados pelo governo.
+A academia também foi silenciada, pois é o reduto tradicional da liberdade de expressão.
+As palavras de São Basílio, ninguém deve demonstrar curiosidade sobre o que está sendo feito, refletia a política do governo.
+A internet, contudo, conseguiu divulgar as notícias.
+Por força da iniciativa da EFF, um servidor denominado Anomizer.com,
+deu aos habitantes de Kosovo a oportunidade de enviar mensagens de tal forma que as autoridades não conseguiam rastrear.
+Contudo, as mensagens mais conhecidas sobre a guerra foram transmitidas na forma de e-mails diretos.
+Um exemplo disso foi o e-mail entre a dona, uma garota albanesa de 16 anos,
+e Finnegan Helmion, aluno de Berkeley High School, na Califórnia.
+A verdadeira identidade de Adona não foi revelada por motivo de segurança.
+Adona escreveu.
+Oi Finnegan, uma noite na semana passada estávamos rodeados pela polícia e pelas forças armadas, e se não fosse pelos observadores da OSC,
+Só Deus sabe quantas vítimas haveria.
+Meu apartamento também foi cercado.
+Não dá pra descrever o medo que a gente sente.
+No dia seguinte, alguns metros do meu apartamento mataram o jornalista albanês Enver Marco.
+Há alguns dias antes, uma bomba explodiu no centro da cidade, um lugar frequentado por jovens.
+Em outra ocasião, ela escreveu,
+Nem sei mais quantas pessoas foram mortas.
+A gente só vê os nomes nos obituários e jornais.
+Eu não quero acabar sendo estuprada.
+Aos pedaços como aqueles que foram massacrados.
+O que eu queria mesmo é que ninguém no mundo tivesse que passar pelo que estamos passando.
+Você não faz ideia da sorte que tem por ter uma vida normal.
+Todos nós queremos ser livres e ter uma vida normal como vocês, com direitos e não sermos oprimidos.
+Finnegan, estou contando a você como eu e meus amigos nos sentimos em relação à guerra.
+Um pouco antes das incursões aéreas na OTAN, a dona enviou essa mensagem.
+Querido Fini, estou escrevendo a você agora da varanda.
+Dá pra ver pessoas correndo com malas.
+E ouço alguns disparos.
+Um vilarejo próximo da minha cidade está completamente cercado.
+Arrumei minha mala com algumas coisas necessárias.
+Roupas, documentos e dinheiro.
+Para emergência.
+Nos últimos dias, novas tropas, tanques e soldados entraram em Kosovo.
+Ontem, parte da minha cidade foi cercada e houve alguns tiros.
+Estou sobressaltada, aguardando notícias.
+O controle exercido pelo governo de Milosevic baseava-se na restrita Lei das Informações Públicas, de 1998.
+que permitia que as autoridades fechassem os meios de comunicação segundo seu próprio critério e com força bruta.
+Em março de 1999, por exemplo, a polícia sérvia matou Atilus Bajan Kjeldami, defensor dos direitos humanos e seus dois filhos.
+que realmente defendia o jornal albanês que a polícia tinha fechado.
+Cuva Avija, editor de dois jornais independentes e que, segundo a televisão do governo, apoiava as incursões aéreas da OTAN, foi abatido em frente à sua casa no dia 11 de abril de 1999.
+Dezenas de jornalistas foram presos, torturados ou exilados.
+O meio de comunicação de oposição mais influente da Iugoslávia, a estação de rádio B92, tem problemas constantes com as autoridades.
+Em 27 de novembro de 1992, durante a manifestação contra o governo, seu sinal sofreu interferência e foi tirado do ar no dia 3 de dezembro.
+Quando isso ocorreu, XS4A ofereceu a ajuda B92, repassando suas transmissões através da rede.
+A tecnologia de transmissão de som foi fornecida pela Real Audio.
+da Real Networks
+financiada por Kapor
+A Voice of America, entre outras.
+Transmitiu o sinal recebido através da rede para a Iugoslávia.
+Depois que sua censura mostrou-se inócua,
+O governo permitiu que a B92 retomasse suas transmissões de áudio.
+A ideologia da XS4UAL está expressa em seu nome.
+O acesso à rede deve estar disponível para todos, já que a rede é um meio de liberdade de expressão.
+XS-4A afirma que está pronta a militar na política e que não tem processos.
+A cooperação entre a XS-4A e a B-92 foi retomada no começo da Guerra de Kosovo, em 24 de março de 1999.
+quando o ministro das telecomunicações na Iugoslávia fechou mais uma vez a rádio e confiscou seus transmissores.
+Vera Merrick, editor-chefe da rádio, foi preso e liberado no mesmo dia, sem maiores explicações.
+No dia 2 de abril, o diretor da rádio, Sasa Mikovic,
+Foi demitido e as autoridades nomearam um novo diretor e impediram novas diretrizes.
+Com a ajuda da XS4A, os editores originais da B92 conseguiram continuar suas transmissões.
+novamente através da rede, e as estações de rádio do exterior mais uma vez transmitiram o sinal de volta para a Iugoslávia.
+A vitória da B92 sobre o governo foi especialmente importante,
+pois a rádio tornou-se símbolo da crítica independente na Ingloslávia.
+A defesa da liberdade de imprensa escrita por Magic no começo da guerra expressa com perfeição o que estava em risco.
+Como representante da imprensa livre, estou a par da necessidade das informações.
+Não importa de qual lado o conflito da pessoa esteja.
+As pessoas que permanecem no país precisam se manter atualizadas sobre o que é discutido no cenário internacional, tanto quanto sobre o que está ocorrendo internamente.
+Os que estão de fora devem saber da verdade sobre o que está acontecendo aqui.
+Entretanto, tudo o que ouvimos são propagandas de guerra e até mesmo a retórica ocidental,
+em vez de fatos completos e não censurados.
+No final da guerra, a organização Witness treinou quatro...
+com os ovários para documentar abusos aos direitos humanos em vídeo digital.
+Então, o material visual foi transmitido para fora do país por meio de um laptop e telefonia via satélite, através da internet.
+O material foi colocado à disposição do Tribunal Internacional de Crimes de Guerra.
+A witness...
+fundada em 1992, acredita no Poder das Imagens, na reportagem da violação dos direitos humanos.
+e definiu seu trabalho como a exploração da tecnologia do vídeo e o treinamento de seu uso para tal finalidade.
+Nosso objetivo é equipar os defensores dos direitos humanos com as ferramentas necessárias para registrar, transmitir e divulgar os abusos aos direitos humanos que,
+De outra forma, não seriam percebidos ou punidos.
+Seu fundador, o músico e pioneiro da cyber-arte, Peter Gabriel,
+Colocou dessa forma, a verdade não tem fronteiras, as informações precisam ser públicas e a tecnologia é a chave para isso.
+Além desses grupos de hackers, até mesmo os grupos mais tradicionais passaram para o lado da era da internet, na época dos conflitos de Kosovo.
+O New World
+que coordina organizações civis e sua parceira, a Old Star News,
+criou um banco de dados de fugitivos para ajudar as pessoas a encontrando parentes e amigos.
+Até mesmo nas negociações de paz, que naturalmente foram determinadas, acima de tudo, por fatores humanos e não tecnológicos, a nova tecnologia teve um papel simbólico.
+Nas negociações dirigidas pelo presidente da Finlândia, Martin Atiasari, e pelo ex-primeiro-ministro russo, Viktor Cheromirdan,
+A primeira minuta do tratado foi escrita através de um telefone móvel com acesso à internet.
+Os relatórios preliminares das negociações foram enviados aos representantes de diferentes países através...
+em forma de arquivo de texto.
+Dessa forma, justifica-se chamar na Guerra de Kosovo de a Primeira Guerra da Internet,
+assim como a Guerra do Vietnã foi chamada de a Primeira Guerra da Televisão.
+Inclusive, uma pequena parte da guerra foi realizada pela internet.
+Os crackers que apoiavam lados diferentes lançaram seus próprios ataques,
+conforme descreveu Dorothy.
+E Dennings, em seu estudo Activism,
+Reactivismo em ciberterrorismo, ativismo...
+hacker-tivismo e ciberterrorismo do ano 2000.
+Os crackers sérvios interviram no servidor da OTAN,
+alguns dias após a guerra ter começado.
+Um cracker californiano contra-atacou entrando nas páginas da web do governo iugoslavo.
+Os crackers se dividiram de acordo com seus pontos de vista em relação ao conflito.
+Crackers russos e chineses atacando os Estados Unidos e crackers americanos albaneses.
+e da Europa Ocidental atacaram os sérvios.
+Alguns crackers do leste europeu, inclusive, criaram vírus com mensagens contrárias à OTAN.
+Depois que a guerra acabou, os meios de comunicação divulgaram boatos
+falsos, de que o presidente Clinton teria aprovado um plano para utilizar os crackers
+para operações como, por exemplo, invadir as contas bancárias de MiloCivic.
+É preciso admitir que, de modo geral, a influência exercida pela internet na guerra foi praticamente relevante,
+muito menos na realização da mesma.
+Entretanto, não há motivos para considerá-la como uma entidade separada dos outros meios de comunicação,
+no que diz respeito à liberdade de expressão.
+já que todos os meios são interligados nas suas esferas de influência.
+Como canal receptivo, a internet ainda não é um meio de comunicação de massa,
+mas é preciso fazer duas observações nesse sentido.
+A primeira é que a internet pode ser, em determinadas circunstâncias, um canal receptivo de valor inestimável.
+pois, através dela, o público pode ter acesso a informações que, de outra forma, não teria devido à censura do governo.
+É assim que muitas pessoas recebem informações e imagens dos países totalitários, onde o governo as impede de recebê-las.
+Em segundo lugar, a rede não tem necessariamente que ser um canal receptivo de informações, com influência sobre o grande público.
+Ela pode ser uma ferramenta eficaz de produção na criação de reportagens que podem ser disseminadas através da mídia tradicional.
+É preciso ter em mente que a rede fornece as ferramentas necessárias ao jornalista.
+Mesmo os repórteres e editores empregados pelos meios de comunicação tradicionais escrevem, gravam vídeos e transmitem suas histórias utilizando essas ferramentas.
+quando os computadores, as telecomunicações e os meios de comunicação convencionais unem forças através da rede
+e quando o computador, o telefone e a câmera são fundidos
+num diminuto dispositivo eletrônico,
+torna-se possível transmitir reportagens destinadas aos meios de comunicação de grande porte.
+O usuário da rede no futuro possivelmente não operará em um nível técnico e jornalístico comparável ao daqueles profissionais.
+mas esses defeitos são contrabalanceados quando o indivíduo está no local dos acontecimentos e experimenta os eventos em primeira mão.
+o que foi visto em Kosovo.
+Foi só uma amostra do que a atividade dos hackers
+junto com os meios de comunicação é capaz.
+Privacidade ou onisciência eletrônica.
+A rede talvez seja um meio de liberdade de expressão
+Mas também pode ser transformada
+Num meio de vigilância
+Tradicionalmente, muitos hackers trabalham para evitar esse tipo de atitude,
+defendendo a privacidade no ciberespaço.
+Recentemente, os governos e empresas tentaram violar a privacidade de diversas maneiras.
+Em alguns países, tem havido discussões sobre a chamada porta dos fundos da Rit.
+que os governos poderiam utilizar para vigilância quando achasse necessário.
+ou mesmo automaticamente para supervisionar constantemente os e-mails e os padrões dos browsers da web.
+Vigilância automática baseia-se em programas que analisam o conteúdo das mensagens e acessos à web e reportam casos duvidosos a um agente de supervisão humana.
+Nesse sentido, a diferença entre os países desenvolvidos e os países em desenvolvimento é que nos primeiros as táticas a serem utilizadas ainda estão sendo discutidas.
+Ao passo que, nos segundos, tais artifícios são utilizados sem qualquer discussão preliminar.
+Dessa forma, os provedores de acesso à internet na Arábia Saudita são obrigados a manter um diário das atividades dos usuários na web.
+e enviar um alerta automático aos usuários sempre que eles tentarem acessar sites ou páginas da web proibidas.
+para mostrar-lhes que eles estão, de fato, sendo vigiados.
+Nos países envolvidos, pelo menos em tempos de paz,
+as empresas são uma ameaça maior à privacidade do que o governo.
+Embora as empresas não consigam acessar os bancos de dados,
+dos provedores de acesso à internet da mesma forma que os governos,
+elas conseguem deduzir informações semelhantes de outras formas.
+Enquanto está no navegador pela web, o browser de um usuário e os servidores da internet
+trocam informações que identificam usuários, os chamados cookies.
+Isso, por si só, não torna possível descobrir os dados pessoais do usuário, mas permite verificar quantas vezes o usuário X visita aquela página em particular.
+Depois disso, é possível identificar X, pelo menos a princípio, assim que a pessoa libera informações pessoais a qualquer website que obtenha tais informações e as vendas terceiras.
+Depois disso, X ganha um nome, sexo, idade, endereço, endereço na internet, etc.
+Além disso, é possível saber quem visita páginas sobre cachorro, determinada artista pop,
+páginas de pornografia, etc.
+E, a partir desses dados, analisar os interesses dos indivíduos.
+Algumas empresas especializaram-se em coletar tais informações, colocando anúncios em grande número de páginas da web.
+Já que tais anúncios não pertencem realmente à página, mas são fornecidos pelo servidor do anunciante.
+O anunciante pode trocar informações de identificação com o browser do usuário.
+O principal objetivo desses anúncios, ou mais precisamente, links espiões,
+é recolher informações sobre os padrões dos browsers dos indivíduos.
+O padrão de vida das pessoas são as ações de mercado dessas empresas.
+A abrangência dos mapas de padrões de vida gerados a partir dessas informações
+depende do número de páginas de espiãs que a empresa consegue manter
+e na quantidade de informações sobre seus visitantes ou clientes
+que as empresas que estão por trás do círculo de espionagem estão dispostas a vender.
+Mensagens enviadas a News Groups são outra fonte de informações sobre o padrão de vida de cada usuário.
+Elas são mais fáceis de analisar, já que basicamente todas as mensagens enviadas a new groups são permanentemente salvas em algum lugar e abertas à leitura.
+Uma quantidade surpreendente de informações pode ser coletada através da simples observação de que grupos de indivíduos participaram e analisando a linguagem de suas mensagens.
+Na era da eletrônica, usuários constantemente deixam rastros eletrônicos em vários bancos de dados.
+Quanto mais eletrônica torna-se nossa era, mais vestígios podem ser encontrados.
+Assim, à medida que os computadores, telefones e os meios de comunicação convergem,
+até mesmo os programas de televisão que as pessoas assistem,
+as estações de rádio que sintonizam em seus carros,
+E os artigos que leem nos jornais online podem ser registrados em banco de dados eletrônicos.
+Através da prestadora de serviços telefônicos móveis, é possível saber com precisão sua localização.
+Com esse tipo de informação, é possível criar uma imagem bem detalhada de um indivíduo.
+À medida que cresce o número de vestígios eletrônicos, a imagem do indivíduo torna-se cada vez mais precisa.
+Mesmo no dia de hoje,
+Todas as operações bancárias e de cartão de crédito são registradas no banco de dados da empresa do cartão de crédito.
+Se uma pessoa usa um cartão de crédito de cortesia, as operações realizadas também são registradas no banco de dados da empresa.
+A moeda eletrônica do futuro, seja utilizada através do computador, do celular, do aparelho de televisão ou de outro tipo de aparelho,
+preservará esse tipo de informação de forma cada vez mais abrangente.
+Nos casos mais detalhados, os bancos de dados listarão todos os produtos comprados por cada indivíduo durante toda a vida.
+É fácil perceber como se torna possível criar um perfil detalhado de um indivíduo.
+O conhecimento específico do padrão de vida de um indivíduo é do interesse das empresas por dois motivos principais.
+Primeiramente, esse tipo de conhecimento facilita o marketing.
+Por exemplo, quando se sabe que uma pessoa tem um cachorro, ela receberá propaganda de produtos para cães na sua TV digital, nos intervalos dos programas.
+Se essa pessoa tiver enviado, por exemplo, uma mensagem com título
+Os gatos que se dane, não receberá propagandas de produtos para gatos.
+Ou, se sabe-se que a pessoa adora doce, ela receberá mensagem no seu telefone móvel de uma loja de doces da vizinhança.
+Em segundo lugar, esse perfil detalhado
+possibilita a pesquisa dos padrões de vida dos trabalhadores
+e de candidatos a empregos.
+O armazenamento dos atos dos indivíduos em meios eletrônicos
+significa, em última instância, que nenhum ato será desconhecido.
+Na área da eletrônica, o portão do mosteiro é guardado por um São Pedro armado com computador.
+Sendo que a única diferença que ele guarda com Deus onisciente é que esse São Pedro não perdoa.
+Durante a entrevista de emprego, toda a vida do candidato é levantada e o candidato tem de pagar por todos os seus pecados.
+Aos seis anos você criticou um colega pela rede de uma maneira politicamente incorreta.
+Aos 14 anos, você visitou sites pornográficos.
+Aos 18 anos, você confessou numa sala de chat que experimentou drogas.
+O número crescente de empresas também exerce, muitas vezes sem anunciar, vigilância sobre o comportamento eletrônico dos seus empregados.
+Muitas empresas instalam softwares que observam o uso que seus funcionários fazem de seus e-mails da web.
+Se um funcionário utiliza linguagem própria, por exemplo, expressões de raiva,
+Com quem o funcionário está em contato, se com a concorrência, se visita sites de reputação duvidosa, sites pornográficos.
+Até mesmo o teor das conversas telefônicas pode ser controlado de forma semelhante utilizando tecnologia de reconhecimento de voz.
+Os hackers, há muitos chamam a atenção para o fato de que a manutenção da privacidade não é, de forma alguma, uma dádiva da era da eletrônica, mas ao contrário.
+Requer mais proteção consciente do que nunca.
+Muito tempo foi gasto discutindo as pressões exercidas por governos e empresas sobre privacidade.
+Para garantir sua privacidade, alguns hackers, inclusive, recorreram.
+simbolicamente as soluções alternativas para evitar invasões indesejáveis.
+Eric Raymond, por exemplo, não usa cartão de banco, pois opõe-se ao modo como a operação técnica de tal sistema registra todas as operações financeiras.
+Tecnicamente, seria possível que dar um modelo no qual as operações individuais não transmitiriam informações pessoais e a empresa ainda conseguiria cobrar do cartão certo.
+É a questão de escolha.
+Muitos hackers abominam qualquer tipo de violação dos limites individuais,
+não importa se tais violações ocorrem durante o expediente ou fora dele.
+A relação de emprego não dá o direito de violar o território alheio.
+A anedota zen de Nanyu Hillis sobre testes de personalidade dá um bom exemplo de como os hackers...
+sentem-se a respeito da avidez dos empregadores para analisar pessoas de forma cada vez mais precisa,
+utilizando toda sorte de recurso.
+Um discípulo de outra facção, certa vez virou-se para Drescher, um pesquisador do laboratório de AI de Minskin, enquanto ele fazia sua refeição matinal e disse
+Gostaria que você fizesse esse teste de personalidade, pois quero que você fique contente.
+Drescher pegou o pedaço de papel que lhe era oferecido e o colocou na torradeira dizendo
+Gostaria que a torradeira também ficasse contente.
+Para proteger a privacidade eletrônica, muitos hackers defenderam o uso de tecnologias poderosas de criptografia,
+as quais os governos desaprovam, já que métodos sólidos de criptografia garantem a privacidade autêntica.
+As leis norte-americanas sobre exportações de armamentos antigamente classificavam tais tecnologias
+que usa uma chave com mais de 64 bits como armas.
+Assim, sua venda passou a ser duramente regulamentada.
+Ironizando a lei, um hacker tatuou em seu braço esquerdo o método de criptografia denominado RSA.
+classificado de
+criptografia poderosa em três linhas curtas
+acompanhadas conforme manda a lei
+Os seguintes dizeres, alerta, esse homem é uma arma, leis federais proíbem a transferência desse homem para estrangeiros.
+Grupos de hackers tiveram importante participação na flexibilização de tais instituições legais no começo dos anos 2000.
+Um dos grupos mais importantes no desenvolvimento de metodologias de criptografia é o Cyberpunks, fundado por Joe Gilmore, Tim May e Eric Huggies.
+Seus objetivos são resumidos no Manifesto dos Cyberpunks, escrito por Huggies em 1993.
+Precisamos defender nossa própria privacidade
+Se quisermos tê-la
+Precisamos nos reunir e criar sistemas
+Que permitam a realização de operações anônimas
+As pessoas defendem a suprevacidade há séculos através de sussurros, escuridão, envelopes, portas fechadas.
+apertos de mãos secretos e mensageiros.
+A tecnologia do passado não garantia muita privacidade,
+mas a tecnologia eletrônica, sim.
+Nós?
+cyberpunks, nos dedicamos a construir sistemas anônimos.
+Estamos defendendo nossa privacidade com criptografia,
+com sistemas de envio de mensagens anônimos, assinaturas digitais e dinheiro eletrônico.
+Em seu manifesto Privacy, Technologic and the Open Society, Privacidade, Tecnologia e Sociedade Abertas,
+De 1991, Joe Gilmore fantasia ainda mais sobre como seria uma sociedade erigida sobre os princípios dos hackers.
+E se pudéssemos construir uma sociedade onde nunca fossem colhidas informações,
+onde você pudesse pagar para alugar uma fita de vídeo sem deixar o número do seu cartão de crédito ou do banco.
+onde você pudesse provar que está habilitada de G sem dar seu nome,
+onde você pudesse enviar e receber mensagens sem revelar o local físico onde você se encontra.
+como uma caixa postal eletrônica.
+Esse é o tipo de sociedade que eu quero construir.
+Os hackers trabalham para encontrar soluções técnicas que tornaram possível o respeito à privacidade na era da eletrônica.
+Os cyberpunks...
+Não estão sós nessa empreitada.
+O primeiro servidor operacional anônimo que permitiu o envio de mensagens a newsgroups sem revelar suas identidades, conhecido como remailer,
+Foi criado pelo hacker finlandês Johan Helges, sendo ele próprio membro da minoria finlandesa que fala sueco.
+Ele fala sobre a necessidade de tal servidor.
+Quando se trata de minorias, raciais, políticas, sexuais, etc., sempre há casos em que as pessoas que pertencem a essas minorias querem discutir assuntos importantes para elas sem se identificar.
+Em outro contexto, acrescenta, os remailings tornam possível a discussão de assuntos delicados.
+como a violência em casa, a brutalidade nas escolas e os direitos humanos
+de forma anônima e confidencial na internet.
+No futuro, a privacidade não será apenas uma questão ética, mas também tecnológica.
+A implementação tecnológica de redes eletrônicas tem um grande impacto sobre o direito individual à privacidade.
+A ética virtual dos hackers de defesa da privacidade tornou-se um trabalho de união de forças.
+Além de proteger a rede, sua influência tem de ser exercida em outras redes que armazenam detalhes sobre a vida das pessoas.
+Historicamente, a rede, como expressão dos hackers, tem uma terceira dimensão que não é frequentemente vinculada à ideia da ética dos hackers.
+embora seja claramente relacionada aos dois posicionamentos anteriormente mencionados sobre os meios de comunicação.
+Além das ideias de liberdade de expressão e privacidade, os hackers valorizam as atividades individuais.
+Na realidade, atividade é a palavra que resume com perfeição a ideia que une os três elementos que compõem a ética da rede dos hackers.
+Liberdade de expressão é um meio de tornar-se um membro ativo da sociedade, recebendo e articulando diversos pontos de vista.
+A privacidade protege a atividade ao criar um estilo de vida pessoal.
+pois a vigilância é utilizada para persuadir os indivíduos a adotar determinados padrões
+ou a negar a legitimidade de seus padrões de vida.
+na medida em que os mesmos desviam-se das normas padrão.
+As atividades que o próprio indivíduo desenvolve concentram-se na realização de um desejo pessoal
+em vez de encorajá-lo a ser um mero receptor passivo.
+A respeito dessa última observação, a natureza da mídia convencional, especialmente da televisão, que faz de seu usuário um mero receptor, é muito diferente.
+Ela procura transmitir que, através de si, será possível tomar um caminho só de ida para o céu.
+No começo da década de 1980, o sociólogo e filósofo francês Jean...
+Baurui Lerge
+ressaltou que a televisão com o receptor
+teve origem quando os shows
+introduziram o riso enlatado.
+Ele percebeu que a TV tinha atingido um ponto em que o show fazia tanto papel de apresentador e público,
+não restando ao telespectador nada além de puro divertimento.
+Embora muitas vezes a rede seja chamada de realidade virtual, atualmente o telespectador frequentemente experimenta situações virtuais, no sentido de serem irreais.
+Da forma como se apresenta, assistir à televisão evoca a sensação de que não se pode assistir nada pior.
+A sensação de irrealidade aumenta ainda mais pela maneira óbvia pela qual a televisão tornou-se parte da economia.
+Cada vez mais os emissores de televisão operam em bases puramente comerciais,
+visando a oferir lucros como qualquer outra empresa.
+Só o que importa são os índices de audiência, pois os mesmos permitem que a TV venda comerciais.
+Os programas tornam-se basicamente propaganda e, aos espectadores, cabe apenas elevar o preço do tempo.
+Um fator relevante para que os meios de comunicação convencionais procurem expandir essas operações na rede
+é o fato de que as novas tecnologias permitem coletar informações detalhadas sobre os usuários.
+o que possibilita a venda de propaganda direcionada de modo mais preciso.
+O objetivo, então, é utilizar a tecnologia para aumentar a segmentação do público direcionado.
+Já que a televisão tem uma relação tão estreita com o capitalismo, é também dominada pela ética do protestantismo em larga escala.
+Essa correlação ilumina os assuntos discutidos anteriormente a respeito da ameaça da liberdade de expressão e da privacidade, inserindo-a...
+no contexto de outro confronto entre a ética do protestantismo e a ética dos hackers.
+A característica comercial da mídia tanto impede quanto concentra-se em regiões ou assuntos pouco interessantes, o que leva a violações de privacidade.
+Mas ainda, pode-se argumentar que, se nossas vidas não fossem determinadas pela ética de trabalho do protestantismo, os indivíduos não tolerariam o que a TV tem oferecido atualmente.
+Somente depois que o trabalho consumir toda a energia e as pessoas estiverem cansadas demais para apreciar a busca de suas paixões,
+é que se submeterão passivamente ao estado receptivo propício para assistir à televisão.
+O surgimento da sociedade virtual não traz, por si só, nenhum motivo que leve a crer na ilusão geral propagada e livros como O Fim do Emprego, de Jeremy Hickfim.
+De acordo com Rick Finn, o papel do trabalho em nossas vidas diminuiria
+e nossa energia poderia ser mais concentrada em atividade de lazer.
+Na verdade, nas duas últimas décadas,
+O tempo de trabalho não diminuiu, mas tornou-se mais longo.
+Qualquer reivindicação no sentido de reduzir a jornada de trabalho só se justifica comparando-se a sociedade com a sociedade industrial do século XIX, na qual chegava-se ao extremo de 12 horas de trabalho.
+mas não no contexto histórico ou cultural mais complexo.
+Além disso, a mera duração do trabalho não fornece um ponto de comparação abrangente.
+É preciso lembrar de que as reduções das jornadas de trabalho
+sempre foram feitas ao custo da otimização maior das horas restantes.
+Jornada menor não significa absolutamente que as pessoas estejam trabalhando menos.
+Pelo contrário, embora agora sejam menores que na sociedade industrial,
+Quando o cenário era o pior possível, as jornadas de trabalho foram otimizadas de forma a exigirem mais do indivíduo do que anteriormente.
+Jornada de trabalho menores não significa diminuição de trabalho ou centralização do mesmo, quando os mesmos resultados ou até mesmo resultados mais significativos têm de ser alcançados em um período de tempo menor.
+Em seu livro Closing the Iron Cage, The Scientific Manage of the Work and Lazury, o sociólogo
+Ed Andrew analisa como a natureza do trabalho, guiada pela ética do protestantismo, leva a um estilo de vida passivo de outra forma.
+Não é que os sociólogos de lazer estejam errados ao pensar que muitos trabalhadores sejam incapazes de se divertir fora do trabalho.
+Mas é que a incapacidade de se divertir é o efeito do transbordamento do trabalho administrado externamente.
+Quando o indivíduo no trabalho é tratado como receptor passivo,
+verifica-se um estímulo no sentido de reduzir o lazer ao divertimento passivo.
+sem espaço para as partes ativas.
+De acordo com o Andrew, somente quando o modelo ativo de trabalho for alcançado,
+É que o lazer ativo também não será.
+Somente quando os indivíduos passarem a direcionar seu trabalho
+é que serão capazes de tornarem-se criadores ativos durante o período de lazer.
+A falta de paixão durante o período de lazer é uma tragédia dupla.
+quando é resultado da falta de paixão durante o trabalho.
+Nesse caso, a centralização da vida nas sextas-feiras é realizada de forma mais absurda.
+supervisionados em seu trabalho externamente.
+As pessoas esperam a sexta-feira para ter mais tempo para ver televisão e se divertir externamente.
+Os hackers, por outro lado, utilizam seus momentos de lazer, domingo, como oportunidade de realizar paixões pessoais em vez daquelas que buscam alcançar em seu trabalho.
+Fim do capítulo 5.

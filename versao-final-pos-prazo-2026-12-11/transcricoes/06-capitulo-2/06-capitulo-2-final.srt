@@ -1,0 +1,1576 @@
+1
+00:00:00,000 --> 00:00:02,860
+CAPÍTULO 2
+
+2
+00:00:03,250 --> 00:00:04,890
+Tempo é dinheiro
+
+3
+00:00:07,350 --> 00:00:13,810
+Outro aspecto central da maneira de os hackers trabalharem é sua relação com o tempo
+
+4
+00:00:15,250 --> 00:00:20,750
+Linux, a internet e o PC não foram desenvolvidos no escritório durante o horário comercial.
+
+5
+00:00:22,130 --> 00:00:27,230
+Quando programou as primeiras versões do Linux, geralmente Torvots trabalhava até...
+
+6
+00:00:27,250 --> 00:00:33,190
+tarde da noite e acordava no começo da tarde para continuar seu trabalho. Torvalds às vezes
+
+7
+00:00:33,190 --> 00:00:39,230
+flanava entre codificar o Linux e brincar com o computador, ou fazer alguma outra coisa com
+
+8
+00:00:40,330 --> 00:00:48,070
+Essa relação de liberdade com o tempo é característica dos hackers que apreciam esse ritmo individual da vida.
+
+9
+00:00:51,250 --> 00:00:56,530
+trabalho, Weber chama a atenção para o elo fundamental entre os conceitos de trabalho
+
+10
+00:00:56,530 --> 00:01:02,590
+e tempo, incorporando uma definição peculiar de tempo em seu conceito de ética protestante
+
+11
+00:01:02,590 --> 00:01:03,030
+do trabalho.
+
+12
+00:01:03,250 --> 00:01:05,910
+Ele cita o slogan de Benjamin Franklin
+
+13
+00:01:05,910 --> 00:01:07,610
+Tempo é dinheiro
+
+14
+00:01:07,610 --> 00:01:12,050
+A essência do capitalismo originou-se dessa atitude em relação ao tempo
+
+15
+00:01:12,970 --> 00:01:14,930
+Quando refletimos sobre a relação
+
+16
+00:01:15,250 --> 00:01:21,190
+predominante de tempo que a sociedade de rede apresenta, fica claro que, embora sob muitos
+
+17
+00:01:21,190 --> 00:01:27,230
+aspectos a economia atual seja bem diferente do capitalismo ilustrial, essa mesma economia
+
+18
+00:01:27,250 --> 00:01:33,450
+possui muitos pontos em comum com os preceitos da ética do protestantismo no que diz respeito
+
+19
+00:01:33,450 --> 00:01:39,210
+à otimização do tempo. Atualmente, até mesmo as menores unidades de tempo valem dinheiro.
+
+20
+00:01:39,250 --> 00:01:45,930
+Primeiro, Kestels discorre sobre a tendência de compressão do tempo que se verifica na sociedade virtual.
+
+21
+00:01:47,910 --> 00:01:49,090
+Otimização do tempo.
+
+22
+00:01:50,190 --> 00:01:51,230
+Não é possível evitar...
+
+23
+00:01:51,250 --> 00:01:53,150
+as consequências da otimização do tempo.
+
+24
+00:01:54,130 --> 00:01:58,650
+Um bom indicador cultural de como o tempo é um assunto cada vez mais palpitante
+
+25
+00:01:58,650 --> 00:02:00,790
+é a maneira como é apresentado o noticiário.
+
+26
+00:02:00,950 --> 00:02:03,230
+A música de fundo do noticiário de economia...
+
+27
+00:02:03,250 --> 00:02:04,750
+do canal CNBC
+
+28
+00:02:04,750 --> 00:02:07,670
+agora é mais frenética do que o da MTV
+
+29
+00:02:08,200 --> 00:02:12,440
+e supera muitos vídeos musicais em termos de estética visual agitada.
+
+30
+00:02:13,420 --> 00:02:16,140
+E mesmo se o teor real da notícia não ficar bem claro,
+
+31
+00:02:16,420 --> 00:02:19,240
+é possível concluir que existem motivos para a pressa.
+
+32
+00:02:19,750 --> 00:02:31,410
+Mesmo que o significado da notícia em si não seja entendido, é possível perceber que essa é a economia veloz apresentada no noticiário de negócios com o mesmo formato das reportagens sobre o tempo.
+
+33
+00:02:31,600 --> 00:02:33,960
+que rege o ritmo de nossos atos.
+
+34
+00:02:34,560 --> 00:02:38,380
+Em ambos os casos, as informações passadas são condições do tempo,
+
+35
+00:02:38,700 --> 00:02:40,280
+as quais temos que nos adaptar.
+
+36
+00:02:40,650 --> 00:02:45,090
+Sol em Nova York e 27 graus Celsius na Nasdaq.
+
+37
+00:02:45,300 --> 00:02:48,200
+Rajadas de vento e precauções em Tóquio.
+
+38
+00:02:48,600 --> 00:02:54,880
+Em A Era da Informação, Kestel se demonstrou empiricamente como a competição
+
+39
+00:02:55,050 --> 00:03:00,370
+intensifica a economia de informação global, ou economia informacional.
+
+40
+00:03:01,050 --> 00:03:06,430
+para ser mais exato, pois todas as economias são baseadas no novo paradigma informação-tecnologia.
+
+41
+00:03:06,750 --> 00:03:11,830
+A expressão economia da informação será utilizada como sinônimo dessa ideia.
+
+42
+00:03:13,400 --> 00:03:16,640
+Mudanças tecnológicas ocorridas em um curto espaço de tempo
+
+43
+00:03:16,640 --> 00:03:21,500
+tornam imperativo levar novas tecnologias aos consumidores de forma rápida
+
+44
+00:03:21,500 --> 00:03:23,680
+antes que outros concorrentes o façam.
+
+45
+00:03:23,950 --> 00:03:32,290
+Os produtos dos retardatários ficam obsoletos, sendo que reações tardias às mudanças tecnológicas fundamentais são ainda piores.
+
+46
+00:03:32,900 --> 00:03:39,100
+Há exemplos excelentes da cultura da velocidade, a Amazon.com, a Netscape e a Dell Computer.
+
+47
+00:03:39,800 --> 00:03:43,000
+que representam símbolos na mídia e da economia da informação.
+
+48
+00:03:43,280 --> 00:03:47,860
+Jeff Bezos, agente que se tornou o fundador da Amazon.com,
+
+49
+00:03:48,320 --> 00:03:50,960
+explica a importância de seguir os avanços da tecnologia.
+
+50
+00:03:52,130 --> 00:03:55,530
+Quando algo cresce a taxa de 2.300% ao ano,
+
+51
+00:03:55,730 --> 00:03:58,770
+o que era o caso da internet na época da fundação namus.com,
+
+52
+00:03:59,310 --> 00:04:00,030
+é preciso correr.
+
+53
+00:04:00,690 --> 00:04:02,630
+A sensação de urgência...
+
+54
+00:04:02,800 --> 00:04:04,620
+Torna-se o bem mais valioso.
+
+55
+00:04:05,420 --> 00:04:06,480
+Jim Clark.
+
+56
+00:04:06,850 --> 00:04:09,090
+fundador de três empresas de um bilhão de dólares,
+
+57
+00:04:09,610 --> 00:04:11,170
+sendo a segunda delas a Netscape,
+
+58
+00:04:11,530 --> 00:04:13,930
+descreve seu voo de Illinois ao Vale do Silício,
+
+59
+00:04:14,150 --> 00:04:17,650
+quando foi criado o browser Mosaic de vital importância para a web
+
+60
+00:04:17,650 --> 00:04:20,810
+e quando ele percebeu a importância que a web proporcionava.
+
+61
+00:04:21,550 --> 00:04:29,850
+O relógio batia. Até mesmo o voo de três horas e meia de Linóis a São Francisco era perda de tempo e parecia ser brincadeira perto da Lady Maury.
+
+62
+00:04:30,200 --> 00:04:33,540
+da aceleração constante e seus incrementos de 18 meses.
+
+63
+00:04:34,250 --> 00:04:41,850
+De acordo com a lei do fundador da Intel, Gordon Moore, a eficiência dos microprocessadores dobra a cada 18 meses.
+
+64
+00:04:42,750 --> 00:04:48,430
+Em muito menos tempo tivemos que criar um produto completamente novo, inseri-lo no mercado.
+
+65
+00:04:49,000 --> 00:04:53,040
+A Lady Moore e os 18 meses que ela previa não seriam mais considerados.
+
+66
+00:04:53,440 --> 00:04:59,320
+Isso agora já era coisa do passado, mas sim a velocidade da luz nos cabos de fibra ótica.
+
+67
+00:05:00,100 --> 00:05:07,780
+A lei de Clark, da aceleração contínua, faz com que os produtos tecnológicos sejam produzidos de forma cada vez mais rápida.
+
+68
+00:05:08,080 --> 00:05:11,420
+O capital dos empresários bem-sucedidos no setor também é maior.
+
+69
+00:05:11,450 --> 00:05:14,430
+Tem que se mover de forma mais rápida que antes.
+
+70
+00:05:14,690 --> 00:05:21,010
+Muitas vezes, os investimentos ocasionam mudanças nas metas em algumas horas, minutos ou até segundos.
+
+71
+00:05:21,650 --> 00:05:26,150
+O capital não pode ficar estagnado em depósitos ou excedentes de pessoal.
+
+72
+00:05:26,600 --> 00:05:33,820
+Deve estar disponível para investimentos rápidos em inovações tecnológicas ou em metas que mudam a toda hora nos mercados financeiros.
+
+73
+00:05:34,200 --> 00:05:40,020
+A compreensão do tempo chegou a tal ponto que a competição tecnológica e econômica consiste em prometer ao consumidor
+
+74
+00:05:40,020 --> 00:05:44,380
+que o futuro chegará a ele de forma mais rápida que chegaria por intermédio dos concorrentes.
+
+75
+00:05:46,070 --> 00:05:51,210
+Comercializam-se novas invenções tecnológicas, alegando que as mesmas trazem o futuro até o presente.
+
+76
+00:05:51,600 --> 00:06:01,080
+De forma correspondente na economia, ninguém quer crescer esperando o futuro, motivo pelo qual as empresas da rede valorizam-se tremendamente com ganho de tempo.
+
+77
+00:06:01,400 --> 00:06:04,540
+muito antes de perceberem suas expectativas para o futuro.
+
+78
+00:06:05,660 --> 00:06:13,640
+No mundo da velocidade, mudanças bruscas no ambiente, por exemplo, mudanças tecnológicas ou uma flutuação inspirada no mercado financeiro,
+
+79
+00:06:13,900 --> 00:06:18,120
+Podem, inclusive, causar problemas para empresas conhecidas por sua excelência,
+
+80
+00:06:18,380 --> 00:06:23,840
+forçando-as a dispensar pessoas que realizam seu trabalho de modo irretocável.
+
+81
+00:06:25,860 --> 00:06:31,900
+Para se adaptarem às mudanças bruscas e à concorrência tecnológica e econômica aceleradas,
+
+82
+00:06:32,250 --> 00:06:36,390
+É preciso que as empresas adotem modos de operação mais ágeis.
+
+83
+00:06:36,530 --> 00:06:40,310
+Isso se consegue, em primeiro lugar, através do trabalho em grupo.
+
+84
+00:06:40,600 --> 00:06:46,060
+No pós-fácil, Manuel Kestels descreve o crescimento do número de empresas na rede.
+
+85
+00:06:46,500 --> 00:06:55,300
+Empresas.com concentram-se em suas capacidades principais e formam um grupo de colaboração de acordo com suas necessidades junto a subcontratados e consultores.
+
+86
+00:06:55,900 --> 00:07:02,760
+Adquirir todas as técnicas requer tempo e empregados extras podem tornar-se uma carga pesada no futuro.
+
+87
+00:07:03,150 --> 00:07:11,290
+As empresas na rede estão dispostas a formar alianças de projetos com seus concorrentes, ao mesmo tempo em que continuam a ser rivais ferrenhos.
+
+88
+00:07:11,650 --> 00:07:15,610
+Mesmo internamente, as empresas que realizam transações eletrônicas pela web
+
+89
+00:07:15,610 --> 00:07:21,250
+consistem em unidades estanques trabalhando de maneira independente em vários projetos.
+
+90
+00:07:21,950 --> 00:07:27,050
+As pessoas são empregadas de formas mais flexíveis que no modelo de emprego tradicional.
+
+91
+00:07:27,850 --> 00:07:30,290
+Kestels os chama de trabalhadores flexíveis.
+
+92
+00:07:31,300 --> 00:07:38,860
+O modelo virtual possibilita às empresas empregar apenas o contingente necessário para determinado projeto que está sendo conduzido em dado momento.
+
+93
+00:07:39,200 --> 00:07:47,880
+O que significa que, no novo modelo de economia, os empregadores serão, de fato, os projetos que as empresas desenvolvem dentro delas ou entre si.
+
+94
+00:07:48,300 --> 00:07:50,320
+em vez da empresa propriamente dita.
+
+95
+00:07:50,600 --> 00:07:55,800
+Em segundo lugar, as operações da sociedade virtual são agilizadas pela otimização dos processos,
+
+96
+00:07:55,940 --> 00:07:59,560
+o que em alguns casos passou a ser chamado de re-engenharia.
+
+97
+00:07:59,850 --> 00:08:01,570
+Após o artigo
+
+98
+00:08:01,570 --> 00:08:05,430
+Reengineering Don't Automate Obliterate
+
+99
+00:08:05,430 --> 00:08:06,250
+De 1990
+
+100
+00:08:06,250 --> 00:08:09,130
+Escrito por Michael Hammer
+
+101
+00:08:11,520 --> 00:08:17,180
+Adaptar-se à nova economia não significa simplesmente acrescentar uma página da web a um processo atrapassado,
+
+102
+00:08:17,340 --> 00:08:21,220
+mas requer que o processo como um todo seja repensado.
+
+103
+00:08:22,340 --> 00:08:26,840
+Após a mudança, é possível que o processo venha a ser constituído por novas etapas,
+
+104
+00:08:27,000 --> 00:08:28,920
+mas mesmo quando não é o caso,
+
+105
+00:08:29,250 --> 00:08:36,290
+Todas as etapas intermediárias desnecessárias são ignoradas e o tempo em que os produtos ficam nos depósitos é minimizado ou eliminado.
+
+106
+00:08:36,800 --> 00:08:41,560
+Na cultura da velocidade, a inércia é mil vezes pior que a herdeza.
+
+107
+00:08:43,520 --> 00:08:51,880
+E, em terceiro lugar, temos um aspecto já conhecido da sociedade industrial, mas, não obstante, importante, a automação.
+
+108
+00:08:52,400 --> 00:08:58,500
+É digno de nota que notícias sobre negócios de autotecnologia mostrem pessoas numa linha de montagem.
+
+109
+00:08:58,800 --> 00:09:03,280
+Depois que o processo é otimizado, suas partes ainda precisam ser aceleradas pela automação.
+
+110
+00:09:03,650 --> 00:09:14,230
+Às vezes, a otimização de um processo e a automação ocorrem em ordem inversa, o que facilmente leva à realização de tarefas desnecessárias ou de forma completamente errada.
+
+111
+00:09:14,750 --> 00:09:23,930
+Mesmo as indústrias de tecnologia de ponta ainda requerem a produção concreta, nas quais os seres humanos participam em tarefas tão pequenas quanto possível.
+
+112
+00:09:24,250 --> 00:09:27,770
+passados a eles, de forma que o despenho de tempo seja mínimo.
+
+113
+00:09:28,350 --> 00:09:33,150
+Essa versão é adaptada do terrorismo, o método de otimização do tempo,
+
+114
+00:09:33,350 --> 00:09:35,790
+desenvolvido por Federick Wieslow-Taylor.
+
+115
+00:09:36,100 --> 00:09:39,860
+para o capitalismo industrial ainda sobrevive na sociedade em rede.
+
+116
+00:09:42,480 --> 00:09:50,980
+A cultura da velocidade demanda a utilização mais efetiva do horário de trabalho do profissional de informática típico da atualidade.
+
+117
+00:09:51,500 --> 00:09:59,140
+O dia de trabalho é fracionado em uma série de reuniões rápidas e ele ou ela tem que ficar correndo de uma reunião para outra.
+
+118
+00:09:59,850 --> 00:10:08,690
+Não há espaço para brincadeiras e o profissional tende a otimizar seu tempo para ficar no controle da situação enquanto tenta sobreviver ao prazo final de um projeto.
+
+119
+00:10:10,770 --> 00:10:13,370
+A transformação do domingo em sexta-feira
+
+120
+00:10:14,600 --> 00:10:21,100
+Na velha ética do protestantismo, centrada no trabalho, não havia espaço para diversão no trabalho.
+
+121
+00:10:21,450 --> 00:10:27,750
+A glorificação dessa época reflete-se no fato de que o ideal da otimização do tempo
+
+122
+00:10:27,750 --> 00:10:32,290
+está se estendendo à vida fora do trabalho, se é que isso existe.
+
+123
+00:10:32,850 --> 00:10:39,450
+A pressão a favor da otimização do tempo da vida profissional, ou sexta-feira, se utilizarmos as alegorias propostas no capítulo 1,
+
+124
+00:10:39,850 --> 00:10:44,410
+São tão fortes que começam a eliminar o outro lado da ética do protestantismo,
+
+125
+00:10:44,710 --> 00:10:46,290
+a diversão dos domingos.
+
+126
+00:10:47,050 --> 00:10:57,350
+Após ter otimizado a vida profissional no maior grau possível, a exigência da otimização também se estende a outras atividades, até mesmo quando se tem algum tempo livre.
+
+127
+00:10:58,910 --> 00:11:00,870
+Não se está livre para ser, simplesmente.
+
+128
+00:11:01,230 --> 00:11:03,650
+É preciso ser de uma forma especial.
+
+129
+00:11:04,030 --> 00:11:09,250
+Por exemplo, só um principiante relaxa sem ter tido aulas de técnicas de relaxamento.
+
+130
+00:11:09,550 --> 00:11:15,530
+Encarar um hobby como tal, pura e simplesmente só porque gosta daquilo, é considerado embaraçoso.
+
+131
+00:11:17,580 --> 00:11:24,600
+A diversão que a princípio tinha sido banida do trabalho também foi banida do lazer, e o que restou foi tempo de lazer otimizado.
+
+132
+00:11:25,200 --> 00:11:33,200
+No livro Esperando o Fim de Semana, Wittles Rizbeskai dá um ótimo exemplo da mudança ocorrida.
+
+133
+00:11:33,700 --> 00:11:38,560
+Costumava-se jogar tênis, agora o que se faz é trabalhar seu backhand.
+
+134
+00:11:39,550 --> 00:11:50,110
+Uma outra forma de passar tempo direcionada para o trabalho é dedicar-se à prática de habilidades importantes para o trabalho ou destacar-se da forma mais otimizada possível.
+
+135
+00:11:50,450 --> 00:11:53,750
+Para poder continuar nele da sua melhor forma.
+
+136
+00:11:55,430 --> 00:11:58,550
+Em uma vida otimizada, o tempo de lazer assume padrões de horário de trabalho.
+
+137
+00:11:58,850 --> 00:12:02,790
+Os horários da casa são programados de forma tão metódica quanto os horários no trabalho.
+
+138
+00:12:03,600 --> 00:12:13,700
+Levar as crianças para praticar esporte, das 5h30 a 5h45, ginástica das 5h45 a 6h, terapia das 6h30 a 7h20.
+
+139
+00:12:15,390 --> 00:12:18,530
+Pegar as crianças na academia, das 7h20 às 7h35.
+
+140
+00:12:19,170 --> 00:12:22,930
+Preparar a comida e comer, das 7h35 às 8h.
+
+141
+00:12:24,050 --> 00:12:28,150
+Ver televisão com a família, das 8 horas às 11 horas
+
+142
+00:12:28,910 --> 00:12:33,770
+Botar as crianças para dormir, conversar com o parceiro, das 11 horas às 11h35
+
+143
+00:12:34,350 --> 00:12:38,170
+Assistir mais televisão, das 11h35 às 12h35.
+
+144
+00:12:38,700 --> 00:12:43,900
+Dar mais atenção ao parceiro, às vezes, 12h35 às 12h45.
+
+145
+00:12:44,450 --> 00:12:49,250
+ou de repartir no modelo comercial em compartimentos claramente perceptíveis,
+
+146
+00:12:49,510 --> 00:12:53,810
+sendo que tal divisão é certamente reforçada pela programação da televisão.
+
+147
+00:12:54,200 --> 00:12:58,260
+O tempo passado em casa é muitas vezes semelhante ao tempo passado no trabalho.
+
+148
+00:12:58,740 --> 00:13:02,340
+Correrias de reunião em reunião para conseguir administrar bem todas elas.
+
+149
+00:13:02,800 --> 00:13:09,080
+Foi assim que a mãe explicou a um entrevistador o que, para ela, era o novo símbolo de status de uma família.
+
+150
+00:13:10,940 --> 00:13:13,500
+Antigamente, era ter uma casa ou um carro.
+
+151
+00:13:13,800 --> 00:13:16,720
+Hoje em dia, você diz, você se acha ocupada?
+
+152
+00:13:16,880 --> 00:13:19,000
+Você devia ver o quanto nós somos.
+
+153
+00:13:20,600 --> 00:13:25,860
+Em Timebind, a socióloga L. Russell Rothschild
+
+154
+00:13:26,200 --> 00:13:32,020
+dá uma excelente descrição de o quanto os métodos comerciais de otimização de tempo invadiram os lares.
+
+155
+00:13:32,600 --> 00:13:37,240
+Rothschild não examina essas mudanças domésticas em relação à economia da informação.
+
+156
+00:13:37,800 --> 00:13:48,700
+Mas é fácil transportar essas mudanças para um contexto maior, interpretando-as como adaptações das três formas de otimização do tempo, utilizadas na vida comercial.
+
+157
+00:13:50,080 --> 00:13:59,520
+A própria casa se rendeu ao método tailorizado ou automatizado para tornar as tarefas domésticas mais simples e realizadas da forma mais rápida possível.
+
+158
+00:14:00,250 --> 00:14:11,070
+Ross Schilt categoricamente fala de pais inaptos em casas e jantares de micro-ondas, que substituíram os jantares de família temperados com alguma receita especial.
+
+159
+00:14:12,380 --> 00:14:14,460
+As famílias não criam seu próprio investimento,
+
+160
+00:14:14,600 --> 00:14:18,220
+só acionam o controle remoto para sintonizarem em algum programa de TV
+
+161
+00:14:18,220 --> 00:14:20,320
+que façam a socialização da família.
+
+162
+00:14:20,950 --> 00:14:24,230
+O sarcasmo de Rothschild é pungente.
+
+163
+00:14:24,550 --> 00:14:29,510
+Depois de jantar, algumas famílias ficam vendo televisão juntas, mudos e coniventes,
+
+164
+00:14:29,930 --> 00:14:35,850
+assistindo comédias nas quais as famílias, formadas por pai, mãe e filhos, tagarelam.
+
+165
+00:14:36,750 --> 00:14:37,750
+Uns com os outros.
+
+166
+00:14:39,850 --> 00:14:45,510
+Na administração da vida doméstica, outra estratégia comercial entra em jogo, a internet.
+
+167
+00:14:46,950 --> 00:14:51,910
+Especialmente como fonte de serviço de terceiros, da entrega de comida a domicílio a creche,
+
+168
+00:14:52,230 --> 00:14:55,250
+a contratação de produção de alimentos e de cuidados com crianças.
+
+169
+00:14:55,650 --> 00:15:00,570
+Rothschild descreve com precisão o resultado da nova imagem da mãe, ou pai.
+
+170
+00:15:01,100 --> 00:15:10,400
+A mãe, ansiosa por encontrar tempo, está se vendo cada vez mais forçada a optar entre ser mãe ou comprar de ter sido uma versão moderna da maternidade.
+
+171
+00:15:10,900 --> 00:15:18,040
+Por contar com um menu crescente de bens e serviços, ela torna-se cada vez mais a administradora da maternidade.
+
+172
+00:15:18,350 --> 00:15:22,950
+supervisionando e coordenando as peças contratadas da vida familiar.
+
+173
+00:15:25,260 --> 00:15:28,520
+Em terceiro lugar, vem a otimização do processo.
+
+174
+00:15:28,850 --> 00:15:34,930
+Mesmo em casa, o processo de cuidar de crianças é otimizado, eliminando-se as partes desnecessárias.
+
+175
+00:15:35,170 --> 00:15:38,950
+Os pais não pensam mais em passar determinada quantidade de tempo com seus filhos.
+
+176
+00:15:39,200 --> 00:15:44,000
+Puro e simplesmente, eles se preocupam com a qualidade do tempo passado com eles.
+
+177
+00:15:44,750 --> 00:15:49,610
+Essa qualidade do tempo é definida claramente em termos de começo e fim,
+
+178
+00:15:49,810 --> 00:15:53,850
+e o decorrer de tal período de tempo é marcado por algum evento ou resultado concreto.
+
+179
+00:15:54,100 --> 00:16:00,020
+Por exemplo, o jogo do filho na escola ou a competição, ou um passeio a um parque de diversões.
+
+180
+00:16:00,440 --> 00:16:04,380
+No tempo de qualidade, todo o tempo ocioso é minimizado ou eliminado.
+
+181
+00:16:04,700 --> 00:16:13,560
+Um pai que já tiver internalizado toda a cultura da velocidade, poderá até mesmo acreditar que a própria criança também vivencia esse tipo de relacionamento da mesma forma.
+
+182
+00:16:13,850 --> 00:16:18,710
+ou até melhor, que um relacionamento em que o adulto tem tempo para dedicar aos filhos.
+
+183
+00:16:19,300 --> 00:16:26,400
+Rothschild comenta, qualidade de tempo afasta a esperança de que programar extensos períodos de tempo juntos
+
+184
+00:16:26,850 --> 00:16:29,590
+possa compensar toda a perca de tempo geral,
+
+185
+00:16:29,910 --> 00:16:33,690
+de forma que o relacionamento não venha a experimentar perda de qualidade.
+
+186
+00:16:35,400 --> 00:16:37,740
+Tempo flexível.
+
+187
+00:16:39,150 --> 00:16:44,710
+Na economia de informação, toda a vida tornou-se mais otimizada, de uma forma toda especial.
+
+188
+00:16:45,150 --> 00:16:49,110
+e, em outras épocas, de forma não tão especial de trabalho.
+
+189
+00:16:49,890 --> 00:16:51,170
+Mas isso não é tudo.
+
+190
+00:16:51,430 --> 00:16:54,110
+Além da otimização no tempo centralizado no trabalho,
+
+191
+00:16:54,450 --> 00:16:58,490
+A ética protestante também significa a organização do tempo centralizado no trabalho.
+
+192
+00:16:59,100 --> 00:17:04,740
+Acho que do protestantismo incideu a ideia de que o horário regular de trabalho seria o centro da vida.
+
+193
+00:17:05,100 --> 00:17:11,160
+A auto-organização foi perdida e relegada à região dos restos do trabalho, à noite como final do dia.
+
+194
+00:17:11,450 --> 00:17:16,930
+O fim de semana como o que restou da semana e a aposentadoria como o fim da vida.
+
+195
+00:17:17,400 --> 00:17:23,740
+No centro da vida está o trabalho regularmente repetido, que organiza todas as outras formas de utilização do tempo.
+
+196
+00:17:23,950 --> 00:17:33,330
+Weber descreve como, na ética do protestantismo, o trabalho regular que o trabalhador, de um modo geral, muitas vezes vê-se forçado a aceitar.
+
+197
+00:17:33,600 --> 00:17:36,800
+representa um estado de transição inevitável e desejável.
+
+198
+00:17:37,250 --> 00:17:46,490
+Dessa forma, um indivíduo que não tem uma vocação carece de sistemática, ou do caráter metódico, obrigatório no mundo do ascetismo.
+
+199
+00:17:48,260 --> 00:17:52,600
+Até agora, a organização do tempo não mudou muito na economia da informação.
+
+200
+00:17:52,980 --> 00:17:58,420
+Não obstante, apenas alguns poucos indivíduos conseguem se afastar desse ritmo regular de trabalho.
+
+201
+00:17:58,700 --> 00:18:03,780
+embora as novas tecnologias da informação comprimam o tempo e o tornem mais flexível.
+
+202
+00:18:04,480 --> 00:18:07,000
+Castos chama isso de fragmentação do tempo.
+
+203
+00:18:07,300 --> 00:18:12,760
+Com tecnologias como a internet e o telefone celular, é possível trabalhar onde e quando quisermos.
+
+204
+00:18:14,150 --> 00:18:19,490
+Mas essa nova flexibilidade não leva automaticamente a uma nova organização holística do tempo.
+
+205
+00:18:20,300 --> 00:18:30,360
+De fato, o posicionamento predominante na economia da informação aparentemente é que tal flexibilidade está levando ao fortalecimento da centralização do trabalho.
+
+206
+00:18:30,900 --> 00:18:39,600
+Mais do que nunca, os profissionais da informação estão utilizando a flexibilidade para tornar o lazer mais disponível para breves períodos de trabalho do que o contrário.
+
+207
+00:18:40,000 --> 00:18:46,820
+Na prática, o bloco de tempo reservado para o trabalho ainda é centrado num dia de trabalho de, no mínimo, 8 horas.
+
+208
+00:18:47,200 --> 00:18:55,300
+Mas o lazer é interrompido por breves períodos de trabalho, meia hora e televisão, meia hora de meio, meia hora passeando com as crianças.
+
+209
+00:18:55,650 --> 00:18:59,470
+entremeada com alguns telefonemas no celular relacionados com o trabalho.
+
+210
+00:19:00,200 --> 00:19:09,180
+A tecnologia wireless, como por exemplo o telefone celular, não é de fato a tecnologia da liberdade, mas pode ser uma tecnologia da emergência.
+
+211
+00:19:10,050 --> 00:19:17,510
+Facilmente, uma chamada pelo solar pode transformar-se em uma chamada de emergência, e o solar passa a ser uma ferramenta para sobreviver nos dias de emergência.
+
+212
+00:19:17,900 --> 00:19:23,200
+Em contrapartida a esse cenário, ironicamente, os primeiros adeptos do telefone
+
+213
+00:19:23,500 --> 00:19:31,020
+Tantos tradicionais quanto os de rádio, foram profissionais da emergência, como policiais que precisavam responder a situações de emergência.
+
+214
+00:19:31,450 --> 00:19:42,090
+Aronson e Grebal descrevem como, por exemplo, os médicos têm, de forma progressiva, mas constante, assumido a obrigação moral de estarem sempre disponíveis por telefone.
+
+215
+00:19:42,550 --> 00:19:47,690
+Até mesmo para o grande público, o telefone era comercializado como ferramenta de sobrevivência.
+
+216
+00:19:49,650 --> 00:19:56,270
+Um anúncio de 1905 descreve como o telefone poderia salvar a vida de uma dona de casa que estivesse sozinha.
+
+217
+00:19:58,260 --> 00:20:06,980
+A mulher moderna sabe que pode chamar o médico ou se over necessidade, a polícia ou os bombeiros em menos tempo do que leva para chamar a empregada.
+
+218
+00:20:07,750 --> 00:20:16,650
+Um outro ponto que a propaganda enfatiza era que um executivo poderia telefonar para a esposa para avisá-la de que iria se atrasar por causa de um assunto urgente.
+
+219
+00:20:17,150 --> 00:20:26,730
+Numa propaganda de 1910, um homem diz para sua esposa, vou me atrasar uma meia hora, e a mulher responde alegremente, tudo bem John.
+
+220
+00:20:27,200 --> 00:20:30,080
+O texto embaixo da figura dá outras explicações.
+
+221
+00:20:30,550 --> 00:20:34,770
+Acontecimentos inesperados frequentemente prendem um executivo no escritório.
+
+222
+00:20:35,100 --> 00:20:42,140
+Com o telefone da Bel, na escrivaninha e outro em casa, ele pode alcançar sua família em alguns instantes, apenas.
+
+223
+00:20:43,540 --> 00:20:46,020
+Apenas algumas palavras e sua preocupação vai embora.
+
+224
+00:20:46,600 --> 00:20:49,360
+desde que Alexander Graham
+
+225
+00:20:49,700 --> 00:20:55,160
+Bell, inventor do telefone, disse as primeiras palavras através do seu invento para seu assistente.
+
+226
+00:20:55,400 --> 00:20:58,420
+Sr. Watson, venha cá, preciso do senhor.
+
+227
+00:20:59,050 --> 00:21:03,410
+Em 1876, o telefone foi associado à cultura da emergência.
+
+228
+00:21:03,770 --> 00:21:09,450
+O paradoxo é que a melhor das tecnologias continua a nos proporcionar uma vida de situações extremas.
+
+229
+00:21:09,750 --> 00:21:15,310
+na qual temos de estar constantemente à disposição, reagindo a situações de emergência.
+
+230
+00:21:15,750 --> 00:21:21,330
+Há uma forte tendência nessa direção, a imagem que a elite forma da economia da informação.
+
+231
+00:21:21,690 --> 00:21:23,870
+No passado, pertence à elite.
+
+232
+00:21:24,400 --> 00:21:28,540
+Quem não precisava sair correndo de lá para cá, trabalhando o tempo todo.
+
+233
+00:21:29,000 --> 00:21:33,820
+Atualmente, a elite é constituída de indivíduos que estão em movimento eterno,
+
+234
+00:21:33,980 --> 00:21:35,800
+administrando assuntos urgentes.
+
+235
+00:21:36,050 --> 00:21:39,410
+em seus telefones celulares e tentando sobreviver a algum prazo.
+
+236
+00:21:40,690 --> 00:21:43,270
+A transformação da sexta-feira em domingo.
+
+237
+00:21:44,550 --> 00:21:48,550
+Se utilizarmos essa nova tecnologia para promover
+
+238
+00:21:48,750 --> 00:21:57,150
+A centralização no trabalho, tecnologias como telefone celular poderão facilmente levar à dissolução do elo entre trabalho e lazer.
+
+239
+00:21:58,000 --> 00:22:05,300
+Tanto a otimização quanto a flexibilidade do tempo farão com que os domingos se pareçam cada vez mais com as sextas-feiras.
+
+240
+00:22:06,050 --> 00:22:11,750
+Mas isso não é inevitável. Os hackers otimizam tempo para ter mais espaço para brincar.
+
+241
+00:22:12,230 --> 00:22:15,770
+Torvalds acha que no meio do trabalho sério do Linux...
+
+242
+00:22:15,950 --> 00:22:23,310
+Sempre havia espaço para diversão e algumas experiências de programação que não tem objetivo imediato.
+
+243
+00:22:25,280 --> 00:22:30,400
+A mesma opinião é compartilhada pelos hackers desde o MIT, na década de 1960.
+
+244
+00:22:31,450 --> 00:22:41,750
+Na versão dos hackers para o tempo flexível, as diferentes áreas da vida, como trabalho, família, amigos, hobbies, etc, são combinadas de forma menos rígida.
+
+245
+00:22:42,200 --> 00:22:45,700
+De maneira que o trabalho não está sempre no centro das atenções.
+
+246
+00:22:46,250 --> 00:22:50,290
+Um hacker pode se encontrar com seus amigos no meio do dia para um almoço demorado,
+
+247
+00:22:50,450 --> 00:22:55,570
+ou sair com eles à noite para tomar uma cerveja e depois é tomar seu trabalho no final da parte.
+
+248
+00:22:56,200 --> 00:23:03,160
+No dia seguinte, às vezes, esse hacker pode tirar o dia todo de folga para fazer algo completamente diferente.
+
+249
+00:23:03,900 --> 00:23:07,660
+segundo o ponto de vista dos hackers.
+
+250
+00:23:08,150 --> 00:23:16,190
+O uso de máquinas para otimizar e flexibilizar o tempo deveria proporcionar aos seres humanos um padrão de vida cada vez menos automático.
+
+251
+00:23:16,400 --> 00:23:18,780
+Menos otimizado e rotineiro
+
+252
+00:23:18,780 --> 00:23:20,280
+Raymond escreve
+
+253
+00:23:20,700 --> 00:23:27,740
+Para agir como hacker, é preciso acreditar nisso, que as pessoas nunca deveriam ser escravas do trabalho repetitivo imbecil.
+
+254
+00:23:28,200 --> 00:23:35,500
+O suficiente para querer jogar fora as partes que não prestam, não só por si mesmo, mas em nome de todos.
+
+255
+00:23:36,350 --> 00:23:46,430
+Quando o hacker atinge o ideal de utilização de tempo, a sexta-feira, semana de trabalho, fica mais parecida com o domingo, os restos da semana.
+
+256
+00:23:48,380 --> 00:23:52,580
+Historicamente, a liberdade para organizar o próprio tempo tem um precursor na academia.
+
+257
+00:23:54,580 --> 00:24:02,620
+Platão definiu a relação da academia com o tempo dizendo que um indivíduo livre tem esquiole, ou seja, tempo de sobra.
+
+258
+00:24:02,950 --> 00:24:07,790
+Quando fala, o faz de forma pausada e baixa, e seu tempo lhe pertence.
+
+259
+00:24:08,010 --> 00:24:13,210
+Mas esquihole não significa apenas ter tempo, mas também uma certa relação com o tempo.
+
+260
+00:24:13,500 --> 00:24:17,360
+Uma pessoa que vive uma vida acadêmica poderia organizar seu tempo por si só.
+
+261
+00:24:17,750 --> 00:24:23,050
+O indivíduo poderia combinar trabalho e lazer da forma que melhor lhe conviesse.
+
+262
+00:24:23,210 --> 00:24:26,910
+Embora uma pessoa livre pudesse se comprometer a realizar alguns trabalhos,
+
+263
+00:24:27,090 --> 00:24:28,490
+ninguém seria dono do seu tempo.
+
+264
+00:24:28,700 --> 00:24:34,900
+Associava-se à falta de controle sobre seu próprio tempo, as que rolha à prisão, cativeiro.
+
+265
+00:24:35,650 --> 00:24:45,070
+Na época que antecedeu o protestantismo, mesmo fora da academia, controlava-se mais o próprio tempo do que na era pós-reforma.
+
+266
+00:24:46,200 --> 00:24:53,180
+No livro Muntailou, Cateres and Catholics in a French Village, 1294.
+
+267
+00:24:54,000 --> 00:24:55,280
+1324
+
+268
+00:24:55,280 --> 00:24:57,680
+Emanuel Leroy, Leatherwine
+
+269
+00:24:58,920 --> 00:25:04,880
+Retrata de forma fascinante a vida numa aldeia medieval na virada do século XIII para o século XIV.
+
+270
+00:25:05,200 --> 00:25:08,540
+Os aldeões não tinham uma maneira precisa para definir o tempo.
+
+271
+00:25:09,050 --> 00:25:14,570
+Ao falar disso, utilizavam expressões vagas, narrando algum fato que tivesse acontecido.
+
+272
+00:25:16,230 --> 00:25:19,310
+a estação em que os elmos jogam fora suas folhas.
+
+273
+00:25:19,700 --> 00:25:24,980
+ou que algo levara o mesmo tempo que se leva para rezar dois pais nossos.
+
+274
+00:25:25,450 --> 00:25:29,770
+Em Montai Low, não havia necessidade de mensurar o tempo de forma exata,
+
+275
+00:25:30,190 --> 00:25:34,110
+não vejo que a vila não era administrada de acordo com os horários de trabalhos regulares.
+
+276
+00:25:34,950 --> 00:25:37,530
+Leroy LeDrewis escreve
+
+277
+00:25:37,530 --> 00:25:45,710
+Os habitantes de Montylow não terminam o trabalho pesado e se empenhavam se necessário, mas não pensavam em termos de um horário fixo e contínuo.
+
+278
+00:25:45,900 --> 00:25:50,000
+Para eles, o dia de trabalho era pontuado por longas pausas irregulares.
+
+279
+00:25:50,300 --> 00:25:55,620
+E, nesse tempo, era possível conversar com os amigos e quem sabe apreciar um bom copo de vinho.
+
+280
+00:25:56,150 --> 00:26:02,970
+Com essas palavras, disse Arnaud Sikri, juntei meus trastes e fui para a casa de Guilherme Maui.
+
+281
+00:26:03,450 --> 00:26:08,090
+E Arnold Sincre indica várias interrupções semelhantes.
+
+282
+00:26:09,090 --> 00:26:12,110
+Pierre Mauri me chamou na loja onde faço sapatos.
+
+283
+00:26:12,700 --> 00:26:17,320
+Guilherme te me mandou um bilhete pedindo que eu fosse até sua casa, o que eu fiz.
+
+284
+00:26:17,960 --> 00:26:20,240
+Ao ouvir isso, larguei o que estava fazendo.
+
+285
+00:26:22,060 --> 00:26:27,180
+Em Moon Tai Low, em grande parte, ainda era o trabalhador e não o relógio que determinava o ritmo.
+
+286
+00:26:27,500 --> 00:26:38,320
+Hoje em dia, se o sapateiro resolve sair para tomar um copo de vinho com um amigo no meio do dia, ele seria demitido, independentemente do número de sapatos que ele tenha produzido e da excelência do seu trabalho.
+
+287
+00:26:38,900 --> 00:26:44,000
+É por isso que os trabalhadores de hoje em dia não gozam da mesma liberdade de administrar seu tempo
+
+288
+00:26:44,200 --> 00:26:47,020
+que tinha um sapateiro ou um pastor na Idade Média.
+
+289
+00:26:47,460 --> 00:26:51,980
+É óbvio que não se pode dar uma ideia completa do quadro do trabalho da Idade Média
+
+290
+00:26:51,980 --> 00:26:54,760
+sem mencionar que havia escravidão, mas...
+
+291
+00:26:54,850 --> 00:26:58,330
+Mesmo com essa concessão, naquela época, pode-se dizer que,
+
+292
+00:26:58,410 --> 00:27:00,750
+contanto que os objetivos razoáveis fossem atingidos,
+
+293
+00:27:01,190 --> 00:27:04,210
+ninguém supervisionava o uso que os trabalhadores faziam do seu tempo.
+
+294
+00:27:04,800 --> 00:27:08,400
+Era só nos mosteiros que a atividade era relacionada ao relógio.
+
+295
+00:27:08,600 --> 00:27:12,080
+E, mais uma vez, o precedente histórico da ética do protestantismo
+
+296
+00:27:12,550 --> 00:27:15,130
+Encontre suas bases nos mosteiros.
+
+297
+00:27:15,750 --> 00:27:25,210
+Na realidade, ao ler as regras monásticas, tem-se a impressão de que o que se está lendo é a descrição das regras contemporâneas que predominam nas empresas.
+
+298
+00:27:25,850 --> 00:27:34,870
+As regras dos beneditinos é um bom exemplo disso, pois ensinavam que os padrões de vida deveriam ser sempre repetidos nas mesmas horas da mesma forma.
+
+299
+00:27:35,150 --> 00:27:39,110
+As horas eram sete horas oficiais canônicas, horas ofices.
+
+300
+00:27:39,750 --> 00:27:43,070
+Matinas, Prima, 9 horas.
+
+301
+00:27:43,500 --> 00:27:51,160
+Sexta, 12 horas, nona, 15 horas, vesper, 18 horas, completas e matutinas.
+
+302
+00:27:53,270 --> 00:28:02,130
+As horas canônicas ditavam um tempo para todas as atividades, seguindo-as, a hora de acordar era sempre a mesma como era a hora de dormir.
+
+303
+00:28:02,450 --> 00:28:06,090
+O trabalho, os estudos e as refeições eram sempre nas mesmas horas.
+
+304
+00:28:08,030 --> 00:28:13,070
+Segundo as regras dos benedictinos, o desvio da programação estabelecida era passivo de punição.
+
+305
+00:28:13,370 --> 00:28:15,030
+Era proibido dormir até tarde.
+
+306
+00:28:15,550 --> 00:28:19,170
+É preciso tomar todas as precauções para que isso não ocorra.
+
+307
+00:28:19,410 --> 00:28:21,590
+Ninguém podia fazer uma pausa para o lanche.
+
+308
+00:28:22,070 --> 00:28:25,410
+Ninguém pode comer ou beber antes ou depois do horário estabelecido.
+
+309
+00:28:27,390 --> 00:28:31,790
+Eram punidos aqueles que perdessem o começo das horas oficiais sagradas.
+
+310
+00:28:32,650 --> 00:28:38,990
+A única exceção à exigência de obediência absoluta às horas oficiais era contar a hora das orações noturnas,
+
+311
+00:28:39,130 --> 00:28:42,590
+nas quais era possível chegar a qualquer hora durante a leitura do segundo salmo.
+
+312
+00:28:46,870 --> 00:28:51,750
+A ética do protestantismo levou o relógio de dentro do mosteiro para o mundo exterior.
+
+313
+00:28:52,150 --> 00:28:57,430
+Dando à luz o conceito de trabalhador moderno e noções de local e horário de trabalho associados a ele.
+
+314
+00:28:57,850 --> 00:29:03,310
+Depois disso, as palavras de Franklin, em sua autobiografia, aplicavam-se a tudo.
+
+315
+00:29:03,700 --> 00:29:05,740
+todas as partes do meu negócio
+
+316
+00:29:05,740 --> 00:29:06,860
+tinham um determinado tempo.
+
+317
+00:29:07,150 --> 00:29:15,430
+A despeito da nova tecnologia, a economia da informação ainda é predominantemente baseada em horas oficiais, sem lugar para variações individuais.
+
+318
+00:29:17,020 --> 00:29:20,800
+Esse é um mundo estranho, e as mudanças não ocorreram sem forte oposição.
+
+319
+00:29:21,100 --> 00:29:26,760
+no artigo Time, Work, Discipline and Industrial Capitalism de 1967,
+
+320
+00:29:27,450 --> 00:29:33,110
+O historiador social Edward Thompson define as dificuldades encontradas na transição para o trabalho industrial.
+
+321
+00:29:33,600 --> 00:29:37,780
+Ele chama atenção para o fato de que os agricultores na Idade Média, por exemplo,
+
+322
+00:29:38,200 --> 00:29:41,240
+estavam acostumados ao trabalho direcionado para determinadas tarefas.
+
+323
+00:29:42,050 --> 00:29:47,590
+Segundo a orientação predominante, o essencial era concluir determinada tarefa,
+
+324
+00:29:47,850 --> 00:29:52,410
+embora o clima impusesse os limites externos, as tarefas dentro de tais limites.
+
+325
+00:29:52,600 --> 00:29:56,220
+poderão ser distribuídas em conformidade com a inclinação individual.
+
+326
+00:29:56,620 --> 00:29:59,900
+O trabalho industrial, por outro lado, era orientado pelo tempo.
+
+327
+00:30:00,180 --> 00:30:02,780
+O trabalho era definido pelo tempo utilizado para tal.
+
+328
+00:30:03,150 --> 00:30:07,890
+Foi essa ideia de definir a relação do trabalho com o tempo e não o trabalho em si,
+
+329
+00:30:08,010 --> 00:30:12,790
+só, que os indivíduos da era pré-industrial achavam estranha e a qual resistiam.
+
+330
+00:30:14,720 --> 00:30:21,620
+A promessa interessante da nova tecnologia da informação é que ela proporcionava a oportunidade de uma nova forma de trabalho.
+
+331
+00:30:21,900 --> 00:30:27,020
+orientada a tarefas. Mas vale ressaltar que isso não se dá automaticamente. De fato,
+
+332
+00:30:27,300 --> 00:30:33,880
+A estranha realidade é que, atualmente, essa tecnologia é utilizada mais para a supervisão intensa do tempo do trabalhador,
+
+333
+00:30:34,020 --> 00:30:36,220
+através de mecanismos como o relógio de ponto,
+
+334
+00:30:36,450 --> 00:30:40,590
+O absurdo da aplicação dessa tecnologia faz lembrar o mês que passe na Índia.
+
+335
+00:30:41,050 --> 00:30:50,430
+Durante as caminhadas diárias que fazia, comecei a prestar atenção aos garis que ficavam nas esquinas de manhã à noite, embora as ruas parecessem estar sempre sujas.
+
+336
+00:30:50,950 --> 00:31:00,550
+Quando externei meu espanto e perguntei a um amigo indiano por que os chefes dos garês nunca reclamavam daquela situação, ele respondeu que eu estava encarando o problema de um ponto de vista completamente falso.
+
+337
+00:31:00,750 --> 00:31:10,690
+Erroneamente, presumi que a tarefa do gari indiano era barrer as ruas, mas acreditou meu amigo, o trabalho do gari não é barrer as ruas, seu trabalho é simplesmente existir como gari.
+
+338
+00:31:13,050 --> 00:31:17,710
+Essa expressão define como perfeição a ideologia que está por trás do relógio de ponto.
+
+339
+00:31:18,100 --> 00:31:25,000
+Os relógios de pontos, mais refinados que já vi, tem dezenas de códigos para indicar os detalhes da vida de cada um num dado instante,
+
+340
+00:31:25,340 --> 00:31:27,260
+inclusive o funcionamento do aparelho digestivo.
+
+341
+00:31:27,550 --> 00:31:29,970
+que são as justificativas mais comuns para os breaks.
+
+342
+00:31:32,410 --> 00:31:34,230
+O ritmo da criatividade.
+
+343
+00:31:35,050 --> 00:31:41,250
+É inegável que os chefes ainda se concentram tanto nos fatores externos do trabalho como o horário local.
+
+344
+00:31:41,600 --> 00:31:46,600
+em vez de estimular a criatividade da qual depende o sucesso da empresa na economia da informação.
+
+345
+00:31:47,100 --> 00:31:52,500
+A maioria dos gerentes ainda não conseguiu alcançar a profundidade da questão quando alguém pergunta
+
+346
+00:31:52,500 --> 00:31:56,360
+A gente está aqui para gastar o tempo ou para fazer alguma coisa?
+
+347
+00:31:56,640 --> 00:31:58,680
+No começo da década de 1970...
+
+348
+00:31:58,800 --> 00:32:03,180
+Lee Ernest, do Laboratório de Inteligência Artificial da Universidade de Stanford,
+
+349
+00:32:03,600 --> 00:32:07,800
+fez um excelente resumo da resposta que os hackers dariam a tal pergunta.
+
+350
+00:32:08,150 --> 00:32:17,590
+Tentamos julgar os indivíduos não pela quantidade de tempo que gastam, mas pelo que realizam após períodos relativamente longos de tempo, ou mais ou menos de meio.
+
+351
+00:32:18,100 --> 00:32:19,560
+Ano a um ano.
+
+352
+00:32:19,920 --> 00:32:21,220
+Essa resposta...
+
+353
+00:32:21,400 --> 00:32:25,580
+pode ser mais bem entendida tanto do ponto puramente pragmático como ético.
+
+354
+00:32:25,750 --> 00:32:31,090
+A mensagem pragmática é que a maior fonte de produtividade da economia da informação é a criatividade
+
+355
+00:32:31,090 --> 00:32:36,070
+e não é possível dar asas à criatividade na medida em que o indivíduo está constantemente apressado
+
+356
+00:32:36,070 --> 00:32:37,690
+ou que trabalha regulado pelo...
+
+357
+00:32:37,750 --> 00:32:39,850
+relógio. Por isso, inclusive por razões
+
+358
+00:32:39,850 --> 00:32:41,290
+de cunho puramente econômico,
+
+359
+00:32:41,690 --> 00:32:43,670
+é importante permitir brincadeiras e
+
+360
+00:32:43,670 --> 00:32:45,210
+rasgos individuais de criatividade,
+
+361
+00:32:45,550 --> 00:32:47,350
+porque na economia da informação,
+
+362
+00:32:47,630 --> 00:32:49,630
+a cultura da supervisão facilmente vai
+
+363
+00:32:49,750 --> 00:32:50,850
+encontro aos seus objetivos.
+
+364
+00:32:51,670 --> 00:32:53,710
+Claro, que uma condição importante
+
+365
+00:32:53,710 --> 00:32:55,650
+que se acrescenta aqui, na realização de
+
+366
+00:32:55,650 --> 00:32:57,350
+projetos da cultura orientada a tarefas,
+
+367
+00:32:57,770 --> 00:32:59,690
+cronogramas pré-estabelecidos de projetos
+
+368
+00:32:59,690 --> 00:33:00,930
+não são tão curtos assim.
+
+369
+00:33:01,750 --> 00:33:06,410
+prazos fatais da sobrevivência, de forma que há algum espaço para ritmos criativos.
+
+370
+00:33:07,830 --> 00:33:12,670
+Mas é claro que a dimensão ética envolvida é ainda mais importante que essas considerações
+
+371
+00:33:12,670 --> 00:33:13,250
+pragmáticas.
+
+372
+00:33:13,750 --> 00:33:15,410
+Estamos falando de uma vida que vale a pena.
+
+373
+00:33:15,630 --> 00:33:21,710
+A cultura da supervisão do horário do trabalho não considera os adultos maduros o suficiente para tomar conta de suas próprias vidas.
+
+374
+00:33:22,490 --> 00:33:25,610
+Presume-se que há apenas algumas pessoas em determinada empresa.
+
+375
+00:33:25,750 --> 00:33:29,690
+ou órgão do governo que tenham maturidade suficiente para assumirem responsabilidades
+
+376
+00:33:29,690 --> 00:33:33,790
+por si próprios e também que a maioria dos adultos não tem maturidade suficiente
+
+377
+00:33:33,790 --> 00:33:37,570
+para fazê-los sem orientação contínua de pequenos grupos de autoridade.
+
+378
+00:33:37,750 --> 00:33:42,570
+Numa cultura dessa natureza, a maior parte dos seres humanos está condenada à obediência.
+
+379
+00:33:42,810 --> 00:33:48,050
+Os hackers sempre respeitaram o indivíduo, sempre se mostraram contra o autoritarismo.
+
+380
+00:33:48,470 --> 00:33:49,730
+Raymond define a posição.
+
+381
+00:33:49,750 --> 00:33:50,890
+dos hackers da seguinte forma
+
+382
+00:33:50,890 --> 00:33:53,790
+a atitude autoritária tem que ser
+
+383
+00:33:53,790 --> 00:33:55,290
+sempre combatida, pois se não
+
+384
+00:33:55,290 --> 00:33:57,310
+sufocará você e outros hackers
+
+385
+00:33:58,970 --> 00:34:00,130
+a ética dos hackers
+
+386
+00:34:00,130 --> 00:34:01,130
+também faz lembrar que
+
+387
+00:34:02,510 --> 00:34:06,210
+No meio da suspensão do valor e da liberdade realizada em nome do trabalho,
+
+388
+00:34:06,810 --> 00:34:08,890
+essa é a nossa vida e tem que ser vivida agora.
+
+389
+00:34:09,190 --> 00:34:13,250
+O trabalho é uma parte da vida, a qual também deve existir espaço para outras paixões.
+
+390
+00:34:15,070 --> 00:34:20,850
+Reformular o modo de trabalho não é apenas uma forma de respeitar os trabalhadores, mas os seres humanos como tais
+
+391
+00:34:20,850 --> 00:34:25,470
+Os hackers não são adeptos do provérbio, tempo e dinheiro, mas é outro ditado
+
+392
+00:34:25,750 --> 00:34:30,890
+O tempo é minha vida, e de certo, essa é a nossa vida, que deve ser vivida integralmente,
+
+393
+00:34:31,150 --> 00:34:34,310
+não como um protótipo da versão definitiva cheia de erros.
+
+394
+00:34:36,500 --> 00:34:37,840
+Fim do capítulo 2.
+

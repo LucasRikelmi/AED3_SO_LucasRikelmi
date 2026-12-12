@@ -1,0 +1,340 @@
+1
+00:00:00,000 --> 00:00:01,800
+Prefácio
+
+2
+00:00:03,350 --> 00:00:10,190
+O que faz o coração de um hacker bater mais rápido, também conhecida como Lei de Linus, Linus Torvalds.
+
+3
+00:00:11,950 --> 00:00:16,430
+Quincy Peca e Manuel no evento promovido pela Universidade da Califórnia em Berkeley,
+
+4
+00:00:16,850 --> 00:00:21,950
+um simpósio com meio-dia de duração sobre os desafios que a sociedade virtual apresenta.
+
+5
+00:00:22,350 --> 00:00:27,870
+Lá estavam os maiores da sociologia palestrando sobre tecnologia moderna e a sociedade.
+
+6
+00:00:30,800 --> 00:00:34,160
+E lá estava eu, representando o lado da tecnologia.
+
+7
+00:00:34,700 --> 00:00:45,600
+Bem, na verdade eu não sou o tipo de pessoa que se deixa intimidar com facilidade, mas aquele não era exatamente o tipo de ambiente em que eu me sentia mais à vontade.
+
+8
+00:00:46,050 --> 00:00:52,010
+Como as minhas teorias se encaixariam nas teorias daquela porção de sociólogos falando sobre tecnologia?
+
+9
+00:00:52,370 --> 00:00:53,170
+Bem...
+
+10
+00:00:53,350 --> 00:00:59,950
+Pensei, se haveria sociólogos falando sobre tecnologia, também poderia haver tecnólogos falando sobre sociologia.
+
+11
+00:01:00,300 --> 00:01:03,960
+Na pior das hipóteses, eu nunca mais seria convidado novamente.
+
+12
+00:01:04,260 --> 00:01:05,180
+O que eu tinha a perder?
+
+13
+00:01:05,850 --> 00:01:13,990
+Sempre preparo as minhas palestras na véspera, e mais uma vez lá estava eu, tentando desesperadamente encontrar uma base para o dia seguinte.
+
+14
+00:01:14,350 --> 00:01:20,030
+Depois que você encontra essa base, sua plataforma, não é assim tão difícil preparar alguns slides.
+
+15
+00:01:20,330 --> 00:01:21,690
+Eu só precisava de uma ideia.
+
+16
+00:01:22,050 --> 00:01:29,710
+Finalmente, concentrei minha explanação em um assunto que causa uma grande comoção entre os hackers e nos motivos pelos quais o Linux...
+
+17
+00:01:29,750 --> 00:01:34,870
+O discreto sistema operacional criado por mim tem um apelo tão forte sobre os hackers e seus valores.
+
+18
+00:01:35,250 --> 00:01:42,150
+Na realidade, terminei tecendo considerações não só sobre os hackers, mas sobre as razões que movem a todos de forma geral.
+
+19
+00:01:42,600 --> 00:01:48,680
+Denominei a minha ideia, do meu jeito normalmente humilde e autodepreciativo, de Lady Linus.
+
+20
+00:01:51,240 --> 00:01:52,780
+A Lei de Linus
+
+21
+00:01:55,920 --> 00:02:02,320
+Segundo a lei de Linus, os fatores que atuam como motivações podem ser classificados em três categorias fundamentais.
+
+22
+00:02:02,460 --> 00:02:04,060
+E o mais importante é...
+
+23
+00:02:04,100 --> 00:02:09,760
+assim como no processo de evolução, passar de uma fase para outra ou mudar de categoria?
+
+24
+00:02:10,160 --> 00:02:13,860
+As categorias são, nesta ordem, sobrevivência,
+
+25
+00:02:16,850 --> 00:02:21,730
+A primeira etapa, sobrevivência, é uma verdade incontestável.
+
+26
+00:02:21,990 --> 00:02:24,730
+Qualquer ser vivo procura a sobrevivência em primeiro lugar.
+
+27
+00:02:24,950 --> 00:02:33,370
+Mas as outras duas, tendo presumido que a sobrevivência é tida como a principal força motriz, para chegar às outras basta perguntar a si mesmo.
+
+28
+00:02:34,000 --> 00:02:36,660
+Pelo que as pessoas estariam dispostas a morrer?
+
+29
+00:02:36,920 --> 00:02:40,780
+Eu diria que qualquer coisa que leve alguém a sacrificar a própria vida vale a pena.
+
+30
+00:02:41,400 --> 00:02:46,420
+É possível que as minhas escolhas sofram posição ou sejam refutadas, mas creio que funcionam.
+
+31
+00:02:46,700 --> 00:02:51,280
+É certo que existem pessoas que valorizam os laços sociais mais que suas próprias vidas.
+
+32
+00:02:51,600 --> 00:02:56,260
+O exemplo clássico da literatura em que essa valorização é encontrada é Romil e Julieta.
+
+33
+00:02:56,420 --> 00:02:58,480
+O ideal de morrer por sua família.
+
+34
+00:02:59,140 --> 00:02:59,780
+País.
+
+35
+00:03:00,200 --> 00:03:08,640
+A religião, por exemplo, também reforça a ideia de que há casos em que os laços sociais podem ser mais importantes que a própria vida.
+
+36
+00:03:12,440 --> 00:03:18,380
+Diversão pode parecer uma escolha meio estranha, mas o que quero dizer com diversão é mais do que simplesmente jogar Nintendo.
+
+37
+00:03:18,900 --> 00:03:23,180
+É xadrez, é pintura, é o exercício mental de tentar explicar o universo.
+
+38
+00:03:23,460 --> 00:03:27,300
+Einstein não foi obrigado a fazer seus estudos de física porque precisava sobreviver.
+
+39
+00:03:27,600 --> 00:03:31,000
+E, provavelmente, seus motivos nem mesmo eram de ordem social.
+
+40
+00:03:31,320 --> 00:03:33,080
+Para ele, era tudo diversão.
+
+41
+00:03:33,380 --> 00:03:36,580
+Diversão é algo intrinsecamente interessante e desafiador.
+
+42
+00:03:37,100 --> 00:03:40,840
+E com certeza, a busca por diversão é um desejo forte.
+
+43
+00:03:41,120 --> 00:03:44,680
+Você provavelmente não quer morrer de vontade de brincar com seu Nintendo.
+
+44
+00:03:45,140 --> 00:03:47,720
+Mas pense só na expressão, morrer de tédio.
+
+45
+00:03:47,880 --> 00:03:52,860
+Algumas pessoas certamente prefeririam morrer a ficar eternamente entediadas.
+
+46
+00:03:53,140 --> 00:03:58,480
+É por isso que há pessoas que pulam de aviões em perfeito estado, só pela emoção, para afastar o tédio.
+
+47
+00:03:59,280 --> 00:04:02,380
+E o dinheiro, seria ele também uma força de modificação?
+
+48
+00:04:02,740 --> 00:04:10,230
+Dinheiro, sem dúvida alguma, é útil, mas muitas pessoas concordam que o dinheiro por si só não é essencialmente o que move as pessoas.
+
+49
+00:04:10,640 --> 00:04:14,760
+dinheiro da motivação por aquilo que ele proporciona, em última instância,
+
+50
+00:04:15,120 --> 00:04:18,230
+dinheiro é a ferramenta definitiva para obter o que realmente desejamos.
+
+51
+00:04:18,940 --> 00:04:29,850
+Com relação ao dinheiro, é importante frisar que ele compra a sobrevivência, mas dificilmente compra laços sociais e diversão, sobretudo diversão com D maiúsculo, do tipo que dá sentido na vida.
+
+52
+00:04:30,440 --> 00:04:35,470
+Não se pode descartar o impacto social do dinheiro, nem o que ele pode proporcionar.
+
+53
+00:04:35,740 --> 00:04:41,900
+O dinheiro é um bem poderoso, mas unicamente por ser a ponte que conduz a motivações ainda mais essenciais.
+
+54
+00:04:42,700 --> 00:04:48,240
+A lei de Linus, por si só, não se preocupa com o fato de que essas são as três coisas que motivam as pessoas,
+
+55
+00:04:48,650 --> 00:04:53,120
+mas que a evolução depende da passagem da fase da sobrevivência para a vida social
+
+56
+00:04:53,600 --> 00:04:55,420
+E desta, para a diversão.
+
+57
+00:04:56,200 --> 00:04:57,660
+Sexo? Com certeza.
+
+58
+00:04:57,820 --> 00:05:01,480
+É óbvio que o sexo faz parte da sobrevivência, sem sombra de dúvida.
+
+59
+00:05:01,740 --> 00:05:08,540
+Mas nos animais mais desenvolvidos, já saiu do estágio da sobrevivência pura e simples, inseriu-se na estrutura social.
+
+60
+00:05:08,820 --> 00:05:11,940
+E para os seres humanos, o bináculo do sexo é a diversão.
+
+61
+00:05:12,240 --> 00:05:14,120
+Comer e beber? Verifique.
+
+62
+00:05:14,400 --> 00:05:15,850
+Guerra? Verifique.
+
+63
+00:05:16,140 --> 00:05:21,520
+Talvez a guerra ainda não esteja lá, mas a CNN vem se empenhando nesse sentido.
+
+64
+00:05:21,800 --> 00:05:30,820
+De certo, começou com sobrevivência, evoluiu como forma de manter a ordem social e está inexoravelmente a caminho de se tornar divertimento.
+
+65
+00:05:33,520 --> 00:05:34,000
+Hackers
+
+66
+00:05:34,580 --> 00:05:36,220
+Tudo isso se aplica aos hackers
+
+67
+00:05:36,790 --> 00:05:38,760
+Sobreviver não é mais importante para os hackers
+
+68
+00:05:39,200 --> 00:05:44,500
+Eles sobrevivem perfeitamente bem com os Twinkies e Joe Cola.
+
+69
+00:05:44,800 --> 00:05:52,420
+Falando sério, é bem provável que a maior preocupação das pessoas que tem computador em casa não seja a próxima refeição ou ter um teto.
+
+70
+00:05:52,740 --> 00:05:59,620
+A sobrevivência ainda é um fator de motivação, mas não é uma preocupação tão premente que chega a afastar as outras motivações.
+
+71
+00:05:59,860 --> 00:06:03,420
+Um hacker é uma pessoa para quem o computador já não é um meio de sobrevivência.
+
+72
+00:06:03,950 --> 00:06:06,660
+Eu ganho o pão de cada dia como programador.
+
+73
+00:06:06,860 --> 00:06:08,580
+E partiu para outras etapas.
+
+74
+00:06:08,720 --> 00:06:12,480
+Ele, ou ela em tese, mas que raramente ocorre na prática,
+
+75
+00:06:12,980 --> 00:06:15,070
+usa o computador para formar laços sociais.
+
+76
+00:06:15,600 --> 00:06:18,980
+O e-mail e a internet são excelentes formas de ter uma comunidade.
+
+77
+00:06:19,400 --> 00:06:25,000
+Mas para um hacker, o computador também significa diversão, não os jogos e nem as fotos na internet.
+
+78
+00:06:25,280 --> 00:06:27,440
+O próprio computador é que é a diversão.
+
+79
+00:06:27,900 --> 00:06:31,220
+Foi assim que surgiu o Linux. O importante não é ganhar dinheiro.
+
+80
+00:06:31,460 --> 00:06:38,400
+O motivo que leva os hackers do Linux a entrarem em ação é que eles acham isso interessante e gostam de compartilhar suas descobertas com outras pessoas.
+
+81
+00:06:39,100 --> 00:06:44,480
+E a partir daí é possível se divertir fazendo algo interessante e também preencher a parte social.
+
+82
+00:06:44,900 --> 00:06:51,100
+É assim que se produz o efeito social do Linux, que leva uma porção de hackers a trabalhar juntos só porque gostam do que fazem.
+
+83
+00:06:51,540 --> 00:06:54,400
+Os hackers acreditam que não há motivação maior do que esta.
+
+84
+00:06:55,000 --> 00:07:01,980
+E essa crença tem poderes muito maiores, que se estendem a domínios muito além do Linux, o que será demonstrado por Pekka.
+
+85
+00:07:02,840 --> 00:07:05,600
+Fim do prefácio.
+

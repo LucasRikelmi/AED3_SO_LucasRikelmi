@@ -1,0 +1,1009 @@
+{
+ "tool": "faster-whisper",
+ "tool_version": "1.2.1",
+ "model": "large-v3-turbo",
+ "language": "pt",
+ "duration": 120.14,
+ "audio": "03-sumario-final.mp3 (decodificado para 16 kHz mono)",
+ "options": {
+  "beam_size": 5,
+  "word_timestamps": true,
+  "vad_filter": false,
+  "blocos_nas_pausas": true,
+  "bloco_max_s": 12,
+  "bloco_min_s": 3,
+  "num_blocos": 15,
+  "condition_on_previous_text": false,
+  "compute_type": "int8"
+ },
+ "segments": [
+  {
+   "id": 1,
+   "start": 1.12,
+   "end": 1.66,
+   "text": "Sumário",
+   "words": [
+    {
+     "start": 1.12,
+     "end": 1.66,
+     "word": " Sumário",
+     "probability": 0.96
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 3.78,
+   "end": 4.32,
+   "text": "Prefácio",
+   "words": [
+    {
+     "start": 3.78,
+     "end": 4.32,
+     "word": " Prefácio",
+     "probability": 0.92
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 4.32,
+   "end": 9.44,
+   "text": "O que faz o coração de um hacker bater mais rápido, também conhecido como a lei de Linus.",
+   "words": [
+    {
+     "start": 4.32,
+     "end": 5.36,
+     "word": " O",
+     "probability": 0.97
+    },
+    {
+     "start": 5.36,
+     "end": 5.46,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 5.46,
+     "end": 5.76,
+     "word": " faz",
+     "probability": 1.0
+    },
+    {
+     "start": 5.76,
+     "end": 5.88,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 5.88,
+     "end": 6.16,
+     "word": " coração",
+     "probability": 1.0
+    },
+    {
+     "start": 6.16,
+     "end": 6.34,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 6.34,
+     "end": 6.44,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 6.44,
+     "end": 6.68,
+     "word": " hacker",
+     "probability": 0.99
+    },
+    {
+     "start": 6.68,
+     "end": 7.06,
+     "word": " bater",
+     "probability": 1.0
+    },
+    {
+     "start": 7.06,
+     "end": 7.38,
+     "word": " mais",
+     "probability": 1.0
+    },
+    {
+     "start": 7.38,
+     "end": 7.74,
+     "word": " rápido,",
+     "probability": 1.0
+    },
+    {
+     "start": 7.84,
+     "end": 7.98,
+     "word": " também",
+     "probability": 1.0
+    },
+    {
+     "start": 7.98,
+     "end": 8.44,
+     "word": " conhecido",
+     "probability": 1.0
+    },
+    {
+     "start": 8.44,
+     "end": 8.6,
+     "word": " como",
+     "probability": 1.0
+    },
+    {
+     "start": 8.6,
+     "end": 8.72,
+     "word": " a",
+     "probability": 0.99
+    },
+    {
+     "start": 8.72,
+     "end": 8.84,
+     "word": " lei",
+     "probability": 0.55
+    },
+    {
+     "start": 8.84,
+     "end": 9.0,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 9.0,
+     "end": 9.44,
+     "word": " Linus.",
+     "probability": 0.93
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 9.8,
+   "end": 10.72,
+   "text": "Página 13",
+   "words": [
+    {
+     "start": 9.8,
+     "end": 10.34,
+     "word": " Página",
+     "probability": 1.0
+    },
+    {
+     "start": 10.34,
+     "end": 10.72,
+     "word": " 13",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 11.5,
+   "end": 15.8,
+   "text": "Parte 1. A ética no trabalho. Página 17.",
+   "words": [
+    {
+     "start": 11.5,
+     "end": 12.4,
+     "word": " Parte",
+     "probability": 0.93
+    },
+    {
+     "start": 12.4,
+     "end": 12.7,
+     "word": " 1.",
+     "probability": 0.99
+    },
+    {
+     "start": 13.14,
+     "end": 13.86,
+     "word": " A",
+     "probability": 1.0
+    },
+    {
+     "start": 13.86,
+     "end": 14.14,
+     "word": " ética",
+     "probability": 0.74
+    },
+    {
+     "start": 14.14,
+     "end": 14.26,
+     "word": " no",
+     "probability": 0.93
+    },
+    {
+     "start": 14.26,
+     "end": 14.66,
+     "word": " trabalho.",
+     "probability": 1.0
+    },
+    {
+     "start": 14.92,
+     "end": 15.44,
+     "word": " Página",
+     "probability": 1.0
+    },
+    {
+     "start": 15.44,
+     "end": 15.8,
+     "word": " 17.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 16.9,
+   "end": 22.04,
+   "text": "Capítulo 1. A ética dos hackers no trabalho. Página 19.",
+   "words": [
+    {
+     "start": 16.9,
+     "end": 18.28,
+     "word": " Capítulo",
+     "probability": 0.84
+    },
+    {
+     "start": 18.28,
+     "end": 18.52,
+     "word": " 1.",
+     "probability": 0.99
+    },
+    {
+     "start": 18.7,
+     "end": 19.26,
+     "word": " A",
+     "probability": 1.0
+    },
+    {
+     "start": 19.26,
+     "end": 19.62,
+     "word": " ética",
+     "probability": 0.81
+    },
+    {
+     "start": 19.62,
+     "end": 19.78,
+     "word": " dos",
+     "probability": 1.0
+    },
+    {
+     "start": 19.78,
+     "end": 20.14,
+     "word": " hackers",
+     "probability": 0.99
+    },
+    {
+     "start": 20.14,
+     "end": 20.34,
+     "word": " no",
+     "probability": 0.99
+    },
+    {
+     "start": 20.34,
+     "end": 20.78,
+     "word": " trabalho.",
+     "probability": 1.0
+    },
+    {
+     "start": 21.02,
+     "end": 21.66,
+     "word": " Página",
+     "probability": 0.85
+    },
+    {
+     "start": 21.66,
+     "end": 22.04,
+     "word": " 19.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 24.1,
+   "end": 28.26,
+   "text": "Capítulo 2. Tempo é dinheiro? Página 32.",
+   "words": [
+    {
+     "start": 24.1,
+     "end": 25.06,
+     "word": " Capítulo",
+     "probability": 0.98
+    },
+    {
+     "start": 25.06,
+     "end": 25.44,
+     "word": " 2.",
+     "probability": 0.99
+    },
+    {
+     "start": 25.74,
+     "end": 26.36,
+     "word": " Tempo",
+     "probability": 1.0
+    },
+    {
+     "start": 26.36,
+     "end": 26.48,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 26.48,
+     "end": 26.84,
+     "word": " dinheiro?",
+     "probability": 0.92
+    },
+    {
+     "start": 27.12,
+     "end": 27.84,
+     "word": " Página",
+     "probability": 1.0
+    },
+    {
+     "start": 27.84,
+     "end": 28.26,
+     "word": " 32.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 29.65,
+   "end": 34.69,
+   "text": "Parte 2. A ética do dinheiro. Página 49.",
+   "words": [
+    {
+     "start": 29.65,
+     "end": 30.97,
+     "word": " Parte",
+     "probability": 0.98
+    },
+    {
+     "start": 30.97,
+     "end": 31.33,
+     "word": " 2.",
+     "probability": 1.0
+    },
+    {
+     "start": 31.79,
+     "end": 32.43,
+     "word": " A",
+     "probability": 1.0
+    },
+    {
+     "start": 32.43,
+     "end": 32.95,
+     "word": " ética",
+     "probability": 0.85
+    },
+    {
+     "start": 32.95,
+     "end": 33.09,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 33.09,
+     "end": 33.47,
+     "word": " dinheiro.",
+     "probability": 1.0
+    },
+    {
+     "start": 33.73,
+     "end": 34.27,
+     "word": " Página",
+     "probability": 1.0
+    },
+    {
+     "start": 34.27,
+     "end": 34.69,
+     "word": " 49.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 35.95,
+   "end": 41.37,
+   "text": "Capítulo 3. O motivo é dinheiro? Página 51.",
+   "words": [
+    {
+     "start": 35.95,
+     "end": 37.47,
+     "word": " Capítulo",
+     "probability": 0.9
+    },
+    {
+     "start": 37.47,
+     "end": 37.83,
+     "word": " 3.",
+     "probability": 0.99
+    },
+    {
+     "start": 38.19,
+     "end": 38.97,
+     "word": " O",
+     "probability": 1.0
+    },
+    {
+     "start": 38.97,
+     "end": 39.33,
+     "word": " motivo",
+     "probability": 0.86
+    },
+    {
+     "start": 39.33,
+     "end": 39.53,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 39.53,
+     "end": 39.93,
+     "word": " dinheiro?",
+     "probability": 1.0
+    },
+    {
+     "start": 40.29,
+     "end": 40.95,
+     "word": " Página",
+     "probability": 0.99
+    },
+    {
+     "start": 40.95,
+     "end": 41.37,
+     "word": " 51.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 43.06,
+   "end": 48.04,
+   "text": "Capítulo 4. A Academia e o Mosteiro. Página 66.",
+   "words": [
+    {
+     "start": 43.06,
+     "end": 43.96,
+     "word": " Capítulo",
+     "probability": 0.74
+    },
+    {
+     "start": 43.96,
+     "end": 44.38,
+     "word": " 4.",
+     "probability": 0.99
+    },
+    {
+     "start": 44.64,
+     "end": 45.12,
+     "word": " A",
+     "probability": 0.99
+    },
+    {
+     "start": 45.12,
+     "end": 45.78,
+     "word": " Academia",
+     "probability": 0.96
+    },
+    {
+     "start": 45.78,
+     "end": 46.08,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 46.08,
+     "end": 46.18,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 46.18,
+     "end": 46.7,
+     "word": " Mosteiro.",
+     "probability": 0.99
+    },
+    {
+     "start": 46.92,
+     "end": 47.42,
+     "word": " Página",
+     "probability": 0.99
+    },
+    {
+     "start": 47.42,
+     "end": 48.04,
+     "word": " 66.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 49.78,
+   "end": 53.02,
+   "text": "Parte 3. A Ética da Rede.",
+   "words": [
+    {
+     "start": 49.78,
+     "end": 50.66,
+     "word": " Parte",
+     "probability": 0.98
+    },
+    {
+     "start": 50.66,
+     "end": 51.04,
+     "word": " 3.",
+     "probability": 1.0
+    },
+    {
+     "start": 51.5,
+     "end": 52.16,
+     "word": " A",
+     "probability": 1.0
+    },
+    {
+     "start": 52.16,
+     "end": 52.56,
+     "word": " Ética",
+     "probability": 0.9
+    },
+    {
+     "start": 52.56,
+     "end": 52.72,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 52.72,
+     "end": 53.02,
+     "word": " Rede.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "start": 53.75,
+   "end": 60.51,
+   "text": "Capítulo 5. Da netiqueta à ética da rede. Página 83.",
+   "words": [
+    {
+     "start": 53.75,
+     "end": 54.81,
+     "word": " Capítulo",
+     "probability": 0.97
+    },
+    {
+     "start": 54.81,
+     "end": 55.19,
+     "word": " 5.",
+     "probability": 0.98
+    },
+    {
+     "start": 55.45,
+     "end": 56.23,
+     "word": " Da",
+     "probability": 0.97
+    },
+    {
+     "start": 56.23,
+     "end": 57.49,
+     "word": " netiqueta",
+     "probability": 0.78
+    },
+    {
+     "start": 57.49,
+     "end": 58.19,
+     "word": " à",
+     "probability": 0.58
+    },
+    {
+     "start": 58.19,
+     "end": 58.57,
+     "word": " ética",
+     "probability": 1.0
+    },
+    {
+     "start": 58.57,
+     "end": 58.71,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 58.71,
+     "end": 59.05,
+     "word": " rede.",
+     "probability": 0.94
+    },
+    {
+     "start": 59.35,
+     "end": 60.03,
+     "word": " Página",
+     "probability": 1.0
+    },
+    {
+     "start": 60.03,
+     "end": 60.51,
+     "word": " 83.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "start": 62.6,
+   "end": 68.8,
+   "text": "Capítulo 6. O Espírito do Informacionalismo. Página 101.",
+   "words": [
+    {
+     "start": 62.6,
+     "end": 63.44,
+     "word": " Capítulo",
+     "probability": 0.94
+    },
+    {
+     "start": 63.44,
+     "end": 63.8,
+     "word": " 6.",
+     "probability": 0.98
+    },
+    {
+     "start": 64.16,
+     "end": 64.62,
+     "word": " O",
+     "probability": 1.0
+    },
+    {
+     "start": 64.62,
+     "end": 65.38,
+     "word": " Espírito",
+     "probability": 0.91
+    },
+    {
+     "start": 65.38,
+     "end": 65.62,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 65.62,
+     "end": 67.64,
+     "word": " Informacionalismo.",
+     "probability": 1.0
+    },
+    {
+     "start": 67.84,
+     "end": 68.48,
+     "word": " Página",
+     "probability": 0.99
+    },
+    {
+     "start": 68.48,
+     "end": 68.8,
+     "word": " 101.",
+     "probability": 0.99
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "start": 70.0,
+   "end": 73.36,
+   "text": "Conclusão, página 123.",
+   "words": [
+    {
+     "start": 70.0,
+     "end": 71.72,
+     "word": " Conclusão,",
+     "probability": 0.99
+    },
+    {
+     "start": 72.02,
+     "end": 72.76,
+     "word": " página",
+     "probability": 0.83
+    },
+    {
+     "start": 72.76,
+     "end": 73.36,
+     "word": " 123.",
+     "probability": 0.99
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "start": 75.0,
+   "end": 80.82,
+   "text": "Capítulo 7. Descanso. Página 125.",
+   "words": [
+    {
+     "start": 75.0,
+     "end": 76.48,
+     "word": " Capítulo",
+     "probability": 0.97
+    },
+    {
+     "start": 76.48,
+     "end": 76.96,
+     "word": " 7.",
+     "probability": 0.98
+    },
+    {
+     "start": 77.74,
+     "end": 79.02,
+     "word": " Descanso.",
+     "probability": 1.0
+    },
+    {
+     "start": 79.3,
+     "end": 80.38,
+     "word": " Página",
+     "probability": 0.99
+    },
+    {
+     "start": 80.38,
+     "end": 80.82,
+     "word": " 125.",
+     "probability": 0.99
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "start": 83.52,
+   "end": 90.9,
+   "text": "Pós-Fácil, o Informacionalismo e a Sociedade em Rede, página 137",
+   "words": [
+    {
+     "start": 83.52,
+     "end": 84.44,
+     "word": " Pós",
+     "probability": 0.93
+    },
+    {
+     "start": 84.44,
+     "end": 84.96,
+     "word": "-Fácil,",
+     "probability": 0.84
+    },
+    {
+     "start": 85.14,
+     "end": 85.64,
+     "word": " o",
+     "probability": 0.96
+    },
+    {
+     "start": 85.64,
+     "end": 87.24,
+     "word": " Informacionalismo",
+     "probability": 0.83
+    },
+    {
+     "start": 87.24,
+     "end": 87.44,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 87.44,
+     "end": 87.58,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 87.58,
+     "end": 88.04,
+     "word": " Sociedade",
+     "probability": 0.99
+    },
+    {
+     "start": 88.04,
+     "end": 88.18,
+     "word": " em",
+     "probability": 1.0
+    },
+    {
+     "start": 88.18,
+     "end": 88.46,
+     "word": " Rede,",
+     "probability": 0.99
+    },
+    {
+     "start": 89.04,
+     "end": 89.5,
+     "word": " página",
+     "probability": 0.74
+    },
+    {
+     "start": 89.5,
+     "end": 90.9,
+     "word": " 137",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "start": 94.07,
+   "end": 101.03,
+   "text": "Apêndice, uma breve história do hackerismo na computação, página 155.",
+   "words": [
+    {
+     "start": 94.07,
+     "end": 95.03,
+     "word": " Apêndice,",
+     "probability": 0.9
+    },
+    {
+     "start": 95.03,
+     "end": 95.99,
+     "word": " uma",
+     "probability": 0.99
+    },
+    {
+     "start": 95.99,
+     "end": 96.39,
+     "word": " breve",
+     "probability": 1.0
+    },
+    {
+     "start": 96.39,
+     "end": 96.83,
+     "word": " história",
+     "probability": 1.0
+    },
+    {
+     "start": 96.83,
+     "end": 96.97,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 96.97,
+     "end": 97.59,
+     "word": " hackerismo",
+     "probability": 0.91
+    },
+    {
+     "start": 97.59,
+     "end": 97.75,
+     "word": " na",
+     "probability": 1.0
+    },
+    {
+     "start": 97.75,
+     "end": 98.57,
+     "word": " computação,",
+     "probability": 1.0
+    },
+    {
+     "start": 99.15,
+     "end": 99.63,
+     "word": " página",
+     "probability": 0.9
+    },
+    {
+     "start": 99.63,
+     "end": 101.03,
+     "word": " 155.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "start": 101.85,
+   "end": 112.03,
+   "text": "Notas. Página 163. Bibliografia. Página 187.",
+   "words": [
+    {
+     "start": 101.85,
+     "end": 103.73,
+     "word": " Notas.",
+     "probability": 0.92
+    },
+    {
+     "start": 104.53,
+     "end": 105.93,
+     "word": " Página",
+     "probability": 0.97
+    },
+    {
+     "start": 105.93,
+     "end": 107.07,
+     "word": " 163.",
+     "probability": 1.0
+    },
+    {
+     "start": 108.59,
+     "end": 109.99,
+     "word": " Bibliografia.",
+     "probability": 1.0
+    },
+    {
+     "start": 110.31,
+     "end": 110.91,
+     "word": " Página",
+     "probability": 1.0
+    },
+    {
+     "start": 110.91,
+     "end": 112.03,
+     "word": " 187.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "start": 113.74,
+   "end": 116.2,
+   "text": "Os autores, p. 201",
+   "words": [
+    {
+     "start": 113.74,
+     "end": 114.42,
+     "word": " Os",
+     "probability": 0.95
+    },
+    {
+     "start": 114.42,
+     "end": 115.04,
+     "word": " autores,",
+     "probability": 0.9
+    },
+    {
+     "start": 115.34,
+     "end": 115.58,
+     "word": " p.",
+     "probability": 0.29
+    },
+    {
+     "start": 115.86,
+     "end": 116.2,
+     "word": " 201",
+     "probability": 0.98
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 117.8,
+   "end": 119.18,
+   "text": "Fim do sumário",
+   "words": [
+    {
+     "start": 117.8,
+     "end": 118.48,
+     "word": " Fim",
+     "probability": 0.73
+    },
+    {
+     "start": 118.48,
+     "end": 118.6,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 118.6,
+     "end": 119.18,
+     "word": " sumário",
+     "probability": 0.88
+    }
+   ]
+  }
+ ]
+}

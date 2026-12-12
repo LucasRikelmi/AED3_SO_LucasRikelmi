@@ -1,0 +1,200 @@
+Apêndice
+Uma breve história do hackerismo na computação
+Chegou o tempo em que a Microsoft cresceu mais e tornou-se a mais poderosa entre as corporações do microchip, mais poderosa do que qualquer corporação de mainframe.
+E o coração de Gates havia endurecido, e ele dirigiu aos seus clientes e aos seus engenheiros as palavras de sua advertência.
+Filhos de Von Neumann, escutem-me, a IBM e as corporações do Mayframe
+constituíram-se nos antepassados com graves e perigosas licenças.
+De tal modo que nós clamamos pelos espíritos de Tawin e Von Neumann por disponibilização.
+Agora, eu lhes digo.
+Eu sou maior do que qualquer corporação antes de mim.
+Perderei eu vossas licenças? Não.
+Eu instituirei licenças duas vezes mais graves e dez vezes mais perigosas que as de meus antepassados.
+Vou vos capturar e escravizar como nunca nenhuma geração anterior o foi.
+Então, evocarão também os espíritos de Turin, Onilma e Mori?
+Eles não poderão vos ouvir, tornem-me um poder maior que eles, irão implorar.
+Somente a mim, viverão da minha misericórdia e da minha ira.
+Sou o portão dos infernos, eu controlo o portal.
+Para a MSNBC e as chaves para a tela azul da morte. Temei-me.
+Temei-me ainda mais, sirvam somente a mim e vivam.
+Então abra o Evangelho segundo Tux, uma bíblia hacker publicada na web.
+Tux é o nome do pinguim mascote do sistema operacional Linux.
+criado em 1991 pelo hacker finlandês Linus Torvalds, aos 22 anos de idade.
+Nos últimos anos, o Linux atraiu uma grande parte das atenções como um dos mais sérios desafios à primazia da Microsoft.
+Qualquer um pode baixar o Linux de graça.
+Mas essa não é a principal diferença entre o Linux e o Windows.
+O que distingue o Linux do modelo comercial dominante para a software caracterizado pelos produtos da Microsoft é, antes de tudo, sua abertura.
+Do mesmo modo que pesquisadores científicos permitem a todos os demais, em seus campos de estudo, examinar e utilizar suas descobertas,
+para serem testadas e desenvolvidas além do ponto em que se encontraram,
+os hackers que participam do projeto Linux
+permitem a todos os demais utilizar, testar e desenvolver seus programas.
+Em pesquisa, isso é conhecido como a ética científica.
+No campo da programação de computadores, é chamado de modelo de código-fonte aberto.
+Código-fonte.
+Sendo o DNA de um programa, só forma na linguagem utilizada por programadores para o seu desenvolvimento.
+Sem um código-fonte, uma pessoa pode usar o programa, mas não está apta para desenvolvê-lo em novas direções.
+Esse parentesco com o modelo de pesquisa acadêmica não é acidental.
+A abertura pode ser vista como um legado que os hackers receberam da universidade.
+O Evangelho segundo Tux
+Eleva ao status de heróis os pesquisadores que abertamente compartilharam suas descobertas
+enquanto criavam os fundamentos teóricos para o computador.
+Com destaque entre eles, para Alan Turing.
+e John von Neumann.
+Otimisticamente, o Evangelho segundo
+Tux prossegue
+vinculando
+Como Torvalds revive esse espírito no mundo dos computadores.
+Agora, nesses dias, havia nas terras de Helsinki um jovem estudante chamado Linus, o Torvold. Linus era um homem devoto.
+município do RMS, Richard Stallman, outro hacker famoso, e poderoso no espírito de Turing, Von Neumann e Murray.
+Um dia, ele estava meditando sobre a arquitetura.
+Linus entrou em transe e teve uma visão.
+E na visão, ele viu um grande pinguim, sereno e agradável, sentado sobre um bloco de gelo, comendo um peixe.
+E, ao avistar o pinguim, Linus sentiu um medo intenso e reclamou aos espíritos de Turing, von Neumann e Mori para que lhe interpretassem o sonho.
+E no sonho, os espíritos de Turin, Von Yuma e Morin responderam e disseram-lhe,
+Não tem mais, Linus, o mais amado dos hackers. Exageras nos calafrios e temores.
+O grande pinguim que vistes é um sistema profissional que deverás criar e disponibilizar sobre a face da Terra.
+O bloco de gelo é o planeta e todos os sistemas até então, sobre os quais o pinguim descansará e se rejubilará ao final da tua tarefa.
+E o peixe que o pinguim devora...
+É todo o código licenciado que nada sobre todos os sistemas da Terra.
+O Priguin caçará e devorará todo esse código retorcido e impreciso.
+Todo código embolado, como espaguete ou infestado por criaturas horripilantes.
+ou submetido a graves e perigosas licenças,
+e capturando-o, ele se reproduzirá,
+e reproduzindo-se, ele documentará,
+e a documentação trará liberdade, serenidade.
+E o mais ameno dos crimes para a Terra, e para todos o que nela codificam.
+Linux não inventou o modelo de código fonte aberto.
+Nem este apareceu de qualquer outro lugar.
+Linux é um sistema operacional baseado no Unix,
+construído sob os fundamentos de dois projetos anteriores de hackers.
+Mais importante para o Linux foi o projeto...
+do sistema operacional GNU, iniciado por Richard Stallman em 1983.
+Stalman, que começou no E-Lab do MIT, continuou a trabalhar segundo a tradição daquele primeiro nexus de hackerismo.
+A outra matriz do Linux foi o Unix BSD, criado por Billy Joy em 1977.
+BSD significa Berkeley Software Distribution.
+Em homenagem.
+Nas suas origens, em outro tradicional centro hacker, a Universidade da Califórnia, em Berkeley, onde Joe iniciou o desenvolvimento do seu sistema operacional.
+quando ele era um estudante da graduação, aos 20 anos.
+Outro importante capítulo na história do hackerismo dos computadores surgiu com o nascimento da internet.
+Seu verdadeiro começo data de 1969.
+que foi também quando os hackers Ken Thompson e Dennis Hitchie escreveram a primeira versão do Unix.
+A unidade de pesquisa ARPA, Advanced Research Projects Agents,
+O Departamento de Defesa dos Estados Unidos teve um papel importante no processo para desenvolver o predecessor da internet, a ARPANET.
+Entretanto, a extensão e o significado desse estímulo governamental é usualmente exagerado.
+em vetim
+Tem internet? A mais completa história da internet escrita até hoje?
+Janete Abate demonstra como a nomeação de ex-pesquisadores universitários fez com que a internet fosse desenvolvida de acordo com princípios
+auto-organizacionais comuns à prática científica.
+Como resultado, a parte mais significativa daquele desenvolvimento foi logo dirigida pelo grupo de trabalho de redes,
+um bloco de hackers formado por um talentoso grupo de estudantes universitários.
+O grupo de trabalho de redes operava no modelo de código aberto.
+Qualquer um podia contribuir com ideias que, então, eram desenvolvidas coletivamente.
+Os códigos fontes de todas as soluções eram publicados desde o início, de tal forma que os outros pudessem usar, testar e desenvolver.
+Esse modelo ainda é seguido. A composição e o nome desse grupo fundamental de hackers mudaram várias vezes ao longo do caminho.
+Hoje em dia é conhecida como a Internet Environment Task Force e funciona dentro da Internet Societal.
+Fundada por Vintorsurf, um membro orientador do grupo, quando de seus dias como estudante de graduação em ciência da computação na UCLA,
+SERF desempenhou um papel importante em praticamente todos os avanços tecnológicos na evolução da rede.
+Entretanto, um aspecto permaneceu sempre o mesmo.
+A internet não tem nenhum órgão dirigente central.
+que guia seu desenvolvimento.
+Ao contrário, sua tecnologia ainda é desenvolvida por uma comunidade aberta de hackers.
+Essa comunidade discute ideias que só se tornam padrões
+Se a maior parte da comunidade na internet achar que elas são boas e começarem a usá-las.
+Algumas vezes essas ideias dos hackers levaram a internet a direções totalmente inesperadas.
+Como quando o rei Tom Lizion inseriu o e-mail em 1972, ele escolheu o símbolo arroba, que nós ainda utilizamos no endereço de e-mail.
+Refletindo-se sobre esse desenvolvimento, abaixo nota que parece não ter havido participação corporativa no desenho da internet.
+Tal como sua antecessora, a IPANET na internet foi desenhada.
+informal e discretamente por um auto-selecionado grupo de experts.
+A Word Drive Web, o hipertexto global,
+construído com base na internet,
+também não foi uma obra governamental ou corporativa.
+Seu principal impulsionador foi um inglês educado em Oxford, Tim Berners-Lee.
+que começou a planejar o desenho da web em 1990,
+e quando trabalhava para o Centro Suíço de Pesquisa em Física das Partículas, o CERN.
+Por trás de um aparente descaso, ele é um profundo idealista, que permanece insuperável em sua visão sobre como a web pode fazer este mundo lugar melhor.
+A web é mais uma criação social do que técnica,
+que vai desenhar para obter um efeito social,
+ajudar as pessoas a trabalharem juntas,
+e não como um brinquedo eletrônico.
+O objetivo final da web é o de dar suporte e aperfeiçoar nossa existência ao estilo web neste mundo.
+Gradualmente, outros hackers juntaram-se a ele neste empreendimento,
+como ele descreve em seu livro,
+Wave in the Web, Tramas da Rede, 1999.
+Pessoas interessadas na internet forneceram o feedback, o estímulo, as ideias, as contribuições em códigos-fonte
+e força moral que teria sido difícil obter localmente.
+As pessoas da internet construíram a web, no verdadeiro estilo corporativo.
+Quando o grupo se expandiu, Berners-Lee organizou uma comunidade semelhante à Internet Societal de Surf.
+consórcio da World Wide Web, no esforço de impedir a captura comercial da web.
+Pessoalmente, Berners-Lee recusou resolutamente todas as ofertas comerciais.
+O que um de seus amigos caracterizou como sendo típico de seu comportamento geral.
+À medida que profissionais de tecnologia e empreendedores estão começando ou juntando companhias para explorar a web,
+Eles parecem fixados em uma questão.
+Como posso fazer para que a web seja minha?
+Enquanto isso, Tim estava perguntando.
+Como posso fazer a web ser de vocês?
+O mais importante divido por trás do último avanço da web foi Mark Edwardson.
+Estudou na Universidade Illinois em Champlain Urbana.
+e em 1993, no Centro Nacional para Aplicações em Supercomputação da Universidade.
+Anderson, então com 20 anos, e alguns outros poucos hackers,
+criaram um browser gráfico amigável para o PC.
+Esse programa, distribuído com um código fonte aberto,
+logo levou o browser mais conhecido e mais rapidamente difundido, o Netscape Navigator.
+Embora, neste momento, a internet e a web em conjunto à rede
+domine nossa imaginação coletiva,
+o surgimento de sua massa crítica
+Não teria sido possível, é claro, sem a criação de outra memorável invenção de nosso tempo.
+computador pessoal, sua história
+idealista vem da época
+dos primeiros hackers do MIT, que foram
+os pioneiros na computação interativa
+em seu tempo
+O campo dos computadores ainda era dominado pelos modelos IBM de computadores de grande porte orientados ao processamento batch.
+Quando os programadores não tinham acesso direto aos computadores, mas tinham que receber permissão para executar seus programas através de um operador especial.
+Poderam se passar dias até que os resultados fossem recebidos.
+Contrastando com este método, os hackers do MIT favoreceram a computação interativa em minicomputadores.
+no qual o programador podia escrever seu programa diretamente no computador,
+ver os resultados e imediatamente fazer as correções desejadas.
+Em termos de organização social, a diferença é grande.
+Numa interação que elimina o operador, as pessoas podiam aplicar a tecnologia de uma maneira mais liberada.
+Essa eliminação dos operadores, o alto clero do mundo, dos computadores,
+É espidentalmente comparável à eliminação das telefonistas na história do telefone.
+Significa uma libertação da ação de troca direta entre indivíduos.
+Os hackers do MIT também programaram o primeiro jogo para o computador, no qual o usuário poderia, pela primeira vez, vivenciar as possibilidades de uma interface gráfica com o usuário.
+No Space War de Striebel Russell, em 1962, duas naves armadas com torpedos, guiadas por controles desenhados pelo clube, combatiam no espaço exterior.
+Peter Samson acrescentou um cenário planetário ao jogo, denominado Planetário Dispendioso.
+Porque seu propósito era mostrar as estrelas exatamente nas mesmas posições em que poderiam ser vistas olhando através das janelas.
+Mas por um preço muito maior, porque, então, o tempo de um usuário no computador era muito valioso.
+Todos podiam copiar o jogo, e seu código-fonte estava disponível.
+O avanço final do computador, pessoal, tornou-se possível por esses preparativos mentais.
+O decisivo passo à frente foi dado por Steve Wanazic.
+que era um dos membros do Homebrew Computer Club,
+um grupo de hackers que começou a se encontrar regularmente na área da Bahia, de São Francisco,
+em meados da década de 1970.
+Em 1976, utilizando a informação compartilhada vivamente com o clube, ele construiu, aos 25 anos de idade, o primeiro computador pessoal para ser usado por pessoas sem graduação em engenharia, o Apple I.
+Para avaliar a importância dessa realização, devemos lembrar que os computadores que antecederam foram em geral máquinas do tamanho de geladeiras que tinham de ser mantidas em salas climatizadas especiais.
+Os CEOs das maiores empresas mundiais de computadores não acreditaram em um futuro para os computadores pessoais, expressando opiniões como
+Acho que existe um mercado mundial para talvez cinco computadores.
+Thomas Watson, presidente da IBM.
+E não há motivo algum para que alguém possa querer ter um computador em sua casa.
+Cass Olsen, cofundador e presidente do Conselho Executivo da Digital Equipment Corporation.
+1977. Essas previsões
+poderiam ter se tornado realidade se o Oz
+não tivesse sido bem sucedido
+na humanização do computador.
+A conquista de obras em tornar o computador disponível para todos se refletiu no espírito geral da contracultura na área da Bahia.
+de São Francisco, e diz respeito
+a aumentar a capacidade das pessoas
+de várias maneiras.
+Pouco antes de Oz ter feito seu primeiro computador, Ted Nelson, o visionário cujo carisma podia fazê-lo parecer um xamã enlouquecido,
+anteviu o surgimento do computador pessoal num livro, publicado por ele mesmo, chamado Computer Lib, de 1974.
+Nelson é mais conhecido por ter desenvolvido a visão de um hipertexto mundial, bem antes do advento da web,
+e de fato, ele é o inventor do termo hipertexto.
+No livro, o seu grito de guerra era...
+Poder do computador para o povo, abaixo o cybercrude.
+Cybercrude é um termo cunhado por Nelson para referir-se a pessoas contra o uso geral dos computadores.
+Mais tarde, o próprio Ross salientou que a atmosfera do clube de computador caseiro que Nelson visitou transmitiu-lhe a energia em seu trabalho com o Apple I.
+Eu venho de um grupo que era o que você poderia chamar de...
+Bitniks ou hippies, um monte de técnicos com um discurso radical sobre a revolução na informação
+e como nós mudaríamos completamente o mundo e colocaríamos computadores nos lares.
+De acordo com a ética dos hackers, o Oz distribuiu livremente esquemas de seu computador para outras pessoas e publicou parte do seu programa.
+O computador que ele criou, ao melhor estilo hacker, inspirou a ampla revolução do computador pessoal, cujas consequências estão conosco em toda parte.
+Fim do apêndice.

@@ -1,0 +1,7433 @@
+{
+ "tool": "faster-whisper",
+ "tool_version": "1.2.1",
+ "model": "large-v3-turbo",
+ "language": "pt",
+ "duration": 427.94,
+ "audio": "04-prefacio-final.mp3 (decodificado para 16 kHz mono)",
+ "options": {
+  "beam_size": 5,
+  "word_timestamps": true,
+  "vad_filter": false,
+  "blocos_nas_pausas": true,
+  "bloco_max_s": 12,
+  "bloco_min_s": 3,
+  "num_blocos": 55,
+  "condition_on_previous_text": false,
+  "compute_type": "int8"
+ },
+ "segments": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 1.8,
+   "text": "Prefácio",
+   "words": [
+    {
+     "start": 0.0,
+     "end": 1.8,
+     "word": " Prefácio",
+     "probability": 0.84
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 3.35,
+   "end": 10.19,
+   "text": "O que faz o coração de um hacker bater mais rápido, também conhecida como Lei de Linus, Linus Torvalds.",
+   "words": [
+    {
+     "start": 3.35,
+     "end": 3.91,
+     "word": " O",
+     "probability": 0.82
+    },
+    {
+     "start": 3.91,
+     "end": 4.03,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 4.03,
+     "end": 4.31,
+     "word": " faz",
+     "probability": 1.0
+    },
+    {
+     "start": 4.31,
+     "end": 4.41,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 4.41,
+     "end": 4.67,
+     "word": " coração",
+     "probability": 1.0
+    },
+    {
+     "start": 4.67,
+     "end": 4.85,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 4.85,
+     "end": 4.99,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 4.99,
+     "end": 5.23,
+     "word": " hacker",
+     "probability": 1.0
+    },
+    {
+     "start": 5.23,
+     "end": 5.57,
+     "word": " bater",
+     "probability": 1.0
+    },
+    {
+     "start": 5.57,
+     "end": 5.83,
+     "word": " mais",
+     "probability": 1.0
+    },
+    {
+     "start": 5.83,
+     "end": 6.23,
+     "word": " rápido,",
+     "probability": 1.0
+    },
+    {
+     "start": 6.53,
+     "end": 6.75,
+     "word": " também",
+     "probability": 1.0
+    },
+    {
+     "start": 6.75,
+     "end": 7.21,
+     "word": " conhecida",
+     "probability": 0.93
+    },
+    {
+     "start": 7.21,
+     "end": 7.45,
+     "word": " como",
+     "probability": 1.0
+    },
+    {
+     "start": 7.45,
+     "end": 7.69,
+     "word": " Lei",
+     "probability": 0.37
+    },
+    {
+     "start": 7.69,
+     "end": 7.87,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 7.87,
+     "end": 8.33,
+     "word": " Linus,",
+     "probability": 0.99
+    },
+    {
+     "start": 8.59,
+     "end": 9.59,
+     "word": " Linus",
+     "probability": 1.0
+    },
+    {
+     "start": 9.59,
+     "end": 10.19,
+     "word": " Torvalds.",
+     "probability": 0.89
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 11.95,
+   "end": 16.43,
+   "text": "Quincy Peca e Manuel no evento promovido pela Universidade da Califórnia em Berkeley,",
+   "words": [
+    {
+     "start": 11.95,
+     "end": 12.55,
+     "word": " Quincy",
+     "probability": 0.93
+    },
+    {
+     "start": 12.55,
+     "end": 13.01,
+     "word": " Peca",
+     "probability": 0.73
+    },
+    {
+     "start": 13.01,
+     "end": 13.23,
+     "word": " e",
+     "probability": 0.97
+    },
+    {
+     "start": 13.23,
+     "end": 13.47,
+     "word": " Manuel",
+     "probability": 0.86
+    },
+    {
+     "start": 13.47,
+     "end": 13.61,
+     "word": " no",
+     "probability": 0.77
+    },
+    {
+     "start": 13.61,
+     "end": 13.93,
+     "word": " evento",
+     "probability": 1.0
+    },
+    {
+     "start": 13.93,
+     "end": 14.43,
+     "word": " promovido",
+     "probability": 1.0
+    },
+    {
+     "start": 14.43,
+     "end": 14.61,
+     "word": " pela",
+     "probability": 1.0
+    },
+    {
+     "start": 14.61,
+     "end": 15.33,
+     "word": " Universidade",
+     "probability": 1.0
+    },
+    {
+     "start": 15.33,
+     "end": 15.49,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 15.49,
+     "end": 15.97,
+     "word": " Califórnia",
+     "probability": 0.86
+    },
+    {
+     "start": 15.97,
+     "end": 16.05,
+     "word": " em",
+     "probability": 0.83
+    },
+    {
+     "start": 16.05,
+     "end": 16.43,
+     "word": " Berkeley,",
+     "probability": 0.98
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 16.85,
+   "end": 21.95,
+   "text": "um simpósio com meio-dia de duração sobre os desafios que a sociedade virtual apresenta.",
+   "words": [
+    {
+     "start": 16.85,
+     "end": 17.31,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 17.31,
+     "end": 17.89,
+     "word": " simpósio",
+     "probability": 1.0
+    },
+    {
+     "start": 17.89,
+     "end": 18.07,
+     "word": " com",
+     "probability": 1.0
+    },
+    {
+     "start": 18.07,
+     "end": 18.27,
+     "word": " meio",
+     "probability": 1.0
+    },
+    {
+     "start": 18.27,
+     "end": 18.47,
+     "word": "-dia",
+     "probability": 0.93
+    },
+    {
+     "start": 18.47,
+     "end": 18.61,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 18.61,
+     "end": 19.09,
+     "word": " duração",
+     "probability": 1.0
+    },
+    {
+     "start": 19.09,
+     "end": 19.41,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 19.41,
+     "end": 19.55,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 19.55,
+     "end": 20.17,
+     "word": " desafios",
+     "probability": 1.0
+    },
+    {
+     "start": 20.17,
+     "end": 20.33,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 20.33,
+     "end": 20.45,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 20.45,
+     "end": 20.73,
+     "word": " sociedade",
+     "probability": 0.99
+    },
+    {
+     "start": 20.73,
+     "end": 21.25,
+     "word": " virtual",
+     "probability": 1.0
+    },
+    {
+     "start": 21.25,
+     "end": 21.95,
+     "word": " apresenta.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 22.35,
+   "end": 27.87,
+   "text": "Lá estavam os maiores da sociologia palestrando sobre tecnologia moderna e a sociedade.",
+   "words": [
+    {
+     "start": 22.35,
+     "end": 23.01,
+     "word": " Lá",
+     "probability": 0.96
+    },
+    {
+     "start": 23.01,
+     "end": 23.43,
+     "word": " estavam",
+     "probability": 1.0
+    },
+    {
+     "start": 23.43,
+     "end": 23.63,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 23.63,
+     "end": 24.15,
+     "word": " maiores",
+     "probability": 1.0
+    },
+    {
+     "start": 24.15,
+     "end": 24.35,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 24.35,
+     "end": 25.07,
+     "word": " sociologia",
+     "probability": 0.96
+    },
+    {
+     "start": 25.07,
+     "end": 25.63,
+     "word": " palestrando",
+     "probability": 0.97
+    },
+    {
+     "start": 25.63,
+     "end": 25.93,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 25.93,
+     "end": 26.57,
+     "word": " tecnologia",
+     "probability": 1.0
+    },
+    {
+     "start": 26.57,
+     "end": 27.19,
+     "word": " moderna",
+     "probability": 1.0
+    },
+    {
+     "start": 27.19,
+     "end": 27.41,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 27.41,
+     "end": 27.51,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 27.51,
+     "end": 27.87,
+     "word": " sociedade.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 30.8,
+   "end": 34.16,
+   "text": "E lá estava eu, representando o lado da tecnologia.",
+   "words": [
+    {
+     "start": 30.8,
+     "end": 31.4,
+     "word": " E",
+     "probability": 0.93
+    },
+    {
+     "start": 31.4,
+     "end": 31.58,
+     "word": " lá",
+     "probability": 1.0
+    },
+    {
+     "start": 31.58,
+     "end": 31.88,
+     "word": " estava",
+     "probability": 1.0
+    },
+    {
+     "start": 31.88,
+     "end": 32.18,
+     "word": " eu,",
+     "probability": 1.0
+    },
+    {
+     "start": 32.32,
+     "end": 33.04,
+     "word": " representando",
+     "probability": 1.0
+    },
+    {
+     "start": 33.04,
+     "end": 33.22,
+     "word": " o",
+     "probability": 0.94
+    },
+    {
+     "start": 33.22,
+     "end": 33.42,
+     "word": " lado",
+     "probability": 1.0
+    },
+    {
+     "start": 33.42,
+     "end": 33.58,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 33.58,
+     "end": 34.16,
+     "word": " tecnologia.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 34.7,
+   "end": 45.6,
+   "text": "Bem, na verdade eu não sou o tipo de pessoa que se deixa intimidar com facilidade, mas aquele não era exatamente o tipo de ambiente em que eu me sentia mais à vontade.",
+   "words": [
+    {
+     "start": 34.7,
+     "end": 35.32,
+     "word": " Bem,",
+     "probability": 0.98
+    },
+    {
+     "start": 35.64,
+     "end": 35.9,
+     "word": " na",
+     "probability": 1.0
+    },
+    {
+     "start": 35.9,
+     "end": 36.4,
+     "word": " verdade",
+     "probability": 1.0
+    },
+    {
+     "start": 36.4,
+     "end": 36.7,
+     "word": " eu",
+     "probability": 0.48
+    },
+    {
+     "start": 36.7,
+     "end": 36.84,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 36.84,
+     "end": 37.06,
+     "word": " sou",
+     "probability": 1.0
+    },
+    {
+     "start": 37.06,
+     "end": 37.22,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 37.22,
+     "end": 37.4,
+     "word": " tipo",
+     "probability": 1.0
+    },
+    {
+     "start": 37.4,
+     "end": 37.54,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 37.54,
+     "end": 37.88,
+     "word": " pessoa",
+     "probability": 1.0
+    },
+    {
+     "start": 37.88,
+     "end": 38.04,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 38.04,
+     "end": 38.2,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 38.2,
+     "end": 38.56,
+     "word": " deixa",
+     "probability": 1.0
+    },
+    {
+     "start": 38.56,
+     "end": 39.28,
+     "word": " intimidar",
+     "probability": 1.0
+    },
+    {
+     "start": 39.28,
+     "end": 39.44,
+     "word": " com",
+     "probability": 1.0
+    },
+    {
+     "start": 39.44,
+     "end": 40.1,
+     "word": " facilidade,",
+     "probability": 1.0
+    },
+    {
+     "start": 40.6,
+     "end": 41.0,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 41.0,
+     "end": 41.34,
+     "word": " aquele",
+     "probability": 0.98
+    },
+    {
+     "start": 41.34,
+     "end": 41.66,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 41.66,
+     "end": 41.9,
+     "word": " era",
+     "probability": 0.99
+    },
+    {
+     "start": 41.9,
+     "end": 42.28,
+     "word": " exatamente",
+     "probability": 1.0
+    },
+    {
+     "start": 42.28,
+     "end": 42.56,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 42.56,
+     "end": 42.76,
+     "word": " tipo",
+     "probability": 1.0
+    },
+    {
+     "start": 42.76,
+     "end": 42.92,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 42.92,
+     "end": 43.38,
+     "word": " ambiente",
+     "probability": 1.0
+    },
+    {
+     "start": 43.38,
+     "end": 43.94,
+     "word": " em",
+     "probability": 1.0
+    },
+    {
+     "start": 43.94,
+     "end": 44.04,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 44.04,
+     "end": 44.12,
+     "word": " eu",
+     "probability": 1.0
+    },
+    {
+     "start": 44.12,
+     "end": 44.26,
+     "word": " me",
+     "probability": 1.0
+    },
+    {
+     "start": 44.26,
+     "end": 44.74,
+     "word": " sentia",
+     "probability": 1.0
+    },
+    {
+     "start": 44.74,
+     "end": 45.04,
+     "word": " mais",
+     "probability": 1.0
+    },
+    {
+     "start": 45.04,
+     "end": 45.12,
+     "word": " à",
+     "probability": 0.95
+    },
+    {
+     "start": 45.12,
+     "end": 45.6,
+     "word": " vontade.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 46.05,
+   "end": 52.01,
+   "text": "Como as minhas teorias se encaixariam nas teorias daquela porção de sociólogos falando sobre tecnologia?",
+   "words": [
+    {
+     "start": 46.05,
+     "end": 46.65,
+     "word": " Como",
+     "probability": 0.55
+    },
+    {
+     "start": 46.65,
+     "end": 46.85,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 46.85,
+     "end": 47.11,
+     "word": " minhas",
+     "probability": 1.0
+    },
+    {
+     "start": 47.11,
+     "end": 47.53,
+     "word": " teorias",
+     "probability": 1.0
+    },
+    {
+     "start": 47.53,
+     "end": 47.87,
+     "word": " se",
+     "probability": 0.98
+    },
+    {
+     "start": 47.87,
+     "end": 48.47,
+     "word": " encaixariam",
+     "probability": 1.0
+    },
+    {
+     "start": 48.47,
+     "end": 48.65,
+     "word": " nas",
+     "probability": 0.98
+    },
+    {
+     "start": 48.65,
+     "end": 49.05,
+     "word": " teorias",
+     "probability": 1.0
+    },
+    {
+     "start": 49.05,
+     "end": 49.35,
+     "word": " daquela",
+     "probability": 1.0
+    },
+    {
+     "start": 49.35,
+     "end": 49.77,
+     "word": " porção",
+     "probability": 1.0
+    },
+    {
+     "start": 49.77,
+     "end": 49.91,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 49.91,
+     "end": 50.57,
+     "word": " sociólogos",
+     "probability": 1.0
+    },
+    {
+     "start": 50.57,
+     "end": 50.97,
+     "word": " falando",
+     "probability": 1.0
+    },
+    {
+     "start": 50.97,
+     "end": 51.43,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 51.43,
+     "end": 52.01,
+     "word": " tecnologia?",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 52.37,
+   "end": 53.17,
+   "text": "Bem...",
+   "words": [
+    {
+     "start": 52.37,
+     "end": 53.17,
+     "word": " Bem...",
+     "probability": 0.93
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 53.35,
+   "end": 59.95,
+   "text": "Pensei, se haveria sociólogos falando sobre tecnologia, também poderia haver tecnólogos falando sobre sociologia.",
+   "words": [
+    {
+     "start": 53.35,
+     "end": 54.13,
+     "word": " Pensei,",
+     "probability": 0.98
+    },
+    {
+     "start": 54.57,
+     "end": 54.79,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 54.79,
+     "end": 55.17,
+     "word": " haveria",
+     "probability": 1.0
+    },
+    {
+     "start": 55.17,
+     "end": 55.69,
+     "word": " sociólogos",
+     "probability": 1.0
+    },
+    {
+     "start": 55.69,
+     "end": 55.93,
+     "word": " falando",
+     "probability": 1.0
+    },
+    {
+     "start": 55.93,
+     "end": 56.19,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 56.19,
+     "end": 56.71,
+     "word": " tecnologia,",
+     "probability": 1.0
+    },
+    {
+     "start": 56.99,
+     "end": 57.43,
+     "word": " também",
+     "probability": 1.0
+    },
+    {
+     "start": 57.43,
+     "end": 57.75,
+     "word": " poderia",
+     "probability": 0.96
+    },
+    {
+     "start": 57.75,
+     "end": 58.07,
+     "word": " haver",
+     "probability": 1.0
+    },
+    {
+     "start": 58.07,
+     "end": 58.87,
+     "word": " tecnólogos",
+     "probability": 1.0
+    },
+    {
+     "start": 58.87,
+     "end": 59.07,
+     "word": " falando",
+     "probability": 1.0
+    },
+    {
+     "start": 59.07,
+     "end": 59.31,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 59.31,
+     "end": 59.95,
+     "word": " sociologia.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 60.3,
+   "end": 63.96,
+   "text": "Na pior das hipóteses, eu nunca mais seria convidado novamente.",
+   "words": [
+    {
+     "start": 60.3,
+     "end": 60.86,
+     "word": " Na",
+     "probability": 0.96
+    },
+    {
+     "start": 60.86,
+     "end": 61.1,
+     "word": " pior",
+     "probability": 1.0
+    },
+    {
+     "start": 61.1,
+     "end": 61.3,
+     "word": " das",
+     "probability": 1.0
+    },
+    {
+     "start": 61.3,
+     "end": 61.94,
+     "word": " hipóteses,",
+     "probability": 1.0
+    },
+    {
+     "start": 62.06,
+     "end": 62.34,
+     "word": " eu",
+     "probability": 1.0
+    },
+    {
+     "start": 62.34,
+     "end": 62.5,
+     "word": " nunca",
+     "probability": 1.0
+    },
+    {
+     "start": 62.5,
+     "end": 62.72,
+     "word": " mais",
+     "probability": 1.0
+    },
+    {
+     "start": 62.72,
+     "end": 62.94,
+     "word": " seria",
+     "probability": 1.0
+    },
+    {
+     "start": 62.94,
+     "end": 63.52,
+     "word": " convidado",
+     "probability": 1.0
+    },
+    {
+     "start": 63.52,
+     "end": 63.96,
+     "word": " novamente.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "start": 64.26,
+   "end": 65.18,
+   "text": "O que eu tinha a perder?",
+   "words": [
+    {
+     "start": 64.26,
+     "end": 64.56,
+     "word": " O",
+     "probability": 1.0
+    },
+    {
+     "start": 64.56,
+     "end": 64.64,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 64.64,
+     "end": 64.72,
+     "word": " eu",
+     "probability": 1.0
+    },
+    {
+     "start": 64.72,
+     "end": 64.86,
+     "word": " tinha",
+     "probability": 1.0
+    },
+    {
+     "start": 64.86,
+     "end": 64.98,
+     "word": " a",
+     "probability": 0.98
+    },
+    {
+     "start": 64.98,
+     "end": 65.18,
+     "word": " perder?",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "start": 65.85,
+   "end": 73.99,
+   "text": "Sempre preparo as minhas palestras na véspera, e mais uma vez lá estava eu, tentando desesperadamente encontrar uma base para o dia seguinte.",
+   "words": [
+    {
+     "start": 65.85,
+     "end": 66.71,
+     "word": " Sempre",
+     "probability": 0.94
+    },
+    {
+     "start": 66.71,
+     "end": 67.17,
+     "word": " preparo",
+     "probability": 1.0
+    },
+    {
+     "start": 67.17,
+     "end": 67.25,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 67.25,
+     "end": 67.45,
+     "word": " minhas",
+     "probability": 1.0
+    },
+    {
+     "start": 67.45,
+     "end": 67.91,
+     "word": " palestras",
+     "probability": 1.0
+    },
+    {
+     "start": 67.91,
+     "end": 68.03,
+     "word": " na",
+     "probability": 1.0
+    },
+    {
+     "start": 68.03,
+     "end": 68.65,
+     "word": " véspera,",
+     "probability": 1.0
+    },
+    {
+     "start": 68.73,
+     "end": 69.07,
+     "word": " e",
+     "probability": 0.99
+    },
+    {
+     "start": 69.07,
+     "end": 69.23,
+     "word": " mais",
+     "probability": 0.99
+    },
+    {
+     "start": 69.23,
+     "end": 69.37,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 69.37,
+     "end": 69.57,
+     "word": " vez",
+     "probability": 1.0
+    },
+    {
+     "start": 69.57,
+     "end": 69.85,
+     "word": " lá",
+     "probability": 0.93
+    },
+    {
+     "start": 69.85,
+     "end": 70.13,
+     "word": " estava",
+     "probability": 1.0
+    },
+    {
+     "start": 70.13,
+     "end": 70.37,
+     "word": " eu,",
+     "probability": 1.0
+    },
+    {
+     "start": 70.75,
+     "end": 71.17,
+     "word": " tentando",
+     "probability": 1.0
+    },
+    {
+     "start": 71.17,
+     "end": 72.15,
+     "word": " desesperadamente",
+     "probability": 1.0
+    },
+    {
+     "start": 72.15,
+     "end": 72.69,
+     "word": " encontrar",
+     "probability": 0.99
+    },
+    {
+     "start": 72.69,
+     "end": 72.85,
+     "word": " uma",
+     "probability": 0.8
+    },
+    {
+     "start": 72.85,
+     "end": 73.17,
+     "word": " base",
+     "probability": 1.0
+    },
+    {
+     "start": 73.17,
+     "end": 73.35,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 73.35,
+     "end": 73.43,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 73.43,
+     "end": 73.53,
+     "word": " dia",
+     "probability": 1.0
+    },
+    {
+     "start": 73.53,
+     "end": 73.99,
+     "word": " seguinte.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "start": 74.35,
+   "end": 80.03,
+   "text": "Depois que você encontra essa base, sua plataforma, não é assim tão difícil preparar alguns slides.",
+   "words": [
+    {
+     "start": 74.35,
+     "end": 74.87,
+     "word": " Depois",
+     "probability": 0.98
+    },
+    {
+     "start": 74.87,
+     "end": 75.03,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 75.03,
+     "end": 75.21,
+     "word": " você",
+     "probability": 1.0
+    },
+    {
+     "start": 75.21,
+     "end": 75.53,
+     "word": " encontra",
+     "probability": 0.99
+    },
+    {
+     "start": 75.53,
+     "end": 75.71,
+     "word": " essa",
+     "probability": 0.99
+    },
+    {
+     "start": 75.71,
+     "end": 76.09,
+     "word": " base,",
+     "probability": 1.0
+    },
+    {
+     "start": 76.29,
+     "end": 76.75,
+     "word": " sua",
+     "probability": 0.88
+    },
+    {
+     "start": 76.75,
+     "end": 77.19,
+     "word": " plataforma,",
+     "probability": 1.0
+    },
+    {
+     "start": 77.77,
+     "end": 77.97,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 77.97,
+     "end": 78.09,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 78.09,
+     "end": 78.31,
+     "word": " assim",
+     "probability": 1.0
+    },
+    {
+     "start": 78.31,
+     "end": 78.55,
+     "word": " tão",
+     "probability": 1.0
+    },
+    {
+     "start": 78.55,
+     "end": 78.93,
+     "word": " difícil",
+     "probability": 1.0
+    },
+    {
+     "start": 78.93,
+     "end": 79.37,
+     "word": " preparar",
+     "probability": 1.0
+    },
+    {
+     "start": 79.37,
+     "end": 79.61,
+     "word": " alguns",
+     "probability": 1.0
+    },
+    {
+     "start": 79.61,
+     "end": 80.03,
+     "word": " slides.",
+     "probability": 0.98
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "start": 80.33,
+   "end": 81.69,
+   "text": "Eu só precisava de uma ideia.",
+   "words": [
+    {
+     "start": 80.33,
+     "end": 80.71,
+     "word": " Eu",
+     "probability": 1.0
+    },
+    {
+     "start": 80.71,
+     "end": 80.85,
+     "word": " só",
+     "probability": 1.0
+    },
+    {
+     "start": 80.85,
+     "end": 81.29,
+     "word": " precisava",
+     "probability": 1.0
+    },
+    {
+     "start": 81.29,
+     "end": 81.39,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 81.39,
+     "end": 81.49,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 81.49,
+     "end": 81.69,
+     "word": " ideia.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "start": 82.05,
+   "end": 89.71,
+   "text": "Finalmente, concentrei minha explanação em um assunto que causa uma grande comoção entre os hackers e nos motivos pelos quais o Linux...",
+   "words": [
+    {
+     "start": 82.05,
+     "end": 82.89,
+     "word": " Finalmente,",
+     "probability": 0.98
+    },
+    {
+     "start": 83.13,
+     "end": 83.61,
+     "word": " concentrei",
+     "probability": 0.99
+    },
+    {
+     "start": 83.61,
+     "end": 83.75,
+     "word": " minha",
+     "probability": 0.99
+    },
+    {
+     "start": 83.75,
+     "end": 84.27,
+     "word": " explanação",
+     "probability": 1.0
+    },
+    {
+     "start": 84.27,
+     "end": 84.41,
+     "word": " em",
+     "probability": 0.37
+    },
+    {
+     "start": 84.41,
+     "end": 84.49,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 84.49,
+     "end": 84.73,
+     "word": " assunto",
+     "probability": 1.0
+    },
+    {
+     "start": 84.73,
+     "end": 84.89,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 84.89,
+     "end": 85.15,
+     "word": " causa",
+     "probability": 0.91
+    },
+    {
+     "start": 85.15,
+     "end": 85.25,
+     "word": " uma",
+     "probability": 0.98
+    },
+    {
+     "start": 85.25,
+     "end": 85.45,
+     "word": " grande",
+     "probability": 1.0
+    },
+    {
+     "start": 85.45,
+     "end": 85.87,
+     "word": " comoção",
+     "probability": 0.98
+    },
+    {
+     "start": 85.87,
+     "end": 85.99,
+     "word": " entre",
+     "probability": 1.0
+    },
+    {
+     "start": 85.99,
+     "end": 86.15,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 86.15,
+     "end": 86.49,
+     "word": " hackers",
+     "probability": 1.0
+    },
+    {
+     "start": 86.49,
+     "end": 87.31,
+     "word": " e",
+     "probability": 0.89
+    },
+    {
+     "start": 87.31,
+     "end": 87.63,
+     "word": " nos",
+     "probability": 0.97
+    },
+    {
+     "start": 87.63,
+     "end": 88.09,
+     "word": " motivos",
+     "probability": 1.0
+    },
+    {
+     "start": 88.09,
+     "end": 88.27,
+     "word": " pelos",
+     "probability": 1.0
+    },
+    {
+     "start": 88.27,
+     "end": 88.65,
+     "word": " quais",
+     "probability": 1.0
+    },
+    {
+     "start": 88.65,
+     "end": 89.09,
+     "word": " o",
+     "probability": 0.99
+    },
+    {
+     "start": 89.09,
+     "end": 89.71,
+     "word": " Linux...",
+     "probability": 0.82
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "start": 89.75,
+   "end": 94.87,
+   "text": "O discreto sistema operacional criado por mim tem um apelo tão forte sobre os hackers e seus valores.",
+   "words": [
+    {
+     "start": 89.75,
+     "end": 90.07,
+     "word": " O",
+     "probability": 0.85
+    },
+    {
+     "start": 90.07,
+     "end": 90.67,
+     "word": " discreto",
+     "probability": 1.0
+    },
+    {
+     "start": 90.67,
+     "end": 91.01,
+     "word": " sistema",
+     "probability": 1.0
+    },
+    {
+     "start": 91.01,
+     "end": 91.41,
+     "word": " operacional",
+     "probability": 0.94
+    },
+    {
+     "start": 91.41,
+     "end": 91.71,
+     "word": " criado",
+     "probability": 1.0
+    },
+    {
+     "start": 91.71,
+     "end": 91.87,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 91.87,
+     "end": 92.07,
+     "word": " mim",
+     "probability": 1.0
+    },
+    {
+     "start": 92.07,
+     "end": 92.57,
+     "word": " tem",
+     "probability": 0.98
+    },
+    {
+     "start": 92.57,
+     "end": 92.67,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 92.67,
+     "end": 92.93,
+     "word": " apelo",
+     "probability": 1.0
+    },
+    {
+     "start": 92.93,
+     "end": 93.11,
+     "word": " tão",
+     "probability": 1.0
+    },
+    {
+     "start": 93.11,
+     "end": 93.51,
+     "word": " forte",
+     "probability": 1.0
+    },
+    {
+     "start": 93.51,
+     "end": 93.75,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 93.75,
+     "end": 93.89,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 93.89,
+     "end": 94.19,
+     "word": " hackers",
+     "probability": 1.0
+    },
+    {
+     "start": 94.19,
+     "end": 94.33,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 94.33,
+     "end": 94.51,
+     "word": " seus",
+     "probability": 1.0
+    },
+    {
+     "start": 94.51,
+     "end": 94.87,
+     "word": " valores.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "start": 95.25,
+   "end": 102.15,
+   "text": "Na realidade, terminei tecendo considerações não só sobre os hackers, mas sobre as razões que movem a todos de forma geral.",
+   "words": [
+    {
+     "start": 95.25,
+     "end": 95.57,
+     "word": " Na",
+     "probability": 0.96
+    },
+    {
+     "start": 95.57,
+     "end": 95.93,
+     "word": " realidade,",
+     "probability": 1.0
+    },
+    {
+     "start": 96.33,
+     "end": 96.79,
+     "word": " terminei",
+     "probability": 1.0
+    },
+    {
+     "start": 96.79,
+     "end": 97.15,
+     "word": " tecendo",
+     "probability": 1.0
+    },
+    {
+     "start": 97.15,
+     "end": 97.81,
+     "word": " considerações",
+     "probability": 1.0
+    },
+    {
+     "start": 97.81,
+     "end": 98.01,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 98.01,
+     "end": 98.23,
+     "word": " só",
+     "probability": 1.0
+    },
+    {
+     "start": 98.23,
+     "end": 98.47,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 98.47,
+     "end": 98.61,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 98.61,
+     "end": 98.91,
+     "word": " hackers,",
+     "probability": 1.0
+    },
+    {
+     "start": 99.21,
+     "end": 99.63,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 99.63,
+     "end": 99.83,
+     "word": " sobre",
+     "probability": 1.0
+    },
+    {
+     "start": 99.83,
+     "end": 99.97,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 99.97,
+     "end": 100.37,
+     "word": " razões",
+     "probability": 1.0
+    },
+    {
+     "start": 100.37,
+     "end": 100.59,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 100.59,
+     "end": 101.01,
+     "word": " movem",
+     "probability": 0.98
+    },
+    {
+     "start": 101.01,
+     "end": 101.25,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 101.25,
+     "end": 101.55,
+     "word": " todos",
+     "probability": 1.0
+    },
+    {
+     "start": 101.55,
+     "end": 101.67,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 101.67,
+     "end": 101.87,
+     "word": " forma",
+     "probability": 1.0
+    },
+    {
+     "start": 101.87,
+     "end": 102.15,
+     "word": " geral.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "start": 102.6,
+   "end": 108.68,
+   "text": "Denominei a minha ideia, do meu jeito normalmente humilde e autodepreciativo, de Lady Linus.",
+   "words": [
+    {
+     "start": 102.6,
+     "end": 103.48,
+     "word": " Denominei",
+     "probability": 0.88
+    },
+    {
+     "start": 103.48,
+     "end": 103.58,
+     "word": " a",
+     "probability": 0.99
+    },
+    {
+     "start": 103.58,
+     "end": 103.7,
+     "word": " minha",
+     "probability": 0.99
+    },
+    {
+     "start": 103.7,
+     "end": 104.08,
+     "word": " ideia,",
+     "probability": 1.0
+    },
+    {
+     "start": 104.24,
+     "end": 104.44,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 104.44,
+     "end": 104.6,
+     "word": " meu",
+     "probability": 1.0
+    },
+    {
+     "start": 104.6,
+     "end": 104.86,
+     "word": " jeito",
+     "probability": 1.0
+    },
+    {
+     "start": 104.86,
+     "end": 105.36,
+     "word": " normalmente",
+     "probability": 0.99
+    },
+    {
+     "start": 105.36,
+     "end": 105.92,
+     "word": " humilde",
+     "probability": 1.0
+    },
+    {
+     "start": 105.92,
+     "end": 106.22,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 106.22,
+     "end": 107.32,
+     "word": " autodepreciativo,",
+     "probability": 0.99
+    },
+    {
+     "start": 107.82,
+     "end": 107.88,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 107.88,
+     "end": 108.14,
+     "word": " Lady",
+     "probability": 0.86
+    },
+    {
+     "start": 108.14,
+     "end": 108.68,
+     "word": " Linus.",
+     "probability": 0.98
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 111.24,
+   "end": 112.78,
+   "text": "A Lei de Linus",
+   "words": [
+    {
+     "start": 111.24,
+     "end": 111.92,
+     "word": " A",
+     "probability": 0.75
+    },
+    {
+     "start": 111.92,
+     "end": 112.16,
+     "word": " Lei",
+     "probability": 0.4
+    },
+    {
+     "start": 112.16,
+     "end": 112.34,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 112.34,
+     "end": 112.78,
+     "word": " Linus",
+     "probability": 0.96
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "start": 115.92,
+   "end": 122.32,
+   "text": "Segundo a lei de Linus, os fatores que atuam como motivações podem ser classificados em três categorias fundamentais.",
+   "words": [
+    {
+     "start": 115.92,
+     "end": 116.48,
+     "word": " Segundo",
+     "probability": 0.99
+    },
+    {
+     "start": 116.48,
+     "end": 116.56,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 116.56,
+     "end": 116.68,
+     "word": " lei",
+     "probability": 0.69
+    },
+    {
+     "start": 116.68,
+     "end": 116.8,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 116.8,
+     "end": 117.16,
+     "word": " Linus,",
+     "probability": 0.96
+    },
+    {
+     "start": 117.32,
+     "end": 117.66,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 117.66,
+     "end": 118.0,
+     "word": " fatores",
+     "probability": 1.0
+    },
+    {
+     "start": 118.0,
+     "end": 118.18,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 118.18,
+     "end": 118.58,
+     "word": " atuam",
+     "probability": 1.0
+    },
+    {
+     "start": 118.58,
+     "end": 118.78,
+     "word": " como",
+     "probability": 1.0
+    },
+    {
+     "start": 118.78,
+     "end": 119.48,
+     "word": " motivações",
+     "probability": 1.0
+    },
+    {
+     "start": 119.48,
+     "end": 119.76,
+     "word": " podem",
+     "probability": 1.0
+    },
+    {
+     "start": 119.76,
+     "end": 119.98,
+     "word": " ser",
+     "probability": 1.0
+    },
+    {
+     "start": 119.98,
+     "end": 120.58,
+     "word": " classificados",
+     "probability": 0.99
+    },
+    {
+     "start": 120.58,
+     "end": 120.78,
+     "word": " em",
+     "probability": 1.0
+    },
+    {
+     "start": 120.78,
+     "end": 121.02,
+     "word": " três",
+     "probability": 0.97
+    },
+    {
+     "start": 121.02,
+     "end": 121.62,
+     "word": " categorias",
+     "probability": 1.0
+    },
+    {
+     "start": 121.62,
+     "end": 122.32,
+     "word": " fundamentais.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "start": 122.46,
+   "end": 124.06,
+   "text": "E o mais importante é...",
+   "words": [
+    {
+     "start": 122.46,
+     "end": 122.9,
+     "word": " E",
+     "probability": 0.99
+    },
+    {
+     "start": 122.9,
+     "end": 122.98,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 122.98,
+     "end": 123.12,
+     "word": " mais",
+     "probability": 1.0
+    },
+    {
+     "start": 123.12,
+     "end": 123.52,
+     "word": " importante",
+     "probability": 1.0
+    },
+    {
+     "start": 123.52,
+     "end": 124.06,
+     "word": " é...",
+     "probability": 0.93
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "start": 124.1,
+   "end": 129.76,
+   "text": "assim como no processo de evolução, passar de uma fase para outra ou mudar de categoria?",
+   "words": [
+    {
+     "start": 124.1,
+     "end": 124.5,
+     "word": " assim",
+     "probability": 0.55
+    },
+    {
+     "start": 124.5,
+     "end": 124.82,
+     "word": " como",
+     "probability": 1.0
+    },
+    {
+     "start": 124.82,
+     "end": 125.26,
+     "word": " no",
+     "probability": 0.94
+    },
+    {
+     "start": 125.26,
+     "end": 125.76,
+     "word": " processo",
+     "probability": 1.0
+    },
+    {
+     "start": 125.76,
+     "end": 126.02,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 126.02,
+     "end": 126.54,
+     "word": " evolução,",
+     "probability": 1.0
+    },
+    {
+     "start": 126.76,
+     "end": 127.3,
+     "word": " passar",
+     "probability": 1.0
+    },
+    {
+     "start": 127.3,
+     "end": 127.42,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 127.42,
+     "end": 127.52,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 127.52,
+     "end": 127.86,
+     "word": " fase",
+     "probability": 1.0
+    },
+    {
+     "start": 127.86,
+     "end": 128.08,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 128.08,
+     "end": 128.42,
+     "word": " outra",
+     "probability": 0.89
+    },
+    {
+     "start": 128.42,
+     "end": 128.88,
+     "word": " ou",
+     "probability": 0.81
+    },
+    {
+     "start": 128.88,
+     "end": 129.12,
+     "word": " mudar",
+     "probability": 1.0
+    },
+    {
+     "start": 129.12,
+     "end": 129.3,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 129.3,
+     "end": 129.76,
+     "word": " categoria?",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "start": 130.16,
+   "end": 133.86,
+   "text": "As categorias são, nesta ordem, sobrevivência,",
+   "words": [
+    {
+     "start": 130.16,
+     "end": 130.68,
+     "word": " As",
+     "probability": 1.0
+    },
+    {
+     "start": 130.68,
+     "end": 131.2,
+     "word": " categorias",
+     "probability": 1.0
+    },
+    {
+     "start": 131.2,
+     "end": 131.42,
+     "word": " são,",
+     "probability": 1.0
+    },
+    {
+     "start": 131.58,
+     "end": 131.94,
+     "word": " nesta",
+     "probability": 1.0
+    },
+    {
+     "start": 131.94,
+     "end": 132.3,
+     "word": " ordem,",
+     "probability": 1.0
+    },
+    {
+     "start": 133.04,
+     "end": 133.86,
+     "word": " sobrevivência,",
+     "probability": 0.95
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "start": 136.85,
+   "end": 141.73,
+   "text": "A primeira etapa, sobrevivência, é uma verdade incontestável.",
+   "words": [
+    {
+     "start": 136.85,
+     "end": 137.49,
+     "word": " A",
+     "probability": 0.11
+    },
+    {
+     "start": 137.49,
+     "end": 138.13,
+     "word": " primeira",
+     "probability": 0.99
+    },
+    {
+     "start": 138.13,
+     "end": 138.61,
+     "word": " etapa,",
+     "probability": 1.0
+    },
+    {
+     "start": 138.93,
+     "end": 139.67,
+     "word": " sobrevivência,",
+     "probability": 0.98
+    },
+    {
+     "start": 139.85,
+     "end": 140.19,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 140.19,
+     "end": 140.29,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 140.29,
+     "end": 140.61,
+     "word": " verdade",
+     "probability": 1.0
+    },
+    {
+     "start": 140.61,
+     "end": 141.73,
+     "word": " incontestável.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "start": 141.99,
+   "end": 144.73,
+   "text": "Qualquer ser vivo procura a sobrevivência em primeiro lugar.",
+   "words": [
+    {
+     "start": 141.99,
+     "end": 142.63,
+     "word": " Qualquer",
+     "probability": 1.0
+    },
+    {
+     "start": 142.63,
+     "end": 142.91,
+     "word": " ser",
+     "probability": 1.0
+    },
+    {
+     "start": 142.91,
+     "end": 143.17,
+     "word": " vivo",
+     "probability": 1.0
+    },
+    {
+     "start": 143.17,
+     "end": 143.51,
+     "word": " procura",
+     "probability": 1.0
+    },
+    {
+     "start": 143.51,
+     "end": 143.63,
+     "word": " a",
+     "probability": 0.56
+    },
+    {
+     "start": 143.63,
+     "end": 144.11,
+     "word": " sobrevivência",
+     "probability": 1.0
+    },
+    {
+     "start": 144.11,
+     "end": 144.21,
+     "word": " em",
+     "probability": 1.0
+    },
+    {
+     "start": 144.21,
+     "end": 144.43,
+     "word": " primeiro",
+     "probability": 1.0
+    },
+    {
+     "start": 144.43,
+     "end": 144.73,
+     "word": " lugar.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "start": 144.95,
+   "end": 153.37,
+   "text": "Mas as outras duas, tendo presumido que a sobrevivência é tida como a principal força motriz, para chegar às outras basta perguntar a si mesmo.",
+   "words": [
+    {
+     "start": 144.95,
+     "end": 145.63,
+     "word": " Mas",
+     "probability": 0.75
+    },
+    {
+     "start": 145.63,
+     "end": 145.83,
+     "word": " as",
+     "probability": 0.68
+    },
+    {
+     "start": 145.83,
+     "end": 146.03,
+     "word": " outras",
+     "probability": 1.0
+    },
+    {
+     "start": 146.03,
+     "end": 146.37,
+     "word": " duas,",
+     "probability": 1.0
+    },
+    {
+     "start": 146.97,
+     "end": 147.71,
+     "word": " tendo",
+     "probability": 0.99
+    },
+    {
+     "start": 147.71,
+     "end": 148.09,
+     "word": " presumido",
+     "probability": 0.98
+    },
+    {
+     "start": 148.09,
+     "end": 148.21,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 148.21,
+     "end": 148.29,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 148.29,
+     "end": 148.77,
+     "word": " sobrevivência",
+     "probability": 1.0
+    },
+    {
+     "start": 148.77,
+     "end": 148.93,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 148.93,
+     "end": 149.09,
+     "word": " tida",
+     "probability": 0.98
+    },
+    {
+     "start": 149.09,
+     "end": 149.23,
+     "word": " como",
+     "probability": 0.99
+    },
+    {
+     "start": 149.23,
+     "end": 149.33,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 149.33,
+     "end": 149.65,
+     "word": " principal",
+     "probability": 1.0
+    },
+    {
+     "start": 149.65,
+     "end": 150.01,
+     "word": " força",
+     "probability": 1.0
+    },
+    {
+     "start": 150.01,
+     "end": 150.55,
+     "word": " motriz,",
+     "probability": 1.0
+    },
+    {
+     "start": 150.81,
+     "end": 151.31,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 151.31,
+     "end": 151.55,
+     "word": " chegar",
+     "probability": 1.0
+    },
+    {
+     "start": 151.55,
+     "end": 151.75,
+     "word": " às",
+     "probability": 0.99
+    },
+    {
+     "start": 151.75,
+     "end": 151.95,
+     "word": " outras",
+     "probability": 1.0
+    },
+    {
+     "start": 151.95,
+     "end": 152.35,
+     "word": " basta",
+     "probability": 0.81
+    },
+    {
+     "start": 152.35,
+     "end": 152.85,
+     "word": " perguntar",
+     "probability": 1.0
+    },
+    {
+     "start": 152.85,
+     "end": 152.97,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 152.97,
+     "end": 153.09,
+     "word": " si",
+     "probability": 1.0
+    },
+    {
+     "start": 153.09,
+     "end": 153.37,
+     "word": " mesmo.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "start": 154.0,
+   "end": 156.66,
+   "text": "Pelo que as pessoas estariam dispostas a morrer?",
+   "words": [
+    {
+     "start": 154.0,
+     "end": 154.78,
+     "word": " Pelo",
+     "probability": 0.91
+    },
+    {
+     "start": 154.78,
+     "end": 154.94,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 154.94,
+     "end": 155.08,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 155.08,
+     "end": 155.42,
+     "word": " pessoas",
+     "probability": 1.0
+    },
+    {
+     "start": 155.42,
+     "end": 155.76,
+     "word": " estariam",
+     "probability": 1.0
+    },
+    {
+     "start": 155.76,
+     "end": 156.22,
+     "word": " dispostas",
+     "probability": 1.0
+    },
+    {
+     "start": 156.22,
+     "end": 156.32,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 156.32,
+     "end": 156.66,
+     "word": " morrer?",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "start": 156.92,
+   "end": 160.78,
+   "text": "Eu diria que qualquer coisa que leve alguém a sacrificar a própria vida vale a pena.",
+   "words": [
+    {
+     "start": 156.92,
+     "end": 157.38,
+     "word": " Eu",
+     "probability": 1.0
+    },
+    {
+     "start": 157.38,
+     "end": 157.62,
+     "word": " diria",
+     "probability": 1.0
+    },
+    {
+     "start": 157.62,
+     "end": 157.72,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 157.72,
+     "end": 157.98,
+     "word": " qualquer",
+     "probability": 1.0
+    },
+    {
+     "start": 157.98,
+     "end": 158.42,
+     "word": " coisa",
+     "probability": 1.0
+    },
+    {
+     "start": 158.42,
+     "end": 158.6,
+     "word": " que",
+     "probability": 0.99
+    },
+    {
+     "start": 158.6,
+     "end": 158.84,
+     "word": " leve",
+     "probability": 1.0
+    },
+    {
+     "start": 158.84,
+     "end": 159.06,
+     "word": " alguém",
+     "probability": 1.0
+    },
+    {
+     "start": 159.06,
+     "end": 159.22,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 159.22,
+     "end": 159.7,
+     "word": " sacrificar",
+     "probability": 1.0
+    },
+    {
+     "start": 159.7,
+     "end": 159.78,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 159.78,
+     "end": 160.02,
+     "word": " própria",
+     "probability": 1.0
+    },
+    {
+     "start": 160.02,
+     "end": 160.28,
+     "word": " vida",
+     "probability": 1.0
+    },
+    {
+     "start": 160.28,
+     "end": 160.46,
+     "word": " vale",
+     "probability": 0.99
+    },
+    {
+     "start": 160.46,
+     "end": 160.58,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 160.58,
+     "end": 160.78,
+     "word": " pena.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "start": 161.4,
+   "end": 166.42,
+   "text": "É possível que as minhas escolhas sofram posição ou sejam refutadas, mas creio que funcionam.",
+   "words": [
+    {
+     "start": 161.4,
+     "end": 161.76,
+     "word": " É",
+     "probability": 0.92
+    },
+    {
+     "start": 161.76,
+     "end": 162.02,
+     "word": " possível",
+     "probability": 1.0
+    },
+    {
+     "start": 162.02,
+     "end": 162.16,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 162.16,
+     "end": 162.28,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 162.28,
+     "end": 162.54,
+     "word": " minhas",
+     "probability": 1.0
+    },
+    {
+     "start": 162.54,
+     "end": 162.92,
+     "word": " escolhas",
+     "probability": 1.0
+    },
+    {
+     "start": 162.92,
+     "end": 163.22,
+     "word": " sofram",
+     "probability": 1.0
+    },
+    {
+     "start": 163.22,
+     "end": 163.58,
+     "word": " posição",
+     "probability": 1.0
+    },
+    {
+     "start": 163.58,
+     "end": 163.98,
+     "word": " ou",
+     "probability": 0.99
+    },
+    {
+     "start": 163.98,
+     "end": 164.24,
+     "word": " sejam",
+     "probability": 1.0
+    },
+    {
+     "start": 164.24,
+     "end": 164.92,
+     "word": " refutadas,",
+     "probability": 1.0
+    },
+    {
+     "start": 165.12,
+     "end": 165.62,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 165.62,
+     "end": 165.86,
+     "word": " creio",
+     "probability": 0.99
+    },
+    {
+     "start": 165.86,
+     "end": 165.96,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 165.96,
+     "end": 166.42,
+     "word": " funcionam.",
+     "probability": 0.9
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "start": 166.7,
+   "end": 171.28,
+   "text": "É certo que existem pessoas que valorizam os laços sociais mais que suas próprias vidas.",
+   "words": [
+    {
+     "start": 166.7,
+     "end": 167.16,
+     "word": " É",
+     "probability": 0.86
+    },
+    {
+     "start": 167.16,
+     "end": 167.52,
+     "word": " certo",
+     "probability": 1.0
+    },
+    {
+     "start": 167.52,
+     "end": 167.66,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 167.66,
+     "end": 167.98,
+     "word": " existem",
+     "probability": 1.0
+    },
+    {
+     "start": 167.98,
+     "end": 168.42,
+     "word": " pessoas",
+     "probability": 1.0
+    },
+    {
+     "start": 168.42,
+     "end": 168.62,
+     "word": " que",
+     "probability": 0.99
+    },
+    {
+     "start": 168.62,
+     "end": 169.12,
+     "word": " valorizam",
+     "probability": 1.0
+    },
+    {
+     "start": 169.12,
+     "end": 169.26,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 169.26,
+     "end": 169.46,
+     "word": " laços",
+     "probability": 1.0
+    },
+    {
+     "start": 169.46,
+     "end": 169.84,
+     "word": " sociais",
+     "probability": 1.0
+    },
+    {
+     "start": 169.84,
+     "end": 170.2,
+     "word": " mais",
+     "probability": 0.99
+    },
+    {
+     "start": 170.2,
+     "end": 170.36,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 170.36,
+     "end": 170.58,
+     "word": " suas",
+     "probability": 1.0
+    },
+    {
+     "start": 170.58,
+     "end": 170.92,
+     "word": " próprias",
+     "probability": 1.0
+    },
+    {
+     "start": 170.92,
+     "end": 171.28,
+     "word": " vidas.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "start": 171.6,
+   "end": 176.26,
+   "text": "O exemplo clássico da literatura em que essa valorização é encontrada é Romil e Julieta.",
+   "words": [
+    {
+     "start": 171.6,
+     "end": 171.94,
+     "word": " O",
+     "probability": 0.83
+    },
+    {
+     "start": 171.94,
+     "end": 172.16,
+     "word": " exemplo",
+     "probability": 1.0
+    },
+    {
+     "start": 172.16,
+     "end": 172.58,
+     "word": " clássico",
+     "probability": 1.0
+    },
+    {
+     "start": 172.58,
+     "end": 172.68,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 172.68,
+     "end": 173.3,
+     "word": " literatura",
+     "probability": 1.0
+    },
+    {
+     "start": 173.3,
+     "end": 173.82,
+     "word": " em",
+     "probability": 0.99
+    },
+    {
+     "start": 173.82,
+     "end": 173.9,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 173.9,
+     "end": 174.0,
+     "word": " essa",
+     "probability": 0.99
+    },
+    {
+     "start": 174.0,
+     "end": 174.44,
+     "word": " valorização",
+     "probability": 1.0
+    },
+    {
+     "start": 174.44,
+     "end": 174.58,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 174.58,
+     "end": 175.02,
+     "word": " encontrada",
+     "probability": 1.0
+    },
+    {
+     "start": 175.02,
+     "end": 175.34,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 175.34,
+     "end": 175.62,
+     "word": " Romil",
+     "probability": 0.62
+    },
+    {
+     "start": 175.62,
+     "end": 175.72,
+     "word": " e",
+     "probability": 0.98
+    },
+    {
+     "start": 175.72,
+     "end": 176.26,
+     "word": " Julieta.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "start": 176.42,
+   "end": 178.48,
+   "text": "O ideal de morrer por sua família.",
+   "words": [
+    {
+     "start": 176.42,
+     "end": 176.9,
+     "word": " O",
+     "probability": 1.0
+    },
+    {
+     "start": 176.9,
+     "end": 177.12,
+     "word": " ideal",
+     "probability": 0.99
+    },
+    {
+     "start": 177.12,
+     "end": 177.3,
+     "word": " de",
+     "probability": 0.98
+    },
+    {
+     "start": 177.3,
+     "end": 177.68,
+     "word": " morrer",
+     "probability": 1.0
+    },
+    {
+     "start": 177.68,
+     "end": 177.86,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 177.86,
+     "end": 178.06,
+     "word": " sua",
+     "probability": 1.0
+    },
+    {
+     "start": 178.06,
+     "end": 178.48,
+     "word": " família.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "start": 179.14,
+   "end": 179.78,
+   "text": "País.",
+   "words": [
+    {
+     "start": 179.14,
+     "end": 179.78,
+     "word": " País.",
+     "probability": 0.99
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "start": 180.2,
+   "end": 188.64,
+   "text": "A religião, por exemplo, também reforça a ideia de que há casos em que os laços sociais podem ser mais importantes que a própria vida.",
+   "words": [
+    {
+     "start": 180.2,
+     "end": 180.58,
+     "word": " A",
+     "probability": 0.38
+    },
+    {
+     "start": 180.58,
+     "end": 181.04,
+     "word": " religião,",
+     "probability": 0.99
+    },
+    {
+     "start": 181.14,
+     "end": 181.44,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 181.44,
+     "end": 181.8,
+     "word": " exemplo,",
+     "probability": 1.0
+    },
+    {
+     "start": 182.12,
+     "end": 182.36,
+     "word": " também",
+     "probability": 1.0
+    },
+    {
+     "start": 182.36,
+     "end": 182.82,
+     "word": " reforça",
+     "probability": 1.0
+    },
+    {
+     "start": 182.82,
+     "end": 182.92,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 182.92,
+     "end": 183.22,
+     "word": " ideia",
+     "probability": 1.0
+    },
+    {
+     "start": 183.22,
+     "end": 183.78,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 183.78,
+     "end": 183.94,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 183.94,
+     "end": 184.1,
+     "word": " há",
+     "probability": 0.99
+    },
+    {
+     "start": 184.1,
+     "end": 184.48,
+     "word": " casos",
+     "probability": 0.98
+    },
+    {
+     "start": 184.48,
+     "end": 184.62,
+     "word": " em",
+     "probability": 0.99
+    },
+    {
+     "start": 184.62,
+     "end": 184.7,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 184.7,
+     "end": 184.86,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 184.86,
+     "end": 185.18,
+     "word": " laços",
+     "probability": 1.0
+    },
+    {
+     "start": 185.18,
+     "end": 185.7,
+     "word": " sociais",
+     "probability": 1.0
+    },
+    {
+     "start": 185.7,
+     "end": 186.56,
+     "word": " podem",
+     "probability": 1.0
+    },
+    {
+     "start": 186.56,
+     "end": 187.02,
+     "word": " ser",
+     "probability": 1.0
+    },
+    {
+     "start": 187.02,
+     "end": 187.28,
+     "word": " mais",
+     "probability": 1.0
+    },
+    {
+     "start": 187.28,
+     "end": 187.8,
+     "word": " importantes",
+     "probability": 1.0
+    },
+    {
+     "start": 187.8,
+     "end": 187.96,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 187.96,
+     "end": 188.04,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 188.04,
+     "end": 188.32,
+     "word": " própria",
+     "probability": 1.0
+    },
+    {
+     "start": 188.32,
+     "end": 188.64,
+     "word": " vida.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "start": 192.44,
+   "end": 198.38,
+   "text": "Diversão pode parecer uma escolha meio estranha, mas o que quero dizer com diversão é mais do que simplesmente jogar Nintendo.",
+   "words": [
+    {
+     "start": 192.44,
+     "end": 192.96,
+     "word": " Diversão",
+     "probability": 0.93
+    },
+    {
+     "start": 192.96,
+     "end": 193.48,
+     "word": " pode",
+     "probability": 0.2
+    },
+    {
+     "start": 193.48,
+     "end": 193.78,
+     "word": " parecer",
+     "probability": 0.96
+    },
+    {
+     "start": 193.78,
+     "end": 193.92,
+     "word": " uma",
+     "probability": 0.89
+    },
+    {
+     "start": 193.92,
+     "end": 194.18,
+     "word": " escolha",
+     "probability": 1.0
+    },
+    {
+     "start": 194.18,
+     "end": 194.28,
+     "word": " meio",
+     "probability": 0.74
+    },
+    {
+     "start": 194.28,
+     "end": 194.82,
+     "word": " estranha,",
+     "probability": 1.0
+    },
+    {
+     "start": 195.2,
+     "end": 195.36,
+     "word": " mas",
+     "probability": 0.97
+    },
+    {
+     "start": 195.36,
+     "end": 195.5,
+     "word": " o",
+     "probability": 0.97
+    },
+    {
+     "start": 195.5,
+     "end": 195.52,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 195.52,
+     "end": 195.7,
+     "word": " quero",
+     "probability": 0.93
+    },
+    {
+     "start": 195.7,
+     "end": 195.92,
+     "word": " dizer",
+     "probability": 1.0
+    },
+    {
+     "start": 195.92,
+     "end": 196.08,
+     "word": " com",
+     "probability": 0.97
+    },
+    {
+     "start": 196.08,
+     "end": 196.6,
+     "word": " diversão",
+     "probability": 0.97
+    },
+    {
+     "start": 196.6,
+     "end": 196.88,
+     "word": " é",
+     "probability": 0.91
+    },
+    {
+     "start": 196.88,
+     "end": 197.14,
+     "word": " mais",
+     "probability": 0.97
+    },
+    {
+     "start": 197.14,
+     "end": 197.28,
+     "word": " do",
+     "probability": 0.95
+    },
+    {
+     "start": 197.28,
+     "end": 197.36,
+     "word": " que",
+     "probability": 0.99
+    },
+    {
+     "start": 197.36,
+     "end": 197.68,
+     "word": " simplesmente",
+     "probability": 0.99
+    },
+    {
+     "start": 197.68,
+     "end": 198.1,
+     "word": " jogar",
+     "probability": 0.99
+    },
+    {
+     "start": 198.1,
+     "end": 198.38,
+     "word": " Nintendo.",
+     "probability": 0.36
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "start": 198.9,
+   "end": 203.18,
+   "text": "É xadrez, é pintura, é o exercício mental de tentar explicar o universo.",
+   "words": [
+    {
+     "start": 198.9,
+     "end": 199.24,
+     "word": " É",
+     "probability": 0.79
+    },
+    {
+     "start": 199.24,
+     "end": 199.78,
+     "word": " xadrez,",
+     "probability": 1.0
+    },
+    {
+     "start": 199.92,
+     "end": 200.0,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 200.0,
+     "end": 200.5,
+     "word": " pintura,",
+     "probability": 1.0
+    },
+    {
+     "start": 200.66,
+     "end": 200.94,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 200.94,
+     "end": 201.02,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 201.02,
+     "end": 201.48,
+     "word": " exercício",
+     "probability": 1.0
+    },
+    {
+     "start": 201.48,
+     "end": 201.78,
+     "word": " mental",
+     "probability": 1.0
+    },
+    {
+     "start": 201.78,
+     "end": 201.96,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 201.96,
+     "end": 202.18,
+     "word": " tentar",
+     "probability": 1.0
+    },
+    {
+     "start": 202.18,
+     "end": 202.6,
+     "word": " explicar",
+     "probability": 1.0
+    },
+    {
+     "start": 202.6,
+     "end": 202.74,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 202.74,
+     "end": 203.18,
+     "word": " universo.",
+     "probability": 0.98
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "start": 203.46,
+   "end": 207.3,
+   "text": "Einstein não foi obrigado a fazer seus estudos de física porque precisava sobreviver.",
+   "words": [
+    {
+     "start": 203.46,
+     "end": 203.94,
+     "word": " Einstein",
+     "probability": 1.0
+    },
+    {
+     "start": 203.94,
+     "end": 204.2,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 204.2,
+     "end": 204.38,
+     "word": " foi",
+     "probability": 1.0
+    },
+    {
+     "start": 204.38,
+     "end": 204.62,
+     "word": " obrigado",
+     "probability": 0.98
+    },
+    {
+     "start": 204.62,
+     "end": 204.76,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 204.76,
+     "end": 204.98,
+     "word": " fazer",
+     "probability": 1.0
+    },
+    {
+     "start": 204.98,
+     "end": 205.2,
+     "word": " seus",
+     "probability": 1.0
+    },
+    {
+     "start": 205.2,
+     "end": 205.6,
+     "word": " estudos",
+     "probability": 1.0
+    },
+    {
+     "start": 205.6,
+     "end": 205.76,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 205.76,
+     "end": 206.04,
+     "word": " física",
+     "probability": 0.97
+    },
+    {
+     "start": 206.04,
+     "end": 206.34,
+     "word": " porque",
+     "probability": 0.99
+    },
+    {
+     "start": 206.34,
+     "end": 206.82,
+     "word": " precisava",
+     "probability": 1.0
+    },
+    {
+     "start": 206.82,
+     "end": 207.3,
+     "word": " sobreviver.",
+     "probability": 0.99
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "start": 207.6,
+   "end": 211.0,
+   "text": "E, provavelmente, seus motivos nem mesmo eram de ordem social.",
+   "words": [
+    {
+     "start": 207.6,
+     "end": 207.96,
+     "word": " E,",
+     "probability": 0.73
+    },
+    {
+     "start": 208.04,
+     "end": 208.6,
+     "word": " provavelmente,",
+     "probability": 1.0
+    },
+    {
+     "start": 208.96,
+     "end": 209.14,
+     "word": " seus",
+     "probability": 0.98
+    },
+    {
+     "start": 209.14,
+     "end": 209.56,
+     "word": " motivos",
+     "probability": 1.0
+    },
+    {
+     "start": 209.56,
+     "end": 209.7,
+     "word": " nem",
+     "probability": 1.0
+    },
+    {
+     "start": 209.7,
+     "end": 210.0,
+     "word": " mesmo",
+     "probability": 1.0
+    },
+    {
+     "start": 210.0,
+     "end": 210.2,
+     "word": " eram",
+     "probability": 1.0
+    },
+    {
+     "start": 210.2,
+     "end": 210.36,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 210.36,
+     "end": 210.6,
+     "word": " ordem",
+     "probability": 1.0
+    },
+    {
+     "start": 210.6,
+     "end": 211.0,
+     "word": " social.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "start": 211.32,
+   "end": 213.08,
+   "text": "Para ele, era tudo diversão.",
+   "words": [
+    {
+     "start": 211.32,
+     "end": 211.74,
+     "word": " Para",
+     "probability": 1.0
+    },
+    {
+     "start": 211.74,
+     "end": 212.06,
+     "word": " ele,",
+     "probability": 1.0
+    },
+    {
+     "start": 212.26,
+     "end": 212.34,
+     "word": " era",
+     "probability": 1.0
+    },
+    {
+     "start": 212.34,
+     "end": 212.54,
+     "word": " tudo",
+     "probability": 1.0
+    },
+    {
+     "start": 212.54,
+     "end": 213.08,
+     "word": " diversão.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "start": 213.38,
+   "end": 216.58,
+   "text": "Diversão é algo intrinsecamente interessante e desafiador.",
+   "words": [
+    {
+     "start": 213.38,
+     "end": 213.98,
+     "word": " Diversão",
+     "probability": 1.0
+    },
+    {
+     "start": 213.98,
+     "end": 214.16,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 214.16,
+     "end": 214.4,
+     "word": " algo",
+     "probability": 1.0
+    },
+    {
+     "start": 214.4,
+     "end": 215.26,
+     "word": " intrinsecamente",
+     "probability": 0.73
+    },
+    {
+     "start": 215.26,
+     "end": 215.8,
+     "word": " interessante",
+     "probability": 1.0
+    },
+    {
+     "start": 215.8,
+     "end": 216.06,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 216.06,
+     "end": 216.58,
+     "word": " desafiador.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "start": 217.1,
+   "end": 220.84,
+   "text": "E com certeza, a busca por diversão é um desejo forte.",
+   "words": [
+    {
+     "start": 217.1,
+     "end": 217.64,
+     "word": " E",
+     "probability": 0.97
+    },
+    {
+     "start": 217.64,
+     "end": 217.8,
+     "word": " com",
+     "probability": 0.98
+    },
+    {
+     "start": 217.8,
+     "end": 218.26,
+     "word": " certeza,",
+     "probability": 1.0
+    },
+    {
+     "start": 218.52,
+     "end": 218.6,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 218.6,
+     "end": 218.9,
+     "word": " busca",
+     "probability": 1.0
+    },
+    {
+     "start": 218.9,
+     "end": 219.1,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 219.1,
+     "end": 219.58,
+     "word": " diversão",
+     "probability": 1.0
+    },
+    {
+     "start": 219.58,
+     "end": 220.06,
+     "word": " é",
+     "probability": 0.99
+    },
+    {
+     "start": 220.06,
+     "end": 220.12,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 220.12,
+     "end": 220.42,
+     "word": " desejo",
+     "probability": 1.0
+    },
+    {
+     "start": 220.42,
+     "end": 220.84,
+     "word": " forte.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "start": 221.12,
+   "end": 224.68,
+   "text": "Você provavelmente não quer morrer de vontade de brincar com seu Nintendo.",
+   "words": [
+    {
+     "start": 221.12,
+     "end": 221.58,
+     "word": " Você",
+     "probability": 1.0
+    },
+    {
+     "start": 221.58,
+     "end": 222.14,
+     "word": " provavelmente",
+     "probability": 1.0
+    },
+    {
+     "start": 222.14,
+     "end": 222.28,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 222.28,
+     "end": 222.48,
+     "word": " quer",
+     "probability": 1.0
+    },
+    {
+     "start": 222.48,
+     "end": 222.88,
+     "word": " morrer",
+     "probability": 1.0
+    },
+    {
+     "start": 222.88,
+     "end": 223.02,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 223.02,
+     "end": 223.4,
+     "word": " vontade",
+     "probability": 1.0
+    },
+    {
+     "start": 223.4,
+     "end": 223.66,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 223.66,
+     "end": 224.06,
+     "word": " brincar",
+     "probability": 1.0
+    },
+    {
+     "start": 224.06,
+     "end": 224.2,
+     "word": " com",
+     "probability": 1.0
+    },
+    {
+     "start": 224.2,
+     "end": 224.42,
+     "word": " seu",
+     "probability": 0.9
+    },
+    {
+     "start": 224.42,
+     "end": 224.68,
+     "word": " Nintendo.",
+     "probability": 0.89
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "start": 225.14,
+   "end": 227.72,
+   "text": "Mas pense só na expressão, morrer de tédio.",
+   "words": [
+    {
+     "start": 225.14,
+     "end": 225.56,
+     "word": " Mas",
+     "probability": 0.88
+    },
+    {
+     "start": 225.56,
+     "end": 225.82,
+     "word": " pense",
+     "probability": 1.0
+    },
+    {
+     "start": 225.82,
+     "end": 226.0,
+     "word": " só",
+     "probability": 1.0
+    },
+    {
+     "start": 226.0,
+     "end": 226.08,
+     "word": " na",
+     "probability": 1.0
+    },
+    {
+     "start": 226.08,
+     "end": 226.6,
+     "word": " expressão,",
+     "probability": 1.0
+    },
+    {
+     "start": 226.74,
+     "end": 227.2,
+     "word": " morrer",
+     "probability": 0.99
+    },
+    {
+     "start": 227.2,
+     "end": 227.34,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 227.34,
+     "end": 227.72,
+     "word": " tédio.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "start": 227.88,
+   "end": 232.86,
+   "text": "Algumas pessoas certamente prefeririam morrer a ficar eternamente entediadas.",
+   "words": [
+    {
+     "start": 227.88,
+     "end": 228.42,
+     "word": " Algumas",
+     "probability": 1.0
+    },
+    {
+     "start": 228.42,
+     "end": 228.7,
+     "word": " pessoas",
+     "probability": 1.0
+    },
+    {
+     "start": 228.7,
+     "end": 229.52,
+     "word": " certamente",
+     "probability": 1.0
+    },
+    {
+     "start": 229.52,
+     "end": 230.28,
+     "word": " prefeririam",
+     "probability": 1.0
+    },
+    {
+     "start": 230.28,
+     "end": 231.08,
+     "word": " morrer",
+     "probability": 1.0
+    },
+    {
+     "start": 231.08,
+     "end": 231.22,
+     "word": " a",
+     "probability": 0.91
+    },
+    {
+     "start": 231.22,
+     "end": 231.48,
+     "word": " ficar",
+     "probability": 1.0
+    },
+    {
+     "start": 231.48,
+     "end": 232.24,
+     "word": " eternamente",
+     "probability": 1.0
+    },
+    {
+     "start": 232.24,
+     "end": 232.86,
+     "word": " entediadas.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "start": 233.14,
+   "end": 238.48,
+   "text": "É por isso que há pessoas que pulam de aviões em perfeito estado, só pela emoção, para afastar o tédio.",
+   "words": [
+    {
+     "start": 233.14,
+     "end": 233.5,
+     "word": " É",
+     "probability": 0.92
+    },
+    {
+     "start": 233.5,
+     "end": 233.68,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 233.68,
+     "end": 233.82,
+     "word": " isso",
+     "probability": 1.0
+    },
+    {
+     "start": 233.82,
+     "end": 234.0,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 234.0,
+     "end": 234.12,
+     "word": " há",
+     "probability": 0.99
+    },
+    {
+     "start": 234.12,
+     "end": 234.5,
+     "word": " pessoas",
+     "probability": 1.0
+    },
+    {
+     "start": 234.5,
+     "end": 234.67,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 234.67,
+     "end": 234.98,
+     "word": " pulam",
+     "probability": 1.0
+    },
+    {
+     "start": 234.98,
+     "end": 235.06,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 235.06,
+     "end": 235.4,
+     "word": " aviões",
+     "probability": 1.0
+    },
+    {
+     "start": 235.4,
+     "end": 235.54,
+     "word": " em",
+     "probability": 1.0
+    },
+    {
+     "start": 235.54,
+     "end": 235.89,
+     "word": " perfeito",
+     "probability": 0.99
+    },
+    {
+     "start": 235.89,
+     "end": 236.23,
+     "word": " estado,",
+     "probability": 1.0
+    },
+    {
+     "start": 236.23,
+     "end": 236.44,
+     "word": " só",
+     "probability": 1.0
+    },
+    {
+     "start": 236.44,
+     "end": 236.58,
+     "word": " pela",
+     "probability": 0.98
+    },
+    {
+     "start": 236.58,
+     "end": 237.0,
+     "word": " emoção,",
+     "probability": 1.0
+    },
+    {
+     "start": 237.36,
+     "end": 237.6,
+     "word": " para",
+     "probability": 0.99
+    },
+    {
+     "start": 237.6,
+     "end": 238.0,
+     "word": " afastar",
+     "probability": 1.0
+    },
+    {
+     "start": 238.0,
+     "end": 238.1,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 238.1,
+     "end": 238.48,
+     "word": " tédio.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "start": 239.28,
+   "end": 242.38,
+   "text": "E o dinheiro, seria ele também uma força de modificação?",
+   "words": [
+    {
+     "start": 239.28,
+     "end": 239.7,
+     "word": " E",
+     "probability": 0.93
+    },
+    {
+     "start": 239.7,
+     "end": 239.76,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 239.76,
+     "end": 240.08,
+     "word": " dinheiro,",
+     "probability": 0.99
+    },
+    {
+     "start": 240.42,
+     "end": 240.92,
+     "word": " seria",
+     "probability": 0.88
+    },
+    {
+     "start": 240.92,
+     "end": 241.08,
+     "word": " ele",
+     "probability": 1.0
+    },
+    {
+     "start": 241.08,
+     "end": 241.24,
+     "word": " também",
+     "probability": 1.0
+    },
+    {
+     "start": 241.24,
+     "end": 241.42,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 241.42,
+     "end": 241.67,
+     "word": " força",
+     "probability": 1.0
+    },
+    {
+     "start": 241.67,
+     "end": 241.78,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 241.78,
+     "end": 242.38,
+     "word": " modificação?",
+     "probability": 0.84
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "start": 242.74,
+   "end": 250.23,
+   "text": "Dinheiro, sem dúvida alguma, é útil, mas muitas pessoas concordam que o dinheiro por si só não é essencialmente o que move as pessoas.",
+   "words": [
+    {
+     "start": 242.74,
+     "end": 243.48,
+     "word": " Dinheiro,",
+     "probability": 0.96
+    },
+    {
+     "start": 243.62,
+     "end": 243.82,
+     "word": " sem",
+     "probability": 1.0
+    },
+    {
+     "start": 243.82,
+     "end": 244.04,
+     "word": " dúvida",
+     "probability": 1.0
+    },
+    {
+     "start": 244.04,
+     "end": 244.32,
+     "word": " alguma,",
+     "probability": 1.0
+    },
+    {
+     "start": 244.6,
+     "end": 244.68,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 244.68,
+     "end": 245.02,
+     "word": " útil,",
+     "probability": 1.0
+    },
+    {
+     "start": 245.26,
+     "end": 245.64,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 245.64,
+     "end": 245.86,
+     "word": " muitas",
+     "probability": 1.0
+    },
+    {
+     "start": 245.86,
+     "end": 246.22,
+     "word": " pessoas",
+     "probability": 1.0
+    },
+    {
+     "start": 246.22,
+     "end": 246.74,
+     "word": " concordam",
+     "probability": 1.0
+    },
+    {
+     "start": 246.74,
+     "end": 246.84,
+     "word": " que",
+     "probability": 0.95
+    },
+    {
+     "start": 246.84,
+     "end": 246.92,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 246.92,
+     "end": 247.18,
+     "word": " dinheiro",
+     "probability": 1.0
+    },
+    {
+     "start": 247.18,
+     "end": 247.38,
+     "word": " por",
+     "probability": 0.99
+    },
+    {
+     "start": 247.38,
+     "end": 247.52,
+     "word": " si",
+     "probability": 1.0
+    },
+    {
+     "start": 247.52,
+     "end": 247.82,
+     "word": " só",
+     "probability": 1.0
+    },
+    {
+     "start": 247.82,
+     "end": 248.38,
+     "word": " não",
+     "probability": 0.95
+    },
+    {
+     "start": 248.38,
+     "end": 248.54,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 248.54,
+     "end": 249.32,
+     "word": " essencialmente",
+     "probability": 1.0
+    },
+    {
+     "start": 249.32,
+     "end": 249.42,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 249.42,
+     "end": 249.5,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 249.5,
+     "end": 249.68,
+     "word": " move",
+     "probability": 0.99
+    },
+    {
+     "start": 249.68,
+     "end": 249.82,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 249.82,
+     "end": 250.23,
+     "word": " pessoas.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "start": 250.64,
+   "end": 254.76,
+   "text": "dinheiro da motivação por aquilo que ele proporciona, em última instância,",
+   "words": [
+    {
+     "start": 250.64,
+     "end": 251.2,
+     "word": " dinheiro",
+     "probability": 0.64
+    },
+    {
+     "start": 251.2,
+     "end": 251.32,
+     "word": " da",
+     "probability": 0.71
+    },
+    {
+     "start": 251.32,
+     "end": 251.9,
+     "word": " motivação",
+     "probability": 1.0
+    },
+    {
+     "start": 251.9,
+     "end": 252.4,
+     "word": " por",
+     "probability": 0.66
+    },
+    {
+     "start": 252.4,
+     "end": 252.67,
+     "word": " aquilo",
+     "probability": 1.0
+    },
+    {
+     "start": 252.67,
+     "end": 252.79,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 252.79,
+     "end": 252.86,
+     "word": " ele",
+     "probability": 0.71
+    },
+    {
+     "start": 252.86,
+     "end": 253.58,
+     "word": " proporciona,",
+     "probability": 1.0
+    },
+    {
+     "start": 253.91,
+     "end": 254.04,
+     "word": " em",
+     "probability": 0.99
+    },
+    {
+     "start": 254.04,
+     "end": 254.26,
+     "word": " última",
+     "probability": 1.0
+    },
+    {
+     "start": 254.26,
+     "end": 254.76,
+     "word": " instância,",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "start": 255.12,
+   "end": 258.23,
+   "text": "dinheiro é a ferramenta definitiva para obter o que realmente desejamos.",
+   "words": [
+    {
+     "start": 255.12,
+     "end": 255.46,
+     "word": " dinheiro",
+     "probability": 1.0
+    },
+    {
+     "start": 255.46,
+     "end": 255.58,
+     "word": " é",
+     "probability": 0.9
+    },
+    {
+     "start": 255.58,
+     "end": 255.67,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 255.67,
+     "end": 256.02,
+     "word": " ferramenta",
+     "probability": 1.0
+    },
+    {
+     "start": 256.02,
+     "end": 256.54,
+     "word": " definitiva",
+     "probability": 1.0
+    },
+    {
+     "start": 256.54,
+     "end": 256.71,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 256.71,
+     "end": 256.98,
+     "word": " obter",
+     "probability": 1.0
+    },
+    {
+     "start": 256.98,
+     "end": 257.12,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 257.12,
+     "end": 257.21,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 257.21,
+     "end": 257.52,
+     "word": " realmente",
+     "probability": 1.0
+    },
+    {
+     "start": 257.52,
+     "end": 258.23,
+     "word": " desejamos.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "start": 258.94,
+   "end": 269.85,
+   "text": "Com relação ao dinheiro, é importante frisar que ele compra a sobrevivência, mas dificilmente compra laços sociais e diversão, sobretudo diversão com D maiúsculo, do tipo que dá sentido na vida.",
+   "words": [
+    {
+     "start": 258.94,
+     "end": 259.68,
+     "word": " Com",
+     "probability": 0.98
+    },
+    {
+     "start": 259.68,
+     "end": 260.02,
+     "word": " relação",
+     "probability": 1.0
+    },
+    {
+     "start": 260.02,
+     "end": 260.21,
+     "word": " ao",
+     "probability": 0.99
+    },
+    {
+     "start": 260.21,
+     "end": 260.48,
+     "word": " dinheiro,",
+     "probability": 1.0
+    },
+    {
+     "start": 260.74,
+     "end": 261.04,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 261.04,
+     "end": 261.38,
+     "word": " importante",
+     "probability": 1.0
+    },
+    {
+     "start": 261.38,
+     "end": 261.79,
+     "word": " frisar",
+     "probability": 1.0
+    },
+    {
+     "start": 261.79,
+     "end": 261.94,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 261.94,
+     "end": 262.04,
+     "word": " ele",
+     "probability": 1.0
+    },
+    {
+     "start": 262.04,
+     "end": 262.3,
+     "word": " compra",
+     "probability": 0.53
+    },
+    {
+     "start": 262.3,
+     "end": 262.47,
+     "word": " a",
+     "probability": 0.56
+    },
+    {
+     "start": 262.47,
+     "end": 263.17,
+     "word": " sobrevivência,",
+     "probability": 1.0
+    },
+    {
+     "start": 263.36,
+     "end": 263.79,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 263.79,
+     "end": 264.3,
+     "word": " dificilmente",
+     "probability": 1.0
+    },
+    {
+     "start": 264.3,
+     "end": 264.56,
+     "word": " compra",
+     "probability": 0.98
+    },
+    {
+     "start": 264.56,
+     "end": 264.82,
+     "word": " laços",
+     "probability": 0.66
+    },
+    {
+     "start": 264.82,
+     "end": 265.12,
+     "word": " sociais",
+     "probability": 1.0
+    },
+    {
+     "start": 265.12,
+     "end": 265.32,
+     "word": " e",
+     "probability": 0.79
+    },
+    {
+     "start": 265.32,
+     "end": 265.76,
+     "word": " diversão,",
+     "probability": 1.0
+    },
+    {
+     "start": 266.06,
+     "end": 266.8,
+     "word": " sobretudo",
+     "probability": 1.0
+    },
+    {
+     "start": 266.8,
+     "end": 267.26,
+     "word": " diversão",
+     "probability": 0.99
+    },
+    {
+     "start": 267.26,
+     "end": 267.4,
+     "word": " com",
+     "probability": 1.0
+    },
+    {
+     "start": 267.4,
+     "end": 267.56,
+     "word": " D",
+     "probability": 0.99
+    },
+    {
+     "start": 267.56,
+     "end": 268.18,
+     "word": " maiúsculo,",
+     "probability": 0.98
+    },
+    {
+     "start": 268.44,
+     "end": 268.64,
+     "word": " do",
+     "probability": 0.99
+    },
+    {
+     "start": 268.64,
+     "end": 268.8,
+     "word": " tipo",
+     "probability": 1.0
+    },
+    {
+     "start": 268.8,
+     "end": 268.92,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 268.92,
+     "end": 269.06,
+     "word": " dá",
+     "probability": 1.0
+    },
+    {
+     "start": 269.06,
+     "end": 269.44,
+     "word": " sentido",
+     "probability": 1.0
+    },
+    {
+     "start": 269.44,
+     "end": 269.6,
+     "word": " na",
+     "probability": 0.87
+    },
+    {
+     "start": 269.6,
+     "end": 269.85,
+     "word": " vida.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "start": 270.44,
+   "end": 275.47,
+   "text": "Não se pode descartar o impacto social do dinheiro, nem o que ele pode proporcionar.",
+   "words": [
+    {
+     "start": 270.44,
+     "end": 271.1,
+     "word": " Não",
+     "probability": 0.96
+    },
+    {
+     "start": 271.1,
+     "end": 271.23,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 271.23,
+     "end": 271.52,
+     "word": " pode",
+     "probability": 1.0
+    },
+    {
+     "start": 271.52,
+     "end": 272.06,
+     "word": " descartar",
+     "probability": 1.0
+    },
+    {
+     "start": 272.06,
+     "end": 272.14,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 272.14,
+     "end": 272.5,
+     "word": " impacto",
+     "probability": 1.0
+    },
+    {
+     "start": 272.5,
+     "end": 272.92,
+     "word": " social",
+     "probability": 1.0
+    },
+    {
+     "start": 272.92,
+     "end": 273.1,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 273.1,
+     "end": 273.48,
+     "word": " dinheiro,",
+     "probability": 1.0
+    },
+    {
+     "start": 273.73,
+     "end": 274.17,
+     "word": " nem",
+     "probability": 1.0
+    },
+    {
+     "start": 274.17,
+     "end": 274.26,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 274.26,
+     "end": 274.36,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 274.36,
+     "end": 274.5,
+     "word": " ele",
+     "probability": 1.0
+    },
+    {
+     "start": 274.5,
+     "end": 274.76,
+     "word": " pode",
+     "probability": 1.0
+    },
+    {
+     "start": 274.76,
+     "end": 275.47,
+     "word": " proporcionar.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "start": 275.74,
+   "end": 281.9,
+   "text": "O dinheiro é um bem poderoso, mas unicamente por ser a ponte que conduz a motivações ainda mais essenciais.",
+   "words": [
+    {
+     "start": 275.74,
+     "end": 276.12,
+     "word": " O",
+     "probability": 0.77
+    },
+    {
+     "start": 276.12,
+     "end": 276.36,
+     "word": " dinheiro",
+     "probability": 0.99
+    },
+    {
+     "start": 276.36,
+     "end": 276.48,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 276.48,
+     "end": 276.5,
+     "word": " um",
+     "probability": 0.99
+    },
+    {
+     "start": 276.5,
+     "end": 276.59,
+     "word": " bem",
+     "probability": 1.0
+    },
+    {
+     "start": 276.59,
+     "end": 277.24,
+     "word": " poderoso,",
+     "probability": 1.0
+    },
+    {
+     "start": 277.42,
+     "end": 277.8,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 277.8,
+     "end": 278.32,
+     "word": " unicamente",
+     "probability": 1.0
+    },
+    {
+     "start": 278.32,
+     "end": 278.6,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 278.6,
+     "end": 278.85,
+     "word": " ser",
+     "probability": 1.0
+    },
+    {
+     "start": 278.85,
+     "end": 279.0,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 279.0,
+     "end": 279.29,
+     "word": " ponte",
+     "probability": 1.0
+    },
+    {
+     "start": 279.29,
+     "end": 279.42,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 279.42,
+     "end": 279.86,
+     "word": " conduz",
+     "probability": 1.0
+    },
+    {
+     "start": 279.86,
+     "end": 280.04,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 280.04,
+     "end": 280.56,
+     "word": " motivações",
+     "probability": 1.0
+    },
+    {
+     "start": 280.56,
+     "end": 280.9,
+     "word": " ainda",
+     "probability": 1.0
+    },
+    {
+     "start": 280.9,
+     "end": 281.2,
+     "word": " mais",
+     "probability": 1.0
+    },
+    {
+     "start": 281.2,
+     "end": 281.9,
+     "word": " essenciais.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "start": 282.7,
+   "end": 288.24,
+   "text": "A lei de Linus, por si só, não se preocupa com o fato de que essas são as três coisas que motivam as pessoas,",
+   "words": [
+    {
+     "start": 282.7,
+     "end": 283.3,
+     "word": " A",
+     "probability": 0.94
+    },
+    {
+     "start": 283.3,
+     "end": 283.44,
+     "word": " lei",
+     "probability": 0.71
+    },
+    {
+     "start": 283.44,
+     "end": 283.58,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 283.58,
+     "end": 283.92,
+     "word": " Linus,",
+     "probability": 0.98
+    },
+    {
+     "start": 284.04,
+     "end": 284.14,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 284.14,
+     "end": 284.27,
+     "word": " si",
+     "probability": 1.0
+    },
+    {
+     "start": 284.27,
+     "end": 284.52,
+     "word": " só,",
+     "probability": 1.0
+    },
+    {
+     "start": 284.64,
+     "end": 284.74,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 284.74,
+     "end": 284.88,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 284.88,
+     "end": 285.27,
+     "word": " preocupa",
+     "probability": 1.0
+    },
+    {
+     "start": 285.27,
+     "end": 285.42,
+     "word": " com",
+     "probability": 1.0
+    },
+    {
+     "start": 285.42,
+     "end": 285.58,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 285.58,
+     "end": 285.82,
+     "word": " fato",
+     "probability": 1.0
+    },
+    {
+     "start": 285.82,
+     "end": 285.96,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 285.96,
+     "end": 286.14,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 286.14,
+     "end": 286.38,
+     "word": " essas",
+     "probability": 0.99
+    },
+    {
+     "start": 286.38,
+     "end": 286.56,
+     "word": " são",
+     "probability": 1.0
+    },
+    {
+     "start": 286.56,
+     "end": 286.7,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 286.7,
+     "end": 286.88,
+     "word": " três",
+     "probability": 0.93
+    },
+    {
+     "start": 286.88,
+     "end": 287.26,
+     "word": " coisas",
+     "probability": 1.0
+    },
+    {
+     "start": 287.26,
+     "end": 287.42,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 287.42,
+     "end": 287.76,
+     "word": " motivam",
+     "probability": 1.0
+    },
+    {
+     "start": 287.76,
+     "end": 287.86,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 287.86,
+     "end": 288.24,
+     "word": " pessoas,",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "start": 288.65,
+   "end": 293.12,
+   "text": "mas que a evolução depende da passagem da fase da sobrevivência para a vida social",
+   "words": [
+    {
+     "start": 288.65,
+     "end": 289.02,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 289.02,
+     "end": 289.15,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 289.15,
+     "end": 289.24,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 289.24,
+     "end": 289.74,
+     "word": " evolução",
+     "probability": 1.0
+    },
+    {
+     "start": 289.74,
+     "end": 290.32,
+     "word": " depende",
+     "probability": 1.0
+    },
+    {
+     "start": 290.32,
+     "end": 290.52,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 290.52,
+     "end": 291.02,
+     "word": " passagem",
+     "probability": 1.0
+    },
+    {
+     "start": 291.02,
+     "end": 291.12,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 291.12,
+     "end": 291.4,
+     "word": " fase",
+     "probability": 1.0
+    },
+    {
+     "start": 291.4,
+     "end": 291.58,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 291.58,
+     "end": 292.18,
+     "word": " sobrevivência",
+     "probability": 1.0
+    },
+    {
+     "start": 292.18,
+     "end": 292.38,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 292.38,
+     "end": 292.5,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 292.5,
+     "end": 292.64,
+     "word": " vida",
+     "probability": 1.0
+    },
+    {
+     "start": 292.64,
+     "end": 293.12,
+     "word": " social",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "start": 293.6,
+   "end": 295.42,
+   "text": "E desta, para a diversão.",
+   "words": [
+    {
+     "start": 293.6,
+     "end": 294.1,
+     "word": " E",
+     "probability": 0.49
+    },
+    {
+     "start": 294.1,
+     "end": 294.48,
+     "word": " desta,",
+     "probability": 1.0
+    },
+    {
+     "start": 294.84,
+     "end": 294.92,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 294.92,
+     "end": 295.02,
+     "word": " a",
+     "probability": 0.82
+    },
+    {
+     "start": 295.02,
+     "end": 295.42,
+     "word": " diversão.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "start": 296.2,
+   "end": 297.66,
+   "text": "Sexo? Com certeza.",
+   "words": [
+    {
+     "start": 296.2,
+     "end": 296.72,
+     "word": " Sexo?",
+     "probability": 1.0
+    },
+    {
+     "start": 296.86,
+     "end": 297.22,
+     "word": " Com",
+     "probability": 1.0
+    },
+    {
+     "start": 297.22,
+     "end": 297.66,
+     "word": " certeza.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "start": 297.82,
+   "end": 301.48,
+   "text": "É óbvio que o sexo faz parte da sobrevivência, sem sombra de dúvida.",
+   "words": [
+    {
+     "start": 297.82,
+     "end": 297.92,
+     "word": " É",
+     "probability": 1.0
+    },
+    {
+     "start": 297.92,
+     "end": 298.18,
+     "word": " óbvio",
+     "probability": 1.0
+    },
+    {
+     "start": 298.18,
+     "end": 298.3,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 298.3,
+     "end": 298.44,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 298.44,
+     "end": 298.8,
+     "word": " sexo",
+     "probability": 1.0
+    },
+    {
+     "start": 298.8,
+     "end": 299.02,
+     "word": " faz",
+     "probability": 1.0
+    },
+    {
+     "start": 299.02,
+     "end": 299.36,
+     "word": " parte",
+     "probability": 1.0
+    },
+    {
+     "start": 299.36,
+     "end": 299.52,
+     "word": " da",
+     "probability": 1.0
+    },
+    {
+     "start": 299.52,
+     "end": 300.24,
+     "word": " sobrevivência,",
+     "probability": 1.0
+    },
+    {
+     "start": 300.46,
+     "end": 300.86,
+     "word": " sem",
+     "probability": 1.0
+    },
+    {
+     "start": 300.86,
+     "end": 301.1,
+     "word": " sombra",
+     "probability": 0.88
+    },
+    {
+     "start": 301.1,
+     "end": 301.18,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 301.18,
+     "end": 301.48,
+     "word": " dúvida.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "start": 301.74,
+   "end": 308.54,
+   "text": "Mas nos animais mais desenvolvidos, já saiu do estágio da sobrevivência pura e simples, inseriu-se na estrutura social.",
+   "words": [
+    {
+     "start": 301.74,
+     "end": 302.23,
+     "word": " Mas",
+     "probability": 0.73
+    },
+    {
+     "start": 302.23,
+     "end": 302.35,
+     "word": " nos",
+     "probability": 0.59
+    },
+    {
+     "start": 302.35,
+     "end": 302.8,
+     "word": " animais",
+     "probability": 1.0
+    },
+    {
+     "start": 302.8,
+     "end": 303.0,
+     "word": " mais",
+     "probability": 0.65
+    },
+    {
+     "start": 303.0,
+     "end": 303.68,
+     "word": " desenvolvidos,",
+     "probability": 0.96
+    },
+    {
+     "start": 303.82,
+     "end": 304.1,
+     "word": " já",
+     "probability": 0.99
+    },
+    {
+     "start": 304.1,
+     "end": 304.35,
+     "word": " saiu",
+     "probability": 1.0
+    },
+    {
+     "start": 304.35,
+     "end": 304.47,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 304.47,
+     "end": 304.88,
+     "word": " estágio",
+     "probability": 1.0
+    },
+    {
+     "start": 304.88,
+     "end": 305.04,
+     "word": " da",
+     "probability": 0.72
+    },
+    {
+     "start": 305.04,
+     "end": 305.6,
+     "word": " sobrevivência",
+     "probability": 1.0
+    },
+    {
+     "start": 305.6,
+     "end": 306.02,
+     "word": " pura",
+     "probability": 1.0
+    },
+    {
+     "start": 306.02,
+     "end": 306.44,
+     "word": " e",
+     "probability": 0.92
+    },
+    {
+     "start": 306.44,
+     "end": 306.86,
+     "word": " simples,",
+     "probability": 0.99
+    },
+    {
+     "start": 307.04,
+     "end": 307.44,
+     "word": " inseriu",
+     "probability": 0.93
+    },
+    {
+     "start": 307.44,
+     "end": 307.6,
+     "word": "-se",
+     "probability": 1.0
+    },
+    {
+     "start": 307.6,
+     "end": 307.73,
+     "word": " na",
+     "probability": 1.0
+    },
+    {
+     "start": 307.73,
+     "end": 308.12,
+     "word": " estrutura",
+     "probability": 1.0
+    },
+    {
+     "start": 308.12,
+     "end": 308.54,
+     "word": " social.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "start": 308.82,
+   "end": 311.94,
+   "text": "E para os seres humanos, o bináculo do sexo é a diversão.",
+   "words": [
+    {
+     "start": 308.82,
+     "end": 309.12,
+     "word": " E",
+     "probability": 1.0
+    },
+    {
+     "start": 309.12,
+     "end": 309.35,
+     "word": " para",
+     "probability": 0.98
+    },
+    {
+     "start": 309.35,
+     "end": 309.47,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 309.47,
+     "end": 309.6,
+     "word": " seres",
+     "probability": 1.0
+    },
+    {
+     "start": 309.6,
+     "end": 310.0,
+     "word": " humanos,",
+     "probability": 1.0
+    },
+    {
+     "start": 310.23,
+     "end": 310.28,
+     "word": " o",
+     "probability": 0.99
+    },
+    {
+     "start": 310.28,
+     "end": 310.74,
+     "word": " bináculo",
+     "probability": 0.84
+    },
+    {
+     "start": 310.74,
+     "end": 310.9,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 310.9,
+     "end": 311.32,
+     "word": " sexo",
+     "probability": 1.0
+    },
+    {
+     "start": 311.32,
+     "end": 311.47,
+     "word": " é",
+     "probability": 0.98
+    },
+    {
+     "start": 311.47,
+     "end": 311.52,
+     "word": " a",
+     "probability": 0.52
+    },
+    {
+     "start": 311.52,
+     "end": 311.94,
+     "word": " diversão.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "start": 312.24,
+   "end": 314.12,
+   "text": "Comer e beber? Verifique.",
+   "words": [
+    {
+     "start": 312.24,
+     "end": 312.74,
+     "word": " Comer",
+     "probability": 0.82
+    },
+    {
+     "start": 312.74,
+     "end": 312.79,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 312.79,
+     "end": 313.04,
+     "word": " beber?",
+     "probability": 0.99
+    },
+    {
+     "start": 313.52,
+     "end": 314.12,
+     "word": " Verifique.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "start": 314.4,
+   "end": 315.85,
+   "text": "Guerra? Verifique.",
+   "words": [
+    {
+     "start": 314.4,
+     "end": 314.94,
+     "word": " Guerra?",
+     "probability": 0.99
+    },
+    {
+     "start": 315.24,
+     "end": 315.85,
+     "word": " Verifique.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "start": 316.14,
+   "end": 321.52,
+   "text": "Talvez a guerra ainda não esteja lá, mas a CNN vem se empenhando nesse sentido.",
+   "words": [
+    {
+     "start": 316.14,
+     "end": 316.68,
+     "word": " Talvez",
+     "probability": 0.99
+    },
+    {
+     "start": 316.68,
+     "end": 316.83,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 316.83,
+     "end": 317.09,
+     "word": " guerra",
+     "probability": 1.0
+    },
+    {
+     "start": 317.09,
+     "end": 317.44,
+     "word": " ainda",
+     "probability": 1.0
+    },
+    {
+     "start": 317.44,
+     "end": 317.59,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 317.59,
+     "end": 317.92,
+     "word": " esteja",
+     "probability": 1.0
+    },
+    {
+     "start": 317.92,
+     "end": 318.1,
+     "word": " lá,",
+     "probability": 1.0
+    },
+    {
+     "start": 318.3,
+     "end": 318.67,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 318.67,
+     "end": 318.85,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 318.85,
+     "end": 319.4,
+     "word": " CNN",
+     "probability": 1.0
+    },
+    {
+     "start": 319.4,
+     "end": 320.21,
+     "word": " vem",
+     "probability": 1.0
+    },
+    {
+     "start": 320.21,
+     "end": 320.4,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 320.4,
+     "end": 320.92,
+     "word": " empenhando",
+     "probability": 1.0
+    },
+    {
+     "start": 320.92,
+     "end": 321.09,
+     "word": " nesse",
+     "probability": 1.0
+    },
+    {
+     "start": 321.09,
+     "end": 321.52,
+     "word": " sentido.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "start": 321.8,
+   "end": 330.82,
+   "text": "De certo, começou com sobrevivência, evoluiu como forma de manter a ordem social e está inexoravelmente a caminho de se tornar divertimento.",
+   "words": [
+    {
+     "start": 321.8,
+     "end": 322.1,
+     "word": " De",
+     "probability": 0.57
+    },
+    {
+     "start": 322.1,
+     "end": 322.44,
+     "word": " certo,",
+     "probability": 0.98
+    },
+    {
+     "start": 322.62,
+     "end": 322.76,
+     "word": " começou",
+     "probability": 1.0
+    },
+    {
+     "start": 322.76,
+     "end": 323.04,
+     "word": " com",
+     "probability": 1.0
+    },
+    {
+     "start": 323.04,
+     "end": 323.77,
+     "word": " sobrevivência,",
+     "probability": 1.0
+    },
+    {
+     "start": 323.96,
+     "end": 324.42,
+     "word": " evoluiu",
+     "probability": 1.0
+    },
+    {
+     "start": 324.42,
+     "end": 324.62,
+     "word": " como",
+     "probability": 1.0
+    },
+    {
+     "start": 324.62,
+     "end": 325.04,
+     "word": " forma",
+     "probability": 1.0
+    },
+    {
+     "start": 325.04,
+     "end": 325.24,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 325.24,
+     "end": 325.62,
+     "word": " manter",
+     "probability": 1.0
+    },
+    {
+     "start": 325.62,
+     "end": 325.77,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 325.77,
+     "end": 326.08,
+     "word": " ordem",
+     "probability": 1.0
+    },
+    {
+     "start": 326.08,
+     "end": 326.48,
+     "word": " social",
+     "probability": 1.0
+    },
+    {
+     "start": 326.48,
+     "end": 327.24,
+     "word": " e",
+     "probability": 0.94
+    },
+    {
+     "start": 327.24,
+     "end": 327.72,
+     "word": " está",
+     "probability": 1.0
+    },
+    {
+     "start": 327.72,
+     "end": 329.12,
+     "word": " inexoravelmente",
+     "probability": 0.92
+    },
+    {
+     "start": 329.12,
+     "end": 329.32,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 329.32,
+     "end": 329.62,
+     "word": " caminho",
+     "probability": 1.0
+    },
+    {
+     "start": 329.62,
+     "end": 329.74,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 329.74,
+     "end": 329.88,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 329.88,
+     "end": 330.1,
+     "word": " tornar",
+     "probability": 1.0
+    },
+    {
+     "start": 330.1,
+     "end": 330.82,
+     "word": " divertimento.",
+     "probability": 0.96
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "start": 333.52,
+   "end": 334.0,
+   "text": "Hackers",
+   "words": [
+    {
+     "start": 333.52,
+     "end": 334.0,
+     "word": " Hackers",
+     "probability": 0.93
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "start": 334.58,
+   "end": 336.22,
+   "text": "Tudo isso se aplica aos hackers",
+   "words": [
+    {
+     "start": 334.58,
+     "end": 335.06,
+     "word": " Tudo",
+     "probability": 0.13
+    },
+    {
+     "start": 335.06,
+     "end": 335.29,
+     "word": " isso",
+     "probability": 1.0
+    },
+    {
+     "start": 335.29,
+     "end": 335.46,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 335.46,
+     "end": 335.74,
+     "word": " aplica",
+     "probability": 1.0
+    },
+    {
+     "start": 335.74,
+     "end": 335.92,
+     "word": " aos",
+     "probability": 1.0
+    },
+    {
+     "start": 335.92,
+     "end": 336.22,
+     "word": " hackers",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "start": 336.79,
+   "end": 338.76,
+   "text": "Sobreviver não é mais importante para os hackers",
+   "words": [
+    {
+     "start": 336.79,
+     "end": 337.28,
+     "word": " Sobreviver",
+     "probability": 0.76
+    },
+    {
+     "start": 337.28,
+     "end": 337.42,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 337.42,
+     "end": 337.52,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 337.52,
+     "end": 337.7,
+     "word": " mais",
+     "probability": 0.83
+    },
+    {
+     "start": 337.7,
+     "end": 338.16,
+     "word": " importante",
+     "probability": 1.0
+    },
+    {
+     "start": 338.16,
+     "end": 338.34,
+     "word": " para",
+     "probability": 0.98
+    },
+    {
+     "start": 338.34,
+     "end": 338.48,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 338.48,
+     "end": 338.76,
+     "word": " hackers",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "start": 339.2,
+   "end": 344.5,
+   "text": "Eles sobrevivem perfeitamente bem com os Twinkies e Joe Cola.",
+   "words": [
+    {
+     "start": 339.2,
+     "end": 339.7,
+     "word": " Eles",
+     "probability": 0.81
+    },
+    {
+     "start": 339.7,
+     "end": 340.24,
+     "word": " sobrevivem",
+     "probability": 1.0
+    },
+    {
+     "start": 340.24,
+     "end": 341.06,
+     "word": " perfeitamente",
+     "probability": 1.0
+    },
+    {
+     "start": 341.06,
+     "end": 341.4,
+     "word": " bem",
+     "probability": 0.98
+    },
+    {
+     "start": 341.4,
+     "end": 342.5,
+     "word": " com",
+     "probability": 0.91
+    },
+    {
+     "start": 342.5,
+     "end": 342.76,
+     "word": " os",
+     "probability": 0.99
+    },
+    {
+     "start": 342.76,
+     "end": 343.54,
+     "word": " Twinkies",
+     "probability": 0.95
+    },
+    {
+     "start": 343.54,
+     "end": 343.88,
+     "word": " e",
+     "probability": 0.99
+    },
+    {
+     "start": 343.88,
+     "end": 344.06,
+     "word": " Joe",
+     "probability": 0.51
+    },
+    {
+     "start": 344.06,
+     "end": 344.5,
+     "word": " Cola.",
+     "probability": 0.37
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "start": 344.8,
+   "end": 352.42,
+   "text": "Falando sério, é bem provável que a maior preocupação das pessoas que tem computador em casa não seja a próxima refeição ou ter um teto.",
+   "words": [
+    {
+     "start": 344.8,
+     "end": 345.28,
+     "word": " Falando",
+     "probability": 0.99
+    },
+    {
+     "start": 345.28,
+     "end": 345.58,
+     "word": " sério,",
+     "probability": 1.0
+    },
+    {
+     "start": 345.88,
+     "end": 346.18,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 346.18,
+     "end": 346.48,
+     "word": " bem",
+     "probability": 1.0
+    },
+    {
+     "start": 346.48,
+     "end": 347.08,
+     "word": " provável",
+     "probability": 1.0
+    },
+    {
+     "start": 347.08,
+     "end": 347.22,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 347.22,
+     "end": 347.3,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 347.3,
+     "end": 347.62,
+     "word": " maior",
+     "probability": 1.0
+    },
+    {
+     "start": 347.62,
+     "end": 348.48,
+     "word": " preocupação",
+     "probability": 1.0
+    },
+    {
+     "start": 348.48,
+     "end": 348.66,
+     "word": " das",
+     "probability": 1.0
+    },
+    {
+     "start": 348.66,
+     "end": 349.06,
+     "word": " pessoas",
+     "probability": 1.0
+    },
+    {
+     "start": 349.06,
+     "end": 349.26,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 349.26,
+     "end": 349.42,
+     "word": " tem",
+     "probability": 0.62
+    },
+    {
+     "start": 349.42,
+     "end": 349.86,
+     "word": " computador",
+     "probability": 1.0
+    },
+    {
+     "start": 349.86,
+     "end": 350.0,
+     "word": " em",
+     "probability": 1.0
+    },
+    {
+     "start": 350.0,
+     "end": 350.28,
+     "word": " casa",
+     "probability": 1.0
+    },
+    {
+     "start": 350.28,
+     "end": 350.48,
+     "word": " não",
+     "probability": 0.97
+    },
+    {
+     "start": 350.48,
+     "end": 350.76,
+     "word": " seja",
+     "probability": 1.0
+    },
+    {
+     "start": 350.76,
+     "end": 350.96,
+     "word": " a",
+     "probability": 0.82
+    },
+    {
+     "start": 350.96,
+     "end": 351.18,
+     "word": " próxima",
+     "probability": 1.0
+    },
+    {
+     "start": 351.18,
+     "end": 351.68,
+     "word": " refeição",
+     "probability": 0.95
+    },
+    {
+     "start": 351.68,
+     "end": 351.84,
+     "word": " ou",
+     "probability": 0.99
+    },
+    {
+     "start": 351.84,
+     "end": 351.94,
+     "word": " ter",
+     "probability": 0.99
+    },
+    {
+     "start": 351.94,
+     "end": 352.1,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 352.1,
+     "end": 352.42,
+     "word": " teto.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "start": 352.74,
+   "end": 359.62,
+   "text": "A sobrevivência ainda é um fator de motivação, mas não é uma preocupação tão premente que chega a afastar as outras motivações.",
+   "words": [
+    {
+     "start": 352.74,
+     "end": 353.21,
+     "word": " A",
+     "probability": 0.96
+    },
+    {
+     "start": 353.21,
+     "end": 353.78,
+     "word": " sobrevivência",
+     "probability": 1.0
+    },
+    {
+     "start": 353.78,
+     "end": 353.94,
+     "word": " ainda",
+     "probability": 0.99
+    },
+    {
+     "start": 353.94,
+     "end": 354.02,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 354.02,
+     "end": 354.06,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 354.06,
+     "end": 354.38,
+     "word": " fator",
+     "probability": 1.0
+    },
+    {
+     "start": 354.38,
+     "end": 354.52,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 354.52,
+     "end": 355.1,
+     "word": " motivação,",
+     "probability": 1.0
+    },
+    {
+     "start": 355.36,
+     "end": 355.92,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 355.92,
+     "end": 356.08,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 356.08,
+     "end": 356.21,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 356.21,
+     "end": 356.28,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 356.28,
+     "end": 356.78,
+     "word": " preocupação",
+     "probability": 1.0
+    },
+    {
+     "start": 356.78,
+     "end": 356.96,
+     "word": " tão",
+     "probability": 1.0
+    },
+    {
+     "start": 356.96,
+     "end": 357.48,
+     "word": " premente",
+     "probability": 0.99
+    },
+    {
+     "start": 357.48,
+     "end": 357.96,
+     "word": " que",
+     "probability": 0.98
+    },
+    {
+     "start": 357.96,
+     "end": 358.16,
+     "word": " chega",
+     "probability": 0.99
+    },
+    {
+     "start": 358.16,
+     "end": 358.26,
+     "word": " a",
+     "probability": 0.98
+    },
+    {
+     "start": 358.26,
+     "end": 358.62,
+     "word": " afastar",
+     "probability": 1.0
+    },
+    {
+     "start": 358.62,
+     "end": 358.76,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 358.76,
+     "end": 358.94,
+     "word": " outras",
+     "probability": 1.0
+    },
+    {
+     "start": 358.94,
+     "end": 359.62,
+     "word": " motivações.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "start": 359.86,
+   "end": 363.42,
+   "text": "Um hacker é uma pessoa para quem o computador já não é um meio de sobrevivência.",
+   "words": [
+    {
+     "start": 359.86,
+     "end": 360.08,
+     "word": " Um",
+     "probability": 0.99
+    },
+    {
+     "start": 360.08,
+     "end": 360.36,
+     "word": " hacker",
+     "probability": 1.0
+    },
+    {
+     "start": 360.36,
+     "end": 360.64,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 360.64,
+     "end": 360.72,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 360.72,
+     "end": 361.06,
+     "word": " pessoa",
+     "probability": 1.0
+    },
+    {
+     "start": 361.06,
+     "end": 361.24,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 361.24,
+     "end": 361.38,
+     "word": " quem",
+     "probability": 0.98
+    },
+    {
+     "start": 361.38,
+     "end": 361.5,
+     "word": " o",
+     "probability": 0.63
+    },
+    {
+     "start": 361.5,
+     "end": 361.92,
+     "word": " computador",
+     "probability": 1.0
+    },
+    {
+     "start": 361.92,
+     "end": 362.1,
+     "word": " já",
+     "probability": 1.0
+    },
+    {
+     "start": 362.1,
+     "end": 362.26,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 362.26,
+     "end": 362.36,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 362.36,
+     "end": 362.46,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 362.46,
+     "end": 362.64,
+     "word": " meio",
+     "probability": 1.0
+    },
+    {
+     "start": 362.64,
+     "end": 362.74,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 362.74,
+     "end": 363.42,
+     "word": " sobrevivência.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "start": 363.95,
+   "end": 366.66,
+   "text": "Eu ganho o pão de cada dia como programador.",
+   "words": [
+    {
+     "start": 363.95,
+     "end": 364.58,
+     "word": " Eu",
+     "probability": 0.77
+    },
+    {
+     "start": 364.58,
+     "end": 364.86,
+     "word": " ganho",
+     "probability": 1.0
+    },
+    {
+     "start": 364.86,
+     "end": 365.02,
+     "word": " o",
+     "probability": 0.9
+    },
+    {
+     "start": 365.02,
+     "end": 365.16,
+     "word": " pão",
+     "probability": 1.0
+    },
+    {
+     "start": 365.16,
+     "end": 365.31,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 365.31,
+     "end": 365.52,
+     "word": " cada",
+     "probability": 1.0
+    },
+    {
+     "start": 365.52,
+     "end": 365.81,
+     "word": " dia",
+     "probability": 1.0
+    },
+    {
+     "start": 365.81,
+     "end": 366.04,
+     "word": " como",
+     "probability": 1.0
+    },
+    {
+     "start": 366.04,
+     "end": 366.66,
+     "word": " programador.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "start": 366.86,
+   "end": 368.58,
+   "text": "E partiu para outras etapas.",
+   "words": [
+    {
+     "start": 366.86,
+     "end": 367.31,
+     "word": " E",
+     "probability": 0.99
+    },
+    {
+     "start": 367.31,
+     "end": 367.62,
+     "word": " partiu",
+     "probability": 0.95
+    },
+    {
+     "start": 367.62,
+     "end": 367.72,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 367.72,
+     "end": 367.95,
+     "word": " outras",
+     "probability": 1.0
+    },
+    {
+     "start": 367.95,
+     "end": 368.58,
+     "word": " etapas.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "start": 368.72,
+   "end": 372.48,
+   "text": "Ele, ou ela em tese, mas que raramente ocorre na prática,",
+   "words": [
+    {
+     "start": 368.72,
+     "end": 369.21,
+     "word": " Ele,",
+     "probability": 1.0
+    },
+    {
+     "start": 369.38,
+     "end": 369.88,
+     "word": " ou",
+     "probability": 1.0
+    },
+    {
+     "start": 369.88,
+     "end": 370.14,
+     "word": " ela",
+     "probability": 1.0
+    },
+    {
+     "start": 370.14,
+     "end": 370.31,
+     "word": " em",
+     "probability": 0.99
+    },
+    {
+     "start": 370.31,
+     "end": 370.66,
+     "word": " tese,",
+     "probability": 1.0
+    },
+    {
+     "start": 370.86,
+     "end": 371.14,
+     "word": " mas",
+     "probability": 1.0
+    },
+    {
+     "start": 371.14,
+     "end": 371.31,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 371.31,
+     "end": 371.66,
+     "word": " raramente",
+     "probability": 1.0
+    },
+    {
+     "start": 371.66,
+     "end": 371.96,
+     "word": " ocorre",
+     "probability": 1.0
+    },
+    {
+     "start": 371.96,
+     "end": 372.07,
+     "word": " na",
+     "probability": 1.0
+    },
+    {
+     "start": 372.07,
+     "end": 372.48,
+     "word": " prática,",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "start": 372.98,
+   "end": 375.07,
+   "text": "usa o computador para formar laços sociais.",
+   "words": [
+    {
+     "start": 372.98,
+     "end": 373.19,
+     "word": " usa",
+     "probability": 0.75
+    },
+    {
+     "start": 373.19,
+     "end": 373.3,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 373.3,
+     "end": 373.64,
+     "word": " computador",
+     "probability": 1.0
+    },
+    {
+     "start": 373.64,
+     "end": 373.86,
+     "word": " para",
+     "probability": 1.0
+    },
+    {
+     "start": 373.86,
+     "end": 374.33,
+     "word": " formar",
+     "probability": 1.0
+    },
+    {
+     "start": 374.33,
+     "end": 374.72,
+     "word": " laços",
+     "probability": 1.0
+    },
+    {
+     "start": 374.72,
+     "end": 375.07,
+     "word": " sociais.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "start": 375.6,
+   "end": 378.98,
+   "text": "O e-mail e a internet são excelentes formas de ter uma comunidade.",
+   "words": [
+    {
+     "start": 375.6,
+     "end": 375.96,
+     "word": " O",
+     "probability": 0.81
+    },
+    {
+     "start": 375.96,
+     "end": 376.04,
+     "word": " e",
+     "probability": 0.93
+    },
+    {
+     "start": 376.04,
+     "end": 376.18,
+     "word": "-mail",
+     "probability": 1.0
+    },
+    {
+     "start": 376.18,
+     "end": 376.28,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 376.28,
+     "end": 376.34,
+     "word": " a",
+     "probability": 0.94
+    },
+    {
+     "start": 376.34,
+     "end": 376.54,
+     "word": " internet",
+     "probability": 1.0
+    },
+    {
+     "start": 376.54,
+     "end": 376.76,
+     "word": " são",
+     "probability": 1.0
+    },
+    {
+     "start": 376.76,
+     "end": 377.14,
+     "word": " excelentes",
+     "probability": 0.99
+    },
+    {
+     "start": 377.14,
+     "end": 377.48,
+     "word": " formas",
+     "probability": 1.0
+    },
+    {
+     "start": 377.48,
+     "end": 377.84,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 377.84,
+     "end": 378.12,
+     "word": " ter",
+     "probability": 1.0
+    },
+    {
+     "start": 378.12,
+     "end": 378.36,
+     "word": " uma",
+     "probability": 1.0
+    },
+    {
+     "start": 378.36,
+     "end": 378.98,
+     "word": " comunidade.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "start": 379.4,
+   "end": 385.0,
+   "text": "Mas para um hacker, o computador também significa diversão, não os jogos e nem as fotos na internet.",
+   "words": [
+    {
+     "start": 379.4,
+     "end": 379.98,
+     "word": " Mas",
+     "probability": 0.91
+    },
+    {
+     "start": 379.98,
+     "end": 380.16,
+     "word": " para",
+     "probability": 0.96
+    },
+    {
+     "start": 380.16,
+     "end": 380.26,
+     "word": " um",
+     "probability": 1.0
+    },
+    {
+     "start": 380.26,
+     "end": 380.6,
+     "word": " hacker,",
+     "probability": 0.99
+    },
+    {
+     "start": 381.1,
+     "end": 381.12,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 381.12,
+     "end": 381.56,
+     "word": " computador",
+     "probability": 1.0
+    },
+    {
+     "start": 381.56,
+     "end": 381.76,
+     "word": " também",
+     "probability": 1.0
+    },
+    {
+     "start": 381.76,
+     "end": 382.16,
+     "word": " significa",
+     "probability": 1.0
+    },
+    {
+     "start": 382.16,
+     "end": 382.72,
+     "word": " diversão,",
+     "probability": 1.0
+    },
+    {
+     "start": 382.94,
+     "end": 383.14,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 383.14,
+     "end": 383.32,
+     "word": " os",
+     "probability": 0.99
+    },
+    {
+     "start": 383.32,
+     "end": 383.66,
+     "word": " jogos",
+     "probability": 1.0
+    },
+    {
+     "start": 383.66,
+     "end": 383.92,
+     "word": " e",
+     "probability": 0.98
+    },
+    {
+     "start": 383.92,
+     "end": 384.04,
+     "word": " nem",
+     "probability": 0.99
+    },
+    {
+     "start": 384.04,
+     "end": 384.2,
+     "word": " as",
+     "probability": 1.0
+    },
+    {
+     "start": 384.2,
+     "end": 384.5,
+     "word": " fotos",
+     "probability": 1.0
+    },
+    {
+     "start": 384.5,
+     "end": 384.62,
+     "word": " na",
+     "probability": 0.96
+    },
+    {
+     "start": 384.62,
+     "end": 385.0,
+     "word": " internet.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "start": 385.28,
+   "end": 387.44,
+   "text": "O próprio computador é que é a diversão.",
+   "words": [
+    {
+     "start": 385.28,
+     "end": 385.72,
+     "word": " O",
+     "probability": 1.0
+    },
+    {
+     "start": 385.72,
+     "end": 385.94,
+     "word": " próprio",
+     "probability": 1.0
+    },
+    {
+     "start": 385.94,
+     "end": 386.46,
+     "word": " computador",
+     "probability": 1.0
+    },
+    {
+     "start": 386.46,
+     "end": 386.66,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 386.66,
+     "end": 386.76,
+     "word": " que",
+     "probability": 0.99
+    },
+    {
+     "start": 386.76,
+     "end": 386.88,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 386.88,
+     "end": 387.0,
+     "word": " a",
+     "probability": 0.74
+    },
+    {
+     "start": 387.0,
+     "end": 387.44,
+     "word": " diversão.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "start": 387.9,
+   "end": 391.22,
+   "text": "Foi assim que surgiu o Linux. O importante não é ganhar dinheiro.",
+   "words": [
+    {
+     "start": 387.9,
+     "end": 388.4,
+     "word": " Foi",
+     "probability": 0.97
+    },
+    {
+     "start": 388.4,
+     "end": 388.54,
+     "word": " assim",
+     "probability": 1.0
+    },
+    {
+     "start": 388.54,
+     "end": 388.64,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 388.64,
+     "end": 388.92,
+     "word": " surgiu",
+     "probability": 1.0
+    },
+    {
+     "start": 388.92,
+     "end": 389.0,
+     "word": " o",
+     "probability": 0.91
+    },
+    {
+     "start": 389.0,
+     "end": 389.28,
+     "word": " Linux.",
+     "probability": 1.0
+    },
+    {
+     "start": 389.62,
+     "end": 390.02,
+     "word": " O",
+     "probability": 1.0
+    },
+    {
+     "start": 390.02,
+     "end": 390.4,
+     "word": " importante",
+     "probability": 1.0
+    },
+    {
+     "start": 390.4,
+     "end": 390.58,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 390.58,
+     "end": 390.66,
+     "word": " é",
+     "probability": 1.0
+    },
+    {
+     "start": 390.66,
+     "end": 390.82,
+     "word": " ganhar",
+     "probability": 1.0
+    },
+    {
+     "start": 390.82,
+     "end": 391.22,
+     "word": " dinheiro.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "start": 391.46,
+   "end": 398.4,
+   "text": "O motivo que leva os hackers do Linux a entrarem em ação é que eles acham isso interessante e gostam de compartilhar suas descobertas com outras pessoas.",
+   "words": [
+    {
+     "start": 391.46,
+     "end": 391.8,
+     "word": " O",
+     "probability": 1.0
+    },
+    {
+     "start": 391.8,
+     "end": 392.04,
+     "word": " motivo",
+     "probability": 1.0
+    },
+    {
+     "start": 392.04,
+     "end": 392.16,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 392.16,
+     "end": 392.28,
+     "word": " leva",
+     "probability": 0.98
+    },
+    {
+     "start": 392.28,
+     "end": 392.42,
+     "word": " os",
+     "probability": 1.0
+    },
+    {
+     "start": 392.42,
+     "end": 392.76,
+     "word": " hackers",
+     "probability": 1.0
+    },
+    {
+     "start": 392.76,
+     "end": 392.92,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 392.92,
+     "end": 393.24,
+     "word": " Linux",
+     "probability": 1.0
+    },
+    {
+     "start": 393.24,
+     "end": 393.4,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 393.4,
+     "end": 393.66,
+     "word": " entrarem",
+     "probability": 0.78
+    },
+    {
+     "start": 393.66,
+     "end": 393.76,
+     "word": " em",
+     "probability": 1.0
+    },
+    {
+     "start": 393.76,
+     "end": 394.04,
+     "word": " ação",
+     "probability": 1.0
+    },
+    {
+     "start": 394.04,
+     "end": 394.5,
+     "word": " é",
+     "probability": 0.96
+    },
+    {
+     "start": 394.5,
+     "end": 394.62,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 394.62,
+     "end": 394.78,
+     "word": " eles",
+     "probability": 1.0
+    },
+    {
+     "start": 394.78,
+     "end": 395.06,
+     "word": " acham",
+     "probability": 1.0
+    },
+    {
+     "start": 395.06,
+     "end": 395.22,
+     "word": " isso",
+     "probability": 0.99
+    },
+    {
+     "start": 395.22,
+     "end": 395.84,
+     "word": " interessante",
+     "probability": 1.0
+    },
+    {
+     "start": 395.84,
+     "end": 396.1,
+     "word": " e",
+     "probability": 1.0
+    },
+    {
+     "start": 396.1,
+     "end": 396.38,
+     "word": " gostam",
+     "probability": 1.0
+    },
+    {
+     "start": 396.38,
+     "end": 396.44,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 396.44,
+     "end": 396.88,
+     "word": " compartilhar",
+     "probability": 1.0
+    },
+    {
+     "start": 396.88,
+     "end": 397.06,
+     "word": " suas",
+     "probability": 0.99
+    },
+    {
+     "start": 397.06,
+     "end": 397.7,
+     "word": " descobertas",
+     "probability": 1.0
+    },
+    {
+     "start": 397.7,
+     "end": 397.84,
+     "word": " com",
+     "probability": 1.0
+    },
+    {
+     "start": 397.84,
+     "end": 397.98,
+     "word": " outras",
+     "probability": 1.0
+    },
+    {
+     "start": 397.98,
+     "end": 398.4,
+     "word": " pessoas.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "start": 399.1,
+   "end": 404.48,
+   "text": "E a partir daí é possível se divertir fazendo algo interessante e também preencher a parte social.",
+   "words": [
+    {
+     "start": 399.1,
+     "end": 399.76,
+     "word": " E",
+     "probability": 0.92
+    },
+    {
+     "start": 399.76,
+     "end": 399.84,
+     "word": " a",
+     "probability": 0.98
+    },
+    {
+     "start": 399.84,
+     "end": 400.12,
+     "word": " partir",
+     "probability": 1.0
+    },
+    {
+     "start": 400.12,
+     "end": 400.36,
+     "word": " daí",
+     "probability": 1.0
+    },
+    {
+     "start": 400.36,
+     "end": 401.04,
+     "word": " é",
+     "probability": 0.38
+    },
+    {
+     "start": 401.04,
+     "end": 401.34,
+     "word": " possível",
+     "probability": 1.0
+    },
+    {
+     "start": 401.34,
+     "end": 401.46,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 401.46,
+     "end": 401.86,
+     "word": " divertir",
+     "probability": 1.0
+    },
+    {
+     "start": 401.86,
+     "end": 402.12,
+     "word": " fazendo",
+     "probability": 1.0
+    },
+    {
+     "start": 402.12,
+     "end": 402.28,
+     "word": " algo",
+     "probability": 1.0
+    },
+    {
+     "start": 402.28,
+     "end": 402.84,
+     "word": " interessante",
+     "probability": 1.0
+    },
+    {
+     "start": 402.84,
+     "end": 403.34,
+     "word": " e",
+     "probability": 0.9
+    },
+    {
+     "start": 403.34,
+     "end": 403.46,
+     "word": " também",
+     "probability": 0.99
+    },
+    {
+     "start": 403.46,
+     "end": 403.84,
+     "word": " preencher",
+     "probability": 1.0
+    },
+    {
+     "start": 403.84,
+     "end": 403.96,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 403.96,
+     "end": 404.14,
+     "word": " parte",
+     "probability": 1.0
+    },
+    {
+     "start": 404.14,
+     "end": 404.48,
+     "word": " social.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "start": 404.9,
+   "end": 411.1,
+   "text": "É assim que se produz o efeito social do Linux, que leva uma porção de hackers a trabalhar juntos só porque gostam do que fazem.",
+   "words": [
+    {
+     "start": 404.9,
+     "end": 405.3,
+     "word": " É",
+     "probability": 0.96
+    },
+    {
+     "start": 405.3,
+     "end": 405.5,
+     "word": " assim",
+     "probability": 1.0
+    },
+    {
+     "start": 405.5,
+     "end": 405.64,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 405.64,
+     "end": 405.68,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 405.68,
+     "end": 405.96,
+     "word": " produz",
+     "probability": 0.98
+    },
+    {
+     "start": 405.96,
+     "end": 406.06,
+     "word": " o",
+     "probability": 0.93
+    },
+    {
+     "start": 406.06,
+     "end": 406.24,
+     "word": " efeito",
+     "probability": 1.0
+    },
+    {
+     "start": 406.24,
+     "end": 406.54,
+     "word": " social",
+     "probability": 1.0
+    },
+    {
+     "start": 406.54,
+     "end": 406.66,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 406.66,
+     "end": 406.94,
+     "word": " Linux,",
+     "probability": 0.99
+    },
+    {
+     "start": 406.98,
+     "end": 407.2,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 407.2,
+     "end": 407.42,
+     "word": " leva",
+     "probability": 0.83
+    },
+    {
+     "start": 407.42,
+     "end": 407.58,
+     "word": " uma",
+     "probability": 0.99
+    },
+    {
+     "start": 407.58,
+     "end": 408.0,
+     "word": " porção",
+     "probability": 1.0
+    },
+    {
+     "start": 408.0,
+     "end": 408.12,
+     "word": " de",
+     "probability": 1.0
+    },
+    {
+     "start": 408.12,
+     "end": 408.44,
+     "word": " hackers",
+     "probability": 1.0
+    },
+    {
+     "start": 408.44,
+     "end": 409.04,
+     "word": " a",
+     "probability": 1.0
+    },
+    {
+     "start": 409.04,
+     "end": 409.3,
+     "word": " trabalhar",
+     "probability": 1.0
+    },
+    {
+     "start": 409.3,
+     "end": 409.72,
+     "word": " juntos",
+     "probability": 0.93
+    },
+    {
+     "start": 409.72,
+     "end": 409.96,
+     "word": " só",
+     "probability": 0.92
+    },
+    {
+     "start": 409.96,
+     "end": 410.18,
+     "word": " porque",
+     "probability": 1.0
+    },
+    {
+     "start": 410.18,
+     "end": 410.54,
+     "word": " gostam",
+     "probability": 1.0
+    },
+    {
+     "start": 410.54,
+     "end": 410.64,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 410.64,
+     "end": 410.74,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 410.74,
+     "end": 411.1,
+     "word": " fazem.",
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "start": 411.54,
+   "end": 414.4,
+   "text": "Os hackers acreditam que não há motivação maior do que esta.",
+   "words": [
+    {
+     "start": 411.54,
+     "end": 411.98,
+     "word": " Os",
+     "probability": 1.0
+    },
+    {
+     "start": 411.98,
+     "end": 412.3,
+     "word": " hackers",
+     "probability": 1.0
+    },
+    {
+     "start": 412.3,
+     "end": 412.8,
+     "word": " acreditam",
+     "probability": 1.0
+    },
+    {
+     "start": 412.8,
+     "end": 412.9,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 412.9,
+     "end": 413.06,
+     "word": " não",
+     "probability": 1.0
+    },
+    {
+     "start": 413.06,
+     "end": 413.18,
+     "word": " há",
+     "probability": 1.0
+    },
+    {
+     "start": 413.18,
+     "end": 413.64,
+     "word": " motivação",
+     "probability": 1.0
+    },
+    {
+     "start": 413.64,
+     "end": 413.82,
+     "word": " maior",
+     "probability": 1.0
+    },
+    {
+     "start": 413.82,
+     "end": 413.96,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 413.96,
+     "end": 414.08,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 414.08,
+     "end": 414.4,
+     "word": " esta.",
+     "probability": 0.99
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "start": 415.0,
+   "end": 421.98,
+   "text": "E essa crença tem poderes muito maiores, que se estendem a domínios muito além do Linux, o que será demonstrado por Pekka.",
+   "words": [
+    {
+     "start": 415.0,
+     "end": 415.86,
+     "word": " E",
+     "probability": 0.94
+    },
+    {
+     "start": 415.86,
+     "end": 416.14,
+     "word": " essa",
+     "probability": 1.0
+    },
+    {
+     "start": 416.14,
+     "end": 416.5,
+     "word": " crença",
+     "probability": 1.0
+    },
+    {
+     "start": 416.5,
+     "end": 416.68,
+     "word": " tem",
+     "probability": 1.0
+    },
+    {
+     "start": 416.68,
+     "end": 417.1,
+     "word": " poderes",
+     "probability": 1.0
+    },
+    {
+     "start": 417.1,
+     "end": 417.22,
+     "word": " muito",
+     "probability": 1.0
+    },
+    {
+     "start": 417.22,
+     "end": 417.66,
+     "word": " maiores,",
+     "probability": 1.0
+    },
+    {
+     "start": 417.82,
+     "end": 418.04,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 418.04,
+     "end": 418.18,
+     "word": " se",
+     "probability": 1.0
+    },
+    {
+     "start": 418.18,
+     "end": 418.48,
+     "word": " estendem",
+     "probability": 1.0
+    },
+    {
+     "start": 418.48,
+     "end": 418.56,
+     "word": " a",
+     "probability": 0.91
+    },
+    {
+     "start": 418.56,
+     "end": 418.9,
+     "word": " domínios",
+     "probability": 0.98
+    },
+    {
+     "start": 418.9,
+     "end": 419.24,
+     "word": " muito",
+     "probability": 1.0
+    },
+    {
+     "start": 419.24,
+     "end": 419.48,
+     "word": " além",
+     "probability": 1.0
+    },
+    {
+     "start": 419.48,
+     "end": 419.64,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 419.64,
+     "end": 420.02,
+     "word": " Linux,",
+     "probability": 1.0
+    },
+    {
+     "start": 420.5,
+     "end": 420.68,
+     "word": " o",
+     "probability": 1.0
+    },
+    {
+     "start": 420.68,
+     "end": 420.74,
+     "word": " que",
+     "probability": 1.0
+    },
+    {
+     "start": 420.74,
+     "end": 420.92,
+     "word": " será",
+     "probability": 1.0
+    },
+    {
+     "start": 420.92,
+     "end": 421.36,
+     "word": " demonstrado",
+     "probability": 1.0
+    },
+    {
+     "start": 421.36,
+     "end": 421.54,
+     "word": " por",
+     "probability": 1.0
+    },
+    {
+     "start": 421.54,
+     "end": 421.98,
+     "word": " Pekka.",
+     "probability": 0.78
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "start": 422.84,
+   "end": 425.6,
+   "text": "Fim do prefácio.",
+   "words": [
+    {
+     "start": 422.84,
+     "end": 424.57,
+     "word": " Fim",
+     "probability": 0.93
+    },
+    {
+     "start": 424.57,
+     "end": 424.76,
+     "word": " do",
+     "probability": 1.0
+    },
+    {
+     "start": 424.76,
+     "end": 425.6,
+     "word": " prefácio.",
+     "probability": 0.98
+    }
+   ]
+  }
+ ]
+}

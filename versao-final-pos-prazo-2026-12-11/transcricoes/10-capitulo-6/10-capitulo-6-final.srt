@@ -1,0 +1,1820 @@
+1
+00:00:00,000 --> 00:00:06,720
+Capítulo 6 O Espírito do Informacionalismo
+
+2
+00:00:08,400 --> 00:00:12,300
+Trabalhadores Autoprogramáveis.
+
+3
+00:00:13,360 --> 00:00:14,280
+Resta ainda...
+
+4
+00:00:14,650 --> 00:00:20,290
+Uma outra parte da ética da rede, ou nética dos hackers, que deve ser compreendida.
+
+5
+00:00:20,550 --> 00:00:24,210
+a relação com as redes da sociedade virtual, em vez da mídia.
+
+6
+00:00:24,350 --> 00:00:27,470
+especialmente a rede econômica que afeta a vida de todos.
+
+7
+00:00:27,850 --> 00:00:36,590
+Neste ponto, alguns hackers poderão pensar que o conceito da ética dos hackers está sendo estendido a outras esferas.
+
+8
+00:00:36,750 --> 00:00:39,850
+às quais tal conceito normalmente não está relacionado.
+
+9
+00:00:40,200 --> 00:00:47,180
+Isso é a mais pura verdade. Esses temas não são típicos de hackers de computadores. Entretanto...
+
+10
+00:00:47,200 --> 00:00:52,640
+Do ponto de vista da sociedade, tais temas, defendidos por apenas alguns hackers de contadores,
+
+11
+00:00:53,120 --> 00:00:57,060
+constituem uma parte importante do desafio que a ética dos hackers representa.
+
+12
+00:00:57,400 --> 00:01:03,120
+Vale a pena começar definindo a realidade que atualmente predomina nas redes econômicas,
+
+13
+00:01:03,280 --> 00:01:06,760
+da forma como se apresentam aos profissionais de informação.
+
+14
+00:01:07,350 --> 00:01:10,650
+E, posteriormente, abordar a ética dos hackers.
+
+15
+00:01:12,050 --> 00:01:16,850
+Na trajetória típica do trabalho na era industrial, embora nunca tenha sido realizada dessa forma,
+
+16
+00:01:17,290 --> 00:01:22,750
+um indivíduo é treinado para um trabalho no qual realiza de 9 a 5 durante o resto de sua vida ativa.
+
+17
+00:01:23,100 --> 00:01:26,180
+Na economia da informação, isso não ocorre mais.
+
+18
+00:01:26,380 --> 00:01:30,120
+Em vez disso, o novo profissional da informação é, segundo Kestels,
+
+19
+00:01:30,400 --> 00:01:35,860
+autoprogramável e tem a capacidade de adaptar-se a novas tarefas.
+
+20
+00:01:36,100 --> 00:01:43,560
+novos processos e novas fontes de informação, à medida que a tecnologia, a demanda e a administração aceleram as mudanças.
+
+21
+00:01:43,950 --> 00:01:48,050
+Na era da informação, quase todo o conhecimento fica ultrapassado rapidamente.
+
+22
+00:01:48,350 --> 00:01:53,150
+Então, para manter-se atualizado com os desafios de seus projetos em mutação,
+
+23
+00:01:53,390 --> 00:01:58,450
+o profissional autoprogramável precisa reprogramar sua experiência constantemente.
+
+24
+00:01:58,800 --> 00:02:06,740
+Os desafios dessa época acelerada em que vivemos combinam-se com os desafios da flexibilidade do tempo, que são igualmente exigentes.
+
+25
+00:02:07,100 --> 00:02:13,460
+Com as novas possibilidades mais flexíveis de trabalho, como a execução do trabalho em casa e o seu envio por computador,
+
+26
+00:02:13,750 --> 00:02:18,230
+Os profissionais de formação devem aprender a ser também seus próprios gerentes
+
+27
+00:02:18,230 --> 00:02:21,030
+e a se programarem com mais eficiência em favor do gerente.
+
+28
+00:02:21,500 --> 00:02:26,400
+Não importa que alguns procurem ajuda na literatura para autoprogramação ou desenvolvimento pessoal.
+
+29
+00:02:26,640 --> 00:02:28,860
+PD, personal, DevLomit.
+
+30
+00:02:29,200 --> 00:02:33,800
+Numa época em que o gerenciamento do pessoal está mudando para o gerenciamento pessoal,
+
+31
+00:02:34,250 --> 00:02:37,730
+Não é de se surpreender que os livros de autoajuda, como por exemplo,
+
+32
+00:02:38,090 --> 00:02:42,430
+Os Sete Hábitos das Pessoas Muito Eficazes, escrito por Steve Covering,
+
+33
+00:02:42,650 --> 00:02:49,090
+e o livro Desperte o Gigante Interior, de Anthony Robbins, que sejam best-sellers todos os anos
+
+34
+00:02:49,090 --> 00:02:53,310
+e que, numa determinada época, defendam sua posição na lista dos best-sellers.
+
+35
+00:02:53,800 --> 00:02:59,700
+Na era da informação, é necessário abandonar a velha teoria de Taylor sobre o trabalho físico
+
+36
+00:02:59,850 --> 00:03:01,890
+E partir para uma questão mais espiritual.
+
+37
+00:03:02,230 --> 00:03:05,670
+Seria possível que os trabalhadores se tornassem ainda mais otimizados?
+
+38
+00:03:06,300 --> 00:03:14,100
+Parece haver algo muito peculiar atualmente sobre o fenômeno da autoprogramação, que merece ser examinado com mais detalhes.
+
+39
+00:03:14,750 --> 00:03:18,330
+Os sete hábitos do desenvolvimento pessoal.
+
+40
+00:03:18,900 --> 00:03:28,200
+Quando se lê guias de autoajuda, verifica-se que estes fazem referência a sete virtudes principais, virtudes estas que os livros procuram ensinar.
+
+41
+00:03:28,500 --> 00:03:34,780
+Coincidentemente, tais virtudes são as mesmas ensinadas pela velha ética do Protestantismo, através de Franklin.
+
+42
+00:03:35,150 --> 00:03:38,710
+e podem, mais uma vez, ser comparadas com o mosteiro.
+
+43
+00:03:39,110 --> 00:03:45,410
+O ponto de partida em comum desses métodos é a determinação, ou orientação dos objetivos.
+
+44
+00:03:45,650 --> 00:03:51,690
+As pessoas são ensinadas a estabelecer um objetivo e, então, direcionar todas as suas energias para a realização do mesmo.
+
+45
+00:03:52,330 --> 00:03:55,070
+Estabelecer metas é o primeiro passo, diz Robbins.
+
+46
+00:03:55,350 --> 00:04:01,050
+E para ser o mais exato possível, o estabelecimento de metas exige um cronograma pré-determinado.
+
+47
+00:04:01,300 --> 00:04:03,860
+Franklin também recomenda tal planejamento.
+
+48
+00:04:04,240 --> 00:04:11,760
+Sempre acreditei que um indivíduo com capacidades toleráveis poderia operar em mudanças grandiosas e realizar grandes feitos frente à humanidade.
+
+49
+00:04:12,050 --> 00:04:23,150
+Se esse indivíduo primeiramente traçasse um bom plano, eliminasse todos os divertimentos ou outras formas de trabalho que pudessem desviar sua atenção, fazendo da execução de seu plano seu único estudo e empreendimento.
+
+50
+00:04:23,250 --> 00:04:33,170
+Os guias de autoajuda ensinam que se deve sempre ter a meta em mente, repetindo-a em voz alta diariamente e visualizando o sucesso antecipadamente.
+
+51
+00:04:33,750 --> 00:04:37,350
+No mosteiro, esse método era denominado lembrança de Deus.
+
+52
+00:04:37,700 --> 00:04:48,600
+As semelhanças são impressionantes, da mesma forma que os gurus de desenvolvimento pessoal, o monge do século IV, Evagreus Ponticus, defendia a contemplação do objetivo almejado.
+
+53
+00:04:48,800 --> 00:04:51,200
+e o seu oposto. Imagine um julgamento
+
+54
+00:04:51,200 --> 00:04:52,440
+aterrorizante e terrível.
+
+55
+00:04:52,750 --> 00:04:55,030
+Pense no destino reservado aos pecadores.
+
+56
+00:04:55,310 --> 00:04:57,910
+Pense também em tudo que aguarda os justos.
+
+57
+00:04:58,090 --> 00:04:59,630
+Pense nessas duas realidades.
+
+58
+00:04:59,950 --> 00:05:03,870
+A palavra visão por si só, antes do significado atual do desenvolvimento pessoal,
+
+59
+00:05:04,210 --> 00:05:07,650
+referia-se especificamente às visões cristãs de céu e inferno.
+
+60
+00:05:07,850 --> 00:05:11,550
+E quando o desenvolvimento pessoal recomenda repetir o objetivo todas as manhãs,
+
+61
+00:05:11,630 --> 00:05:14,170
+está na verdade recomendando uma espécie de oração secular.
+
+62
+00:05:14,650 --> 00:05:22,290
+Segundo a orientação do desenvolvimento pessoal, o indivíduo precisa ter em mente as virtudes que o ajudarão a atingir seus objetivos.
+
+63
+00:05:22,600 --> 00:05:26,620
+Sendo que uma das virtudes mais importantes nesse sentido é a otimização.
+
+64
+00:05:26,950 --> 00:05:33,510
+Em outras palavras, o indivíduo deve concentrar a utilização de seu tempo em uma só tarefa,
+
+65
+00:05:33,650 --> 00:05:38,210
+de forma a direcionar seu trabalho na consecuação de seu objetivo.
+
+66
+00:05:38,600 --> 00:05:44,180
+Na prática, isso reflete-se num estado constante de alerta quanto à utilização do momento atual.
+
+67
+00:05:44,580 --> 00:05:46,280
+Robbins exorta que...
+
+68
+00:05:46,700 --> 00:05:47,680
+A hora é agora.
+
+69
+00:05:47,900 --> 00:05:51,720
+A questão principal é se o que a pessoa está fazendo naquele exato momento
+
+70
+00:05:51,720 --> 00:05:54,440
+está levando-a direto ao objetivo almejado.
+
+71
+00:05:54,620 --> 00:05:56,220
+Se não, então não faça.
+
+72
+00:05:56,420 --> 00:05:57,620
+Procure outra coisa para fazer.
+
+73
+00:05:58,200 --> 00:06:08,400
+O ensinamento de Franklin também chama atenção para a utilização mais efetiva do agora, e é preciso estar sempre alerta e dedicar o tempo a algo útil, eliminando todas as ações necessárias.
+
+74
+00:06:08,800 --> 00:06:16,260
+Os guias de desenvolvimento pessoal mencionam um método de contemplar os aforismos relevantes dos modelos individuais
+
+75
+00:06:16,260 --> 00:06:20,300
+e o que poderia ser feito para atingir a força física necessária para o momento atual.
+
+76
+00:06:21,960 --> 00:06:27,360
+No modelo do mosteiro, esse posicionamento era denominado de vigilância do coração.
+
+77
+00:06:27,850 --> 00:06:32,510
+Os monges também deveriam considerar se seus atos serviriam a seus objetivos maiores.
+
+78
+00:06:33,150 --> 00:06:36,610
+O monge do século IV, Doroteus de Gaza, exortava
+
+79
+00:06:36,610 --> 00:06:39,930
+Vamos cuidar bem de nós mesmos e manter a vigilância, irmãos.
+
+80
+00:06:40,130 --> 00:06:42,430
+Quem vai devolver-nos o tempo perdido?
+
+81
+00:06:42,700 --> 00:06:46,840
+A moda dos professores de desenvolvimento pessoal da atualidade, no século III,
+
+82
+00:06:48,160 --> 00:06:54,640
+Antônio do Deserto recomendou a contemplação de modelos, de forma que pudessem agir no presente de acordo com o objetivo maior.
+
+83
+00:06:55,200 --> 00:06:58,040
+Esteja atento ao trabalho dos santos e suas almas.
+
+84
+00:06:58,260 --> 00:07:02,300
+Relembrando os mandamentos, ficarão em harmonia com o zelo dos santos.
+
+85
+00:07:02,560 --> 00:07:05,040
+O estudioso francês Pierre Hadot
+
+86
+00:07:05,500 --> 00:07:08,640
+que pesquisou o exercício espiritual das ordens
+
+87
+00:07:08,900 --> 00:07:18,120
+Monásticas, nota que esse era exatamente o objetivo pelo qual foi criado um gênero de literatura que consistia em biografias breves de monges.
+
+88
+00:07:18,450 --> 00:07:23,670
+A literatura atual, encontrada sobre ciôs bem-sucedidos, é a nossa radiografia,
+
+89
+00:07:23,750 --> 00:07:28,630
+e todos os seus aforismos reunidos constituem a apotê-guê-mata.
+
+90
+00:07:29,100 --> 00:07:30,380
+Instruções dos pais
+
+91
+00:07:31,180 --> 00:07:38,480
+Outras virtudes do desenvolvimento pessoal no sentido de promover a consecução de objetivos são a flexibilidade e a estabilidade
+
+92
+00:07:38,750 --> 00:07:43,910
+Robbins afirma que os objetivos devem se tornar uma obsessão de grandes proporções.
+
+93
+00:07:44,450 --> 00:07:48,470
+Nas tentativas de alcançá-los, contudo, é preciso estar disposto a ser flexível.
+
+94
+00:07:48,700 --> 00:07:53,380
+Robbins enfatiza que não há nada que possa impedir o indivíduo de alcançar seus objetivos
+
+95
+00:07:53,380 --> 00:07:57,960
+se a pessoa mudar continuamente a abordagem até que consiga o que deseja.
+
+96
+00:07:58,400 --> 00:08:02,740
+É preciso estar sempre pronto e humilde o suficiente para aprender novas abordagens.
+
+97
+00:08:03,050 --> 00:08:10,610
+Franklin também aconselha a realizar as tarefas com perfeição, ou seja, flexibilidade e aprendizado podem ser necessários.
+
+98
+00:08:11,010 --> 00:08:12,430
+Assim também pensava Antônio.
+
+99
+00:08:12,700 --> 00:08:18,780
+que estava sempre disposto a aprender humildemente e a mudar a flexibilidade para ficar ainda mais próximo de Deus.
+
+100
+00:08:19,050 --> 00:08:23,290
+Muitas vezes ele queria perguntar e desejava ouvir as pessoas presentes.
+
+101
+00:08:23,350 --> 00:08:28,010
+E se alguém fizesse alguma observação produtiva, ele confessava o quanto tinha aproveitado a lição.
+
+102
+00:08:29,570 --> 00:08:35,610
+Estabilidade significa a persecução constante de um objetivo, objetivo este que deve ser mantido.
+
+103
+00:08:35,830 --> 00:08:39,090
+Além disso, o indivíduo não deve permitir que situações adversas
+
+104
+00:08:39,250 --> 00:08:41,050
+Desviem sua atenção do objetivo.
+
+105
+00:08:42,070 --> 00:08:46,750
+Do ponto de vista do desenvolvimento pessoal, o indivíduo não deve se deixar abalar por emoções negativas,
+
+106
+00:08:47,110 --> 00:08:49,370
+ficar lamentando perdas ou fracasso.
+
+107
+00:08:49,500 --> 00:08:52,260
+Por exemplo, não ajuda a reverter a situação.
+
+108
+00:08:53,050 --> 00:09:02,370
+As emoções negativas são, do ponto de vista do desenvolvimento pessoal, desperdício de energia, que só servem para retardar a consecução do objetivo.
+
+109
+00:09:02,900 --> 00:09:09,720
+A literatura sobre desenvolvimento pessoal ensina que a supervalorização do pensamento positivo ajuda a reforçar a estabilidade.
+
+110
+00:09:10,000 --> 00:09:15,240
+Robbins, por exemplo, aconselha o leitor a transformar emoções negativas em positivas
+
+111
+00:09:15,240 --> 00:09:18,420
+empregando diferentes formas de descrever tais emoções.
+
+112
+00:09:18,700 --> 00:09:20,860
+Estou meio deprimido, passa a ser.
+
+113
+00:09:21,240 --> 00:09:24,000
+Estou tranquilo para tomar qualquer iniciativa necessária.
+
+114
+00:09:24,420 --> 00:09:26,000
+Triste, passa a ser.
+
+115
+00:09:26,460 --> 00:09:27,660
+Selecionando pensamentos.
+
+116
+00:09:28,000 --> 00:09:35,600
+Detesto vira prefiro, irritado é traduzido por estimulado, terrível por diferente, etc.
+
+117
+00:09:36,280 --> 00:09:39,200
+Franklin também urge as pessoas a manterem-se calmas.
+
+118
+00:09:39,600 --> 00:09:45,440
+Não se deixe abater por trivialidades ou por incidentes comuns ou inevitáveis.
+
+119
+00:09:46,740 --> 00:09:48,420
+Compare essas palavras com as de Cassiano,
+
+120
+00:09:48,420 --> 00:09:51,440
+que discursou longamente sobre o pecado indesejável da tristeza
+
+121
+00:09:51,440 --> 00:09:54,900
+e sobre a necessidade de substituí-lo por uma perspectiva otimista.
+
+122
+00:09:55,200 --> 00:09:59,940
+De acordo com Cassiano, tristeza pode ser tanto culpa em consequência da raiva,
+
+123
+00:10:00,120 --> 00:10:04,920
+quanto desenvolvida a partir do desejo não realizado.
+
+124
+00:10:05,100 --> 00:10:08,700
+e deve ser abandonada em ambos os casos, pois não leva a nada.
+
+125
+00:10:09,360 --> 00:10:13,020
+Cassiano compara as almas tristes a roupas comidas por traços
+
+126
+00:10:13,020 --> 00:10:16,000
+e, portanto, sem valor comercial e inúteis.
+
+127
+00:10:17,310 --> 00:10:21,190
+Dedicação é a quinta virtude fundamental na visão do desenvolvimento pessoal.
+
+128
+00:10:21,700 --> 00:10:26,280
+Quem quer trabalhar para atingir seus objetivos não pode se importar de pegar no pesado.
+
+129
+00:10:26,600 --> 00:10:31,240
+Robbins chama atenção para o fato de que é fundamental que o indivíduo esteja disposto a agir.
+
+130
+00:10:31,800 --> 00:10:35,640
+A dedicação também é descrita por Franklin como uma virtude.
+
+131
+00:10:35,960 --> 00:10:42,920
+Nas páginas iniciais de A Ética Protestante e o Espírito Capitalista, Weber cita palavras bíblicas.
+
+132
+00:10:43,100 --> 00:10:44,460
+que seu pai sempre repetia.
+
+133
+00:10:45,560 --> 00:10:49,140
+Se tens o dom da diligência, manter de sua cabeça erguida,
+
+134
+00:10:49,440 --> 00:10:53,200
+como um exemplo da valorização do trabalho segundo a ótica do protestantismo.
+
+135
+00:10:53,550 --> 00:11:01,190
+Segundo o desenvolvimento pessoal, o trabalho é endeusado a tal ponto que muitas vezes ele próprio parece assumir a posição do objetivo em si.
+
+136
+00:11:01,650 --> 00:11:08,690
+Esse ponto de vista também era compartilhado pelos mosteiros, que também incluía o oposto à diligência, a chamada assedia.
+
+137
+00:11:09,050 --> 00:11:14,790
+Comportamento que engloba, além da preguiça, o tédio e a impaciência entre os sete pecados capitais.
+
+138
+00:11:15,300 --> 00:11:18,940
+É assim que Cassiano descreve seus efeitos maléficos sobre os monges.
+
+139
+00:11:19,400 --> 00:11:28,160
+E sempre que alguém começar a sobressair frente a outro, pode ocorrer tanto de essa pessoa ficar em sua cela, na ociosidade, ou sentir-se estimulada.
+
+140
+00:11:28,450 --> 00:11:30,850
+e tornar-se impaciente e um vagabundo.
+
+141
+00:11:32,350 --> 00:11:39,990
+O valor do dinheiro, salientado por Franklin, na ética do protestantismo, também é figura de destaque no universo do desenvolvimento pessoal.
+
+142
+00:11:40,500 --> 00:11:48,880
+Robbins faz preleções em seu livro How to Take Imediate Control of Your Mental, Emocional, Physical and Financial Destiny.
+
+143
+00:11:49,450 --> 00:11:55,850
+Nos modelos fornecidos para a escolha de objetivos em guias de desenvolvimento pessoal, o dinheiro funciona como exemplo de objetivo.
+
+144
+00:11:56,110 --> 00:12:00,550
+No estabelecimento de metas definido por Robbins, dinheiro é um objetivo característico.
+
+145
+00:12:01,520 --> 00:12:09,980
+Você quer ganhar 50 mil dólares por ano, 100 mil dólares por ano, 500 mil por ano, 1 milhão por ano, 10 milhões por ano?
+
+146
+00:12:10,500 --> 00:12:12,660
+Tanto que você nem possa contar?
+
+147
+00:12:14,100 --> 00:12:19,760
+A correlação feita entre a vida no mosteiro com a economia é mais complexa
+
+148
+00:12:20,000 --> 00:12:24,340
+De que, no caso das outras virtudes, o objetivo dos conventos não era ganhar dinheiro,
+
+149
+00:12:24,540 --> 00:12:29,460
+mas o fato de que a palavra economia, derivada do grego oikonomia,
+
+150
+00:12:29,900 --> 00:12:31,440
+seria utilizada na expressão...
+
+151
+00:12:32,230 --> 00:12:36,130
+teológica como referência à doutrina da salvação não é por acaso.
+
+152
+00:12:37,240 --> 00:12:45,420
+Tanto no capitalismo quanto nos mosteiros, a vida está subordinada à busca da salvação ou do paraíso, ou seja, aos objetivos da economia.
+
+153
+00:12:46,150 --> 00:12:56,450
+No universo do desenvolvimento pessoal, o acaso não existe quando se considera a consecução de objetivos e os méritos inerentes aos mesmos, e tudo deve ser contabilizado.
+
+154
+00:12:56,650 --> 00:13:00,990
+Consequentemente, a contabilização dos resultados é a sétima virtude relevante.
+
+155
+00:13:01,150 --> 00:13:04,550
+Os leitores dos livros de Hobbins escrevem seus objetivos
+
+156
+00:13:04,550 --> 00:13:07,470
+e passam a contabilizar os passos para atingir o objetivo listado.
+
+157
+00:13:07,650 --> 00:13:12,310
+Segundo Robbins, é desta forma que a evolução das emoções deve ser contabilizada.
+
+158
+00:13:12,800 --> 00:13:18,280
+Primeiro passo, escreva todas as emoções que você experimenta, em média, durante uma semana.
+
+159
+00:13:18,800 --> 00:13:23,880
+Segundo passo, faça uma lista com os eventos ou situações que acarretam tais emoções.
+
+160
+00:13:24,200 --> 00:13:31,420
+Terceiro passo, arranje um antídoto para cada emoção negativa e utilize as ferramentas apropriadas para reagir ao sinal de ação.
+
+161
+00:13:32,200 --> 00:13:43,040
+Novamente, as influências de Franklin são perceptíveis. Em sua autobiografia, Franklin revela como preparou o solista de objetivos.
+
+162
+00:13:43,450 --> 00:13:46,670
+Eu escrevi minhas decisões, que ainda mantenho o meu diário.
+
+163
+00:13:46,950 --> 00:13:51,110
+Ele conta ainda como percebeu que não bastava escrever os objetivos e virtudes,
+
+164
+00:13:51,330 --> 00:13:55,830
+mas que, para sua realização, seria necessário fazer uma reavaliação diária.
+
+165
+00:13:56,050 --> 00:13:57,950
+Em autobiografia, ele escreve...
+
+166
+00:13:58,550 --> 00:14:01,970
+a contabilização mental reservada a tal finalidade.
+
+167
+00:14:03,470 --> 00:14:10,310
+Eu tinha um caderninho e separava uma página desse caderninho para cada virtude, inclusive, entre outras, as virtudes mencionadas anteriormente.
+
+168
+00:14:10,500 --> 00:14:12,200
+determinação e tranquilidade.
+
+169
+00:14:12,420 --> 00:14:16,040
+E, em cada página desse caderninho, eu pautava com unhas vermelhas,
+
+170
+00:14:16,160 --> 00:14:19,380
+de forma que eu tivesse sete colunas, uma para cada dia da semana,
+
+171
+00:14:19,980 --> 00:14:21,800
+marcando cada coluna com a letra da credia.
+
+172
+00:14:22,050 --> 00:14:25,150
+Eu fazia, então, três linhas perpendiculares,
+
+173
+00:14:25,410 --> 00:14:29,250
+marcando o começo de cada linha com a primeira letra de uma das virtudes,
+
+174
+00:14:29,350 --> 00:14:31,310
+e marcava com um pontinho preto.
+
+175
+00:14:31,400 --> 00:14:33,160
+na linha e na coluna correspondentes
+
+176
+00:14:33,160 --> 00:14:35,180
+todos os erros que eu achava que tinha cometido
+
+177
+00:14:35,180 --> 00:14:37,260
+em relação àquela virtude naquele determinado dia.
+
+178
+00:14:38,670 --> 00:14:41,570
+Compara essas observações com o método ensinado aos monges,
+
+179
+00:14:41,710 --> 00:14:45,310
+com o intuito de fazê-los controlar sistematicamente seu desenvolvimento.
+
+180
+00:14:45,650 --> 00:14:46,790
+Doroteus escreve
+
+181
+00:14:47,980 --> 00:14:56,420
+Temos de manter controle sobre nós, não só diariamente, mas também em todas as estações do ano, todos os meses e todas as semanas, e perguntar a nós mesmos.
+
+182
+00:14:56,650 --> 00:14:59,910
+Como que eu estou agora em relação à paixão que me venceu na semana passada?
+
+183
+00:15:00,270 --> 00:15:04,650
+Da mesma forma, todos os anos, ano passado, me deixei vencer por determinada paixão.
+
+184
+00:15:04,850 --> 00:15:05,410
+Mas e agora?
+
+185
+00:15:06,050 --> 00:15:14,630
+Os padres dizem que é importante buscarmos a purificação examinando todas as noites como passamos o dia e todas as manhãs como passamos a noite.
+
+186
+00:15:14,900 --> 00:15:20,760
+A contabilização de resultados moderna é uma forma de confissão secular, um confessionário-escritório.
+
+187
+00:15:21,400 --> 00:15:25,680
+Finalmente, vale notar que a ênfase dada ao modo de ser sistemático
+
+188
+00:15:25,680 --> 00:15:30,160
+relaciona o claustro e o desenvolvimento pessoal num aspecto ainda mais importante.
+
+189
+00:15:30,450 --> 00:15:34,430
+Em ambos os casos, o método oferece a promessa de claridade e certeza.
+
+190
+00:15:35,050 --> 00:15:43,050
+Desse ponto de vista, não importa realmente em que método a pessoa acredita, a salvação foi idealizada tanto no modelo do mosteiro quanto no desenvolvimento pessoal.
+
+191
+00:15:43,450 --> 00:15:46,410
+Parece que há uma crescente demanda de clareza e certeza.
+
+192
+00:15:46,750 --> 00:15:51,390
+Numa era em que a comunicação em grupo está se processando com rapidez cada vez maior,
+
+193
+00:15:51,700 --> 00:15:58,640
+Parece que quanto mais complicado e rápido se dá o desenvolvimento exterior, mais necessário torna-se a simplicidade interior.
+
+194
+00:15:59,300 --> 00:16:06,800
+Através do desenvolvimento pessoal, esse mundo veloz e complicado é administrado ensinando pessoas a perseguirem objetivos cada vez mais específicos.
+
+195
+00:16:07,000 --> 00:16:11,200
+para alcançar suas metas num ambiente marcado pela competição a nível mundial.
+
+196
+00:16:11,800 --> 00:16:15,020
+É preciso que as pessoas façam pontaria, com mais precisão.
+
+197
+00:16:15,200 --> 00:16:18,180
+É preciso focalizar um objetivo e excluir todo o resto,
+
+198
+00:16:18,660 --> 00:16:22,120
+administrando a velocidade, concentrando atenções no momento atual.
+
+199
+00:16:22,450 --> 00:16:26,330
+É mais fácil administrar a vida quando os objetivos são reduzidos a um apenas,
+
+200
+00:16:26,570 --> 00:16:28,130
+e a um momento de cada vez.
+
+201
+00:16:28,390 --> 00:16:30,870
+Tudo torna-se mais simples quando nos perguntamos
+
+202
+00:16:30,870 --> 00:16:33,710
+se estamos vivendo de acordo com o objetivo que traçamos.
+
+203
+00:16:34,880 --> 00:16:42,980
+O desenvolvimento pessoal simplifica tudo ainda mais ao dar respostas fixas para cada caso, flexibilidade, estabilidade, etc.
+
+204
+00:16:43,750 --> 00:16:49,730
+O tom religioso e o desenvolvimento pessoal deixa claro que, embora a finalidade deste método seja a consecução do objetivo,
+
+205
+00:16:50,200 --> 00:16:55,360
+que está mais próximo, em termos psicológicos, não é somente um meio para atingir esse objetivo.
+
+206
+00:16:55,850 --> 00:17:01,690
+Espiritualmente, a vida torna-se mais fácil na sociedade virtual se houver um atalho ao qual se possa recorrer
+
+207
+00:17:01,690 --> 00:17:06,250
+e em cujo poder de salvação seja possível acreditar incondicionalmente.
+
+208
+00:17:06,500 --> 00:17:13,940
+É por esse motivo que tanto os ensinamentos do desenvolvimento pessoal quanto o fundamentalismo tornam-se cada vez mais atraentes na sociedade virtual.
+
+209
+00:17:14,750 --> 00:17:17,490
+O espírito do informacionalismo.
+
+210
+00:17:17,650 --> 00:17:20,710
+É possível que algumas pessoas tenham curiosidade de saber
+
+211
+00:17:20,710 --> 00:17:24,150
+por que analisamos o desenvolvimento pessoal no contexto da sociedade virtual.
+
+212
+00:17:24,900 --> 00:17:34,760
+O motivo é que esse exame pode indiretamente ajudar a esclarecer a questão fundamental da lógica das redes econômicas que Castells menciona em The Information Age.
+
+213
+00:17:35,150 --> 00:17:42,610
+Ele questiona os alicerces da ética das empresas virtuais, esse princípio do informacionalismo, e adiante indaga.
+
+214
+00:17:43,300 --> 00:17:44,980
+O que reúne esses grupos?
+
+215
+00:17:45,260 --> 00:17:48,640
+Essas alianças têm caráter eventual ou incidental?
+
+216
+00:17:49,200 --> 00:17:56,060
+É possível que sim em alguns casos, mas a organização de grupos virtuais deve ter uma dimensão cultural característica.
+
+217
+00:17:56,220 --> 00:17:58,960
+A mesma indagação aplica-se de forma...
+
+218
+00:17:59,150 --> 00:18:08,830
+Ainda mais genérica aos princípios das sociedades virtuais, construídas com base no informacionalismo e que se constitui num novo paradigma da tecnologia da informação.
+
+219
+00:18:09,500 --> 00:18:13,340
+O próprio Kestos deixa essa questão em aberto e comenta simplesmente
+
+220
+00:18:13,750 --> 00:18:17,570
+que o princípio do informacionalismo é a cultura do efêmero,
+
+221
+00:18:17,570 --> 00:18:22,050
+o que significa dizer que, infelizmente, não possui valores coletivos ou permanentes.
+
+222
+00:18:23,240 --> 00:18:27,900
+Naturalmente, que não é tão simples assim escrever os princípios predominantes numa determinada época.
+
+223
+00:18:28,100 --> 00:18:32,360
+E é especialmente difícil fazê-lo em relação aos valores das sociedades virtuais.
+
+224
+00:18:32,700 --> 00:18:35,180
+que apresentam valores diferentes em culturas diferentes,
+
+225
+00:18:35,600 --> 00:18:39,200
+numa época em que os valores estão sujeitos a rápidas transformações.
+
+226
+00:18:39,500 --> 00:18:43,600
+Assim, a princípio, a sociedade virtual aparentemente não tem valores.
+
+227
+00:18:43,880 --> 00:18:47,760
+Empresas virtuais adaptam seus produtos aos valores de qualquer cultura.
+
+228
+00:18:48,100 --> 00:18:55,040
+Diferentes versões do mesmo produto são comercializadas em diferentes países e, para tanto, são evocados valores culturais locais.
+
+229
+00:18:55,250 --> 00:19:00,130
+Inclusive, incorporam tais valores culturais se encontrarem um mercado promissor.
+
+230
+00:19:00,590 --> 00:19:02,450
+Mercadorias exóticas, por exemplo.
+
+231
+00:19:02,750 --> 00:19:11,130
+Além disso, algumas culturas estão começando a abandonar os valores tradicionais que impedem a atividade das empresas virtuais para não serem excluídas da economia global.
+
+232
+00:19:11,600 --> 00:19:15,420
+Entretanto, ao considerar o princípio que rege as empresas virtuais,
+
+233
+00:19:15,620 --> 00:19:18,860
+é preciso ter em mente que, quando Weber utilizou a expressão
+
+234
+00:19:18,860 --> 00:19:21,680
+o princípio do capitalismo na ética do protestantismo,
+
+235
+00:19:21,900 --> 00:19:25,900
+Ele não estava se referindo a uma cultura que evoluía exatamente da mesma forma no mundo todo.
+
+236
+00:19:26,400 --> 00:19:31,940
+Sua intenção não era de proclamar que todas as culturas dominadas pelos princípios do capitalismo
+
+237
+00:19:31,940 --> 00:19:35,460
+e pela ótica do protestantismo compartilhavam os mesmos valores.
+
+238
+00:19:35,850 --> 00:19:39,870
+Em segundo lugar, os valores que, em sua opinião, consolida o desenvolvimento
+
+239
+00:19:39,870 --> 00:19:43,730
+são muito diferentes dos valores morais antigos, o trabalho e o dinheiro.
+
+240
+00:19:44,350 --> 00:19:50,850
+Com esses esclarecimentos, é possível definir os valores que guiam as empresas virtuais e as sociedades virtuais de forma genérica.
+
+241
+00:19:51,650 --> 00:19:58,710
+Embora a sociedade virtual possua outros valores devido à variedade de manifestações culturais a que está sujeita,
+
+242
+00:19:58,950 --> 00:20:06,610
+Assim, pode-se afirmar que as empresas virtuais são mantidas pelos mesmos sete valores transmitidos pelo desenvolvimento pessoal, uma forma exagerada.
+
+243
+00:20:06,800 --> 00:20:14,440
+Orientação para objetivos, otimização, flexibilização, estabilidade, diligência, economia e contabilização de resultados.
+
+244
+00:20:14,900 --> 00:20:18,120
+Esses valores são realmente importantes no sentido filosófico tradicional
+
+245
+00:20:18,120 --> 00:20:21,940
+e guiam as ações no sentido de atingir os objetivos primordiais,
+
+246
+00:20:22,100 --> 00:20:24,360
+embora não existam semelhanças com os antigos.
+
+247
+00:20:24,800 --> 00:20:26,320
+Valores éticos.
+
+248
+00:20:27,140 --> 00:20:31,340
+Num grau ainda maior, esse hall também descreve os valores nacionais.
+
+249
+00:20:31,480 --> 00:20:33,480
+Segundo Castles, o país virtual.
+
+250
+00:20:33,850 --> 00:20:37,370
+que representa os princípios dominantes na sociedade virtual como um todo.
+
+251
+00:20:37,600 --> 00:20:42,100
+A propagação desse espírito das empresas para os pais não chega a ser surpreendente.
+
+252
+00:20:42,300 --> 00:20:52,740
+Uma vez que o motivo que levou países tradicionais a delegar e poderizar os grupos de países como a União Europeia, o Tratado de Livre Comércio na América do Norte e a Cooperação Econômica Asiática foi, em grande parte,
+
+253
+00:20:52,950 --> 00:20:55,530
+com o objetivo de desenvolver a economia da informação.
+
+254
+00:20:56,190 --> 00:21:00,750
+As decisões dos países são regidas cada vez mais por motivos econômicos.
+
+255
+00:21:01,350 --> 00:21:07,730
+Pode-se dizer que esses sete valores têm uma hierarquia interna, sendo o dinheiro o valor que ocupa a posição de mais relevo,
+
+256
+00:21:08,050 --> 00:21:10,530
+e é o princípio que rege a sociedade virtual,
+
+257
+00:21:10,770 --> 00:21:14,710
+e os outros valores proporcionam as bases para a realização dos objetivos.
+
+258
+00:21:15,070 --> 00:21:18,030
+Entre os outros valores, o trabalho ocupa uma posição de destaque
+
+259
+00:21:18,400 --> 00:21:22,060
+Os países especialmente ainda defendem que o trabalho é um objetivo independente,
+
+260
+00:21:22,220 --> 00:21:26,020
+mas que está nitidamente ficando cada vez mais dependente do dinheiro.
+
+261
+00:21:26,400 --> 00:21:30,540
+Da mesma forma que as empresas virtuais são uma forma de ganhar dinheiro,
+
+262
+00:21:30,900 --> 00:21:37,460
+A otimização, flexibilidade, estabilidade, determinação e contabilização de resultados podem, em última análise,
+
+263
+00:21:37,740 --> 00:21:41,640
+ser consideradas como uma consequência da adaptação do capitalismo.
+
+264
+00:21:41,850 --> 00:21:46,110
+a essa nova forma de ganhar dinheiro num ambiente tecnológico totalmente novo.
+
+265
+00:21:47,450 --> 00:21:51,410
+Robbins dá conselhos que expressam perfeitamente seu posicionamento em relação aos valores.
+
+266
+00:21:52,450 --> 00:21:57,870
+Quais os valores necessários para que eu possa alcançar o destino, dinheiro, que desejo e mereço?
+
+267
+00:21:58,200 --> 00:22:06,240
+Faça uma seleção de valores separando os que devem ser desconsiderados, incluindo os valores que devem ser acrescentados para criar a qualidade de vida desejada.
+
+268
+00:22:06,900 --> 00:22:11,980
+E ainda, quais os benefícios em manter esse valor nessa posição na hierarquia?
+
+269
+00:22:12,300 --> 00:22:17,100
+Segundo esse ponto de vista, os valores servem exclusivamente como meio de acumular dinheiro,
+
+270
+00:22:17,520 --> 00:22:20,980
+fato esse já reconhecido por Weber no sistema de valores de Franklin.
+
+271
+00:22:21,550 --> 00:22:27,110
+Dessa forma, ao mesmo tempo que a economia da informação acrescenta novos valores aos valores já existentes,
+
+272
+00:22:27,450 --> 00:22:32,630
+Tais valores são projetados essencialmente para garantir a continuidade do velho ideal de ganhar dinheiro.
+
+273
+00:22:32,950 --> 00:22:37,830
+Dinheiro é um objetivo peculiar, e embora o objetivo da sociedade, a maximização do dinheiro,
+
+274
+00:22:38,050 --> 00:22:41,550
+a realização desse objetivo, não requer nenhuma mudança concreta no mundo.
+
+275
+00:22:41,750 --> 00:22:44,130
+Isso está relacionado ao valor da flexibilidade.
+
+276
+00:22:44,390 --> 00:22:47,250
+Empresas comerciais e países não falam em mudar o mundo.
+
+277
+00:22:47,500 --> 00:22:54,980
+Eles evoluíram para um modo de pensar flexível e estratégico, projetado para garantir que as pessoas alcancem o sucesso ganhando dinheiro em qualquer situação.
+
+278
+00:22:55,650 --> 00:23:03,370
+Se uma abordagem não funciona, a empresa e o Estado estão prontos a mudar, e outras formas de pensar passam a ser rotuladas de idealismo ingênuo.
+
+279
+00:23:04,000 --> 00:23:10,540
+Na competição acirrada verificada na economia da informação, os modos de operação têm de ser dinâmicos.
+
+280
+00:23:10,850 --> 00:23:18,550
+Isto leva à organização das operações em projetos e eixos de sua parte e exige maior orientação de objetivos e contabilização de resultados.
+
+281
+00:23:19,050 --> 00:23:25,330
+Isso vale tanto para o projeto principal que a empresa adotou, quanto para os indivíduos engajados em seus projetos.
+
+282
+00:23:26,660 --> 00:23:34,480
+Os projetos devem ter objetivos e cronogramas definidos e seu progresso deve ser acompanhado sistematicamente, o que torna cada vez mais importante.
+
+283
+00:23:34,750 --> 00:23:39,270
+à medida que os profissionais da informação têm maior liberdade de escolha dos horários e locais de trabalho.
+
+284
+00:23:39,750 --> 00:23:44,570
+Os objetivos e prazos passam a ser fatores determinantes da relação de trabalho.
+
+285
+00:23:44,910 --> 00:23:48,470
+Vale notar que esse sistema está ganhando espaço na forma de atuação dos países.
+
+286
+00:23:49,750 --> 00:23:58,030
+A otimização é importante para as empresas virtuais e a autoprogramação está, novamente, entrando nesse cenário.
+
+287
+00:23:58,250 --> 00:24:05,210
+As empresas virtuais otimizam seu funcionamento de forma que as operações de computador e de rede sejam otimizadas.
+
+288
+00:24:06,150 --> 00:24:13,870
+Na realidade, o novo posicionamento dos capitalistas virtuais está reprogramando o processo negocional.
+
+289
+00:24:14,450 --> 00:24:20,250
+Na medida em que eles examinam os estágios do negócio como linhas de um código de programação.
+
+290
+00:24:20,570 --> 00:24:24,610
+Assim, linhas desnecessárias são eliminadas, atacadistas e varejistas.
+
+291
+00:24:24,850 --> 00:24:26,390
+Por exemplo, em caso de venda.
+
+292
+00:24:27,030 --> 00:24:30,390
+E rotinas lentas são reescritas de um ponto de vista completamente novo,
+
+293
+00:24:30,610 --> 00:24:33,230
+de forma a fazê-lo funcionar mais rapidamente.
+
+294
+00:24:33,750 --> 00:24:41,310
+A organização das relações de trabalho também é otimizada, como se fosse simplesmente uma questão de implementar a rede de computadores.
+
+295
+00:24:41,600 --> 00:24:45,120
+Relações de trabalho são vistas como uma rede variável de recursos.
+
+296
+00:24:45,380 --> 00:24:51,400
+As empresas unem suas próprias habilidades e esforços a outras e desligam-se, se necessário.
+
+297
+00:24:51,600 --> 00:25:01,640
+Com isso, a otimização do processo e da organização passa a ser viável na medida em que os governos endossaram a ideia de mão de obra flexível.
+
+298
+00:25:02,600 --> 00:25:09,600
+A estabilidade completa a lista de valores que definem o padrão predominante nas sociedades virtuais.
+
+299
+00:25:09,950 --> 00:25:15,610
+Em nível governamental, a ideia manifesta-se na forma como os políticos reformulam
+
+300
+00:25:15,850 --> 00:25:22,070
+A utilização de palavras como justiça e paz, por exemplo, substituindo-as pelo novo termo, estabilidade.
+
+301
+00:25:22,350 --> 00:25:26,310
+A comunidade europeia deseja estabilidade para o crescimento da Europa.
+
+302
+00:25:26,530 --> 00:25:31,610
+No caso da Iugoslávia, há o Pacto de Estabilidade do Sudeste Europeu.
+
+303
+00:25:31,900 --> 00:25:36,060
+Os Estados Unidos querem estabilizar as condições em várias partes do mundo.
+
+304
+00:25:36,300 --> 00:25:40,780
+e a mesma estabilidade é tida como desejável no desenvolvimento da Ásia internamente.
+
+305
+00:25:40,960 --> 00:25:42,260
+Os governos preocupam-se...
+
+306
+00:25:42,500 --> 00:25:47,140
+com o fato de que a separação de classes possa vir a aumentar a instabilidade social.
+
+307
+00:25:47,500 --> 00:25:52,820
+Mais uma vez, esse fato é indesejável, pois representa uma ameaça à realização do objetivo monetário,
+
+308
+00:25:53,020 --> 00:25:56,420
+pois é sabido que a instabilidade não é bem recebida pelas empresas.
+
+309
+00:25:56,650 --> 00:25:59,270
+que temem a ideia de volatilidade.
+
+310
+00:26:00,800 --> 00:26:04,720
+Contra esse cenário, pode-se entender que o sistema de valores do desenvolvimento pessoal
+
+311
+00:26:04,720 --> 00:26:08,280
+funciona tão bem para os trabalhadores bem-sucedidos nas empresas virtuais
+
+312
+00:26:08,500 --> 00:26:13,800
+pois eles representam, na verdade, a aplicação dos valores empresariais à vida do indivíduo.
+
+313
+00:26:14,300 --> 00:26:19,640
+No desenvolvimento pessoal, o indivíduo trata de sua vida como se fosse uma empresa virtual,
+
+314
+00:26:20,040 --> 00:26:25,160
+perguntando-se qual será o seu objetivo e quais serão suas estratégias para a realização do mesmo.
+
+315
+00:26:25,600 --> 00:26:31,120
+Pode-se dizer que a vida transformou-se num projeto com relatores trimestrais de acompanhamento.
+
+316
+00:26:31,550 --> 00:26:38,730
+Resumindo, os ideais de uma empresa virtual ou pessoa e os ideais de um computador ou de uma rede de computadores são os mesmos.
+
+317
+00:26:39,050 --> 00:26:47,250
+A capacidade de funcionar de maneira flexível e otimizada para cada objetivo projetado e, ao mesmo tempo, mantendo a estabilidade em alta velocidade.
+
+318
+00:26:48,000 --> 00:26:53,600
+É esse fato que garante as bases para os comentários sobre os princípios da Era da Informação
+
+319
+00:26:53,600 --> 00:26:57,540
+que se aplicam à nova base tecnológica da sociedade e, particularmente,
+
+320
+00:26:57,950 --> 00:26:59,590
+as redes de computadores.
+
+321
+00:27:00,450 --> 00:27:03,090
+Tanto as empresas virtuais quanto os governos
+
+322
+00:27:03,090 --> 00:27:05,250
+e as pessoas que praticam o desenvolvimento pessoal
+
+323
+00:27:05,600 --> 00:27:11,540
+aplicam as metáforas do informacionalismo, aplicadas aos computadores e às redes de computadores.
+
+324
+00:27:12,000 --> 00:27:18,980
+Isso é, em última análise, aquilo que torna questionável o desenvolvimento pessoal e o espírito dominante da sociedade virtual.
+
+325
+00:27:19,550 --> 00:27:24,270
+A questão não é que esses princípios não levem à consecução dos objetivos.
+
+326
+00:27:24,410 --> 00:27:28,250
+O problema é a sua definição do que o ser humano é.
+
+327
+00:27:29,930 --> 00:27:39,410
+No desenvolvimento pessoal e no espírito da sociedade virtual, a lógica de uma sociedade baseada em redes de computador aplica-se aos seres humanos e aos seus relacionamentos.
+
+328
+00:27:39,600 --> 00:27:46,360
+O ser humano é tratado como uma máquina com rotinas mentais que sempre poderão ser reprogramadas para funcionar melhor.
+
+329
+00:27:46,750 --> 00:27:50,430
+É como se fosse possível traduzir todos os ensinamentos do desenvolvimento pessoal
+
+330
+00:27:50,430 --> 00:27:54,550
+num pequeno programa de computador, que pudesse ser executado nos seres humanos.
+
+331
+00:27:54,900 --> 00:27:59,540
+Hobbins refere-se aos seres humanos como computadores sem maiores constrangimentos,
+
+332
+00:27:59,780 --> 00:28:02,140
+utilizando a expressão computador mental.
+
+333
+00:28:02,600 --> 00:28:07,540
+No desenvolvimento pessoal, a ideia de que o ser humano é um computador estende-se às relações humanas.
+
+334
+00:28:07,750 --> 00:28:10,150
+tratando-as como redes de computadores.
+
+335
+00:28:10,770 --> 00:28:15,250
+Robbins escreve que descobriu que, em sua opinião, o recurso maior é relacionamento,
+
+336
+00:28:15,410 --> 00:28:18,790
+pois abre portas para todos os outros recursos de que necessita.
+
+337
+00:28:19,100 --> 00:28:26,240
+Assim, os valores anteriormente discutidos, presentes nos atos individuais, também podem ser aplicados às relações humanas.
+
+338
+00:28:26,450 --> 00:28:31,170
+E as pessoas devem procurar se relacionar com outras que possam ser úteis aos seus objetivos
+
+339
+00:28:31,170 --> 00:28:36,350
+e desligar-se de pessoas inúteis ou até mesmo prejudiciais nas companhias.
+
+340
+00:28:38,270 --> 00:28:39,590
+A ética virtual.
+
+341
+00:28:42,180 --> 00:28:47,680
+Dentre os sete valores discutidos, a estabilidade é o que mais se aproxima dos valores éticos antigos.
+
+342
+00:28:47,900 --> 00:28:56,360
+Entretanto, possui diferenças em relação aos outros valores em aspectos que demonstram perfeitamente as dificuldades encontradas pela ética na era virtual.
+
+343
+00:28:56,950 --> 00:29:00,670
+Uma rede é estável quando não cai e suspende suas atividades.
+
+344
+00:29:01,450 --> 00:29:05,010
+Comparativamente, a nova sociedade ideal é aquela que não interfere
+
+345
+00:29:05,800 --> 00:29:09,140
+com a operação do mercado financeiro na rede mundial de computadores.
+
+346
+00:29:09,600 --> 00:29:18,120
+Vale a pena analisar mais detalhadamente a aplicação das metáforas das redes de computadores com as pessoas e sociedades e seu significado para a ética.
+
+347
+00:29:18,500 --> 00:29:24,740
+A lógica virtual requer constante otimização, conectando e desconectando recursos conforme a necessidade,
+
+348
+00:29:25,220 --> 00:29:28,580
+sendo que a única limitação é a necessidade de manter a rede estável.
+
+349
+00:29:29,300 --> 00:29:33,160
+Na prática, é difícil perceber isso sem, ao mesmo tempo,
+
+350
+00:29:33,400 --> 00:29:36,740
+substituir a ética por uma filosofia de sobrevivência.
+
+351
+00:29:36,900 --> 00:29:41,840
+As empresas comerciais otimizam suas redes para sobreviver na competição econômica.
+
+352
+00:29:42,200 --> 00:29:45,940
+E o que não conseguem acompanhar são deixados de fora da rede.
+
+353
+00:29:46,200 --> 00:29:49,800
+A ironia dessa lógica de sobrevivência é consequência do fato de que,
+
+354
+00:29:49,800 --> 00:29:53,640
+quanto mais as redes acabam incorporando-se na mente a elite da informação,
+
+355
+00:29:54,000 --> 00:29:57,680
+mais a própria elite acaba tendo que se preocupar com a sobrevivência.
+
+356
+00:29:57,950 --> 00:30:03,650
+Os profissionais da informação lembram-se deste aspecto de sobrevivência
+
+357
+00:30:03,650 --> 00:30:09,390
+quando algum excluído faz ameaças violentas e inesperadas na rua ou em frente à sua casa, em plena luz do dia.
+
+358
+00:30:09,700 --> 00:30:13,400
+Por um instante, o páreo da sociedade virtual torna-se poderoso.
+
+359
+00:30:14,200 --> 00:30:22,680
+O profissional acha que sua capacidade de processar informações são seriamente ameaçadas enquanto procura as palavras certas para desvencilhar-se da situação real.
+
+360
+00:30:23,050 --> 00:30:24,910
+e ameaçadora.
+
+361
+00:30:25,190 --> 00:30:26,870
+Soluções fáceis para esse problema
+
+362
+00:30:26,870 --> 00:30:29,130
+contam com o reforço de fatores de estabilização,
+
+363
+00:30:29,610 --> 00:30:31,690
+como a contratação de mais policiais
+
+364
+00:30:31,690 --> 00:30:33,170
+e de guarda-costas para a elite.
+
+365
+00:30:34,050 --> 00:30:43,210
+Em nível mundial, os países mais desenvolvidos estabilizam as guerras entre os pares dependendo da importância que cada conflito representa para a economia mundial.
+
+366
+00:30:43,900 --> 00:30:54,020
+Para relacionar essa lógica da exclusão dos grupos de trabalho, alguns hackers defendem a formação de grupos de trabalho de inclusão como uma espécie de objetivo.
+
+367
+00:30:54,550 --> 00:31:01,590
+O caso em tela é a instituição do hacker como ponto central do desenvolvimento da rede, a sociedade da internet.
+
+368
+00:31:02,250 --> 00:31:12,170
+Sua ética é expressa pelo princípio do uso indiscriminado da internet, independente da raça, cor, sexo, idioma, religião, crença política.
+
+369
+00:31:12,950 --> 00:31:19,270
+ou de outra natureza, origem social ou nacionalidade, propriedade, nascimento ou condição.
+
+370
+00:31:19,990 --> 00:31:22,910
+A sociedade da internet defende a difusão...
+
+371
+00:31:23,700 --> 00:31:28,960
+da rede e do ensino de habilidades em grupos a todos os que foram excluídos
+
+372
+00:31:28,960 --> 00:31:31,580
+do desenvolvimento de empresas e governos.
+
+373
+00:31:31,800 --> 00:31:33,140
+Essa tarefa é Hércules.
+
+374
+00:31:33,550 --> 00:31:38,710
+Na época em que esse livro foi escrito, apenas 5% da população mundial tinha acesso à rede,
+
+375
+00:31:39,170 --> 00:31:43,010
+sendo que desses 5%, a metade era da América do Norte.
+
+376
+00:31:43,190 --> 00:31:45,050
+E a África e o Oriente Médio...
+
+377
+00:31:45,250 --> 00:31:49,070
+Juntos tinham menos usuários que a área de Bahia.
+
+378
+00:31:50,880 --> 00:31:55,020
+e a metade da população adulta do mundo nunca tinha utilizado um telefone.
+
+379
+00:31:55,820 --> 00:32:00,220
+Assim, na prática, o empenho dos hackers não fez uma diferença muito grande até agora,
+
+380
+00:32:00,480 --> 00:32:03,060
+mas o dia da rede, um novo tipo de dia do trabalho,
+
+381
+00:32:03,260 --> 00:32:06,700
+comemorado anualmente por alguns hackers para chamar a atenção para esse fato,
+
+382
+00:32:06,850 --> 00:32:12,490
+É o símbolo utilizado por eles para relembrar que as pessoas devem se importar com todos os semelhantes,
+
+383
+00:32:13,630 --> 00:32:16,670
+indistintamente e não apenas para alcançar a estabilidade.
+
+384
+00:32:18,170 --> 00:32:22,070
+Obviamente, o trabalho técnico em grupo não basta para tornar a sociedade justa,
+
+385
+00:32:22,130 --> 00:32:27,030
+mas é um pré-requisito necessário para que seja possível atingir um nível de justiça desejável
+
+386
+00:32:27,200 --> 00:32:30,880
+das economias virtuais, que é o da relação do trabalhador com a empresa.
+
+387
+00:32:32,940 --> 00:32:34,540
+A ética dos computadores.
+
+388
+00:32:35,450 --> 00:32:38,570
+A aplicação da metáfora dos computadores aos seres humanos
+
+389
+00:32:39,000 --> 00:32:42,840
+E a sociedade torna a ética real bastante difícil de ser aplicada.
+
+390
+00:32:43,540 --> 00:32:49,980
+A otimização dos seres humanos e das empresas em termos de computadores leva à lógica da velocidade.
+
+391
+00:32:50,400 --> 00:32:54,800
+fazendo com que a vida seja direcionada à sobrevivência, mas de forma diferente.
+
+392
+00:32:55,450 --> 00:33:04,570
+Os objetivos da sociedade de modo geral passam a ser os mesmos que os objetivos perseguidos pelos pilotos de carro, ou seja, manter a estabilidade do carro para impedir que ele saia da pista.
+
+393
+00:33:04,800 --> 00:33:08,600
+Mais uma vez, o ideal da estabilidade ameaça afastar as noções de ética.
+
+394
+00:33:09,160 --> 00:33:13,480
+Talvez digam que existe uma barreira ética, ou seja, um patamar acima do qual...
+
+395
+00:33:13,750 --> 00:33:15,530
+A ética deixa de existir.
+
+396
+00:33:15,770 --> 00:33:18,730
+Depois daquele ponto, o único objetivo é viver o presente.
+
+397
+00:33:18,990 --> 00:33:22,670
+Mas somente aqueles que não têm que concentrar esforço no momento atual...
+
+398
+00:33:22,700 --> 00:33:27,100
+Garantir sua própria sobrevivência são capazes de se importar com o seu próximo.
+
+399
+00:33:27,520 --> 00:33:29,920
+Ter ética implica não ter pressa de pensar.
+
+400
+00:33:30,750 --> 00:33:40,310
+A ética também exige uma perspectiva a longo prazo, responsabilidade pelas consequências dos desenvolvimentos e capacidade de imaginar que o mundo está se transformando em algo diferente.
+
+401
+00:33:40,750 --> 00:33:49,910
+Em relação a essa segunda questão da época atual, os hackers só conseguem fornecer um exemplo mais ou menos simbólico de uma relação diferente e mais preocupada com o tempo.
+
+402
+00:33:50,200 --> 00:33:55,680
+Danny Hillis, por exemplo, notou que a humanidade está se desenvolvendo a uma velocidade tal qual.
+
+403
+00:33:56,300 --> 00:34:01,960
+que não consegue enxergar nada além do que já está acontecendo ou do que acontecerá em alguns anos,
+
+404
+00:34:02,380 --> 00:34:05,160
+graças à velocidade em que tudo ocorre nos dias de hoje.
+
+405
+00:34:05,600 --> 00:34:12,440
+Em 1993, ele escreveu, quando eu era criança, as pessoas costumavam falar sobre o que poderia acontecer nos anos 2000.
+
+406
+00:34:12,760 --> 00:34:15,440
+Agora, 30 anos depois, ainda se fala,
+
+407
+00:34:15,700 --> 00:34:19,220
+No que pode acontecer no ano 2000, o futuro está cada vez mais próximo.
+
+408
+00:34:19,720 --> 00:34:26,580
+Para se antecipar, os hackers tradicionalmente reservam algum tempo para experiências com ideias associadas a um futuro mais distante.
+
+409
+00:34:27,100 --> 00:34:32,580
+Sabe-se que os hackers de computadores ficam à vontade no campo das pesquisas envolvendo o futuro
+
+410
+00:34:32,580 --> 00:34:35,340
+e que muitos são fãs da ficção científica.
+
+411
+00:34:35,480 --> 00:34:38,380
+Dessa forma, não é de se surpreender que um grupo de hackers
+
+412
+00:34:38,700 --> 00:34:42,060
+Tenha se juntado a Hillis para fundar a Long Know Foundation,
+
+413
+00:34:42,340 --> 00:34:45,080
+cujo objetivo é incentivar as perspectivas atuais.
+
+414
+00:34:45,700 --> 00:34:51,180
+O principal projeto da fundação consiste em construir um relógio que simboliza e encoraja a reflexão a longo prazo.
+
+415
+00:34:51,580 --> 00:34:52,400
+Hillis escreveu,
+
+416
+00:34:52,600 --> 00:34:55,820
+Quero construir um relógio que toque apenas uma vez por ano.
+
+417
+00:34:56,020 --> 00:35:00,120
+O século avança a cada 100 anos e o cuco sai na virada do milênio.
+
+418
+00:35:00,420 --> 00:35:03,520
+Quero que o cuco saia a cada milênio nos próximos 10 mil anos.
+
+419
+00:35:03,850 --> 00:35:13,910
+Brian Eno, o pai da música Ambiente e outro fundador, batizou o relógio de Clock of the Long Now, relógio do longo presente.
+
+420
+00:35:14,800 --> 00:35:24,600
+Outras personalidades relacionadas ao relógio são Mitch Kepor e Stuart Grant, que, conforme anteriormente mencionado, também são os fundadores da Electronic Frontier Foundation.
+
+421
+00:35:25,400 --> 00:35:32,840
+Os projetos propostos para o relógio foram vários, de um mecanismo gigantesco no deserto da Califórnia à sugestão de Peter Grable.
+
+422
+00:35:33,300 --> 00:35:38,380
+que consistiam em jardins nos quais pequenas flores indicavam a passagem das estações
+
+423
+00:35:38,380 --> 00:35:40,820
+e sequoias gigantes indicavam o passar dos anos.
+
+424
+00:35:41,080 --> 00:35:44,400
+Recentemente, a fundação decidiu adquirir um terreno para o relógio.
+
+425
+00:35:44,500 --> 00:35:47,980
+adjacente ao Parque Nacional de Great Basin, em Nevada.
+
+426
+00:35:48,400 --> 00:35:56,780
+O principal em relação ao relógio, é claro, não é o seu mecanismo, mas sua capacidade de sintonizar todos a um novo sentido de tempo.
+
+427
+00:35:56,950 --> 00:36:03,750
+O objetivo é que o relógio seja um símbolo ético, semelhante às primeiras imagens azuis da Terra publicadas pela NASA em 1971.
+
+428
+00:36:04,130 --> 00:36:06,810
+Aquelas imagens fizeram com que a Terra fosse vista como um todo.
+
+429
+00:36:07,000 --> 00:36:10,660
+e também como um pequeno planeta na imensidão do espaço,
+
+430
+00:36:10,920 --> 00:36:16,240
+o que explica o motivo que leva alguns grupos ambientais a escolherem tais imagens como seu símbolo.
+
+431
+00:36:16,450 --> 00:36:22,510
+No relógio do longo presente, a tecnologia é removida do modelo de tempo que predomina na sociedade virtual
+
+432
+00:36:22,510 --> 00:36:26,570
+e serve para imprimir o ritmo certo para dar uma oportunidade à preocupação.
+
+433
+00:36:26,900 --> 00:36:31,620
+Resumindo, é a passagem do ideal de estabilidade rápida ao autêntico ser ético.
+
+434
+00:36:33,920 --> 00:36:43,340
+Atenção! Além do dia da rede e do relógio do longo presente, há uma terceira expressão dos hackers que representa a preocupação, que se opõe à tendência de sobrevivência dessa era.
+
+435
+00:36:43,500 --> 00:36:48,200
+Isso representa a preocupação direta com os indivíduos que estão no limiar da sobrevivência.
+
+436
+00:36:48,500 --> 00:36:56,660
+Alguns hackers usaram os recursos que tinham obtido através do capitalismo para sustentar o que, literalmente, lutavam para a sobrevivência.
+
+437
+00:36:57,100 --> 00:37:00,160
+Embora nesse caso a influência dos hackers também seja limitada,
+
+438
+00:37:00,660 --> 00:37:02,240
+os hackers lançarão alternativa para a questão.
+
+439
+00:37:02,420 --> 00:37:03,600
+Perguntando para você...
+
+440
+00:37:03,750 --> 00:37:05,790
+Para que você iria querer tanto dinheiro?
+
+441
+00:37:06,070 --> 00:37:09,870
+Eles não consideram evidente que a resposta seja querer algo para si,
+
+442
+00:37:10,210 --> 00:37:11,770
+comprar passagem para dentro do estabelecimento.
+
+443
+00:37:11,950 --> 00:37:17,090
+Em vez disso, a resposta é que as pessoas podem direcionar recursos da economia egoísta
+
+444
+00:37:17,090 --> 00:37:18,890
+para os que são explorados pela mesma.
+
+445
+00:37:19,310 --> 00:37:22,210
+Mitch Kepel, por exemplo, apoia um programa de saúde ambiental
+
+446
+00:37:22,400 --> 00:37:25,720
+para eliminar problemas de saúde causados por práticas empresariais.
+
+447
+00:37:26,100 --> 00:37:29,040
+Sandy Lerner, que saiu da Cisco Systems.
+
+448
+00:37:29,400 --> 00:37:34,480
+com Lennon Boszak, em 1990, com 170 milhões de dólares em ações,
+
+449
+00:37:34,880 --> 00:37:38,720
+utilizou seu dinheiro para construir uma fundação que combate o tratamento cruel dos animais.
+
+450
+00:37:39,250 --> 00:37:45,510
+A lógica virtual e o computador desviam os pensamentos das preocupações diretas, que são o começo do comportamento ético.
+
+451
+00:37:45,650 --> 00:37:50,290
+É preciso pensar mais sobre o desafio peculiar que alguns hackers representam na área da informação.
+
+452
+00:37:50,850 --> 00:37:54,990
+Não devemos esperar que os governos ou empresas tenham esse tipo de pensamento.
+
+453
+00:37:55,300 --> 00:37:59,080
+Historicamente, tais entidades não são fontes de pensamento ético.
+
+454
+00:37:59,240 --> 00:38:03,500
+Pelo contrário, as mudanças básicas foram iniciadas por indivíduos que se preocupavam.
+
+455
+00:38:05,470 --> 00:38:07,070
+Fim do capítulo 6
+

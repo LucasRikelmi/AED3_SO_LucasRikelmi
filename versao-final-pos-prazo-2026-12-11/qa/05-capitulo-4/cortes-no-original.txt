@@ -1,0 +1,86 @@
+Cortes aplicados no áudio original (capítulo 04-refeito.m4a, 41:50.4, gravado 10/12/2026) -> final 29:02.8
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo, beam 5) e numa varredura do áudio final inteiro em janelas de 3 s, que não achou releitura restante.
+Ponto de corte: mínimo de energia entre o fim de uma palavra e o início da seguinte. Cada emenda de erro conferida transcrevendo 5 s antes e depois.
+Conferência só por transcrição e sinal (energia), sem audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   0:17.1 -> 0:46.2  "Na ética do dinheiro original dos hackers... nossos tempos" lido 2x; fica a 2ª, que segue sem parar
+   1:10.7 -> 2:14.9  "Para os hackers do MIT... não é uma unanimidade" lido 3x ("não é um ônibus"); fica a 3ª
+   2:37.4 -> 2:53.4  "Embora, do ponto de vista deste livro, os argumentos éticos do..." interrompido e relido
+   3:05.8 -> 3:34.9  "As atividades dos hackers têm como máximas..." lido 2x ("segundo o rito"); fica a 2ª
+   4:16.1 -> 4:46.7  "O desenvolvimento da rede é um bom exemplar... outras áreas" lido 2x; fica a 2ª
+   6:00.1 -> 6:08.5  "e recebeu várias ideias em resposta. Muitas pessoas..." interrompido; fica "Ele recebeu várias ideias em resposta, e muitas pessoas..."
+   6:54.4 -> 7:08.2  "Milhares de programadores participaram do desenvolvimento do Língua" relido
+   7:43.1 -> 8:02.7  "Um grupo composto por Torvalds... E, é claro, a estrutura modular também se..." relido
+   8:27.3 -> 8:34.1  "Caso a escolha do grupo se mostre..." falso início
+   9:55.0 -> 10:06.7 "Embora ele próprio seja um tecnólogo... inovação do Unix" relido (Linux)
+  10:57.3 -> 11:03.2 fala baixa fora do texto depois de "desde o princípio" (Whisper: "Amo muito simples" / "Amor, você se vê")
+  12:02.8 -> 12:18.9 "No modelo da fonte aberta, a obtenção..." + "O modelo da fonte aberta" falsos inícios
+  12:39.0 -> 13:02.2 "Tudo isso é um processo compartilhado..." relido
+  13:44.6 -> 13:51.2 "O cientista também" falso início
+  14:13.5 -> 14:36.1 "Ele a denominou de ceticismo organizado. Historicamente... de abordar a..." interrompido + "Ele a denom..."; fica a 2ª leitura
+  14:47.1 -> 14:56.8 "A ética científica gera um modelo no qual as teorias são desenvol..." interrompido e relido
+  15:46.4 -> 15:58.6 "Sob um ponto de vista mais abrangente" falso início
+  17:54.8 -> 18:06.7 "Vista sobre essas óticas, teorias atuais são versões 3.0" relido (3.y.z)
+  18:23.1 -> 19:11.8 "O oposto a esse modelo acadêmico aberto... ditatorial" lido 4x; fica a 4ª
+  21:02.8 -> 21:13.0 "Os hackers e os cientistas só têm de concretizar..." relido
+  21:25.3 -> 21:34.5 "Nos órgãos do governo, a ideia de autoridade subsiste muito mais forte" interrompido e relido
+  22:17.2 -> 22:34.6 "Os projetos dos hackers e dos cientistas... ajudar a determinada direção" relido
+  23:18.5 -> 23:43.9 "Se o grupo de árbitros não conseguir fazê-lo..." lido 3x com "Isso significa... baseia-se em..." interrompido; fica a 3ª
+  24:53.9 -> 25:09.5 "Essa" + "Essa visão é central. Na realidade, ela é tão importante que assim" relido
+  25:49.3 -> 25:54.7 "Aprender cada vez mais" relido
+  26:44.2 -> 26:54.1 "Exatamente como um hacker, experiência simples como um problema..." relido
+  27:44.5 -> 28:10.1 "Um aspecto bem característico do modelo de aprendizagem..." lido 2x; fica a 2ª
+  29:07.8 -> 29:27.0 "Isso é vantajoso... do que um perito. Para que um assunto..." interrompido e relido
+  30:18.4 -> 30:22.3 "Enquanto..." falso início
+  30:28.6 -> 30:45.9 "Mais uma vez, esse modelo dos hackers se assemelha à Academia de Platão... (synetheis)" lido 2x; fica a 2ª
+  31:07.8 -> 31:15.3 "Consequentemente, o professor é chamado metama..." interrompido e relido
+  31:24.1 -> 31:37.5 "Os professores não competirem a tarefa... mas sim auxiliar" relido
+  31:46.4 -> 32:02.8 "Na comunidade dos hackers, os peritos se veem como alunos..." relido
+  33:11.0 -> 33:20.3 "Supunha-se que a revolução científica do século XVII" relido
+  33:54.5 -> 34:41.2 "Parece insólito... desenvolvido por todos" lido 2x; fica a 2ª
+  36:03.6 -> 36:11.9 "A academia virtual segue o modelo... o estudante e o princípio" relido
+  38:11.6 -> 39:02.2 "Depois que os hackers lembraram... O ponto central do modelo acadêmico não são..." + "Depois que os hackers relembraram"; fica a 3ª
+  39:40.7 -> 39:47.2 "É óbvio que o fato de..." falso início
+  41:02.8 -> 41:06.9 "A rede poderia ser" falso início
+
+Pausas longas encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa). Nas pausas o Whisper inventa
+"Vamos lá.", "Obrigado.", "Tchau.", "Tchau, tchau.", "Se inscreva no canal." e "E aí": não há fala nelas, só silêncio ou ruído baixo.
+   0:12.8 -> 0:13.6  pausa+ruido (2.9s -> 2.0s)
+   5:05.9 -> 5:08.9  pausa+ruido (4.6s -> 1.6s)
+   6:22.1 -> 6:27.3  pausa+ruido (6.6s -> 1.4s)
+   8:43.4 -> 8:45.0  pausa (3.5s -> 2.0s)
+  10:27.6 -> 10:31.5 pausa+ruido (5.2s -> 1.4s)
+  11:27.6 -> 11:32.7 pausa+ruido (6.5s -> 1.4s)
+  13:26.2 -> 13:29.1 pausa (4.9s -> 2.0s)
+  13:33.0 -> 13:34.6 pausa (3.6s -> 2.0s)
+  24:06.7 -> 24:08.4 pausa (3.6s -> 2.0s)
+  24:12.9 -> 24:16.6 pausa+ruido (5.5s -> 1.8s)
+  28:44.6 -> 28:45.2 pausa (2.5s -> 2.0s)
+  32:14.8 -> 32:23.1 pausa+ruido (9.3s -> 1.0s)
+  32:25.6 -> 32:29.3 pausa+ruido (5.4s -> 1.8s)
+  35:55.5 -> 35:56.1 pausa (2.6s -> 2.0s)
+  36:33.6 -> 36:34.9 pausa (3.3s -> 2.0s)
+  39:35.7 -> 39:37.7 pausa+ruido (4.0s -> 2.0s)
+  41:38.0 -> 41:41.1 pausa+ruido (4.5s -> 1.4s)
+
+Início e fim do arquivo:
+   0:00.0 -> 0:05.3  silêncio e ruído baixo antes de "Capítulo 4"
+  41:45.1 -> fim     ruído e silêncio após "Fim do capítulo 4"
+
+Total: 39 trechos de erro cortados, 17 pausas encurtadas, 1 corte no início e 1 no final.
+
+Pontos duvidosos (para ouvir):
+  10:57-11:03 do original (cortado): fala baixa depois de "desde o princípio" que o Whisper ouve como "Amo muito simples" /
+     "Amor, você se vê". Cortado por não ser texto do livro; confira no original se não era uma frase do livro.
+  27:06-27:11 do final (39:34 do original): "...mas as do modelo acadêmico em si. [pausa de 4 s] O modelo social." Mantido;
+     parece subtítulo de seção (o texto seguinte fala em transformar o modelo dos hackers num modelo social). Confira no livro.
+  21:12-21:16 do final: "companheiros na aprendizagem (synetheis)": a palavra grega entre parênteses foi lida e fica.
+  21:05 do final: a 1ª leitura de "Mais uma vez, esse modelo... (synetheis)" (30:28-30:46 do original) era completa; ficou a 2ª.
+  23:15 do final: a 1ª leitura de "Parece insólito... desenvolvido por todos" (33:54-34:41 do original) era completa; ficou a 2ª.
+  Lidos assim numa leitura só ou em todas as leituras (não havia versão limpa para manter, nada cortado):
+     3:09 "foi lançada disponibilizada na rede"; 15:48 "a comunidade os atrapassa" (ultrapassa); 24:15 "fazer juiz" (jus);
+     18:18 "o PC que ele comprou em 1990/1991" (o Whisper ouve 1990 no áudio final e 1991 no original; confira).
+  Removido no início: 5,3 s de silêncio com ruído baixo (o Whisper inventa "A CIDADE NO BRASIL" nesse trecho).
+  Removido no fim: silêncio depois de "Fim do capítulo 4" (não há "tchau" nem outra fala depois).

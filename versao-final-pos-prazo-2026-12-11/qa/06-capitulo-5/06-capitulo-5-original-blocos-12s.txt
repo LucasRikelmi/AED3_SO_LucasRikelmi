@@ -1,0 +1,594 @@
+0:03.7 Parte 3 A Ética da Rede
+0:12.4 Capítulo 5
+0:13.8 Da Anetiqueta
+0:16.3 A Ética da Rede
+0:21.7 na etiqueta e ética da rede.
+0:28.0 Além do trabalho dos hackers e da ética do dinheiro, a ética dos hackers apresenta ainda um terceiro aspecto, que pode ser chamado...
+0:39.5 Essa expressão refere-se à relação entre os hackers e as redes de sociedade em rede.
+0:45.9 E é aplicada num sentido mais abrangente, que é a expressão netiqueta.
+0:50.8 que diz respeito aos princípios de boas maneiras que devem ser observados na comunicação na rede.
+0:57.0 Por exemplo, evite críticas severas.
+1:00.4 leia o arquivo com as perguntas mais frequentes antes de enviar a mensagem, etc.
+1:05.9 Mais uma vez, nem todos os hackers compartilham dos elementos da ética da rede, mas ainda assim, esses elementos estão unidos no seu contexto social.
+1:15.3 e na sua relação com a ética dos hackers.
+1:21.4 A primeira parte da anética dos hackers consiste na relação dos hackers com meios como a rede, por exemplo.
+1:29.0 embora seja possível afirmar que a posição dos hackers em relação a esses meios seja a mesma desde a década de 1960.
+1:36.8 quando teve origem anética dos hackers.
+1:39.9 Tal ética da rede foi recentemente reformulada e recebeu um formato mais consistente.
+1:45.6 Um momento delicado ocorreu em 1990, quando os hackers Mitch Carpour e John Perry Barlow
+1:52.2 constituíram a Electronic Frontier.
+1:55.3 em São Francisco, visando a promover os direitos fundamentais do ciberespaço.
+2:01.7 berlow uma criança com a cultura da década de mil novecentos e sessenta costumava escrever músicas para a banda de rock
+2:09.1 Grateful Dead, e tornou-se pioneiro dos movimentos dos direitos do ciberespaço.
+2:15.2 Ele foi o primeiro a aplicar o termo cyberspaço, criado por William Gibson do romance...
+2:21.2 Neuromancer de sua autoria, a todas as redes eletrônicas.
+2:25.8 Kepler teve um papel importante no desenvolvimento dos PCs, criando em 1982...
+2:32.2 O Lotus, um software de planilha eletrônica.
+2:35.6 Esse foi o primeiro aplicativo para PC, que fez com...
+2:42.2 Esse foi o primeiro aplicativo para PC que fez com que uma generalização funcionasse de forma mais fácil que anteriormente, o que tornou...
+2:53.7 Obrigado.
+2:55.4 Esse foi o primeiro aplicativo para PC, que fez com que uma generalização funcionasse de forma mais fácil que anteriormente.
+3:02.6 o que o tornou um marco importante no despontar dos PCs.
+3:06.5 O nome Lotus evoca fatos sobre o passado de Kepor.
+3:11.0 Tendo atuado como consultor de saúde mental,
+3:13.3 formado em psicologia e, posteriormente, na qualidade de instrutor de meditação transcendental.
+3:19.6 Kerpor tinha interesse pelos métodos orientais de reflexão.
+3:25.7 Obrigado.
+3:27.4 A empresa, também denominada Lotus, construída por Kapor em torno da...
+3:33.7 Então, vamos lá.
+3:42.7 Vamos lá.
+3:48.4 A empresa, também denominada Lotus, construída por Capor em torno de seu software, transformou-se rapidamente na maior empresa de software do mundo.
+3:57.4 Entretanto, à medida que suas convicções de hacker foram tomando um cunho cada vez mais empresarial,
+4:04.0 Kerpo começou a sentir-se alienado, tendo deixado o negócio após quatro anos.
+4:09.1 Segundo suas próprias palavras, ele começou a se sentir estranho, então resolveu sair, simplesmente.
+4:15.2 As coisas que eram de fato importantes para tocar o negócio apareciam cada vez...
+4:19.3 menos importantes para mim.
+4:21.8 Tanto para Barrow quanto para Capor,
+4:24.4 os direitos fundamentais do ciberespaço,
+4:26.4 como a liberdade de expressão e a privacidade,
+4:29.2 eram assuntos de extrema relevância.
+4:30.9 O fator que impulsionou a Electronic Frontier Foundation foi a suspeita levantada pelo FPI
+4:36.6 de que tanto Berlow quanto Karpow
+4:38.8 Tinham em mãos códigos fontes roubados, em outras palavras, eles foram acusados de serem hackers, melhor dizendo, crackers, sendo que ambos foram visitados pela FBI.
+4:49.8 A suspeita era infundada, mas Barry e Carple sentiam que os legisladores e as pessoas que aplicavam a lei não entendiam em que consistia a atividade dos hackers.
+5:01.2 e o que era o ciberespaço.
+5:03.1 Um exemplo disso é que o agente que visitou Berlow
+5:05.9 sabia muito pouco sobre computadores.
+5:08.1 Chamou de neoprotes.
+5:10.1 grupo de crackers que havia roubado o código-fonte,
+5:13.5 quando na realidade o grupo se chamava-se Nuprometeus.
+5:18.0 Berlow e Karpur poderiam muito bem ter dispensado os visitantes com um dar de ombros, mas em vez disso, começaram a preocupar-se...
+5:25.4 com o fato de que a falta de visão poderia, em última instância,
+5:29.6 levar à regulamentação do uso do ciberespaço de maneira totalitária.
+5:33.8 enfraquecendo a liberdade de expressão e a liberdade cultuada pelos hackers.
+5:38.5 Ironicamente, o agente do FBI que havia visitado o Berlow,
+5:41.9 um defensor da lei e da ordem capitalista,
+5:44.4 Era, por acaso, homônimo do pastor protestante Richard Baxter, visto por Weber como representante mais puro da ética do protestantismo.
+5:53.8 quase como se esse encontro tivesse sido planejado.
+5:56.4 A metáfora do confronto entra a ética do protestantismo e a ética dos hackers.
+6:02.2 Entre os cofundadores da FFF estava o Onazic.
+6:08.1 Joe Gilmour e Stuart Branch.
+6:11.1 Gilmour é conhecido pelo suporte que dá.
+6:13.4 a tecnologia de codificação para a proteção da privacidade.
+6:16.8 Por seu slogan, a rede trata a censura como algo nocivo e passa por cima dela.
+6:23.8 Máxima é essa que seguiu ao seu fundador de grupos da internet
+6:28.9 que não se sujeitam a qualquer controle.
+6:31.3 Berlow criou o teu Wally Earth Catalog.
+6:35.2 E sua participação na história da atividade dos hackers é significativa, por ter escrito o primeiro artigo sobre o assunto, na Rolling Stone.
+6:43.6 em 1972, e por ter organizado a primeira Conferência dos Hackers em São Francisco em 1984.
+6:51.0 A EFF define a si mesmo como organizações sem fins lucrativos de interesse público.
+7:00.3 A EFF define a si mesmo como organização sem fins lucrativos de interesse público.
+7:06.4 constituída para protestar pela liberdade civil fundamental,
+7:10.2 inclusive privacidade e liberdade de expressão.
+7:13.3 no âmbito dos computadores e da internet.
+7:15.9 Na prática, a EFF contribuiu para a vitória inesperada da Communication Decene Act.
+7:23.1 Lei de respeito às comunicações, entre outras medidas, aprovada pelo Congresso dos Estados Unidos em 1997.
+7:31.4 Lei esta que trata de criar um tipo de autoridade para a censura da internet, a FF.
+7:38.8 Também teve papel relevante ao defender o uso de tecnologias potentes de criptografia anteriormente declaradas ilegais nos Estados Unidos.
+7:48.4 Antes que essa lei fosse alternada, a EFF, através de Gilmer,
+7:52.6 constituiu Death Cracker, capaz de invadir a chamada proteção DESS,
+7:57.2 utilizada na codificação de algumas operações bancárias e envios de e-mail pela internet.
+8:02.8 A ideia era demonstrar que os métodos de criptografia autorizados nos Estados Unidos não eram capazes de proteger a privacidade.
+8:10.3 Hackers conscientes chamam atenção para o fato de que a tecnologia de codificação não deve apenas satisfazer as necessidades dos governos e empresas, mas também proteger os indivíduos contra os governos.
+8:21.4 E empresas.
+8:32.5 liberdade de expressão
+8:34.3 e privacidade foram ide...
+8:40.2 Liberdade de expressão e privacidade foram ideais importantes defendidos pelos hackers
+8:45.4 e a rede foi desenvolvida de acordo com eles.
+8:49.0 A necessidade de organizações de hackers, como a EFF,
+8:53.5 surgiu quando, na década de 1990, governos e empresas começaram a demonstrar grande interesse pela rede
+9:00.8 e, desde então, vem tentando explorar.
+9:06.6 A necessidade de organizações de hackers
+9:09.9 Como a EFF surgiu quando, na década de 1990, governos e empresas começaram a demonstrar grande interesse pela rede.
+9:19.0 E, desde então...
+9:20.6 Vem tentando explorá-la em direção oposta a dos ideais dos hackers.
+9:27.1 Na defesa da liberdade de expressão e de privação...
+9:31.8 Na defesa da liberdade de expressão e da privacidade, o mundo dos hackers é tipicamente descentralizado.
+9:39.3 Além da EFF, há um grande número de outros grupos de hackers engajados.
+9:46.6 Além da EFF, há um grande número de outros grupos de hackers engajados em atividades semelhantes.
+9:53.8 Dois exemplos disso são um grupo holandês chamado...
+9:59.7 Dois exemplos disso são o chamado grupo holandês XS4 All e o Witness, que reportam crimes contra a humanidade.
+10:09.4 usando as ferramentas do ciberespaço.
+10:11.6 Esses hackers unem forças em grupos temáticos
+10:15.0 como a Global Internet Liberty Campaign,
+10:18.1 Campanha Global para a Liberdade.
+10:20.5 Na internet.
+10:26.8 Liberdade de expressão
+10:28.6 O caso de Kosovo
+10:32.8 Tchau.
+10:37.6 Todos já têm muito o que fazer.
+10:39.6 Nos países ditos desenvolvidos, onde a liberdade de expressão e a privacidade
+10:44.4 são considerados direitos fundamentais, são feitas, entretanto,
+10:48.5 inúmeras e repetidas tentativas de restringir tais direitos no ciberespaço.
+10:53.9 Todavia, no resto do mundo, esses direitos nem ao menos são reconhecidos de forma clara.
+10:59.2 De acordo com o Sensor.gov, Sem Internet and Press Freedom, de 2002,
+11:05.5 num estudo publicado pelo Centro de Pesquisas Freedom House,
+11:08.9 Cerca de dois terços dos países no mundo e quatro quintos da população mundial não tem liberdade de expressão desde o começo dos anos 2000.
+11:18.5 Ao serem controlados dessa forma, os poderes são capazes de monitorar a mídia, especialmente os meios de comunicação tradicionais e centralizados como a imprensa, o rádio e a televisão.
+11:31.6 É óbvio que eles tentam adquirir o controle sobre a rede, mas, na prática, isso é especialmente difícil, graças à sua estrutura...
+11:40.5 Vamos lá.
+11:46.5 É óbvio que eles tentam adquirir controle sobre a rede, mas, na prática, isso é especialmente difícil, graças a sua estrutura descentralizada.
+11:55.6 Por isso, a rede tornou-se um meio importante para a liberdade individual de expressão nas sociedades totalitárias.
+12:03.0 E os hackers que criaram esse meio de comunicação, de e-mails a grupos, a chats e a web, ajudaram a...
+12:14.3 Obrigado.
+12:15.9 E os hackers que criaram esses meios de comunicação, de e-mails a grupos, a chaves e a web,
+12:21.8 ajudaram dissidentes de várias partes do mundo com o seu uso.
+12:29.7 A crise de Kosovo, em 1999, é um exemplo excelente de tais tentativas, visto também em muitos outros países.
+12:37.6 A censura é frequentemente um aviso de que outras formas de violação dos direitos humanos estão a caminho.
+12:44.3 E o que ocorre é que depois de implementada, a censura só permitirá que versões oficiais dos fatos sejam divulgadas.
+12:51.6 além de impedir a disseminação de qualquer espécie de crítica.
+12:56.0 Foi isso que ocorreu na Yugosl...
+13:01.0 Foi isso que ocorreu na Iugoslávia, onde o presidente Slovodan, Milos Vekvic,
+13:09.5 Vamos lá.
+13:12.8 Foi isso que ocorreu na Iugoslábia, onde o presidente Slobodan Milosevic
+13:19.2 Foi pouco a pouco apertando o cerco em redor da mídia, enquanto a maioria dos servos do país acelerava a limpeza étnica na província de Kosovo.
+13:28.7 na qual a maioria dos albaneses almejava independência.
+13:32.7 A situação fica complicada quando a liberdade de expressão é limitada.
+13:36.8 Então o exército sérvio em Kosovo executava homens, estuprava mulheres e levou ao exílio cidades inteiras.
+13:43.9 De recém-nascidos a idosos, os meios de comunicação oficiais da Yugoslávia proclamavam que tudo ia às mil maravilhas no país.
+13:51.9 Esse procedimento se manteve até os últimos momentos.
+13:55.0 de Milosevic, no poder.
+13:58.0 Depois que ele interferiu nos resultados das eleições,
+14:00.6 enquanto milhares de pessoas protestavam...
+14:03.0 no centro de Belgrado.
+14:04.5 A TV Sérvia transmitia replays dos Jogos Olímpicos e música clássica.
+14:09.5 Os meios de comunicação não podiam relatar as atrocidades e as vozes dos oponentes eram silenciadas.
+14:15.4 Durante as incursões aéreas da OTAN, cujo objetivo era dar fim aos massacres,
+14:21.6 os meios de comunicação tradicionais da Iugoslávia foram praticamente tomados pelo governo.
+14:27.8 A academia também foi silenciada, pois é o reduto tradicional da liberdade de expressão.
+14:32.5 As palavras de São Basílio, ninguém deve demonstrar curiosidade sobre o que está sendo feito, refletia a política do governo.
+14:40.9 A internet, contudo, conseguiu divulgar as notícias, por fôsse a...
+14:49.8 Por força da iniciativa da EFF, um servidor denominado Anomizer.com,
+14:56.5 deu aos habitantes de Kosovo a oportunidade de enviar mensagens de tal forma que as autoridades não conseguiam rastrear.
+15:02.9 Contudo, as mensagens mais conhecidas sobre a guerra foram transmitidas na forma de e-mails diretos.
+15:08.9 Um exemplo disso foi o e-mail entre Adona, uma garota albanesa de 16 anos, e Finnegan Helmion, aluno de Berkeley High School, na Califórnia.
+15:18.9 A verdadeira identidade de Adona não foi revelada por motivo de segurança.
+15:22.5 Adona escreveu.
+15:26.0 Oi Finnegan, uma noite na semana passada estávamos rodeados pela polícia e pelas forças armadas, e se não fosse pelos observadores da OSC,
+15:35.0 Só Deus sabe quantas vítimas haveria.
+15:37.1 Meu apartamento também foi cercado.
+15:39.4 Não dá pra descrever o medo que a gente sente.
+15:41.4 No dia seguinte, alguns metros do meu apartamento mataram o jornalista albanês Enver Marco.
+15:47.5 Há alguns dias antes, uma bomba explodiu no centro da cidade, no lugar frequentado por jovens.
+15:57.0 Em outra ocasião, ela escreveu,
+15:59.8 Nem sei mais quantas pessoas foram mortas.
+16:02.1 A gente só vê os nomes nos obituários dos jornais.
+16:04.5 eu não quero acabar sendo estuprada, aos pedaços como aqueles que foram massacrados.
+16:09.1 O que eu queria mesmo é que ninguém no mundo tivesse que passar pelo que estamos passando.
+16:14.0 Você não faz ideia da sorte que tem por ter uma vida normal.
+16:18.0 Todos nós queremos ser livres e ter uma vida normal como vocês, com direitos e não sermos oprimidos.
+16:23.4 Finnegan, estou contando a você como eu e meus amigos nos sentimos em relação à guerra.
+16:30.5 Um pouco antes das incursões aéreas na OTAN, a dona enviou essa mensagem.
+16:35.9 Querido Fini, estou escrevendo a você agora da varanda.
+16:39.2 Dá pra ver pessoas correndo com malas.
+16:41.3 E ouço alguns disparos.
+16:42.9 Um vilarejo próximo da minha cidade está completamente cercado.
+16:46.4 Arrumei minha mala com algumas coisas necessárias.
+16:48.8 Roupas, documentos e dinheiro.
+16:50.6 Para emergência.
+16:51.6 Nos últimos dias, novas tropas, tanques e soldados entraram em Kosovo.
+16:56.6 Ontem, parte da minha cidade foi cercada e houve alguns tiros.
+16:59.9 Estou sobressaltada, aguardando notícias.
+17:03.1 Vamos lá.
+17:06.4 O controle exercido pelo governo de Milosevic baseava-se na restrita Lei das Informações Públicas, de 1998.
+17:15.6 que permitia que as autoridades fechassem os meios de comunicação segundo seu próprio critério e com força bruta.
+17:22.0 Em março de 1999, por exemplo, a polícia sérvia matou a tiros Bajan Khaldami, defensor dos direitos humanos e seus dois filhos.
+17:31.7 Que é o Mendy defendia o...
+17:36.6 que realmente defendia o jornal albanês que a polícia tinha fechado.
+17:41.8 Cuva Avija, editor de dois jornais independentes e que, segundo a televisão do governo, apoiava as incursões aéreas da OTAN, foi abatido em frente à sua casa no dia 11 de abril de 1999.
+17:53.5 Dezenas de jornalistas foram presos, torturados ou exilados.
+17:57.3 O meio de comunicação de oposição mais influente da Iugoslávia, a estação de rádio B92, tem problemas constantes com as autoridades.
+18:05.3 Em 27 de novembro de 1992, durante a manifestação contra o governo, seu sinal sofreu interferência e foi tirado do ar no dia 3 de dezembro.
+18:13.8 Quando isso ocorreu, XS4A ofereceu ajuda a B92, repassando suas transmissões através da rede.
+18:20.4 A tecnologia de transmissão de som foi fornecida pela Real Audio.
+18:24.5 Da Real Networks, financiada por Kapor.
+18:28.3 A Voice of America, entre outras, transmitiu o sinal recebido através da rede para a Iugoslávia, depois que sua censura mostrou-se inocua.
+18:38.2 O governo permitiu que a B92 retomasse suas transmissões de áudio.
+18:42.7 A ideologia da XS4AU está expressa em seu nome.
+18:47.6 O acesso à rede deve estar disponível para todos,
+18:50.1 já que a rede é um meio de liberdade de expressão.
+18:52.3 XS-4A afirma que está pronta a militar na política e que não tem processos.
+18:58.3 A cooperação entre a XS-4A e a B-92 foi retomada no começo da guerra de Kosovo em 24 de março de 1999.
+19:07.4 quando o ministro das telecomunicações na Iugoslávia fechou mais uma vez a rádio e confiscou seus transmissões.
+19:20.8 A cooperação entre a XS-4A e a B-92 foi retomada no começo da guerra de Kosovo em 24 de março de 1999.
+19:30.4 quando o ministro das telecomunicações na Iugoslávia fechou mais uma vez a rádio e confiscou seus transmissores.
+19:37.5 Vera Merrick, editor-chefe da rádio, foi preso e liberado no mesmo dia, sem maiores explicações.
+19:43.6 No dia 2 de abril, o diretor da rádio, Sasa Mikovic,
+19:47.5 Foi demitido e as autoridades nomearam um novo diretor e impediram novas diretrizes.
+19:52.8 Com a ajuda da XS-4A, os editores originais da B92 conseguiram continuar suas transmissões.
+19:59.2 novamente através da rede, e as estações de rádio do exterior mais uma vez transmitiram o sinal de volta para a Iugoslávia.
+20:05.8 A vitória da B92 sobre o governo foi especialmente importante,
+20:09.3 pois a rádio tornou-se símbolo da crítica independente na Ingloslávia.
+20:13.0 A defesa da liberdade de imprensa escrita por Magic no começo da guerra expressa com perfeição o que estava em risco.
+20:21.2 Como representante da imprensa livre, estou a par da necessidade das informações.
+20:26.2 Não importa de qual lado o conflito a pessoa esteja.
+20:28.9 As pessoas que permanecerem no país precisam se manter atualizadas.
+20:32.3 sobre o que é discutido no cenário internacional, tanto quanto sobre o que está ocorrendo internamente.
+20:42.3 As pessoas que permanecem no país precisam se manter atualizadas sobre o que é discutido no cenário internacional, tanto quanto sobre o que está ocorrendo internamente.
+20:51.0 Os que estão de fora devem saber da verdade sobre o que está acontecendo aqui.
+20:55.4 Entretanto, tudo o que ouvimos são propagandas de guerra e até mesmo a retórica ocidental,
+21:00.1 em vez de fatos completos e não censurados.
+21:02.7 No final da guerra, a organização Witness treinou quatro...
+21:06.8 com os ovários para documentar abusos aos direitos humanos em vídeo digital.
+21:11.1 Então, o material visual foi transmitido para fora do país
+21:13.3 por meio de um laptop e telefonia via satélite, através da internet.
+21:17.0 O material foi colocado à disposição do Tribunal Internacional de Crimes de Guerra.
+21:20.7 A witness...
+21:21.8 fundada em 1992, acredito no Poder das Imagens, na reportagem da violação dos direitos humanos.
+21:28.2 e definiu seu trabalho como a exploração da tecnologia do vídeo e o treinamento de seu uso para tal finalidade.
+21:34.3 Nosso objetivo é equipar os defensores dos direitos humanos com as ferramentas necessárias para registrar, transmitir e divulgar os abusos aos direitos humanos, que...
+21:43.7 De outra forma, não seriam percebidos ou punidos.
+21:46.6 Seu fundador, o músico e pioneiro da cyber-arte, Peter Gabriel,
+21:51.8 Colocou dessa forma, a verdade não tem fronteiras, as informações precisam ser públicas e a tecnologia é a chave para isso.
+21:58.9 Além desses grupos de hackers, até mesmo os grupos mais tradicionais passaram para o lado da era da internet, na época dos conflitos de Kosovo.
+22:08.0 Onward...
+22:08.8 que coordina organizações civis, e sua parceira, a Old Star News,
+22:14.2 criou um banco de dados de fugitivos para ajudar as pessoas a encontrarem parentes e amigos.
+22:18.6 Até mesmo nas negociações de paz, que naturalmente foram determinadas, acima de tudo, por fatores humanos e não tecnológicos,
+22:25.3 a nova tecnologia teve um papel simbólico.
+22:27.4 Nas negociações dirigidas pelo presidente da Finlândia, Marti...
+22:31.8 Atisari
+22:33.3 e pelo ex-primeiro-ministro
+22:36.1 russo, Viktor
+22:37.4 Cherno-Mirden.
+22:39.5 A primeira minuta do tratado
+22:41.4 foi escrita através de um telefone móvel
+22:43.2 com acesso à internet.
+22:45.4 Os relatórios plenina...
+22:52.2 Nasdaqu...
+22:57.1 Nas negociações dirigidas pelo presidente da Finlândia, Martin Atias...
+23:05.8 Nas negociações dirigidas pelo presidente da Finlândia, Martin Atiasari, e pelo ex-primeiro-ministro russo, Viktor Cheromirdan,
+23:14.5 A primeira minuta do tratado foi escrita através de um telefone móvel com acesso à internet.
+23:19.3 Os relatórios preliminares das negociações foram enviados aos representantes de diferentes países através...
+23:26.5 em forma de arquivo de texto.
+23:28.2 Dessa forma, justifica-se chamar na Guerra de Kosovo de a Primeira Guerra da Internet,
+23:32.8 assim como a Guerra do Vietnã foi chamada de a Primeira Guerra da Televisão.
+23:37.2 Inclusive, uma pequena parte da guerra foi realizada pela internet.
+23:40.7 Os crackles que apoiavam lados diferentes lançaram seus próprios ataques,
+23:44.4 conforme descreveu Dorothy.
+23:46.0 E Dennings, em seu estudo Activism,
+23:48.7 Reactivismo em ciberterrorismo. Ativismo em ciberterrorismo.
+23:52.7 hacker-tivismo e cyberterrorismo do ano 2000.
+23:56.6 Os crackers sérvios interviram no servidor da OTAN, alguns dias após a guerra ter começado.
+24:03.6 Vamos lá.
+24:09.0 Vamos lá.
+24:16.0 Um cracker californiano contra-atacou entrando nas páginas da web do governo iugoslavo.
+24:24.3 Os crackers se dividiram de acordo com seus pontos de vista em relação ao conflito.
+24:29.3 Crackers russos e chineses atacaram os Estados Unidos e crackers americanos albaneses.
+24:35.0 e da Europa Ocidental atacaram os sérvios.
+24:37.5 Alguns crackers do leste europeu, inclusive, criaram vírus com mensagens contrárias ao TAM.
+24:42.9 Depois que a guerra acabou, os meios de comunicação divulgaram boatos
+24:46.8 falsos, de que o presidente Clinton teria aprovado um plano para utilizar os crackers
+24:51.7 para operações como, por exemplo, invadir as contas bancárias de MiloCivic.
+24:59.1 É preciso admitir que, de modo geral, a influência exercida pela internet na guerra foi praticamente irrelevante.
+25:05.5 muito menos na realização da mesma.
+25:08.2 Entretanto, não há motivos para considerar...
+25:13.4 Entretanto, não há motivos para considerá-la.
+25:21.2 entretanto não há motivos para considerá-la
+25:23.5 como uma entidade separada dos outros meios de comunicação,
+25:26.8 no que diz respeito à liberdade de expressão.
+25:29.2 já que todos os meios são interligados nas suas esferas de influência.
+25:32.6 Como canal receptivo, a internet ainda não é um meio de comunicação de massa,
+25:36.9 mas é preciso fazer duas observações nesse sentido.
+25:39.6 A primeira é que a internet pode ser, em determinadas circunstâncias, um canal receptivo de valor inestimável.
+25:46.0 pois, através dela, o público pode ter acesso a informações que, de outra forma, não teria devido à censura do governo.
+25:52.8 É assim que muitas pessoas recebem informações e imagens nos países totalitários, onde o governo as impede de recebê-las.
+26:00.9 Em segundo lugar, a rede não tem necessariamente que ser um canal receptivo de informações, com influência sobre o grande público.
+26:09.1 Ela pode ser uma ferramenta eficaz de produção na criação de reportagens que podem ser disseminadas através da mídia tradicional.
+26:16.2 É preciso ter em mente que a rede fornece as ferramentas necessárias ao jornalista.
+26:20.4 Mesmo os repórteres e editores empregados pelos meios de comunicação tradicionais escrevem
+26:25.6 Gravam vídeos e transmitem suas histórias utilizando essas ferramentas.
+26:30.5 Quando os computadores, as telecomunicações e os meios de comunicação convencionais unem forças através da rede,
+26:38.5 E quando o computador, o telefone e a câmera são fundidos num diminuto dispositivo eletrônico,
+26:44.2 Torna-se possível transmitir reportagens destinadas aos meios de comunicação de grande porte.
+26:49.6 O usuário da rede no futuro possivelmente não operará no nível técnico e jornalístico comparável ao daqueles profissionais.
+26:55.8 mas esses defeitos são contrabalanceados quando o indivíduo está no local dos acontecimentos e experimenta os eventos em primeira mão.
+27:02.3 o que foi visto em Kosovo.
+27:03.7 Foi só uma amostra do que a atividade dos hackers
+27:05.8 junto com os meios de comunicação é capaz.
+27:14.8 privacidade ou onisciência eletrônica.
+27:20.5 A rede talvez seja um meio de liberdade de expressão, mas também pode ser transformada num meio de vigilância.
+27:26.7 Tradicionalmente, muitos hackers trabalham para evitar esse tipo de atitude, defendendo a privacidade no ciberespaço.
+27:37.5 Recentemente, os governos e empresas tentaram violar a privacidade de diversas maneiras.
+27:41.9 Em alguns países, tem havido discussões sobre a chamada porta dos fundos da rede.
+27:46.2 que os governos poderiam utilizar para vigilância quando achasse necessário.
+27:50.0 ou mesmo automaticamente para supervisionar constantemente os e-mails e os padrões dos browsers da web.
+27:56.0 Vigilância automática baseia-se em programas que analisam o conteúdo das mensagens e acessos à web e reportam casos duvidosos a um agente de supervisão humana.
+28:05.8 Nesse sentido, a diferença entre os países desenvolvidos e os países em desenvolvimento é que nos primeiros as táticas a serem utilizadas ainda estão sendo discutidas.
+28:14.9 Ao passo que, nos segundos, tais artifícios são utilizados sem qualquer discussão preliminar.
+28:19.5 Dessa forma, os provedores de acesso à internet na Arábia Saudita
+28:23.0 são obrigados a manter um diário das atividades dos usuários na web
+28:26.0 e enviar um alerta automático aos usuários sempre que eles tentarem acessar sites ou páginas da web proibidas
+28:31.6 para mostrar-lhes que eles estão...
+28:34.1 De fato, sendo vigiados.
+28:36.1 Nos países envolvidos, pelo menos em tempos de paz,
+28:39.2 as empresas são uma ameaça maior à privacidade do que o governo.
+28:42.2 Embora as empresas não consigam acessar os bancos de dados,
+28:45.7 dos provedores de acesso à internet da mesma forma que os governos,
+28:49.3 elas conseguem deduzir informações semelhantes de outras formas.
+28:53.8 Enquanto está o navegador pela web, o browser de um usuário e o servidor...
+28:57.7 Troca informações que identificam usuários, os chamados cookies.
+29:03.0 Isso, por si só, não torna possível descobrir os dados pessoais do usuário,
+29:07.3 mas permite verificar quantas vezes o usuário X visita aquela página em particular.
+29:11.8 Depois disso, é possível identificar...
+29:17.9 Depois disso, é possível identificar X, pelo menos a princípio.
+29:22.2 Assim que a pessoa libera informações pessoais a qualquer website,
+29:26.3 que obtém a tais informações e as vem da terceira.
+29:29.4 Depois disso, X ganha um nome, sexo, idade, endereço, endereço na internet, etc.
+29:35.6 Além disso, é possível saber quem visita páginas sobre cachorro, determinado artista.
+29:44.1 Além disso, é possível saber quem visita páginas sobre cachorro, determinada artista pop
+29:49.3 páginas de pornografia, etc.
+29:51.6 E, a partir desses dados, analisar os interesses dos indivíduos.
+29:57.9 Algumas empresas especializaram-se em coletar tais informações, colocando anúncios em grande número de páginas da web.
+30:04.8 já que tais anúncios não pertencem realmente à página,
+30:07.5 mas são fornecidos pelo servidor do anunciante.
+30:09.8 O anunciante também...
+30:13.4 já que tais anúncios não pertencem realmente à página, mas são fornecidos pelo servidor do anunciante.
+30:19.2 O anunciante pode trocar informações de identificação com o browser do usuário.
+30:24.2 O principal objetivo desses anúncios, ou mais precisamente links espiões, é recolher informações sobre os padrões dos browsers dos indivíduos.
+30:32.0 O padrão de vida das pessoas são as ações de mercado dessas empresas.
+30:36.5 A abrangência dos mapas de padrões de vida gerados a partir dessas informações depende do número de páginas de espiãs que a empresa consegue manter.
+30:44.7 e na quantidade de informações sobre seus visitantes ou clientes que as empresas que estão por trás do círculo de espionagem estão dispostas a vender.
+30:58.3 Mensagens enviadas a New Groups são outra forma de informações.
+31:07.1 Mensagens enviadas a News Groups são outra fonte de informações sobre o padrão de vida de cada usuário.
+31:13.3 Elas são mais fáceis de analisar, já que basicamente todas as mensagens enviadas a new groups
+31:18.4 são permanentemente salvas em algum lugar e abertas à leitura.
+31:23.5 Uma quantidade surpreendente de informações pode ser coletada através da simples observação de que grupos de indivíduos participaram e analisando a linguagem de suas mensagens.
+31:34.8 Na era da eletrônica, usuários constantemente deixam rastros eletrônicos em vários bancos de dados.
+31:40.3 Quanto mais eletrônica torna-se nossa era,
+31:44.5 Quanto mais eletrônica
+31:47.7 Tornando-se nossa era, mais vestígios podem ser encontrados.
+31:51.5 Assim, à medida que os computadores, telefones e os meios de comunicação convergem,
+31:56.4 até mesmo os programas de televisão que as pessoas assistem,
+31:59.3 as estações de rádio que sintonizam em seus carros
+32:01.7 e os artigos que leem nos jornais online
+32:04.2 podem ser registrados em banco de dados eletrônicos.
+32:07.0 Através da prestadora de serviços telefônicos móveis, é possível saber com precisão sua localização.
+32:12.5 Com esse tipo de informação, é possível criar uma imagem bem detalhada de um indivíduo.
+32:17.6 À medida que cresce o número de vestígios eletrônicos,
+32:20.2 a imagem do indivíduo torna-se cada vez mais precisa.
+32:23.4 Mesmo no dia de hoje, todas as operações bancárias e de cartão de crédito
+32:27.1 são registradas no banco de dados da empresa do cartão de crédito.
+32:30.0 Se uma pessoa usa um cartão de crédito de cortesia, as operações realizadas também são registradas no banco de dados da empresa.
+32:36.0 A moeda eletrônica do futuro, seja utilizada através do computador, do celular, do aparelho de televisão ou de outro tipo de aparelho,
+32:44.1 preservará esse tipo de informação de forma cada vez mais abrangente.
+32:47.8 Nos casos mais detalhados, os bancos de dados listarão todos os produtos comprados por cada indivíduo durante toda a vida.
+32:54.8 É fácil perceber como se torna possível criar um perfil detalhado de um indivíduo.
+32:59.9 O conhecimento específico do padrão de vida de um indivíduo é do interesse das empresas por dois motivos principais.
+33:05.9 Primeiramente, esse tipo de conhecimento facilita o marketing.
+33:08.5 Por exemplo, quando se sabe que uma pessoa tem um cachorro, ela receberá propaganda de produtos para cães na sua TV digital, nos intervalos dos programas.
+33:16.5 Se essa pessoa tiver enviado, por exemplo, uma mensagem com título...
+33:19.7 Os gatos que se dane não receberá propagandas de produtos para gatos.
+33:23.6 Ou, se sabe-se que a pessoa adora doce,
+33:27.0 ela receberá mensagem no seu telefone móvel de uma loja de doces da vizinhança.
+33:31.1 Em segundo lugar, esse perfil detalhado
+33:34.5 Possibilita a pesquisa dos padrões de vida dos trabalhadores.
+33:38.0 e de candidatos a empregos.
+33:39.8 O armazenamento dos atos dos indivíduos em meios eletrônicos
+33:43.4 significa, em última instância, que nenhum ato será desconhecido.
+33:47.6 Na era da eletrônica, o portão do mosteiro é guardado por um São Pedro armado com um computador.
+33:54.1 sendo que a única diferença que ele guarda com Deus onisciente é que...
+34:00.7 Na área da eletrônica, o portão do mosteiro é guardado por um São Pedro armado com computador.
+34:06.8 Sendo que a única diferença que ele guarda com o Deus onisciente é que esse São Pedro não perdoa.
+34:13.1 Durante a entrevista de emprego,
+34:15.2 Toda a vida do candidato é levantada.
+34:17.5 E o candidato tem que pegar...
+34:24.0 Durante a entrevista de emprego, toda a vida do candidato é levantada
+34:27.0 E o candidato tem de pagar por todos os seus pecados
+34:29.8 Aos seis anos, você criticou um colega pela rede
+34:32.6 de uma maneira politicamente incorreta.
+34:34.7 Aos 14 anos, você visitou sites pornográficos.
+34:37.9 Aos 18 anos, você confessou numa sala de chat que experimentou drogas.
+34:44.4 O número crescente de empresas também exerce, muitas vezes sem anunciar,
+34:49.5 vigilância sobre o comportamento eletrônico dos seus empregados.
+34:52.2 Muitas empresas instalam softwares que observam o uso que se assuntou.
+35:00.2 Muitas empresas estão em softwares que observam o uso que seus funcionários fazem de seus e-mails da web.
+35:06.4 Se o funcionário utiliza linguagem própria, por exemplo, expressões de raiva com que o funcionário está em contato, se com a concorrência...
+35:18.6 Muitas empresas instalam softwares que observam o uso que seus funcionários fazem de seus e-mails da web.
+35:24.6 Se um funcionário utiliza linguagem própria, por exemplo, expressões de raiva,
+35:28.6 Com quem o funcionário está em contato, se com a concorrência, se visita sites de reputação duvidosa, sites pornográficos.
+35:35.7 Até mesmo o teor das conversas telefônicas pode ser controlado de forma semelhante
+35:40.0 utilizando tecnologia de reconhecimento de voz.
+35:42.4 Os hackers, há muito tempo,
+35:45.7 Vamos lá.
+35:50.3 Vamos lá.
+35:55.8 Os hackers a muitos chamam a atenção para o fato de que a manutenção da privacidade
+36:00.5 não é de forma alguma uma dádiva da era da eletrônica, mas ao contrário.
+36:08.7 Os hackers, a muitos chamam a atenção para o fato de que a manutenção da privacidade não é, de forma alguma, uma dádiva da era da eletrônica, mas ao contrário.
+36:17.8 Requer mais proteção consciente do que nunca.
+36:21.1 Muito tempo foi gasto discutindo as pressões exercidas por governos e empresas sobre privacidade.
+36:26.2 Para garantir sua privacidade, alguns hackers, inclusive, recorreram.
+36:30.9 simbolicamente as soluções alternativas para evitar invasões indesejáveis.
+36:36.4 Eric Raymond, por exemplo, não usa cartão de banco, pois opõe-se ao modo como a operação técnica de tal sistema registra todas as operações financeiras.
+36:46.9 Tecnicamente, seria possível que dar um modelo no qual as operações individuais não transmitiriam informações pessoais e a empresa ainda conseguiria cobrar do cartão certo.
+36:56.3 É a questão de escolha.
+36:59.2 Muitos hackers abominam qualquer tipo de violação dos limites individuais.
+37:03.3 Não importam se...
+37:08.3 Muitos hackers abominam qualquer tipo de violação dos limites individuais,
+37:12.1 não importa se tais violações ocorrem durante o expediente ou fora dele.
+37:15.9 A relação de emprego não dá o direito de violar.
+37:21.3 A relação de emprego não dá o direito de violar o território alheio.
+37:25.5 A anedota zen de Nenny Hillis sobre testes de personalidade dá um bom exemplo de como os hackers...
+37:31.5 Sentem-se a respeito da avidez dos empregadores para analisar pessoas de forma cada vez mais precisa,
+37:37.9 utilizando toda sorte de recursos.
+37:40.0 Um discípulo de outra facção, certa vez, virou-se para Drescher, um pesquisador do laboratório de AI de Minskin, enquanto ele fazia sua refeição matinal e disse
+37:50.7 Gostaria que você fizesse esse teste de personalidade, pois quero que você fique contente.
+37:55.4 Drescher pegou o pedaço de papel que lhe era oferecido e o colocou na torradeira dizendo
+38:00.6 Gostaria que a torradeira também ficasse contente.
+38:05.1 Para proteger a pré...
+38:11.5 Para proteger a privacidade eletrônica, muitos hackers defenderam o uso de tecnologias poderosas de criptografia, as quais o governo se desaprovou.
+38:22.3 Para proteger a privacidade eletrônica, muitos hackers defenderam o uso de tecnologias poderosas de criptografia.
+38:28.4 as quais os governos desaprovam, já que métodos sólidos de criptografia garantem a privacidade autêntica.
+38:34.3 As leis norte-americanas sobre exportações de armamentos antigamente classificavam tais tecnologias
+38:40.9 que usa uma chave com mais de 64 bits como armas.
+38:44.7 Assim, sua venda passou a ser duramente regulamentada.
+38:48.7 Ironizando a lei, um hacker tatuou em seu braço esquerdo um beta de criptografia denominado RSA.
+38:59.6 ironizando a lei
+39:00.5 um hacker tatuou em seu braço esquerdo
+39:02.6 o método de criptografia denominado RSA
+39:05.6 classificado de
+39:07.6 critografia poderosa em três linhas curtas
+39:09.9 acompanhadas conforme manda a lei
+39:11.8 O seguinte diz eles, alerta, esse homem é uma arma, leis federais proíbem a transferência desse homem para estrangeiros.
+39:19.7 Grupo de hacker?
+39:23.8 Grupos de hackers tiveram uma importante participação na flexibilização de tra...
+39:30.5 Grupos de hackers tiveram importante participação na flexibilização de tra...
+39:36.4 Grupos de hackers tiveram uma importante participação na flexibilização de tais restrições legais no começo.
+39:45.9 Grupos de hackers tiveram importante participação na flexibilização de tais instituições legais no começo dos anos 2000.
+39:53.6 Um dos grupos mais importantes do desenvolvimento de metodologias de criptografia é o Cyberpunks, fundado por Joe Gilmore, Tim May e Eric Huggies.
+40:03.6 Seus objetivos são resumidos no Manifesto dos Cyberpunks, escrito por Huggies em 1993.
+40:11.1 Precisamos defender nossa própria privacidade
+40:13.2 Se quisermos tê-la
+40:14.5 Precisamos nos reunir e criar sistemas
+40:16.6 Que permitam a realização de operações anônimas
+40:19.2 As pessoas defendem essa privacidade há séculos através de sussurros, escuridão, envelopes.
+40:25.3 portas fechadas, apertos de mãos secretos e mensageiros.
+40:29.5 A tecnologia do passado não garantia muita privacidade, mas a tecnologia eletrônica, sim.
+40:34.5 Nós?
+40:35.3 cyberpunks, nos dedicamos a construir sistemas anônimos.
+40:39.3 Estamos defendendo nossa privacidade com criptografia,
+40:42.0 com sistemas de envio de mensagens anônimos, assinaturas digitais e dinheiro eletrônico.
+40:46.8 Em seu manifesto Privacy, Technologic and the Open Society, Privacidade, Tecnologia e Sociedade Abertas,
+40:55.2 De 1991, Joe Gilmore fantasia ainda mais sobre como seria uma sociedade elegida sobre os princípios dos hackers.
+41:03.6 E se pudéssemos construir uma sociedade onde nunca fossem colhidas informações,
+41:08.5 onde você pudesse pagar para alugar uma fita de vídeo sem deixar o número do seu cartão de crédito ou do banco.
+41:15.1 onde você pudesse provar que está habilitada de G sem dar seu nome,
+41:18.8 onde você pudesse enviar e receber mensagens sem revelar o local físico onde você se encontra.
+41:24.6 com uma caixa postal eletrônica.
+41:26.9 Esse é o tipo de sociedade que eu quero construir.
+41:29.8 Os hackers trabalham para encontrar soluções técnicas que tornarão possível o respeito à privacidade na área da eletrônica.
+41:36.5 Os cyberpunks...
+41:38.6 não estão sós nessa empreitada.
+41:41.4 O primeiro servidor operacional anônimo que permitiu envio de mensagens a newsgroups
+41:46.3 sem revelar suas identidades, conhecido como Remailer,
+41:49.6 Foi criado pelo hacker finlandês Johan Helges.
+41:54.0 sendo ele próprio membro da minoria finlandesa que fala sueco.
+41:58.0 Ele fala sobre a necessidade de tal servidor.
+42:00.5 Quando se trata de minorias raciais, políticas, sexuais...
+42:06.3 quando se fala
+42:09.9 Quando se trata de minorias, raciais, políticas, sexuais, etc.,
+42:14.2 sempre há casos em que as pessoas que pertencem a essas minorias
+42:17.3 querem discutir assuntos importantes para elas sem se identificar.
+42:20.9 Em outro contexto, acrescenta, os remailings tornam possível a discussão de assuntos delicados.
+42:26.3 como a violência em casa, a brutalidade nas escolas e os direitos humanos
+42:30.2 de forma anônima e confidencial na internet.
+42:33.9 No futuro, a privacidade não será apenas uma questão ética, mas também tecnológica.
+42:38.7 A implementação tecnológica de redes eletrônicas tem um grande impacto sobre o direito individual à privacidade.
+42:45.1 A ética virtual dos hackers de defesa da privacidade tornou-se um trabalho de união de forças, além de proteger a...
+42:54.5 Além de proteger a rede, sua influência tem de ser exercida em outras redes que armazenam detalhes sobre a vida das pessoas.
+43:03.9 realidade virtual
+43:07.9 Historicamente, a rede, como expressões dos hackers, tem uma terceira dimensão que não é frequentemente vinculada à ideia da ética dos hackers.
+43:15.3 Embora seja claramente relacionada aos dois posicionamentos anteriores.
+43:21.6 Historicamente, a rede, como expressão dos hackers, tem uma terceira dimensão que não é frequentemente vinculada à ideia da ética dos hackers, embora seja claramente relacionada aos dois posicionamentos.
+43:31.2 anteriormente mencionados, sobre os meios de comunicação.
+43:34.6 Além das ideias de liberdade de expressão e privacidade, os hackers valorizam as atividades individuais.
+43:40.6 Na realidade, atividade é a palavra que resume com perfeição a ideia que une os três elementos que compõem a ética da rede dos hackers.
+43:48.8 Liberar a expressão é um meio de tornar-se um membro ativo da sociedade, recebendo e articulando diversos pontos de vista.
+43:55.3 A privacidade protege a atividade ao criar um estilo de vida pessoal.
+43:59.3 pois a vigilância é utilizada para persuadir os indivíduos a adotar determinados padrões
+44:04.3 ou a negar a legitimidade de seus padrões de vida.
+44:07.8 na medida em que os mesmos desviam-se das normas padrão.
+44:11.3 As atividades que o próprio indivíduo desenvolve
+44:14.2 concentra-se na realização de um desejo pessoal, em vez de encorajá-lo a ser um mero receptor passivo.
+44:20.9 A respeito dessa última observação, a natureza da mídia convencional, especialmente da televisão,
+44:26.2 que faz de seu usuário um mero receptor, é muito diferente.
+44:29.8 Ela procura transmitir que, através de si, será possível tomar um caminho só de ida para o céu.
+44:35.4 No começo da década de 1980, o sociólogo e filósofo francês Jean Bardou-Réry
+44:41.4 Ressaltou que a televisão com o receptor teve origem.
+44:48.9 No começo da década de 1980, o sociólogo e filósofo francês
+44:53.2 Jean Baurui Lerge ressaltou que a televisão como receptor teve origem quando os shows introduziram o riso enlatado.
+45:02.8 Ele percebeu que a TV tinha atingido um ponto em que o show fazia tanto papel de apresentador e público.
+45:09.1 Não restando a respeito...
+45:14.1 Ele percebeu que a TV tinha atingido um ponto em que o show fazia tanto papel de apresentador e público,
+45:19.5 não restando ao telespectador nada além de puro divertimento.
+45:23.3 Embora muitas vezes a rede seja chamada de realidade virtual, atualmente o telespectador frequentemente experimenta situações virtuais, no sentido de serem irreais.
+45:32.8 Da forma como se apresenta, assistir à televisão evoca a sensação de que não se pode existir nada pior.
+45:39.2 A sensação de irrealidade aumenta ainda mais pela maneira óbvia pela qual a televisão tornou-se parte da economia.
+45:46.5 Cada vez mais os emissores de televisão operam em bases puramente comerciais.
+45:50.3 visando a oferir lucros como qualquer outra empresa.
+45:53.6 Só o que importa são os índices de audiência, pois os mesmos permitem que a TV venda comerciais.
+45:59.0 Os programas tornaram-se basicamente propaganda e, aos espectadores, cabe apenas elevar o preço do tempo.
+46:05.3 Um fator relevante para que os meios de comunicação convencionais
+46:08.6 procurem expandir seus abraços na rede é o fato de que as novas tecnologias
+46:18.2 um fator relevante para que os meios de comunicação convencionais
+46:21.4 procurem expandir essas operações da rede
+46:23.7 é o fato de que as novas tecnologias permitem coletar informações detalhadas sobre os usuários.
+46:29.2 o que possibilita a venda de propaganda direcionada de modo mais preciso.
+46:33.6 O objetivo, então, é utilizar a tecnologia para aumentar a segmentação do público.
+46:40.4 O objetivo, então, é utilizar a tecnologia para aumentar a segmentação do público direcionado.
+46:46.4 Já que a televisão tem uma relação tão estreita com o capitalismo,
+46:49.4 é também dominada pela ética do protestantismo em larga escala.
+46:53.1 Essa correlação ilumina os assuntos discutidos anteriormente a respeito da ameaça da liberdade de expressão e da privacidade,
+47:00.4 inserindo-a, no contexto de outro confronto, entre a ética do protestantismo
+47:04.8 E a ética dos hackers.
+47:12.5 Amém.
+47:21.1 A característica comercial da mídia tanto impede quanto concentra-se em regiões ou assuntos pouco interessantes,
+47:28.8 o que leva a violações de privacidade.
+47:31.2 Mas ainda, pode-se argumentar que se nossas vidas não fossem determinadas pela ética de trabalho do protestantismo,
+47:37.8 os indivíduos não tolerariam o que a TV tem oferecido atualmente.
+47:41.7 Somente depois que o trabalho consumir toda a energia e as pessoas estiverem cansadas demais para apreciar a busca de suas paixões.
+47:48.5 é que se submeterão passivamente ao estado receptivo propício para assistir à televisão.
+47:59.8 O surgimento da sociedade virtual não traz, por si só, nenhum motivo que leve a crer na ilusão geral.
+48:05.8 Propaganda.
+48:11.8 O surgimento da sociedade virtual não traz, por si só, nenhum motivo que leve a crer na ilusão geral propagada e livros como O Fim do Emprego, de Jeremy Hickfin.
+48:22.5 De acordo com o Rick Finn, o papel do trabalho em nossas vidas diminuiria
+48:26.8 e nossa energia poderia ser mais concentrada em atividade de lazer.
+48:31.0 Na verdade, nas duas últimas décadas,
+48:33.6 O tempo de trabalho não diminuiu, mas tornou-se mais longo.
+48:36.9 Qualquer reivindicação no sentido de reduzir a jornada de trabalho só se justifica comparando-se a sociedade com a sociedade industrial do século XIX,
+48:45.5 na qual chegava-se ao extremo de 12 horas de trabalho.
+48:48.2 mas não num contexto histórico ou cultural mais complexo.
+48:51.7 Além disso, a mera duração do trabalho não fornece um ponto de comparação abrangente.
+48:56.2 É preciso lembrar de que as reduções das jornadas de trabalho
+48:59.2 sempre foram feitas ao custo da otimização maior das horas restantes.
+49:03.0 Jornada menor não significa absolutamente que as pessoas estejam trabalhando menos, pelo contrário, embora agora sejam menores que na sociedade industrial, quando o cenário...
+49:15.7 Pelo contrário, embora agora sejam menores que na sociedade industrial,
+49:20.2 Quando o cenário era o pior possível, as jornadas de trabalho foram otimizadas de forma a exigirem mais do indivíduo do que anteriormente.
+49:27.0 Jornada de trabalho menores não significa diminuição de trabalho ou centralização do mesmo, quando os mesmos resultados ou até mesmo resultados mais significativos têm de ser alcançados em um período de tempo menor.
+49:38.1 Em seu livro Closing the Iron Cage,
+49:41.3 The Scientific Manage of the Work and Lazury,
+49:44.6 o sociólogo Ed Andrew,
+49:46.7 analisa como a natureza do trabalho guiada pela ética do protestantismo
+49:50.3 leva a um estilo de vida passivo de outra forma.
+49:53.4 Não é que os sociólogos do lazer estejam errados ao pensar que muitos trabalhadores sejam incapazes de se divertir fora do trabalho.
+50:00.8 Mas é que a incapacidade de se divertir é o efeito do transbordamento do trabalho administrado externamente.
+50:12.3 Não é que os sociólogos do lazer estejam errados ao pensar que muitos trabalhadores sejam incapazes de se divertir fora do trabalho, mas é que a incapacidade de se divertir...
+50:21.1 é o efeito do transbordamento do trabalho administrado externamente.
+50:26.9 Quando o indivíduo no trabalho é tratado como receptor passivo,
+50:30.6 verifica-se um estímulo no sentido de reduzir o lazer ao divertimento passivo.
+50:34.4 sem espaço para as partes ativas.
+50:36.8 De acordo com o Andrew, somente quando o modelo ativo de trabalho for alcançado,
+50:41.0 é que o lazer ativo também não será.
+50:43.4 Somente quando os indivíduos passarem a direcionar seu trabalho
+50:45.8 é que serão capazes de tornar-se criadores ativos durante o período de lazer.
+50:50.6 A falta de paixão durante o período de lazer é uma tragédia dupla.
+50:54.7 quando é resultado da falta de paixão durante o trabalho.
+50:57.7 Nesse caso, a centralização da vida nas sextas-feiras é realizada de forma mais absurda.
+51:02.7 supervisionados em seu trabalho
+51:04.5 externamente. As pessoas esperam a sexta-feira
+51:06.8 para ter mais tempo para ver televisão
+51:08.7 e se divertir externamente.
+51:10.2 Os hackers, por outro lado, utilizam seus momentos de lazer, domingo, com a oportunidade de realizar paixões pessoais em vez das...
+51:18.6 Os hackers, por outro lado, utilizam seus momentos de lazer, domingo,
+51:23.5 como oportunidade de realizar paixões pessoais em vez daquelas que buscam alcançar em seu trabalho.
+51:30.0 Fim do capítulo 5.

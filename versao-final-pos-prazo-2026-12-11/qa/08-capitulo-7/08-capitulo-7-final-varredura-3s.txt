@@ -1,0 +1,448 @@
+Varredura do áudio final em janelas de 3 s (faster-whisper large-v3-turbo, beam 1). Até 17:06 feita sobre a versão anterior ao último corte (19:40), idêntica nesse trecho; de 17:09 em diante, sobre a versão entregue.
+0:00.0 Conclusão
+0:03.0 Capítulo 7
+0:06.0 Descanso.
+0:09.0 Os sete valores da ética dos raízes.
+0:12.0 Foi visto
+0:15.0 do que os sete valores dominantes da sociedade virtual.
+0:18.0 e da ética protestante são dinheiro,
+0:21.0 trabalho, otimização, flexibilidade.
+0:24.0 estabilidade, determinação
+0:27.0 contabilização dos resultados podemos
+0:30.0 Agora resumir os sete valores da ética dos hackers.
+0:33.0 que tiveram um papel significativo na formação de novos...
+0:36.0 E que representa um desafio de...
+0:39.0 Espírito alternativo do informe...
+0:42.0 Novamente.
+0:45.0 é importante lembrar-se de que apenas
+0:48.0 uns poucos hackers de computadores compartilhando
+0:51.0 compartilham de todos esses valores.
+0:54.0 esses devem ser vistos coletivamente em virtude da...
+0:57.0 relação social e da lógica entre eles.
+1:00.0 Até aqui, cada capítulo se confundiu.
+1:03.0 concentrou em um desses valores.
+1:06.0 O primeiro valor a guiar a vida do hacker é a paixão.
+1:09.0 Ou seja, algum objetivo interessante.
+1:12.0 que mora dos hackers e que é fato de...
+1:15.0 inspirador de alegria na sua realização.
+1:18.0 capítulo 2, discutiu-se a liberdade.
+1:21.0 Os hackers não organizam sua vida em termos de...
+1:24.0 dias úteis, rotineiros e continuamente otimizados.
+1:27.0 mas sim em termos de um fluxo dinâmico entre o...
+1:30.0 trabalho criativo e outros prazeres da vida.
+1:33.0 quais há também lugar para o ritmo.
+1:36.0 O set de trabalho dos hackers consiste em combinar...
+1:39.0 E foi essa parte da etnia.
+1:42.0 dos hackers cuja influência foi sentida com maior intenção.
+1:45.0 Na ética do dinheiro dos hackers...
+1:48.0 discutido nos capítulos 3 e 4, o elemento...
+1:51.0 é que muitos hackers ainda seguem o hacker
+1:54.0 Segundo o qual o dinheiro não é considerado...
+1:57.0 um bem em si mesmo. E sua atividade é...
+2:00.0 é guiada pelo valor social e abertura.
+2:03.0 Esses hackers querem sentir sua paixão
+2:06.0 junto com outros, e querem criar algo valeroso.
+2:09.0 para a comunidade e serem reconhecidos por isso.
+2:12.0 E por seus colegas. E eles permitem...
+2:15.0 em que os resultados de sua criatividade sejam usados, desenvolvidos.
+2:18.0 E testados por qualquer pessoa de tal forma.
+2:21.0 que todos possam aprender uns com os outros.
+2:24.0 Embora, grande parte...
+2:27.0 A arte do desenvolvimento tecnológico da nossa era da informação.
+2:30.0 tenha sido baseada no capitalismo.
+2:33.0 E em projetos governamentais...
+2:36.0 parte significativa dele, incluindo símbolos
+2:39.0 de nosso tempo, a rede ou o PC, não existiria um...
+2:42.0 em hackers, os quais simplesmente deram seus...
+2:45.0 criações para outros. Como vimos,
+2:48.0 Um terceiro e crucial aspecto da ética dos hackers é a...
+2:51.0 atitude dos hackers em relação às hits, ou seja...
+2:54.0 É a sua ética da rede, que é definida...
+2:57.0 pelos valores da atividade e do cuidar.
+3:00.0 Atividade nesse contexto envolve a completa liberdade
+3:03.0 de expressão em ação. Privacidade para proteger
+3:06.0 A Criação de um Estilo de Vida Individual e Desprezo
+3:09.0 pela passividade frente à procura
+3:12.0 Cuidar.
+3:15.0 Significa que a preocupação com o próximo, com o próximo.
+3:18.0 um fim em si mesmo e um desejo de libertar
+3:21.0 a sociedade virtual da mentalidade de...
+3:24.0 sobrevivência que tão facilmente resulta de sua loja.
+3:27.0 Isso inclui o objetivo de levar...
+3:30.0 todos a participarem na rede e dela se bem
+3:33.0 Sentir-se responsável pelas consequências.
+3:36.0 a longo prazo na sociedade virtual e ajudar
+3:39.0 diretamente àqueles que foram deixados.
+3:42.0 A margem da sobrevivência.
+3:45.0 são desafios muito abertos e resta...
+3:48.0 saber se a influência dos hackers nesse aspecto poderá ocorrer.
+3:51.0 Correr na mesma escala que nos dois aspectos anteriormente.
+3:54.0 citados. Um hacker que vive de...
+3:57.0 De acordo com a ética dos hackers, em todos esses três aspectos...
+4:00.0 Trabalho, dinheiro, ética da rede, ganha o resultado.
+4:03.0 respeito da comunidade. Esse hacker torna-se um
+4:06.0 verdadeiro herói, quando alcança com louvor o sério
+4:09.0 e último nível. Tal nível
+4:12.0 apareceu ao longo de todo este livro. E agora, no século X.
+4:15.0 sétimo capítulo, pode ser explicado. É a criativa...
+4:18.0 ou seja, a utilização imaginativa.
+4:21.0 A surpreender...
+4:24.0 superação contínua de si mesmo.
+4:27.0 doação ao mundo de uma nova contribuição
+4:30.0 Em São Manifesto...
+4:33.0 Deus Ex Machina Orte Trude
+4:36.0 Compostas, são um pitchman
+4:39.0 da Homebrew Computer Club
+4:42.0 expressou a importância da criatividade.
+4:45.0 na descrição do sentimento que acompanha o verdadeiro modo de...
+4:48.0 agir de um hacker. Naquele instante,
+4:51.0 Eu, como cristão que sou, pensei poder...
+4:54.0 sentir parte dessa situação que Deus deve ter sentido.
+4:57.0 criou o mundo. Na sua atitude em relação à criatividade,
+5:00.0 a ética dos hackers novamente difere das versões do
+5:03.0 do protestantismo e pré-protestantismo.
+5:06.0 A comparação feita por Pitman é soberba e permite...
+5:09.0 concluir o ciclo desse livro ao tomar a liberdade
+5:12.0 colocar essas três éticas dentro da mesma moldura.
+5:15.0 a da gênese, com a...
+5:18.0 qual começou a discussão da ética dos hackers no capítulo 1.
+5:21.0 Nem é preciso dizer que essa abordagem é abrangente.
+5:24.0 tratando de assuntos nos quais a maioria dos hackers de computador não...
+5:27.0 Contudo, no capítulo final de um...
+5:30.0 um livro que lida com as dimensões das questões.
+5:33.0 Básicas de uma filosofia de vida Essa dimensão
+5:36.0 mítica é bem apropriada.
+5:39.0 A gente...
+5:42.0 gênese do protestantismo.
+5:45.0 A Gênese é um...
+5:48.0 Mito rico e revela sempre as mais profundas questões.
+5:51.0 sobre o significado do surgimento humano.
+5:54.0 No primeiro capítulo, viu-se a sua importância para...
+5:57.0 a descrição de nossa ética do trabalho. Do mesmo modo...
+6:00.0 nossos conceitos de criação e criatividade através de...
+8:36.0 Vivemos por viver. Oxalá.
+8:39.0 O pregador Wihain Schneider.
+8:42.0 Não estivesse certo quando afirmou que...
+8:45.0 Mesmo no Paraíso, seria preciso trabalhar para...
+8:48.0 que a eternidade não parecesse tão longa.
+8:51.0 A criatividade se destaca na ética do protestantismo.
+8:54.0 sendo suas criações típicas de empreendimento de negócio.
+8:57.0 a repartição pública e o mosteiro.
+9:00.0 deles encorajam o indivíduo a dedicar-se a atividades criativas.
+9:03.0 A anticriatividade dessas instituições...
+9:06.0 poderia ser sugerida por um experimento da imaginação.
+9:09.0 Como teriam eles decidido sobre a criação do...
+9:12.0 mundo, a constituição de um órgão chamado Gênesis.
+9:15.0 envolvendo intermináveis reuniões propostas.
+9:18.0 é algo semelhante ao que se segue.
+9:21.0 Ata da reunião inaugural do Comitê.
+9:24.0 encarregado do assunto da criação do mundo.
+9:27.0 Data e hora. 23 de outubro de...
+9:30.0 5.004 a.C.
+9:33.0 Local, céu.
+9:36.0 Esfera 9. Presentes.
+9:39.0 Presidente. Arcanjo Miguel.
+9:42.0 Arcanjo Rafael
+9:45.0 Arcanjo Gabriel, secretário.
+9:48.0 Ausentes. Lucifer.
+9:51.0 Primeiro, abertura da...
+9:54.0 Deus abriu a reunião e deu a...
+9:57.0 Boas-vindas aos participantes, às 9 horas.
+10:00.0 Segundo.
+10:03.0 Aprovação da ordem do dia proposta.
+10:06.0 A ordem do dia proposta foi aprovada.
+10:09.0 Terceiro, a criação...
+10:12.0 Segue-se um...
+10:15.0 um caloroso debate sobre a ideia levantada pelo presidente.
+10:18.0 que dizia respeito à criação do mundo.
+10:21.0 Foi decidida a formação de um comitê para tratar da crise.
+10:24.0 Comitê este, que seria responsável por...
+10:27.0 pela tarefa de preparar uma estratégia para a criação do...
+10:30.0 mundo, desenvolvida a partir da ideia inicial.
+10:33.0 A estratégia é concentrar atenções...
+10:36.0 sobre o mundo e como ele tem de ser.
+10:39.0 Quarto, outros assuntos.
+10:42.0 Ficou decidido trocar os bolinhos por rosquinhas.
+10:45.0 no nosso café, sendo que quaisquer sugestões
+10:48.0 serão bem recebidas.
+10:51.0 reunião. A próxima reunião ocorrerá no
+10:54.0 fim do mundo. Sexto,
+10:57.0 Término da reunião. O presidente encerrou...
+11:00.0 A reunião ao meio dia.
+11:03.0 Assinado, Arcanjo Gabriel, secretário.
+11:06.0 O leitor...
+11:09.0 Agora tem em mãos a sinopse da estratégia para criar...
+17:09.0 Ele é visto como o último dia da semana.
+17:12.0 Enquanto a ética do protestantismo é centrada no trabalho...
+17:15.0 A ética do pré-protestantismo é centrada no lado...
+17:18.0 No entanto, essa centralização no lazer...
+17:21.0 não encorajam a criatividade mais do que a sensação.
+17:24.0 Uma vez que é definida negativa...
+17:27.0 como sendo de não trabalho.
+17:30.0 em vez de o ser humano, em termos de algum uso positivo.
+17:33.0 O resultado dessa atitude pode ser observado
+17:36.0 pela relativa ausência de criatividade durante o trans...
+17:39.0 correr do primeiro milênio e meio depois de Cristo.
+17:42.0 mais notadamente no campo da ciência.
+17:45.0 especificamente, a questão que mais intrigou os pais da igreja.
+17:48.0 pré-protestante, na visão de Santo Agostinho,
+17:51.0 o motivo que levou Deus a criar o mundo.
+17:54.0 ponto de vista pré-protestante este era um problema
+17:57.0 Logicamente, o deus do pré-protestado.
+18:00.0 não deve ter considerado o valor do lazer.
+18:03.0 E por isso não se preocupou a criar coisa alguma.
+18:06.0 Além da sexta-feira...
+18:09.0 E do domingo.
+18:12.0 Ao longo deste livro, usamos a expressão metafórica...
+18:15.0 que os hackers defendem um domingo contra a sexta-feira.
+18:18.0 embora essa colocação sempre tenha sido condicionada.
+18:21.0 Um exame das éticas do protestantismo...
+18:24.0 e do pré-protestantismo, no que se refere à criação,
+18:27.0 torna clara a importância dessas qualificações.
+18:30.0 e mostra ao final as importantes...
+18:33.0 maneiras pelas quais a ética dos hackers
+18:36.0 Diferem de ambos os espíritos.
+18:39.0 do domingo.
+18:42.0 Do ponto de vista do hacker, a centralização no lazer...
+18:45.0 Pode ser tão indesejável quanto a centralização no trabalho.
+18:48.0 Hackers querem fazer algo significativo. Eles querem criar...
+18:51.0 Ao mesmo tempo que evitam atividades que não...
+18:54.0 resultam em oportunidades para a criatividade. Eles também consideram...
+18:57.0 o laser é tão insuficiente quanto aquele em que...
+19:00.0 em termos de estado ideal.
+19:03.0 e lazer sem graça pode ser tão...
+19:06.0 aborrecido quanto uma sexta-feira.
+19:09.0 ideia do céu como uma espécie de domingo eterno?
+19:12.0 fez com que muitos ateístas concordassem com o Maquia.
+19:15.0 Acho que preferiam ir para o inferno.
+19:18.0 quase sempre pensando na visão do inferno de Deus.
+19:21.0 Dante, no qual os grandes filósofos e cientistas da Antigua
+19:24.0 continuam a ter permissão de perseguir
+19:27.0 suas investigações criativas.
+19:30.0 Os hackers não consideram o tempo de lazer
+19:33.0 mais significativo do que do trabalho.
+19:36.0 igualmente aceitos, dependendo das atividades
+19:39.0 Do ponto de vista de um...
+19:42.0 vida significativa, toda dualidade...
+19:45.0 trabalho, lazer, deve ser abandonada.
+19:48.0 à medida em que estamos vivendo nosso trabalho ou nosso lazer,
+19:51.0 nós não estaremos verdadeiramente vivendo.
+19:54.0 O significado não pode ser encontrado no trabalho ou no lazer.
+19:57.0 Mas deve surgir da natureza da atividade em si.
+20:00.0 em si, a ser da paixão, o valor social.
+20:03.0 Criatividade.
+20:06.0 de Pitman, da Gênese, escreve-se de forma brilhante.
+20:09.0 Com base nessa abordagem, pode-se dizer que
+20:12.0 dizer que a resposta dos hackers à questão levantada por Santo Agostinho
+20:15.0 é a de que Deus, sendo um ser perfeito,
+20:18.0 Não precisava fazer nada, mas queria criar.
+20:21.0 De acordo com o posicionamento dos hackers...
+20:24.0 criatividade é um valor intrínseco para descrever
+20:27.0 essa psicologia, o início da Gênesis deveria ser lido
+20:30.0 não como uma descrição de criação do mundo.
+20:33.0 mas menos grandiosamente, com uma experiência da ação criativa.
+20:36.0 E a Terra não tinha...
+20:39.0 E era vazia, e a escuridão estava sobre essa profundeira.
+20:42.0 O Espírito de Deus moveu-se sobre a face das águas.
+20:45.0 E Deus disse, faça-se a luz, e a luz se feia.
+20:48.0 E Deus viu a luz, e ela era boa.
+20:51.0 Na Gênese.
+20:54.0 quando do momento em que a ideia criativa chegou para transformar...
+20:57.0 escuridão na luz, Deus exclamou como qualquer outro
+21:00.0 artista criativo. Sim, aí está.
+21:03.0 Ele não é qualquer um Ele é ele
+21:06.0 Por um momento, ele se sentiu orgulhoso.
+21:09.0 Acho que sou bom fazendo isso.
+21:12.0 A Gênese.
+21:15.0 Pode ser vista como uma narrativa do tipo de...
+21:18.0 criatividade que ocorre em termos de sua própria criatividade.
+21:21.0 Nela, os talentos são utilizados como uma...
+21:24.0 Ela se reflete na alegria.
+21:27.0 pessoa sente ao surpreender-se e superar-se.
+21:30.0 Todos os dias. Deus surge com uma ideia ainda mais...
+21:33.0 Que tal criar criaturas bípedes sem peso?
+21:36.0 Ele fica tão entusiasmado com aquilo que ele faz.
+21:39.0 Criação de um mundo para outros que está pronta a passar...
+21:42.0 Seis noites seguidas, sem dormir, descansando apenas.
+21:45.0 no sétimo dia. Por causa dessa ênfase, né,
+21:48.0 criatividade, a ética dos hackers deve ser em última
+21:51.0 uma análise considerada diferente tanto da ética do protestante
+21:54.0 quanto da do pré-protestantismo.
+21:57.0 De acordo com a ética dos hackers, o sentido da vida...
+22:00.0 Não é a sexta-feira, mas também não é o domingo.
+22:03.0 Os hackers se posicionam entre a cultura da sexta-feira
+22:06.0 e do domingo.
+22:09.0 Por esse motivo, representantes de um espírito completamente novo.
+22:12.0 cujo significado apenas começamos a compreender.
+22:15.0 Fim do capítulo.
+22:18.0 7.
+6:03.0 dos tempos estão bem refletidos nele.
+6:06.0 Na era do pré-protestantismo, Santo Agostinho...
+6:09.0 Ocupava-se dos motivos que teriam levado Deus a criar...
+6:12.0 o mundo quando fez.
+6:15.0 No século XVIII, o protestante Dr. Leguinho...
+6:18.0 Fulte quis calcular o exato momento do evento.
+6:21.0 Usando a Bíblia, ele chegou à conclusão de que...
+6:24.0 o mundo havia sido
+6:27.0 criado numa sexta-feira
+6:30.0 23 de outubro do ano 4004.
+6:33.0 antes de Cristo, às nove horas da manhã.
+6:36.0 É claro, o dia da criação...
+6:39.0 ter sido uma sexta-feira, se a gente estava muito...
+6:42.0 A ética do protestantismo. O mundo foi criado...
+6:45.0 no início de um dia útil, porque ele fora projetado.
+6:48.0 para o trabalho.
+6:51.0 no trabalho como valor intrínseco a ética do protestante
+6:54.0 implica que o estado de ósseo da humanidade
+6:57.0 perdido com a expulsão do paraíso, não havia se construído.
+7:00.0 constitui verdadeiramente uma perda.
+7:03.0 em Paraíso Perdido, Épico Protestante do Seco...
+7:06.0 Milton indaga sobre os motivos que teriam leído.
+7:09.0 A plantar uma árvore proibida no meio do mundo.
+7:12.0 do paraíso se os humanos não seriam permitidos
+7:15.0 a comer seu fruto.
+7:18.0 responde que, na verdade, o homem poderia comer...
+7:21.0 fruto e que o verdadeiro objetivo seria trabalhar.
+7:24.0 Na evolução da ética do protestantismo,
+7:27.0 O paraíso é tido como uma lição a Adão e Eva.
+7:30.0 lição cujo objetivo seria de mostrar que o ócio
+7:33.0 É realmente indesejável. Quando está...
+7:36.0 Desocupado, o ser humano sempre inventa...
+7:39.0 algo para fazer, comer, por exemplo, e acaba acusando.
+7:42.0 usando um terceiro das consequências prejudiciais dessa atitude.
+7:45.0 Uma vida em que a própria pessoa é só...
+7:48.0 responsável por todos os seus atos é a mais difícil
+7:51.0 Na ética do protestantismo, um indivíduo
+7:54.0 O indivíduo que procura emprego não está apenas em busca de um emprego.
+7:57.0 mas de uma solução para o problema de sua vida.
+8:00.0 O trabalho oferece uma resposta.
+8:03.0 O significado da vida é soldar ou escriturar ou ser...
+8:06.0 um CEO ou qualquer coisa que a pessoa faça.
+8:09.0 Através do trabalho, torna-se possível definir a identidade.
+8:12.0 de uma pessoa. Quando está trabalhando,
+8:15.0 Ninguém precisa acordar e preocupar-se com o que vai fazer.
+8:18.0 fazer naquele determinado dia.
+8:21.0 num mundo governado pela ética do protestantismo,
+8:24.0 As pessoas trabalham porque não sabem o que mais poderiam fazer.
+8:27.0 fazer da vida, da mesma forma como vive-se
+8:30.0 porque esta é a única alternativa.
+8:33.0 Em outras palavras, trabalhamos por trabalhar e...
+11:12.0 Justificativas abrangentes para...
+11:15.0 para a implementação dessa estratégia, foram publicadas...
+11:18.0 separadamente numa espécie de relatórios da fundação.
+11:21.0 da ação de pesquisa de Deus, que contém as opiniões...
+11:24.0 especializados dos anjos chamados a participar
+11:27.0 do processo de formulação dessa estratégia.
+11:30.0 A estratégia começa pelo reconhecimento de...
+11:33.0 de que o mundo deveria ser criado com base em contextos.
+11:36.0 e não em tecnologia. A longo prazo,
+11:39.0 Uma simples infraestrutura técnica tal como...
+11:42.0 como a Terra, a luz e a atmosfera.
+11:45.0 não serão suficientes. Habilidade na criação
+11:48.0 de conteúdo é necessária. Assim sendo...
+11:51.0 A vida deve ser desenvolvida como conteúdo.
+11:54.0 do mundo através de seis projetos fundamentais.
+11:57.0 Visão do Mundo
+12:00.0 Existe.
+12:03.0 Existe vida no mundo e sua tarefa é trazer vida ao mundo.
+12:06.0 Procedimento.
+12:09.0 sugeridos.
+12:12.0 A criação será desenvolvida através do
+12:15.0 seis seguintes projetos fundamentais de alto nível.
+12:18.0 Primeiro, criação de um grupo de pessoas.
+12:21.0 Segundo...
+12:24.0 Criação da Luz.
+12:27.0 Terceiro, criação...
+12:30.0 dos céus.
+12:33.0 Quarto, criação das plantas.
+12:36.0 Sim.
+12:39.0 Criação dos animais
+12:42.0 Sexto, criação dos seres humanos.
+12:45.0 O plano...
+12:48.0 a ação do comitê de estratégia é o de
+12:51.0 que grupos de trabalho sejam formados na próxima fase.
+12:54.0 para cada um desses projetos fundamentais.
+12:57.0 Em sua versão comercial
+13:00.0 corporativa, a Bíblia, teria sido começar
+13:03.0 por um contrato, onde a criação seria mencionada apenas
+13:06.0 com uma introdução aos acordos sobre quem...
+13:09.0 fica com o que?
+13:12.0 Exato. O criador do mundo, Doravante.
+13:15.0 Deus e as demais partes concedentes dos direitos
+13:18.0 de uso sobre o mundo, doravante seres humanos.
+13:21.0 concordaram neste dia 27 de fevereiro
+13:24.0 de 2347 a.C.
+13:27.0 Depois de novo, o seguinte.
+13:30.0 Objeto do contrato. Primeiro, o...
+13:33.0 seres humanos do oravante prometem
+13:36.0 se arrepender de seus pecados e viver mais corretamente.
+13:39.0 arrependimento e penitência devem ser concluídos
+13:42.0 no prazo acordado, a duração da vida de cada ser humano.
+13:45.0 Segundo, Deus concede aos seres humanos
+13:48.0 a graça, composta de dois elementos.
+13:51.0 Abstenção dos próximos dilúvios.
+13:54.0 E vida eterna.
+13:57.0 Deus atribuirá
+14:00.0 essa graça em duas etapas. A primeira etapa...
+14:03.0 ou seja, a abstenção dos próximos dilúvios será concedida...
+14:06.0 no ato de assinatura deste contrato. A segunda etapa...
+14:09.0 isto é, vida eterna, será concedida quando o desempenho
+14:12.0 dos seres humanos tivesse sido aprovado por ocasião
+14:15.0 do fim do mundo.
+14:18.0 Direitos.
+14:21.0 Terceiro, a distribuição e direitos de uso...
+14:24.0 das concessões mencionadas no item 2, retro
+14:27.0 isto é, perdão e vida eterna.
+14:30.0 Todos os dias...
+14:33.0 direitos sobre as marcas de produtos mundo.
+14:36.0 e vida eterna são igualmente de propriedade única de Deus.
+14:39.0 Quanto?
+14:42.0 Certo. Proteção de vantagem competitiva.
+14:45.0 Os seres humanos não farão nenhum acordo.
+14:48.0 cujo objeto seja semelhante aos expressos neste contrato.
+14:51.0 com qualquer das partes em competição com Deus.
+14:54.0 Obrigado.
+14:57.0 sanções, quinto.
+15:00.0 Caso os seres humanos
+15:03.0 se mostrem incapazes de satisfazer as obrigações definidas.
+15:06.0 nesse contrato, Deus reserva-se o direito
+15:09.0 de torturá-los tanto quanto queira de todas as maneiras
+15:12.0 que ele possa inventar por toda a eternidade.
+15:15.0 Os homens não têm ingerência sobre as sanções.
+15:18.0 E aí
+15:21.0 de conflitos contratuais.
+15:24.0 Sexto.
+15:27.0 Quaisquer conflitos decorrentes deste contrato serão...
+15:30.0 dirimidos na corte do circuito de Helsinki.
+15:33.0 Assinado. Deus.
+15:36.0 Em nome dos homens, Noé.
+15:39.0 Testemunhas Abel e Caim
+15:42.0 O modelo do Zé
+15:45.0 hackers, o indivíduo simplesmente começa a criar...
+15:48.0 sem nenhuma formalidade burocrática, e passa sua criação para...
+15:51.0 as demais sem nenhuma complicação legal.
+15:54.0 A gênese do pré-protestantismo.
+15:57.0 A visão do pré-protestantismo...
+16:00.0 O protestantismo da criação também difere da ética do protestantismo.
+16:03.0 De acordo com os pais da igreja pré-protestante,
+16:06.0 Deus não agiu na sexta-feira. Na verdade...
+16:09.0 um mundo paradisíaco no qual os seres humanos não eram...
+16:12.0 destinados a fazer coisa alguma, foi criado muita propriedade.
+16:15.0 propriadamente, num domingo. Domingo é também...
+16:18.0 o dia em que Cristo ressuscitou para seu descrito.
+16:21.0 em sua apologia
+16:24.0 a cristinidade no segundo século.
+16:27.0 Um dos pais da igreja, Justin Merck.
+16:30.0 Louvo Domingo por essas duas razões.
+16:33.0 Domingo é o dia...
+16:36.0 qual todos realizamos nossa Assembleia Comum.
+16:39.0 porque era o primeiro dia no qual Deus...
+16:42.0 tendo provocado uma mudança nas trevas e na matéria.
+16:45.0 E Jesus...
+16:48.0 Cristo, nosso Salvador, no mesmo dia ressuscitou da morte.
+16:51.0 morte.
+16:54.0 O protestantismo celebra a sexta-feira.
+16:57.0 do pré-protestantismo, santifica o domingo.
+17:00.0 Essa diferença de avaliação é também expressa na maneira...
+17:03.0 como o domingo era considerado o primeiro dia da semana.
+17:06.0 na era do pré-protestantismo, enquanto hoje...

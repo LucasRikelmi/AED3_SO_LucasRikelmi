@@ -1,0 +1,237 @@
+Transcrição da gravação crua (apêndice.m4a, 19:52), faster-whisper large-v3-turbo, beam 5, blocos de até 12 s divididos nas pausas. Tempos do ORIGINAL.
+
+0:00.0 O que é isso?
+0:05.7 Vamos lá.
+0:11.8 Apêndice
+0:15.2 Uma breve história do hackerismo na computação
+0:22.5 Chegou o tempo em que a Microsoft cresceu mais e tornou-se a mais poderosa entre as corporações do microchip.
+0:29.3 mais poderosa do que qualquer corporação de mainframe.
+0:33.6 E o coração de Gates havia endurecido, e ele dirigiu aos seus clientes e aos seus engenheiros as palavras de sua advertência.
+0:44.2 Filhos de Von Neumann, escutem-me, a IBM e as corporações do Mayframe...
+0:49.5 constituíram-se nos antepassados com graves e perigosas licenças,
+0:54.6 de tal modo que nós clamamos pelos espíritos de Turing e von Neumann
+0:59.5 Por disponibilização.
+1:01.7 Agora eu os lhe digo.
+1:13.3 Agora, eu lhes digo, eu sou maior do que qualquer corporação antes de mim.
+1:20.9 Perderei eu vossas licenças? Não.
+1:23.9 Eu instituirei licenças duas vezes mais graves e dez vezes mais perigosas que as de meus antepassados.
+1:31.8 Vou-vos capturar e escravizar como nunca nenhuma geração anterior o foi.
+1:36.9 Então, evocarão também os espíritos de Turi, Onilma e Mori?
+1:41.8 Eles não poderão vos ouvir, tornem-me um poder maior que eles.
+1:46.1 Irão implorar.
+1:47.5 Somente a mim
+1:48.9 E viverão da minha misericórdia e da minha ira
+1:51.6 Sou o portão dos infernos
+1:54.0 Eu controlo o portal
+1:56.2 para a MSNBC e as chaves para a tela azul da morte. Temei-me.
+2:04.1 Temei-me ainda mais, sirvam somente a mim e vivam.
+2:10.7 Então abra o Evangelho segundo Tux, uma bíblia hacker, publicada na web.
+2:16.6 Tux é o nome do pinguim mascote do sistema operacional Linux.
+2:21.8 criado em 1991 pelo hacker finlandês Linus Torvalds, aos 22 anos de idade.
+2:29.3 Nos últimos anos, o Linux atrai uma grande parte das atenções como um dos maiores.
+2:38.1 Tchau.
+2:44.0 Nos últimos anos, o Linux atraiu uma grande parte das atenções como um dos mais sérios
+2:50.0 Desafios à primazia da Microsoft.
+2:53.4 Qualquer um pode baixar o Linux de graça,
+2:55.7 mas essa não é a principal diferença entre o Linux e o Windows.
+2:58.8 O que diz Schwing...
+3:00.8 Que distingue...
+3:06.0 O que distingue o Linux do modelo comercial dominante para a software caracterizado pelos produtos da Microsoft é, antes de tudo, sua abertura.
+3:15.6 Do mesmo modo que pesquisadores científicos permitem a todos os demais, em seus campos de estudo, examinar e utilizar suas descobertas,
+3:23.2 para serem testadas e desenvolvidas além do ponto em que se encontraram,
+3:27.8 os hackers que participam do projeto Linux
+3:29.8 permitem a todos os demais utilizar, testar e desenvolver seus programas.
+3:34.8 Em pesquisa, isso é conhecido como a ética científica.
+3:38.2 No campo da programação de computadores, é chamado de modelo de código-fonte aberto.
+3:43.2 Código-fonte.
+3:44.4 Sendo o DNA de um programa, só forma a linguagem utilizada por programadores para o seu desenvolvimento.
+3:50.6 Sem o código-fonte, uma pessoa pode usar o programa, mas não está apto para desenvolvê-lo em novas direções.
+4:00.6 Esse parentesco com o modelo de pesquisa acadêmica não é acidental.
+4:05.0 A abertura pode ser vista como um legado que os hackers receberam da universidade.
+4:09.4 O Evangelho segundo Tux eleva ao status de heróis os pesquisadores que abertamente compartilharam suas descobertas
+4:16.4 enquanto criavam os fundamentos teóricos para o computador.
+4:20.1 com destaque entre eles para Alan Turin e John Von Neumann.
+4:24.1 Otimisticamente, o Evangelho segundo Tux prossegue vinculando...
+4:30.1 Como Torvalds revive esse espírito no mundo dos computadores.
+4:35.1 Agora, nesses dias, havia nas terras de Helsinki um jovem estudante chamado Linus, o Torvald. Linus era um homem devoto.
+4:43.1 um discípulo do RMS, Richard Stallman, outro hacker famoso, e poderoso no espírito de Turing, Von Neumann e Maury.
+4:52.1 Um dia ele estava meditando sobre a arquitetura. Linus entrou em transe e teve uma visão.
+4:57.3 E na visão ele viu um grande pinguim, sereno e agradável, sentado sobre um bloco de gelo, comendo um peixe.
+5:03.6 E, ao avistar por Gwyn, Linus sentiu um medo intenso, eclamou aos espíritos de Turing, von Neumann e Mori para que lhe interpretassem o sonho.
+5:13.2 E, no sonho, os espíritos de Turin, Von Yuma e Morin responderam e disseram-lhe,
+5:18.5 Não temais, Linus, o mais amado dos hackers, exageras nos calafrios e temores. O grande pringuin...
+5:27.3 O grande pinguim que viste é um sistema profissional que deverá se criar e disponibilizar sobre a face da Terra.
+5:33.2 O bloco de gelo é o planeta e todos os sistemas até então.
+5:36.6 sobre os quais o pinguim descansará e se rejubilará ao final da tua tarefa.
+5:41.6 E o peixe que o pinguim devora é todo o código licenciado que nada sobe.
+5:49.6 E o pinguim que o peixe devora é todo o código licenciado que nada sob todos os sistemas da Terra.
+5:55.6 O Priguin caçará e devorará todo esse código retorcido e impreciso, todo o código embolado, como espaguete ou infestado por criaturas horribilantes.
+6:04.8 ou submetido a graves e perigosas licenças.
+6:07.4 E capturando-o, ele se reproduzirá.
+6:10.1 E reproduzindo-se, ele documentará.
+6:12.3 E a documentação trará liberdade, serenidade.
+6:15.4 E o mais ameno dos crimes para a Terra, e para todos o que nela codificam.
+6:21.5 Linux não inventou o modelo de código fonte aberto.
+6:25.4 Nem este apareceu de qualquer outro lugar.
+6:28.1 Linux é um sistema operacional baseado no Unix, construído sob os fundamentos de dois projetos anteriores de hackers.
+6:34.4 Mais importante para o Linux foi o projeto do sistema operacional GNU, iniciado por Richard Stallman em 1983.
+6:43.4 Stalman, que começou no A-Lab do MIT, continuou a trabalhar segundo a tradição daquele primeiro nene.
+6:53.4 Stallman, que começou no E-Lab do MIT, continuou a trabalhar segundo a tradição daquele primeiro nexus de hackerismo.
+7:01.9 A outra matriz do Linux foi o Unix BSD, criado por Billy Joy em 1977.
+7:09.0 BSD significa Berkeley Software Distribution.
+7:13.3 Em homenagem.
+7:16.8 As suas origens em outro tradicional centro hacker, a Universidade da Califórnia, em Berkeley, onde jovem seu desenvolvimento do seu sistema operacional.
+7:26.8 quando ele era um estudante da graduação, aos 20 anos.
+7:36.1 Outro importante capítulo na história do hackerismo dos computadores surgiu com o nascimento da internet.
+7:41.9 Seu verdadeiro começo data de 1969.
+7:45.8 Que foi também quando os hackers Ken Thompson e Dennis Hitchie escreveram a primeira versão do Unix.
+7:52.8 A Unidade de Pesquisa, ARPA, Advanced Research Projects Agency,
+7:57.5 O Departamento de Defesa dos Estados Unidos teve um papel importante no processo para desenvolver o predecessor da internet.
+8:03.9 a ARPANET. Entretanto,
+8:06.0 a extensão e o significado desse estímulo
+8:07.9 governamental exalta...
+8:11.7 Entretanto, a extensão e o significado desse estímulo governamental é usualmente...
+8:18.9 Entretanto, a extensão e o significado desse estímulo governamental é usualmente exagerado.
+8:25.3 Em Vettin...
+8:26.6 Sem internet, a mais completa história da internet escrita até hoje.
+8:30.6 Janete Abate demonstra como a nomeação de ex-pesquisadores universitários fez com que a internet fosse desenvolvida de acordo com princípios
+8:39.6 auto-organizacionais comuns à prática científica.
+8:43.2 Como resultado, a parte mais significativa daquele desenvolvimento foi logo dirigida pelo grupo de trabalho de redes,
+8:49.4 um bloco de hackers formado por um talentoso grupo de estudantes universitários.
+8:56.5 O grupo de trabalho de redes operava no modelo de código aberto.
+8:59.9 Qualquer um podia contribuir com ideias que, então, eram desenvolvidas coletivamente.
+9:04.1 Os códigos fontes de todas as soluções eram publicados desde o início, de tal forma que os outros pudessem usar, testar e desenvolver.
+9:11.9 Esse modelo ainda é seguido.
+9:13.4 A composição e o nome desse grupo fundamental de hackers mudaram várias vezes ao longo do caminho.
+9:18.7 Hoje em dia é conhecido como a Internet Engineering Task Force.
+9:22.2 Funciona dentro da internet.
+9:26.3 Hoje em dia é conhecida como a Internet Engineering Task Force e funciona dentro da Internet Societal.
+9:33.9 Fundada por um Vintorsurf, um membro orientador do grupo
+9:37.5 quando, de seus dias como estudante de graduação em ciência da computação na UCLA,
+9:42.9 Cerf desempenhou um papel importante em praticamente todos os avanços tecnológicos.
+9:46.5 na evolução da rede.
+9:48.2 Entretanto, um aspecto permaneceu sempre o mesmo.
+9:50.5 A internet não tem nenhum órgão dirigente central
+9:53.3 que guia seu desenvolvimento.
+9:55.7 Ao contrário, sua tecnologia ainda é desenvolvida por uma comunidade aberta de hackers.
+10:00.6 Essa comunidade discute ideias que só se tornam padrões
+10:04.4 Se a maior parte da comunidade da internet achar que elas são boas e começarem a usá-las.
+10:09.0 Algumas vezes, essas ideias dos hackers levaram a internet a direções totalmente inesperadas.
+10:14.6 Como quando o rei Tom Lison inseriu o e-mail em 1972, ele escolheu o símbolo arroba, que nós ainda utilizamos no endereço de e-mail.
+10:25.3 Refletindo sobre esse desenvolvimento, abaixo nota que parece não ter havido participação corporativa no desenho da internet.
+10:32.7 Tal como sua antecessora, a IPANET na internet foi desenhada informal e discretamente por um auto-selecionado grupo de experts.
+10:40.6 A WordWireWeb, o hipertexto global...
+10:44.6 construído com base na internet,
+10:46.5 também não foi uma obra governamental ou corporativa.
+10:49.2 Seu principal impulsionador foi um inglês educado em Oxford, Tim Berners-Lee.
+10:53.8 que começou a planejar o desenho da web em 1990,
+10:56.9 enquanto trabalhava para o Centro Suíço de Pesquisa em Física das Partículas, o CERN.
+11:01.3 Por trás de um aparente descaso, ele é um profundo idealista, que permaneceu insuperável em sua visão sobre a web.
+11:11.1 Por trás de um aparente descaso, ele é um profundo idealista,
+11:14.4 que permanece insuperável em sua visão sobre como a web pode fazer este mundo um lugar melhor.
+11:20.8 A web é mais que uma criação social.
+11:25.3 A web é mais uma criação social do que técnica.
+11:27.6 Ela desenha para obter um efeito social,
+11:29.8 ajudar as pessoas a trabalharem juntas,
+11:31.7 e não como um brinquedo eletrônico.
+11:33.8 O objetivo final da web é o de dar suporte e aperfeiçoar nossa existência ao estilo web neste mundo.
+11:40.6 Gradualmente, outros hackers juntaram-se a ele neste empreendimento.
+11:44.8 como ele descreve em seu livro
+11:46.1 O Evento Web, Tramas da Rede, 1999.
+11:51.0 Pessoas interessadas na internet forneceram o feedback, o estímulo, as ideias, as contribuições em códigos-fonte
+11:57.8 e força moral que teria sido difícil obter localmente.
+12:01.1 As pessoas da internet construíram a web, no verdadeiro estilo corporativo.
+12:05.6 Quando isso se expandiu,
+12:07.8 Quando o grupo se expandiu, Berners-Lee organizou uma comunidade semelhante à internet social e chave.
+12:15.8 Quando o grupo se expandiu, Berners-Lee organizou uma comunidade semelhante à Internet Societal.
+12:21.9 de SERF, consórcio da World Wide Web, no esforço de impedir uma captura comercial da web.
+12:28.1 Pessoalmente, Berners-Lee recusou resolutamente todas as ofertas comerciais.
+12:33.0 O que um de seus amigos caracterizou como sendo típico de seu comportamento geral.
+12:38.6 À medida em que profissionais de tecnologia e empreendedores estão começando ou juntamente...
+12:44.5 Companhias.
+12:50.7 À medida que profissionais de tecnologia e empreendedores estão começando ou juntando companhias para explorar a web, eles parecem fixados em uma questão.
+12:59.0 Como posso fazer para que a web seja minha?
+13:01.4 Enquanto isso, Tim estava perguntando.
+13:03.5 Como posso fazer para que a web se...
+13:09.6 Como posso fazer para que a web seja minha?
+13:11.9 Enquanto isso, Tim estava perguntando, como posso fazer a web ser de vocês?
+13:16.0 O mais importante divido por trás do último avanço da web foi Mark Edwardson.
+13:21.2 Estudou na Universidade Illinois em Champlain Urbana.
+13:25.2 E em 1993, no Centro Nacional para Aplicações em Supercomputação da Universidade.
+13:31.0 Anderson, então com 20 anos, e alguns outros poucos hackers.
+13:35.0 criaram um browser gráfico amigável para o PC.
+13:38.2 Esse programa, distribuído com o código fonte aberto,
+13:41.4 logo levou o browser mais conhecido e mais rapidamente difundido, o Netscape Navigator.
+13:46.5 Embora neste momento a entranhecha web em conjunto à rede,
+13:50.5 Domine nossa imaginação coletiva, o surgimento de sua massa crítica.
+13:54.5 Não teria sido possível, é claro, sem a criação de outra memorável invenção de nosso tempo.
+13:59.2 Computador pessoal, sua história idealista vem da época dos primeiros hackers do MIT,
+14:05.1 que foram os pioneiros na computação interativa.
+14:07.8 Em seu tempo, o...
+14:09.3 O campo dos computadores ainda era dominado pelos modelos IBM de computadores de grande porte orientados ao processamento batch.
+14:15.5 Quando os programadores não tinham acesso direto aos computadores, mas tinham que receber permissão para executar seus programas através de um operador especial.
+14:23.8 poderão se passar dias até que os resultados fossem recebidos.
+14:29.5 constra...
+14:31.4 constra...
+14:34.4 Contrastando com este método, os hackers do MIT favoreceram a computação interativa em minicomputadores.
+14:40.5 no qual o programador podia escrever seu programa diretamente no computador,
+14:43.9 ver os resultados e, imediatamente, fazer as correções desejadas.
+14:47.4 Em termos de organização social, a diferença é grande.
+14:50.5 Numa interação que elimina o operador, as pessoas podiam aplicar a tecnologia de uma maneira mais liberada.
+14:55.4 Essa eliminação dos operadores, o alto clero do mundo, dos computadores,
+14:59.3 é espiritualmente comparável à eliminação das telefonistas na história do telefone.
+15:04.4 Significa uma libertação da ação de troca direta entre indivíduos.
+15:10.2 Os hackers do MIT também programaram o primeiro jogo para o computador,
+15:14.1 no qual o usuário poderia, pela primeira vez, vivenciar as possibilidades de uma interface gráfica com o usuário.
+15:19.6 O Space War de Strieval Russell
+15:22.0 Em 1962, duas naves armadas com torpedos guiadas por controles desenhados pelo clube
+15:27.4 combatiam no espaço exterior.
+15:29.4 Peter Simons
+15:31.9 Peter Samson acrescentou um cenário planetário ao jogo, denominado Planetário Dispendioso.
+15:39.4 Porque seu propósito era mostrar as estrelas exatamente nas mesmas posições em que poderiam ser vistas olhando através das janelas.
+15:46.3 mas por um preço muito maior, porque, então, o tempo de um usuário no computador era muito valioso.
+15:52.1 Todos podiam copiar o jogo e seu código-fonte estava disponível.
+15:55.4 O avanço final do computador foi o nosso impossível por...
+16:00.8 O avanço final do computador, pessoal, tornou-se possível por esses preparativos mentais.
+16:05.8 O decisivo passo à frente foi dado por Steve Wanazic.
+16:09.9 que era um dos membros do Homebrew Computer Club,
+16:13.9 um grupo de hackers que começou a se encontrar regularmente na área da Bahia de São Francisco,
+16:19.3 em meados da década de 1970.
+16:21.4 Em 1976, utilizando a informação compartilhada vivemente com o clube, ele construiu, aos 25 anos de idade, o primeiro computador pessoal para ser usado por pessoas sem graduação em engenharia, o Apple I.
+16:32.9 Para avaliar a importância dessa realização, devemos lembrar que os computadores que antecederam foram em geral máquinas de tamanho de geleiras.
+16:43.9 Para avaliar a importância desta realização, devemos lembrar que os computadores que antecederam foram, em geral, máquinas do tamanho de geladeiras.
+16:50.9 que tinham de ser mantidas em salas climatizadas especiais.
+16:53.8 Os CEOs das maiores empresas mundiais de computadores não acreditaram...
+16:57.8 em um futuro para computadores pessoais,
+17:00.1 expressando opiniões como
+17:01.1 acho que existe um mercado mundial para, talvez, cinco computadores.
+17:05.1 Thomas Watson, presidente da IBM...
+17:11.7 Os CEOs das maiores empresas mundiais de computadores não acreditaram em um futuro para os computadores pessoais, expressando opiniões como
+17:18.5 Acho que existe um mercado mundial para talvez cinco computadores.
+17:22.1 Thomas Watson, presidente da IBM.
+17:25.7 E não há motivo algum para que alguém possa querer ter um computador em sua casa.
+17:30.3 Cass Olsen, cofundador e presidente do Conselho Executivo da Digital Equipment Corporation.
+17:36.0 Em 1977, essas previsões poderiam ter se tornado realidade se o Oz não tivesse sido bem sucedido na humanização do computador.
+17:44.1 A conquista de ovos em tornar o computador disponível para todos se refletiu no espírito geral da contracultura na área da Bahia.
+17:52.8 de São Francisco, e diz respeito a aumentar a capacidade das pessoas de várias maneiras.
+17:58.4 Pouco antes de Oz ter feito seu primeiro computador, Ted Nelson, o visionário cujo carisma podia fazê-lo parecer um xamã enlouquecido, anteviu o surgimento do computador pessoal no livro.
+18:08.5 publicado por ele mesmo, chamado Computer Lib, de 1974.
+18:12.9 Nelson é mais conhecido por ter desenvolvido a visão de um hipertexto mundial bem antes do advento da web, e de fato ele é o...
+18:23.1 Nelson é mais conhecido por ter desenvolvido a visão de um hipertexto mundial bem antes do advento da web.
+18:28.5 De fato, ele é o inventor do termo...
+18:34.1 Nelson é mais conhecido por ter desenvolvido a visão de um hipertexto mundial, bem antes do advento da web, e de fato, ele é o inventor do termo hipertexto.
+18:42.3 No livro, o seu grito de guerra era
+18:44.4 Poder do computador para o povo
+18:46.5 Abaixo, o cybercrude
+18:49.6 Cybercrude é um termo cunhado por Nelson para referir-se a pessoas contra o uso geral dos computadores.
+18:54.8 Mais tarde, o próprio Ross salientou que a atmosfera do clube de computador caseiro que Nelson visitou
+18:59.7 transmitiu-lhe a energia em seu trabalho com o Apple I.
+19:03.0 Eu venho de um grupo que era o que você poderia chamar de Beatniks ou Hippies.
+19:08.2 Um monte de técnicos com um discurso radical sobre a revolução na informação.
+19:12.9 e como nós mudaríamos completamente o mundo e colocaríamos computadores nos lares.
+19:17.2 De acordo com a ética dos hackers,
+19:19.9 Waz distribuiu livremente esquemas de seu computador para outras pessoas
+19:23.1 e publicou parte do seu programa.
+19:24.8 O computador que ele criou, o melhor estilo hacker, inspirou a ampla revolução do computador pessoal, cujas consequências estão conosco.
+19:34.9 O computador que ele criou, ao melhor estilo hacker, inspirou a ampla revolução do computador pessoal, cujas consequências estão conosco em toda parte.
+19:45.3 Fim do apêndice.

@@ -1,0 +1,791 @@
+1
+00:00:00,000 --> 00:00:06,980
+A Ética dos Hackers e o Espírito da Era da Informação, por Pekka Riminen.
+
+2
+00:00:07,640 --> 00:00:12,040
+Leitura por Lucas Riquelme para Fins Acadêmicos de Acessibilidade.
+
+3
+00:00:13,540 --> 00:00:14,580
+Agradecimentos.
+
+4
+00:00:17,070 --> 00:00:22,110
+Foi o tema deste livro, A Ética dos Hackers, que incentivou sua elaboração.
+
+5
+00:00:22,369 --> 00:00:31,750
+O aspecto mais importante não foi a decisão de escrever um livro, foi a convicção de um determinado modo de vida, do qual o livro é apenas um de seus resultados.
+
+6
+00:00:32,350 --> 00:00:41,150
+Durante o período em que esse livro foi escrito, literalmente ou não, levamos a vida de forma apaixonada e no compasso ritmado pela liberdade.
+
+7
+00:00:41,370 --> 00:00:47,910
+Isso algumas vezes levou-nos a parar diante de grandes questões e brincar com os pensamentos sem pressa alguma.
+
+8
+00:00:48,250 --> 00:00:57,570
+Outras vezes, resultou num período de maior concentração de esforços, necessário até em atividades essencialmente lúdicas, de acordo com os próprios hackers.
+
+9
+00:00:59,550 --> 00:01:03,550
+Foi um prazer trabalhar neste livro juntamente com Linus e Manuel
+
+10
+00:01:03,550 --> 00:01:07,230
+e descobrir que nossos temas estão muito próximos uns dos outros.
+
+11
+00:01:08,000 --> 00:01:13,080
+Eu agradeço a eles e suas famílias por todo o esplêndido tempo compartilhado.
+
+12
+00:01:13,260 --> 00:01:19,120
+Gostaria também de agradecer calorosamente as demais pessoas extraordinárias com quem tive a chance de trabalhar,
+
+13
+00:01:19,460 --> 00:01:23,520
+em especial ao meu amigo Hernan Gutmann, que viveu intensamente.
+
+14
+00:01:23,950 --> 00:01:30,290
+o espírito do trabalho e colaborou de muitas maneiras, e também a equipe formidável formada por Scott Moyers,
+
+15
+00:01:30,590 --> 00:01:35,530
+Timothy Manuel e Sunshine Lucas, entre outros da Random House,
+
+16
+00:01:35,930 --> 00:01:42,270
+que mostrou, em grande estilo, como pode ser proveitosa a colaboração entre escritor e editora.
+
+17
+00:01:42,490 --> 00:01:47,450
+E, finalmente, gostaria de expressar a minha gratidão àqueles que amo, por serem como são.
+
+18
+00:01:47,800 --> 00:01:50,620
+O que me inspira tremendamente na vida.
+
+19
+00:01:52,780 --> 00:01:54,060
+Fim dos agradecimentos.
+
+20
+00:01:56,120 --> 00:01:57,080
+Apresentação.
+
+21
+00:01:59,090 --> 00:02:05,790
+O centro das atenções da era tecnológica é ocupado por um grupo interessante de indivíduos que chamam a si mesmo de hackers.
+
+22
+00:02:06,750 --> 00:02:12,050
+Os hackers não são celebridades de TV, cujos nomes são amplamente reconhecidos,
+
+23
+00:02:12,290 --> 00:02:17,950
+mas todos já ouviram falar de suas façanhas, que constituem grande parte da base tecnológica da sociedade.
+
+24
+00:02:18,430 --> 00:02:27,030
+A internet e a web, que juntas podem ser chamadas de rede, o PC e uma parcela importante dos softwares utilizados nele,
+
+25
+00:02:27,800 --> 00:02:36,020
+O arquivo de jargões dos hackers, compilado na net, os define como indivíduos que se dedicam com entusiasmo à programação.
+
+26
+00:02:36,250 --> 00:02:41,310
+que acreditam que o compartilhamento de informações é um bem poderoso e positivo,
+
+27
+00:02:41,550 --> 00:02:47,770
+e que é um dever ético dos hackers compartilhar suas experiências elaborando softwares gratuitos
+
+28
+00:02:47,770 --> 00:02:53,110
+e facilitando o acesso a informações e a recursos de computação sempre que possível.
+
+29
+00:02:53,350 --> 00:02:55,530
+Assim se apresenta a ética dos hackers.
+
+30
+00:02:55,900 --> 00:03:02,860
+desde que um grupo de programadores fanáticos do MIT passou a chamar-se próprios de hackers no início da década de 1960.
+
+31
+00:03:04,080 --> 00:03:10,740
+Posteriormente, em meados da década de 1980, a mídia começou a aplicar o termo para designar criminosos da informática.
+
+32
+00:03:11,000 --> 00:03:15,600
+Para evitar essa confusão com criadores de vírus e invasores de sistemas de computação,
+
+33
+00:03:15,840 --> 00:03:19,120
+os hackers começaram a chamar esses usuários destruidores de crackers.
+
+34
+00:03:19,580 --> 00:03:23,960
+Neste livro, observa-se esta distinção entre hackers e crackers.
+
+35
+00:03:25,930 --> 00:03:35,130
+O meu próprio interesse inicial nos hackers era de cunho tecnológico, relacionado ao fato de que os símbolos mais impressionantes da nossa era, a rede, o PC,
+
+36
+00:03:35,500 --> 00:03:41,300
+e programas como o sistema operacional Linux foram na verdade desenvolvidos não por empresas ou governos,
+
+37
+00:03:41,780 --> 00:03:49,360
+mas por entusiastas que, juntamente com outros entusiastas, começaram a concretizar suas ideias, trabalhando em um ritmo leve.
+
+38
+00:03:49,950 --> 00:03:57,810
+Se estiver interessado nos detalhes relativos a seu desenvolvimento, consulte o apêndice, uma breve história do hackerismo na computação.
+
+39
+00:03:58,870 --> 00:04:02,950
+O que eu queria era entender a lógica dessa atividade, sua força motriz.
+
+40
+00:04:03,980 --> 00:04:14,380
+Entretanto, quanto mais refletir sobre os hackers, mais eu percebi que o aspecto mais interessante desse grupo de indivíduos era justamente o desafio que eles representavam para a nossa era.
+
+41
+00:04:14,850 --> 00:04:19,750
+Os próprios hackers sempre admitiram essa aplicação maior de sua atuação.
+
+42
+00:04:19,810 --> 00:04:29,050
+Seu arquivo de argões chama atenção sobretudo para o fato de que um hacker é fundamentalmente um perito ou um entusiasta de qualquer área.
+
+43
+00:04:29,490 --> 00:04:32,650
+É possível ser um hacker em astronomia, por exemplo.
+
+44
+00:04:33,190 --> 00:04:37,650
+Nesse sentido, é possível ser hacker sem ter nada a ver com computadores.
+
+45
+00:04:38,200 --> 00:04:48,659
+A questão principal, então, passou a ser como seria se os hackers começassem a ser analisados sobre uma perspectiva mais abrangente, o que significa o desafio lançado por eles.
+
+46
+00:04:49,300 --> 00:04:59,940
+Sob essa ótica, a palavra hacker é utilizada para descrever uma pessoa com determinada obsessão pelo trabalho, relação a essa que está ficando cada vez mais aparente na era da informação.
+
+47
+00:05:01,550 --> 00:05:21,450
+Desse ponto de vista, a ética dos hackers é uma nova ética de trabalho que desafia o comportamento em relação ao trabalho que tem predominado por tanto tempo, a ética protestante do trabalho, conforme explica Max Weber em seu clássico A Ética Protestante e o Espírito do Capitalismo, 1904-1905.
+
+48
+00:05:22,050 --> 00:05:37,570
+Para alguns hackers, esse tipo de ligação da ética dos hackers com Weber pode parecer a princípio um tanto estranha, e é preciso ter em mente que neste livro a expressão ética dos hackers é utilizada para referir-se a assuntos que vão além do hackerismo de computador.
+
+49
+00:05:38,000 --> 00:05:45,040
+E, por isso, defronta-se com forças sociais que normalmente não são consideradas em discussões que envolvem somente computadores.
+
+50
+00:05:45,700 --> 00:05:52,800
+Assim, essa expansão da ética dos hackers também representa um desafio intelectual para os hackers de computadores.
+
+51
+00:05:54,860 --> 00:06:00,740
+Contudo, a ética dos hackers é, acima de tudo, um desafio para a nossa sociedade e para a nossa existência.
+
+52
+00:06:01,400 --> 00:06:11,400
+Além da ética do trabalho, o segundo aspecto desse desafio é a ética do dinheiro, um aspecto definido por Weber como outro componente da ética protestante.
+
+53
+00:06:11,600 --> 00:06:22,280
+É certo que o compartilhamento de informações mencionado na definição de ética dos hackers não é a forma predominante pela qual os hackers ganham dinheiro.
+
+54
+00:06:22,850 --> 00:06:28,830
+Ao contrário, um indivíduo ganha dinheiro, na maior parte dos casos, quando detém a informação.
+
+55
+00:06:29,490 --> 00:06:33,810
+A máxima dos hackers é que o principal motivo para o trabalho não deve ser o dinheiro,
+
+56
+00:06:34,090 --> 00:06:37,110
+mas sim o desejo de criar algo de valor para a comunidade.
+
+57
+00:06:37,790 --> 00:06:39,230
+Também não é uma atitude comum.
+
+58
+00:06:40,770 --> 00:06:53,650
+Embora não se possa dizer que todos os hackers de computadores da atualidade compartilhem essa ética do dinheiro, ou que tal ética possa espalhar-se pela sociedade, coisa que pode-se facilmente dizer da ética do trabalho.
+
+59
+00:06:54,100 --> 00:07:07,480
+Pode-se dizer que esse potencial ocupa uma posição de destaque na formação de nossa era, e que o debate dos hackers sobre a natureza da economia da informação poderia levar a consequências tão radicais quanto as consequências da ética do trabalho.
+
+60
+00:07:07,800 --> 00:07:21,180
+Terceiro elemento da ética dos hackers, presente desde o início e mencionado na definição facilitar o acesso às informações e a recursos de computação, poderia ser chamado de ética da rede, ou Nética.
+
+61
+00:07:21,800 --> 00:07:26,680
+Ela aborda ideias como liberdade de expressão na net e acessos à net para todos.
+
+62
+00:07:27,000 --> 00:07:34,980
+Muitos hackers apoiam apenas algumas partes dessa nética, mas, em termos de significado social, ela deveria ser apoiada como um todo.
+
+63
+00:07:35,200 --> 00:07:43,360
+O impacto desses temas ainda não foi dimensionado, mas definitivamente atinge o ponto principal dos desafios éticos da era da informação.
+
+64
+00:07:44,700 --> 00:07:48,680
+Este livro é baseado na colaboração contínua entre três autores,
+
+65
+00:07:49,060 --> 00:07:51,880
+colaboração esta que ocorreu de várias formas ao longo dos anos,
+
+66
+00:07:52,120 --> 00:07:56,700
+como Manuel Kestels, através de pesquisas que realizamos juntos na Califórnia,
+
+67
+00:07:56,920 --> 00:07:59,920
+e com Linus Torvalds, de forma muito divertida.
+
+68
+00:08:02,040 --> 00:08:14,700
+A ideia de um livro que discorresse sobre a ética dos hackers ocorreu quando nos conhecemos, no outono de 1998, quando éramos conferecionistas, convidados a um simpósio realizado pela Universidade da Califórnia em Berkeley.
+
+69
+00:08:15,350 --> 00:08:17,090
+o tradicional domínio dos hackers.
+
+70
+00:08:17,510 --> 00:08:20,610
+Naquela época, decidimos expandir nossas apresentações,
+
+71
+00:08:20,810 --> 00:08:23,930
+cujos temas eram o mesmo que o deste trabalho.
+
+72
+00:08:24,470 --> 00:08:27,490
+Decidimos que Linux começaria como representante dos hackers.
+
+73
+00:08:28,030 --> 00:08:30,330
+Manuel apresentaria sua teoria da era da informação,
+
+74
+00:08:30,730 --> 00:08:32,850
+que consiste no nascer da informação,
+
+75
+00:08:33,130 --> 00:08:35,430
+o novo paradigma da tecnologia da informação
+
+76
+00:08:35,430 --> 00:08:38,510
+e uma nova forma de sociedade, a sociedade em rede.
+
+77
+00:08:38,900 --> 00:08:47,620
+E eu examinaria o significado social da ética dos hackers, confrontando o exemplo de Linux e a imagem de nossa era sob a ótica de Manuel.
+
+78
+00:08:48,100 --> 00:08:50,939
+É óbvio que cada um de nós falaria por si.
+
+79
+00:08:51,500 --> 00:09:10,120
+O livro segue o seguinte esquema no prefácio, o que faz o coração de um hacker bater mais rápido, também conhecido como Lady Linus, o autor de uma das mais famosas criações dos hackers da nossa era, o sistema profissional Linux descreve, segundo seu ponto de vista, as forças que contribuem para o sucesso do hackerismo.
+
+80
+00:09:10,600 --> 00:09:14,200
+Manuel passou os últimos 15 anos estudando a nossa era.
+
+81
+00:09:14,520 --> 00:09:17,460
+Estudo este que culminou num trabalho constituído por três volumes,
+
+82
+00:09:17,800 --> 00:09:19,540
+um total de 1.500 páginas.
+
+83
+00:09:19,800 --> 00:09:26,480
+The Information Age, no epílogo, o informacionalismo e a sociedade em rede.
+
+84
+00:09:26,740 --> 00:09:30,160
+Ele apresenta pela primeira vez os resultados de suas pesquisas,
+
+85
+00:09:30,360 --> 00:09:34,320
+com alguns acréscimos importantes de forma acessível para os leitores de modo geral.
+
+86
+00:09:34,680 --> 00:09:39,060
+Minha análise é colocada entre a de Linus e a de Manuel e divide-se em três partes,
+
+87
+00:09:39,260 --> 00:09:44,220
+de acordo com os três níveis da ética dos hackers, a ética no trabalho, a ética do dinheiro
+
+88
+00:09:44,500 --> 00:09:45,560
+e a ética da rede.
+
+89
+00:09:46,440 --> 00:09:47,960
+Digressões sobre esses temas
+
+90
+00:09:47,960 --> 00:09:49,740
+podem ser encontradas no website do livro
+
+91
+00:09:55,150 --> 00:10:09,470
+Os leitores que preferirem dar uma breve olhada nas bases da teoria para analisá-la em primeiro lugar, e não como uma conclusão sistemática da minha preleção, poderão consultar o pós-fácil de Manuel. Vamos, pois, aos ensinamentos de Linus.
+
+92
+00:10:11,329 --> 00:10:12,770
+Fim da apresentação
+
+93
+00:10:14,990 --> 00:10:15,590
+Sumário
+
+94
+00:10:17,670 --> 00:10:18,270
+Prefácio
+
+95
+00:10:18,270 --> 00:10:23,370
+O que faz o coração de um hacker bater mais rápido, também conhecido como a Lei de Linus?
+
+96
+00:10:23,690 --> 00:10:24,670
+Página 13
+
+97
+00:10:25,730 --> 00:10:26,630
+Parte 1
+
+98
+00:10:26,630 --> 00:10:28,590
+A ética no trabalho
+
+99
+00:10:28,590 --> 00:10:29,770
+Página 17
+
+100
+00:10:30,850 --> 00:10:36,050
+Capítulo 1. A ética dos hackers no trabalho. Página 19.
+
+101
+00:10:38,210 --> 00:10:42,210
+Capítulo 2. Tempo é dinheiro. Página 32.
+
+102
+00:10:43,550 --> 00:10:48,670
+Parte 2. A ética do dinheiro. Página 49
+
+103
+00:10:50,490 --> 00:10:55,390
+Capítulo 3. O motivo é dinheiro. Página 51
+
+104
+00:10:56,990 --> 00:11:01,950
+Capítulo 4. A Academia e o Mosteiro. Página 66.
+
+105
+00:11:03,590 --> 00:11:06,970
+Parte 3. A Ética da Rede.
+
+106
+00:11:07,750 --> 00:11:14,470
+Capítulo 5. Da Netiqueta à Ética da Rede. Página 83.
+
+107
+00:11:15,550 --> 00:11:22,810
+Capítulo 6. O Espírito do Informacionalismo. Página 101.
+
+108
+00:11:24,970 --> 00:11:27,310
+Conclusão. Página 123.
+
+109
+00:11:29,230 --> 00:11:34,830
+Capítulo 7. Descanso. Página 125.
+
+110
+00:11:37,570 --> 00:11:44,830
+Pós-fácil. O informacionalismo e a sociedade em rede. Página 137.
+
+111
+00:11:46,000 --> 00:11:55,000
+Apêndice. Uma breve história do hackerismo na computação. Página 155.
+
+112
+00:11:56,380 --> 00:12:00,960
+Notas. Página 163.
+
+113
+00:12:02,540 --> 00:12:05,980
+Bibliografia. Página 187.
+
+114
+00:12:07,100 --> 00:12:10,060
+Os autores, página 201
+
+115
+00:12:10,060 --> 00:12:13,140
+Fim do sumário
+
+116
+00:12:14,740 --> 00:12:15,940
+Prefácio
+
+117
+00:12:16,950 --> 00:12:24,390
+O que faz o coração de um hacker bater mais rápido, também conhecida como Lady Linus, Linus Torvalds.
+
+118
+00:12:26,070 --> 00:12:36,070
+Quincy Peca e Manuel no evento promovido pela Universidade da Califórnia em Berkeley, um simpósio com meio dia de duração sobre os desafios que a sociedade virtual apresenta.
+
+119
+00:12:36,450 --> 00:12:42,010
+Lá estavam os maiores da sociologia palestrando sobre tecnologia moderna e a sociedade.
+
+120
+00:12:44,900 --> 00:12:48,340
+E lá estava eu, representando o lado da tecnologia.
+
+121
+00:12:48,980 --> 00:12:54,220
+Bem, na verdade, eu não sou o tipo de pessoa que se deixa intimidar com facilidade.
+
+122
+00:12:54,600 --> 00:12:59,740
+mas aquele não era exatamente o tipo de ambiente em que eu me sentia mais à vontade.
+
+123
+00:13:00,080 --> 00:13:06,200
+Como as minhas teorias se encaixariam nas teorias daquela porção de sociólogos falando sobre tecnologia?
+
+124
+00:13:06,560 --> 00:13:07,280
+Bem...
+
+125
+00:13:07,450 --> 00:13:14,170
+Pensei, se haveria sociólogos falando sobre tecnologia, também poderia haver tecnólogos falando sobre sociologia.
+
+126
+00:13:14,530 --> 00:13:19,310
+Na pior das hipóteses, eu nunca mais seria convidado novamente. O que eu tinha a perder?
+
+127
+00:13:19,900 --> 00:13:28,120
+Sempre preparo as minhas palestras na véspera, e mais uma vez lá estava eu, tentando desesperadamente encontrar uma base para o dia seguinte.
+
+128
+00:13:28,500 --> 00:13:34,160
+Depois que você encontra essa base, sua plataforma, não é assim tão difícil preparar alguns slides.
+
+129
+00:13:34,480 --> 00:13:35,880
+Eu só precisava de uma ideia.
+
+130
+00:13:36,440 --> 00:13:40,620
+Finalmente, concentrei minha explanação em um assunto que causa uma grande comoção entre os hackers
+
+131
+00:13:40,620 --> 00:13:43,780
+e nos motivos pelos quais o Linux...
+
+132
+00:13:43,900 --> 00:13:49,020
+O discreto sistema profissional criado por mim tem um apelo tão forte sobre os hackers e seus valores.
+
+133
+00:13:49,320 --> 00:13:56,340
+Na realidade, terminei tecendo considerações não só sobre os hackers, mas sobre as razões que movem a todos de forma geral.
+
+134
+00:13:57,060 --> 00:14:02,800
+Denominei a minha ideia, do meu jeito normalmente humilde e autodepreciativo, de Lady Linus.
+
+135
+00:14:10,030 --> 00:14:16,450
+Segundo a Lei de Linus, os fatores que atuam como motivações podem ser classificados em três categorias fundamentais.
+
+136
+00:14:16,590 --> 00:14:22,530
+E o mais importante é, assim como no processo de evolução, passar de uma fase para outra.
+
+137
+00:14:22,750 --> 00:14:30,790
+ou mudar de categoria, as categorias são, nesta ordem, sobrevivência, vida social e diversão.
+
+138
+00:14:31,370 --> 00:14:35,850
+A primeira etapa, sobrevivência, é uma verdade incontestável.
+
+139
+00:14:36,170 --> 00:14:40,510
+Qualquer ser vivo procura a sobrevivência em primeiro lugar, mas as outras duas,
+
+140
+00:14:41,150 --> 00:14:47,510
+Tendo presumido que a sobrevivência é tida como a principal força motriz, para chegar às outras basta perguntar a si mesmo.
+
+141
+00:14:48,390 --> 00:14:54,930
+Pelo que as pessoas estariam dispostas a morrer? Eu diria que qualquer coisa que leve alguém a sacrificar a própria vida vale a pena.
+
+142
+00:14:55,430 --> 00:15:00,570
+É possível que as minhas escolhas sofram posição ou sejam refutadas, mas creio que funcionam.
+
+143
+00:15:00,950 --> 00:15:05,410
+É certo que existem pessoas que valorizam os laços sociais mais que suas próprias vidas.
+
+144
+00:15:05,700 --> 00:15:10,380
+O exemplo clássico da literatura em que essa valorização é encontrada é Romil e Julieta.
+
+145
+00:15:10,660 --> 00:15:22,780
+O ideal de morrer por sua família, país, religião, por exemplo, também reforça a ideia de que há casos em que os laços sociais podem ser mais importantes que a própria vida.
+
+146
+00:15:24,840 --> 00:15:25,460
+Diversão
+
+147
+00:15:26,930 --> 00:15:32,630
+Diversão pode parecer uma escolha meio estranha, mas o que quero dizer com diversão é mais do que simplesmente jogar Nintendo.
+
+148
+00:15:33,050 --> 00:15:37,310
+É xadrez, é pintura, é o exercício mental de tentar explicar o universo.
+
+149
+00:15:37,670 --> 00:15:41,430
+Einstein não foi obrigado a fazer seus estudos de física porque precisava sobreviver.
+
+150
+00:15:41,700 --> 00:15:45,120
+E, provavelmente, seus motivos nem mesmo eram de ordem social.
+
+151
+00:15:45,440 --> 00:15:47,220
+Para ele, era tudo diversão.
+
+152
+00:15:47,520 --> 00:15:50,680
+Diversão é algo intrinsecamente interessante e desafiador.
+
+153
+00:15:51,250 --> 00:15:54,970
+E com certeza, a busca por diversão é um desejo forte.
+
+154
+00:15:55,230 --> 00:16:01,850
+Você provavelmente não quer morrer de vontade de brincar com seu Nintendo, mas pense só na expressão, morrer de tédio.
+
+155
+00:16:02,070 --> 00:16:07,010
+Algumas pessoas certamente prefeririam morrer a ficar eternamente entediadas.
+
+156
+00:16:07,250 --> 00:16:12,610
+É por isso que há pessoas que pulam de aviões em perfeito estado, só pela emoção, para afastar o tédio.
+
+157
+00:16:13,450 --> 00:16:16,470
+E o dinheiro? Seria ele também uma força de motivação?
+
+158
+00:16:17,110 --> 00:16:24,370
+Dinheiro, sem dúvida alguma, é útil, mas muitas pessoas concordam que o dinheiro por si só não é essencialmente o que move as pessoas.
+
+159
+00:16:24,830 --> 00:16:27,710
+Dinheiro dá motivação por aquilo que ele proporciona.
+
+160
+00:16:27,850 --> 00:16:32,350
+Em última instância, dinheiro é a ferramenta definitiva para obter o que realmente desejamos.
+
+161
+00:16:33,050 --> 00:16:43,990
+Com relação ao dinheiro, é importante frisar que ele compra a sobrevivência, mas dificilmente compra laços sociais e diversão, sobretudo diversão com D maiúsculo, do tipo que dá sentido na vida.
+
+162
+00:16:44,600 --> 00:16:49,620
+Não se pode descartar o impacto social do dinheiro, nem o que ele pode proporcionar.
+
+163
+00:16:49,880 --> 00:16:56,040
+O dinheiro é um bem poderoso, mas unicamente por ser a ponte que conduz a motivações ainda mais essenciais.
+
+164
+00:16:56,800 --> 00:17:02,360
+A lei de Linus, por si só, não se preocupa com o fato de que essas são as três coisas que motivam as pessoas,
+
+165
+00:17:02,800 --> 00:17:07,260
+mas que a evolução depende da passagem da fase da sobrevivência para a vida social
+
+166
+00:17:07,750 --> 00:17:09,569
+E desta, para a diversão.
+
+167
+00:17:10,210 --> 00:17:11,730
+Sexo? Com certeza.
+
+168
+00:17:11,990 --> 00:17:15,609
+É óbvio que o sexo faz parte da sobrevivência, sem sombra de dúvida.
+
+169
+00:17:15,890 --> 00:17:22,670
+Mas nos animais mais desenvolvidos, já saiu do estágio da sobrevivência pura e simples inserir-se na estrutura social.
+
+170
+00:17:22,950 --> 00:17:26,089
+E para os seres humanos, o pináculo do sexo é a diversão.
+
+171
+00:17:26,530 --> 00:17:28,250
+Comer e beber? Verifique.
+
+172
+00:17:28,569 --> 00:17:29,970
+Guerra? Verifique.
+
+173
+00:17:30,300 --> 00:17:35,680
+Talvez a guerra ainda não esteja lá, mas a CNN vem se empenhando nesse sentido.
+
+174
+00:17:36,100 --> 00:17:40,620
+De certo, começou com sobrevivência, evoluiu como forma de manter a ordem social
+
+175
+00:17:40,620 --> 00:17:44,960
+e está inexoravelmente a caminho de se tornar divertimento.
+
+176
+00:17:47,530 --> 00:17:48,130
+Hackers
+
+177
+00:17:48,130 --> 00:17:50,350
+Tudo isso se aplica aos hackers
+
+178
+00:17:50,350 --> 00:17:52,910
+Sobreviver não é o mais importante para os hackers
+
+179
+00:17:52,910 --> 00:17:58,670
+Eles sobrevivem perfeitamente bem com os Twinkies e Jocola
+
+180
+00:17:58,670 --> 00:18:04,390
+Falando sério, é bem provável que a maior preocupação das pessoas que tem computador em casa
+
+181
+00:18:04,390 --> 00:18:06,550
+Não seja a próxima refeição ou ter um teto
+
+182
+00:18:06,900 --> 00:18:13,760
+A sobrevivência ainda é um fator de motivação, mas não é uma preocupação tão premente que chega a afastar as outras motivações.
+
+183
+00:18:14,000 --> 00:18:17,560
+Um hacker é uma pessoa para quem o computador já não é um meio de sobrevivência.
+
+184
+00:18:18,050 --> 00:18:20,790
+Eu ganho o pão de cada dia como programador.
+
+185
+00:18:21,010 --> 00:18:22,690
+E partiu para outras etapas.
+
+186
+00:18:22,870 --> 00:18:26,610
+Ele, ou ela em tese, mas que raramente ocorre na prática,
+
+187
+00:18:27,129 --> 00:18:29,370
+usa o computador para formar laços sociais.
+
+188
+00:18:29,730 --> 00:18:33,129
+O e-mail e a internet são excelentes formas de ter uma comunidade.
+
+189
+00:18:33,649 --> 00:18:36,850
+Mas para um hacker, o computador também significa diversão.
+
+190
+00:18:37,070 --> 00:18:39,169
+Não os jogos e nem as fotos na internet.
+
+191
+00:18:39,389 --> 00:18:41,550
+O próprio computador é que é a diversão.
+
+192
+00:18:42,000 --> 00:18:45,360
+Foi assim que surgiu o Linux. O importante não é ganhar dinheiro.
+
+193
+00:18:45,620 --> 00:18:52,540
+O motivo que leva os hackers do Linux a entrarem em ação é que eles acham isso interessante e gostam de compartilhar suas descobertas com outras pessoas.
+
+194
+00:18:53,250 --> 00:18:58,670
+E a partir daí, é possível se divertir fazendo algo interessante e também preencher a parte social.
+
+195
+00:18:59,030 --> 00:19:05,230
+É assim que se produz o efeito social do Linux, que leva uma porção de hackers a trabalhar juntos só porque gostam do que fazem.
+
+196
+00:19:05,590 --> 00:19:08,530
+Os hackers acreditam que não há motivação maior do que esta.
+
+197
+00:19:09,470 --> 00:19:16,090
+E essa crença tem poderes muito maiores, que se estendem a domínios muito além do Linux, o que será demonstrado por Pekka.
+
+198
+00:19:17,000 --> 00:19:19,740
+Fim do prefácio.

@@ -1,0 +1,116 @@
+Cortes aplicados no áudio original (capitulo06-refeito.m4a, 55:34.7, gravado 10/12/2026) -> final 38:08.4
+Tempos em m:ss.s do ORIGINAL. Erros achados na transcrição do original em blocos de até 12 s divididos nas pausas
+(faster-whisper large-v3-turbo, beam 5), conferidos em janelas de 3 s no original, e numa varredura do áudio final inteiro
+em janelas de 3 s, que não achou releitura restante.
+Ponto de corte: mínimo de energia entre o fim de uma palavra e o início da seguinte. Cada emenda de erro conferida transcrevendo 5 s antes e depois (qa/emendas-5s.txt).
+Conferência só por transcrição e sinal (energia), SEM audição humana.
+
+Erros de leitura (versão errada removida, versão correta mantida):
+   0:19.8 -> 0:39.1  "Resta ainda uma outra parte da ética da rede... em vez da mídia" + "Espe..." interrompido e relido
+   1:37.5 -> 1:53.8  "Na trajetória típica do trabalho na era industrial... no qual trabalha de 9 a 5" relido
+   2:16.2 -> 2:17.2  "retirar-se" falso início de "readaptar-se/adaptar-se"
+   3:05.0 -> 3:16.4  "Não importa que alguns procurem ajuda na literatura para autoprogramação..." relido
+   3:48.7 -> 4:04.2  "Na era da informação, é necessário..." interrompido e relido
+   4:16.6 -> 4:27.5  "Parece haver algo muito peculiar atualmente sobre o fenômeno..." interrompido e relido
+   4:35.9 -> 4:46.3  subtítulo "Os sete hábitos do desenvolvimento pessoal" lido 2x; fica a 2ª
+   4:50.7 -> 4:58.6  "Quando se li..." falso início de "Quando se lê guias de autoajuda"
+   5:31.8 -> 5:44.0  "Estabelecer metas é o primeiro passo, diz Robbins... um crona..." interrompido e relido
+   5:56.4 -> 6:26.1  citação de Franklin "Sempre acreditei que um indivíduo com capacidades toleráveis..." lida aos pedaços ("Fazendo eles") e relida
+   6:55.6 -> 7:00.4  "No mosteiro, esse método era demo..." relido
+   7:41.3 -> 7:51.5  "Segundo a orientação do desenvolvimento pessoal, o indivíduo precisa ter em mente as virtudes..." relido
+   8:34.8 -> 8:52.2  "Os ensinamentos de Franklin também chamam a atenção para a utilização mais efetiva do agora" lido 3x ("decidir o tempo"); fica a 3ª
+   9:29.7 -> 9:53.0  "O monge do século IV, Doroteus de Gaza, exortava..." lido 4x ("século VI" na 1ª); fica a 4ª
+  10:38.5 -> 11:15.6 "A literatura atual encontrada sobre os bem-sucedidos é a nossa hagiografia... apophthegmata" lido 3x com tropeços ("Al ter atuado"); fica a 3ª
+  11:41.6 -> 11:47.6 "Na tentativa de alcançá-los, contudo, é preciso estar disposto a ser ma..." relido
+  12:01.6 -> 12:18.7 "É preciso estar sempre pronto e humilde..." + "Franklin também aconselha... flex..." lido 3x; fica a 3ª
+  13:13.1 -> 13:22.0 "As emoções negativas são... desperdício de energia que só servem para retardar" interrompido e relido
+  14:15.3 -> 14:19.5 "Compare essas palavras com as de Cassiano, que descu..." relido
+  14:56.5 -> 15:06.5 "Quem quer batalhar... pegar no pé" + "Tinkertar" relido
+  15:16.6 -> 15:20.1 "A dedicação também é descrita por Flan..." relido
+  16:03.6 -> 16:07.0 "É assim que Cassiano descreve-se" relido
+  16:11.1 -> 16:31.0 "E sempre que alguém começar a se sobressair frente a outro..." lido 4x; fica a 4ª
+  17:06.3 -> 17:10.4 "Robbins faz preles..." relido
+  18:15.8 -> 18:27.1 "No universo do desenvolvimento pessoal, o acaso não existe... imérito" relido
+  20:47.2 -> 21:24.6 "Os padres dizem que é importante buscarmos a purificação..." lido 5x; fica a 5ª
+  21:40.4 -> 22:05.5 "Finalmente, vale notar que a ênfase dada ao modo de ser sistemático..." lido 3x; fica a 3ª
+  22:43.2 -> 22:51.8 "Através do desenvolvimento pessoal, esse mundo veloz e complicado é administrado" interrompido e relido
+  23:26.6 -> 23:29.5 "O desenvolvimento pessoal simplifica." relido
+  23:51.5 -> 24:21.1 "Espiritualmente, a vida torna-se mais fácil na sociedade virtual..." lido 4x; fica a 4ª
+  24:39.6 -> 24:51.8 subtítulo "O espírito do informacion..." interrompido e relido
+  25:01.8 -> 25:14.2 "O motivo é que esse exame pode indiretamente ajudar..." relido
+  25:32.6 -> 25:39.0 "O que reúne esses grupos? Essas alianças têm caráter eventual ou ensintetal?" relido
+  25:45.2 -> 25:52.6 "É possível que sim, em alguns casos, mas a organização de grupos virtuais..." relido
+  26:12.8 -> 26:25.1 "O próprio Castells deixa essa questão em aberto..." relido
+  26:38.5 -> 26:43.2 "Naturalmente." falso início
+  27:46.7 -> 27:54.4 "Sua intenção não era de procurar maior..." relido
+  29:24.1 -> 29:27.8 "As decisões dos países são regidas..." relido
+  30:32.9 -> 30:45.2 "Faça uma seleção de valores... qualidade de vida ideal" relido ("desejada")
+  30:53.6 -> 30:57.1 "E ainda, quais obje..." falso início
+  31:35.0 -> 31:41.0 "Empresas comerciais e países não falam em mudar o tempo" relido
+  31:44.2 -> 31:56.4 "Eles evoluíram para um modo de pensar flexível... o que as pessoas alcançam" relido
+  32:12.8 -> 32:17.4 "Na compo..." falso início de "Na competição acirrada"
+  32:39.1 -> 32:53.0 "Os projetos devem ter objetivos e cronogramas definidos..." interrompido e relido
+  33:58.1 -> 34:02.0 "Na realidade, o novo posicionamento dos capitalistas do Virtu..." relido
+  34:30.3 -> 34:34.5 "A organização ainda..." falso início
+  35:02.8 -> 35:25.4 "A estabilidade completa a lista de valores..." lido 4x ("favores", "falas"); fica a 4ª
+  36:10.9 -> 36:25.7 "Mais uma vez, esse fato é indesejável... uma ideia da volatilidade" relido
+  36:38.2 -> 36:46.6 "Contra esse cenário, pode ser..." relido
+  37:12.1 -> 37:15.7 "Pode dizer sim." falso início de "Pode-se dizer"
+  37:21.8 -> 37:41.8 "Resumindo, os ideais de uma empresa virtual ou pessoa..." lido 3x; fica a 3ª
+  37:58.2 -> 38:09.4 "É esse fato que garante as bases para os comentários..." relido
+  38:21.4 -> 38:32.4 "Tanto as empresas virtuais quanto os governos... aplicam as metáforas do informacionário" relido
+  38:44.4 -> 38:51.3 "Isso é, em última análise," interrompido e relido
+  39:51.9 -> 39:57.8 "Robbins escreve o que descobriu em sua opinião" relido
+  40:41.9 -> 40:48.5 "Entretanto, possui diferenças em relação ao que os outros valores..." relido
+  41:29.3 -> 41:32.9 "Na ética..." falso início de "Na prática"
+  42:17.6 -> 44:28.1 "O profissional acha que sua capacidade de processar informações são seriamente ameaçadas... situação real e ameaçadora" lido 8x (tropeço em "ameaçadora"); fica a 8ª
+  44:39.8 -> 44:54.9 "Soluções fáceis para esses problemas... guardas-costas" relido ("para a elite")
+  45:03.5 -> 45:20.6 "E..." + "Em nível mundial, os países mais desenvolvidos estabilizam as guerras..." relido
+  45:48.7 -> 46:26.0 "Sua ética é expressa pelo princípio do uso indiscriminado da internet" lido 5x; fica a 5ª
+  47:20.5 -> 47:46.3 "Assim, na prática, o empenho dos hackers... Indi..." interrompido e relido
+  48:08.4 -> 48:23.9 "Obviamente, o trabalho técnico em grupo não basta para tornar a sociedade justa" lido 3x; fica a 3ª
+  48:43.7 -> 48:50.2 "A aplicação da metáfora dos computadores aos seres humanos e à sociedade torna" interrompido e relido
+  49:10.3 -> 49:22.8 "Os objetivos da sociedade... pelo piloto de carro" relido
+  49:36.3 -> 49:45.1 "Talvez digam que existe uma barreira ética... a ética decidir" relido
+  50:06.8 -> 50:15.9 "A ética também exige uma perspectiva a longo prazo..." interrompido e relido
+  51:12.3 -> 51:22.0 "Sabe-se que os hackers de computadores ficam à vontade..." relido
+  52:09.2 -> 52:16.2 "Outras personalidades relacionadas ao relógio são Mitch Kapor..." relido
+  53:58.8 -> 54:20.5 "Embora, nesse caso, a influência dos hackers também seja limitada..." lido 3x; fica a 3ª
+
+Pausas longas encurtadas (ficam ~1,4 a 2 s; menos quando há ruído na pausa). Nas pausas o Whisper inventa
+"Vamos lá.", "Obrigado.", "Tchau.", "Amém.", "Aleluia." e "E aí": não há fala nelas, só silêncio ou ruído baixo.
+   9:15.9 -> 9:18.5  pausa+ruido (4.0s -> 1.4s)
+  14:50.6 -> 14:52.2 pausa+ruido (3.0s -> 1.4s)
+  16:43.8 -> 16:57.8 pausa+ruido (15.4s -> 1.4s)
+  30:19.3 -> 30:22.2 pausa+ruido (4.3s -> 1.4s)
+  33:17.2 -> 33:42.5 pausa+ruido (26.6s -> 1.4s)
+  39:08.6 -> 39:10.7 pausa+ruido (3.8s -> 1.7s)
+  40:24.9 -> 40:28.1 pausa+ruido (5.2s -> 2.0s)
+  40:31.5 -> 40:34.7 pausa+ruido (5.2s -> 2.0s)
+  47:14.1 -> 47:15.5 pausa (3.3s -> 2.0s)
+  48:38.7 -> 48:40.7 pausa+ruido (3.3s -> 1.4s)
+
+Início e fim do arquivo:
+   0:00.0 -> 0:07.1  silêncio e ruído baixo ("O que é o que é..." é alucinação do Whisper sobre ruído) antes de "Capítulo 6"
+  55:32.1 -> fim     ruído e silêncio após "Fim do capítulo 6"
+
+Total: 70 trechos de erro cortados, 10 pausas encurtadas, 1 corte no início e 1 no final.
+
+Pontos duvidosos (para OUVIR; tempos do áudio FINAL, original entre parênteses):
+  0:12-0:16 (0:39-0:44): leitura mantida de "Resta ainda... uma outra parte da ética da rede" tem uma pausa depois de "Resta ainda".
+     Era a leitura mais completa; a 1ª (0:22-0:33 do original) terminava em "Espe..." e foi cortada.
+  1:31-1:35 (2:15-2:18): corte curto (1 s) de "retirar-se" entre "tem a capacidade de" e "adaptar-se". Ouvir se a emenda ficou natural.
+  2:21-2:30 (3:16-3:24): "(PD, personal development)" com pausa no meio; o Whisper ouve "David Lomit". Uma leitura só, mantida.
+  7:18-7:30 (11:15-11:28): 3ª leitura de "A literatura atual encontrada sobre os bem-sucedidos é a nossa hagiografia e todos os seus
+     aforismos reunidos constituem a apophthegmata". As três leituras tropeçam na palavra final (Whisper: "apotegema", "apotetegamata",
+     "apotê-guê-mata"); ficou a última, que era a mais completa. Se preferir outra, os tempos estão em "Erros de leitura" acima.
+  20:21-20:33 (28:50-29:02): "...embora não existam semelhanças com os antigos valores éticos. Num grau ainda maior, esse rol também
+     descreve os valores nacionais, segundo Castells, o país virtual..." Uma leitura só, com pausa antes de "valores éticos". Mantida.
+  21:51-21:58 (30:27-30:34): "Quais os valores necessários para que eu possa alcançar o destino (dinheiro) que desejo e mereço?" Mantido como está.
+  28:35-28:39 (40:22-40:29): depois de "más companhias" o Whisper ouve "é isso" em uma janela de 3 s, antes do subtítulo "A ética virtual".
+     Pode ser fala fora do texto. Mantido porque não deu para confirmar só pela transcrição.
+  30:14-30:24 (44:28-44:39): 8ª e última leitura de "O profissional acha que sua capacidade de processar informações são seriamente
+     ameaçadas enquanto procura as palavras certas para desvencilhar-se da situação real e ameaçadora". Ouvir o final ("ameaçadora").
+  11:31 e 23:49 do final (16:44 e 33:17 do original): pausas de 15,4 s e 26,6 s (o Whisper ouvia "Amém"/"Obrigado"/"Vamos lá") encurtadas para ~1,4 s.
+  Removido no início: 7,1 s de ruído antes de "Capítulo 6" (o Whisper inventava "O que é o que é..." nele; as janelas de 3 s só ouvem "E aí").
+  Removido no fim: silêncio depois de "Fim do capítulo 6" (não há fala depois).

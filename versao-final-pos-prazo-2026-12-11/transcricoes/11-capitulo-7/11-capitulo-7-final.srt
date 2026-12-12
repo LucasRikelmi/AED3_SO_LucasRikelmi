@@ -1,0 +1,976 @@
+1
+00:00:00,000 --> 00:00:01,880
+Conclusão
+
+2
+00:00:04,280 --> 00:00:06,140
+Capítulo 7
+
+3
+00:00:08,140 --> 00:00:08,920
+Descanso
+
+4
+00:00:08,920 --> 00:00:12,300
+Os sete valores da ética dos hackers
+
+5
+00:00:13,450 --> 00:00:22,710
+Foi visto que os sete valores dominantes da sociedade virtual e da ética protestante são dinheiro, trabalho, otimização,
+
+6
+00:00:23,000 --> 00:00:26,360
+flexibilidade, estabilidade, determinação.
+
+7
+00:00:26,750 --> 00:00:28,710
+e contabilização dos resultados.
+
+8
+00:00:29,050 --> 00:00:32,670
+Podemos agora resumir os sete valores da ética dos hackers
+
+9
+00:00:32,670 --> 00:00:35,310
+que tiveram um papel significativo na formação
+
+10
+00:00:35,550 --> 00:00:42,790
+de nossa nova sociedade e que representa um desafio de espírito alternativo do informacionalismo.
+
+11
+00:00:43,700 --> 00:00:52,380
+Novamente, é importante lembrar-se de que apenas uns poucos hackers de computadores compartilham de todos esses valores.
+
+12
+00:00:52,850 --> 00:00:59,670
+Mas esses devem ser vistos coletivamente em virtude da relação social e da lógica entre eles.
+
+13
+00:01:00,350 --> 00:01:05,130
+Até aqui, cada capítulo se concentrou em um desses valores.
+
+14
+00:01:05,470 --> 00:01:11,610
+O primeiro valor a guiar a vida do hacker é a paixão, ou seja, algum objetivo interessante.
+
+15
+00:01:11,850 --> 00:01:16,870
+que molda os hackers e que é fato gerador de alegria na sua realização.
+
+16
+00:01:17,350 --> 00:01:20,910
+No capítulo 2, discutiu-se a liberdade.
+
+17
+00:01:21,090 --> 00:01:25,290
+Os hackers não organizam sua vida em termos de dias úteis rotineiros
+
+18
+00:01:25,450 --> 00:01:32,290
+e continuamente otimizados, mas sim em termos de um fluxo dinâmico entre o trabalho criativo e outros prazeres da vida,
+
+19
+00:01:32,690 --> 00:01:34,930
+nos quais há também lugar para o ritmo.
+
+20
+00:01:35,350 --> 00:01:40,070
+A ética de trabalho dos hackers consiste em combinar paixão com liberdade,
+
+21
+00:01:40,250 --> 00:01:45,510
+e foi essa parte da ética dos hackers cuja influência foi sentida com maior intensidade.
+
+22
+00:01:46,100 --> 00:01:54,480
+Na ética do dinheiro dos hackers, discutido nos capítulos 3 e 4, o elemento notável é que muitos hackers ainda seguem o hackerismo original.
+
+23
+00:01:54,850 --> 00:02:02,530
+segundo o qual o dinheiro não é considerado um bem em si mesmo e sua atividade é guiada pelo valor social e abertura.
+
+24
+00:02:02,950 --> 00:02:13,270
+Esses hackers querem sentir sua paixão junto com outros e querem criar algo valioso para a comunidade e serem reconhecidos por isso e por seus colegas.
+
+25
+00:02:13,700 --> 00:02:23,920
+E eles permitem que os resultados de sua criatividade sejam usados, desenvolvidos e testados por qualquer pessoa de tal forma que todos possam aprender uns com os outros.
+
+26
+00:02:24,750 --> 00:02:30,270
+Embora grande parte do desenvolvimento tecnológico da nossa era da informação
+
+27
+00:02:30,850 --> 00:02:37,170
+tenha sido baseado no capitalismo tradicional e em projetos governamentais, uma parte significativa dele
+
+28
+00:02:37,650 --> 00:02:46,030
+Incluindo símbolos de nosso tempo, a rede ou PC, não existiriam sem hackers, os quais simplesmente deram suas criações para outros.
+
+29
+00:02:46,650 --> 00:02:55,390
+Como vimos, um terceiro e crucial aspecto da ética dos hackers é a atitude dos hackers em relação às redes, ou seja, é a sua ética da rede.
+
+30
+00:02:55,650 --> 00:02:59,290
+que é definida pelos valores da atividade e do cuidar.
+
+31
+00:02:59,600 --> 00:03:04,040
+Atividade nesse contexto envolve a completa liberdade de expressão e ação.
+
+32
+00:03:04,400 --> 00:03:12,940
+Privacidade para proteger a criação de um estilo de vida individual e desprezo pela passividade frente à procura pela paixão individual.
+
+33
+00:03:13,800 --> 00:03:22,120
+Cuidar significa que a preocupação com o próximo, com um fim em si mesmo e um desejo de libertar a sociedade virtual...
+
+34
+00:03:22,500 --> 00:03:27,320
+da mentalidade de sobrevivência que tão facilmente resulta de sua lógica.
+
+35
+00:03:27,950 --> 00:03:37,610
+Isso inclui o objetivo de levar todos a participarem na rede e delas se beneficiarem, sentir-se responsável pelas consequências a longo prazo na sociedade virtual.
+
+36
+00:03:38,100 --> 00:03:43,660
+e ajudar diretamente aqueles que foram deixados à margem da sobrevivência.
+
+37
+00:03:44,050 --> 00:03:54,850
+Esses ainda são desafios muito abertos, e resta saber se a influência dos hackers nesse aspecto poderá ocorrer na mesma escala que nos dois aspectos anteriormente citados.
+
+38
+00:03:55,300 --> 00:04:01,900
+Um hacker que vive de acordo com a ética dos hackers em todos esses três aspectos, trabalho, dinheiro, ética da rede.
+
+39
+00:04:02,200 --> 00:04:04,060
+Ganha o respeito da comunidade.
+
+40
+00:04:04,500 --> 00:04:09,960
+Esse hacker torna-se um verdadeiro herói quando alcança com louvor o sétimo e último nível.
+
+41
+00:04:10,600 --> 00:04:17,020
+Tal nível apareceu ao longo de todo este livro e agora, no sétimo capítulo, pode ser explicado.
+
+42
+00:04:17,200 --> 00:04:26,360
+É a criatividade, ou seja, a utilização imaginativa das habilidades de cada um, a surpreendente superação contínua de si mesmo.
+
+43
+00:04:26,600 --> 00:04:31,140
+e a doação ao mundo de uma nova contribuição genuinamente valiosa.
+
+44
+00:04:31,540 --> 00:04:37,260
+Em seu manifesto, Deus Ex Machina, Orte Tri Compustias,
+
+45
+00:04:37,700 --> 00:04:48,820
+Tom Pitchman, da Homebrew Computer Club, expressou a importância da criatividade na descrição do sentimento que acompanha o verdadeiro modo de agir de um hacker.
+
+46
+00:04:49,300 --> 00:04:57,680
+Naquele instante, eu, como cristão que sou, pensei em poder sentir parte da satisfação que Deus deve ter sentido quando criou o mundo.
+
+47
+00:04:58,000 --> 00:05:05,260
+Na sua atitude em relação à criatividade, a ética dos hackers novamente difere das versões do protestantismo e pré-protestantismo.
+
+48
+00:05:05,600 --> 00:05:10,380
+A comparação feita por Pittman é soberba e permite concluir o ciclo desse livro
+
+49
+00:05:10,380 --> 00:05:16,720
+ao tomar a liberdade de colocar essas três éticas dentro da mesma moldura metafórica, a da gênese.
+
+50
+00:05:17,490 --> 00:05:20,930
+com a qual começou a discussão da ética dos hackers no capítulo 1.
+
+51
+00:05:21,350 --> 00:05:27,430
+Nem é preciso dizer que essa abordagem é abrangente, tratando de assuntos nos quais a maioria dos hackers de computador não tocaria.
+
+52
+00:05:27,750 --> 00:05:34,790
+Contudo, no capítulo final de um livro que lida com as dimensões das questões básicas de uma filosofia de vida,
+
+53
+00:05:35,250 --> 00:05:37,510
+essa dimensão mítica é bem apropriada.
+
+54
+00:05:40,500 --> 00:05:43,700
+A Gênese do Protestantismo
+
+55
+00:05:46,130 --> 00:05:53,530
+A gênese é um mito rico e revela sempre as mais profundas questões sobre o significado do surgimento humano.
+
+56
+00:05:53,850 --> 00:05:58,750
+No primeiro capítulo, viu-se a sua importância para a descrição de nossa ética do trabalho.
+
+57
+00:05:58,910 --> 00:06:05,310
+Do mesmo modo, nossos conceitos de criação e criatividade, através dos tempos, estão bem refletidos nele.
+
+58
+00:06:05,550 --> 00:06:13,350
+Na era do pré-protestantismo, Santo Agostinho ocupava-se dos motivos que teriam levado Deus a criar o mundo quando o fez.
+
+59
+00:06:14,250 --> 00:06:21,290
+No século XVIII, o protestante Dr. Ligfoot quis calcular o exato momento do evento.
+
+60
+00:06:21,390 --> 00:06:24,090
+Usando a Bíblia, ele chegou à conclusão de que...
+
+61
+00:06:24,500 --> 00:06:35,260
+O mundo havia sido criado numa sexta-feira, 23 de outubro do ano 4004, antes de Cristo, às 9 horas da manhã.
+
+62
+00:06:36,840 --> 00:06:43,600
+É claro, o dia da criação ter sido uma sexta-feira se agitava muito bem à ética do protestantismo.
+
+63
+00:06:43,900 --> 00:06:49,420
+O mundo foi criado no início de um dia útil porque ele fora projetado para o trabalho.
+
+64
+00:06:50,620 --> 00:06:56,740
+Considerando o trabalho como um valor intrínseco, a ética do protestantismo implica que o estado de ócio da humanidade,
+
+65
+00:06:56,940 --> 00:07:01,600
+perdido com a expulsão do paraíso, não havia se constituído verdadeiramente numa perda.
+
+66
+00:07:02,560 --> 00:07:09,640
+Em Paraíso Perdido, épico protestante do século XVII, Milton indaga sobre os motivos que teriam levado Deus.
+
+67
+00:07:10,050 --> 00:07:16,310
+a plantar uma árvore proibida no meio do paraíso, se os humanos não seriam permitidos a comer seu fruto.
+
+68
+00:07:16,600 --> 00:07:23,800
+A ética do protestante responde que, na verdade, o homem poderia comer o fruto e que o verdadeiro objetivo seria trabalhar.
+
+69
+00:07:24,450 --> 00:07:34,670
+Na evolução da ética do protestantismo, o paraíso é tido como uma lição a Adão e Eva, lição cujo objetivo seria de mostrar que o ósseo é realmente indesejável.
+
+70
+00:07:35,000 --> 00:07:44,780
+Quando está desocupado, o ser humano sempre inventa algo para fazer, comer, por exemplo, e acaba acusando um terceiro das consequências prejudiciais dessa atitude.
+
+71
+00:07:45,350 --> 00:07:51,550
+Uma vida em que a própria pessoa é, sozinha, responsável por todos os seus atos, é a mais difícil de todas.
+
+72
+00:07:51,910 --> 00:07:56,830
+Na ética do protestantismo, o indivíduo que procura emprego não está apenas em busca de um emprego.
+
+73
+00:07:57,000 --> 00:07:59,640
+mas de uma solução para o problema de sua vida.
+
+74
+00:08:00,750 --> 00:08:08,410
+O trabalho oferece uma resposta. O significado da vida é soldar ou escriturar ou ser um CEO ou qualquer coisa que a pessoa faça.
+
+75
+00:08:08,600 --> 00:08:12,600
+Através do trabalho, torna-se possível definir a identidade de uma pessoa.
+
+76
+00:08:13,560 --> 00:08:19,180
+Quando está trabalhando, ninguém precisa acordar e preocupar-se com o que vai fazer naquele determinado dia.
+
+77
+00:08:21,200 --> 00:08:27,740
+Num mundo governado pela ética do protestantismo, as pessoas trabalham porque não sabem o que mais poderiam fazer da vida.
+
+78
+00:08:28,000 --> 00:08:32,160
+Da mesma forma como vive-se, porque esta é a única alternativa.
+
+79
+00:08:32,480 --> 00:08:36,740
+Em outras palavras, trabalhamos por trabalhar e vivemos por viver.
+
+80
+00:08:37,400 --> 00:08:39,720
+Oxalá, o pregador
+
+81
+00:08:39,720 --> 00:08:41,180
+Wihem Schneider
+
+82
+00:08:41,650 --> 00:08:46,150
+não estivesse certo quando afirmou que, mesmo no Paraí,
+
+83
+00:08:46,270 --> 00:08:49,890
+seria preciso trabalhar para que a eternidade não parecesse tão longa.
+
+84
+00:08:50,600 --> 00:08:59,020
+A criatividade se destaca na ética do protestantismo, sendo suas criações típicas de empreendimento de negócio, a repartição pública e o mosteiro.
+
+85
+00:08:59,250 --> 00:09:02,830
+Nenhum deles encoraja o indivíduo a dedicar-se a atividades criativas.
+
+86
+00:09:03,550 --> 00:09:09,050
+A anticriatividade dessas instituições poderia ser sugerida por um experimento da imaginação.
+
+87
+00:09:09,500 --> 00:09:19,700
+Como teriam eles decidido sobre a criação do mundo, a constituição de um órgão chamado Gênesis, envolvendo intermináveis reuniões e propostas, seria algo semelhante ao que se segue.
+
+88
+00:09:21,490 --> 00:09:26,470
+Ata da reunião inaugural do comitê encarregado do assunto da criação do mundo.
+
+89
+00:09:26,950 --> 00:09:33,350
+Data e hora. 23 de outubro de 5004 a.C. 9 horas.
+
+90
+00:09:34,230 --> 00:09:36,690
+Local. Céu. Esfera 9.
+
+91
+00:09:37,000 --> 00:09:43,840
+Presentes, Deus, Presidente, Arcanjo Miguel, Arcanjo Rafael,
+
+92
+00:09:44,600 --> 00:09:49,160
+Arcanjo Gabriel, secretário. Ausentes.
+
+93
+00:09:49,850 --> 00:09:51,010
+Lúcifer
+
+94
+00:09:51,950 --> 00:09:52,590
+Primeiro
+
+95
+00:09:53,270 --> 00:09:54,470
+Abertura da reunião
+
+96
+00:09:55,250 --> 00:09:59,370
+Deus abriu a reunião e deu as boas-vindas aos participantes, às nove horas.
+
+97
+00:10:02,580 --> 00:10:05,740
+Segundo, aprovação da ordem do dia proposta.
+
+98
+00:10:06,760 --> 00:10:08,740
+A ordem do dia proposta foi aprovada.
+
+99
+00:10:10,010 --> 00:10:12,710
+Terceiro, a criação do mundo.
+
+100
+00:10:14,050 --> 00:10:18,030
+Segue-se um caloroso debate sobre a ideia levantada pelo presidente,
+
+101
+00:10:18,110 --> 00:10:20,310
+que dizia respeito à criação do mundo.
+
+102
+00:10:20,700 --> 00:10:24,380
+Foi decidida a formação de um comitê para tratar da criação.
+
+103
+00:10:24,650 --> 00:10:32,890
+Comitê este que seria responsável pela tarefa de preparar uma estratégia para a criação do mundo desenvolvida a partir da ideia inicial.
+
+104
+00:10:33,300 --> 00:10:37,980
+A estratégia é concentrar atenções sobre o mundo e como ele tem de ser.
+
+105
+00:10:38,300 --> 00:10:41,620
+Quarto, outros assuntos
+
+106
+00:10:41,620 --> 00:10:45,880
+Ficou decidido trocar os bolinhos por rosquinhas no nosso café
+
+107
+00:10:45,880 --> 00:10:49,000
+Sendo que quaisquer sugestões serão bem recebidas
+
+108
+00:10:49,000 --> 00:10:50,000
+Quinto
+
+109
+00:10:50,300 --> 00:10:54,580
+Próxima reunião. A próxima reunião ocorrerá no fim do mundo.
+
+110
+00:10:56,120 --> 00:11:01,480
+Sexto, término da reunião. O presidente encerrou a reunião ao meio-dia.
+
+111
+00:11:02,300 --> 00:11:05,700
+Assinado, Arcanjo Gabriel, secretário.
+
+112
+00:11:06,550 --> 00:11:12,570
+O leitor agora tem em mãos a sinopse da estratégia para a criação do mundo.
+
+113
+00:11:12,930 --> 00:11:18,370
+Justificativas abrangentes para a implementação dessa estratégia foram publicadas separadamente.
+
+114
+00:11:18,550 --> 00:11:22,510
+numa espécie de relatórios da Fundação de Pesquisa de Deus,
+
+115
+00:11:22,710 --> 00:11:25,750
+que contém as opiniões especializadas dos anjos,
+
+116
+00:11:25,950 --> 00:11:29,430
+chamadas a participar do processo de formulação dessa estratégia.
+
+117
+00:11:30,550 --> 00:11:37,510
+A estratégia começa pelo reconhecimento de que o mundo deveria ser criado com base em conteúdo e não em tecnologia.
+
+118
+00:11:37,850 --> 00:11:42,530
+A longo prazo, uma simples infraestrutura técnica, tal como a...
+
+119
+00:11:42,550 --> 00:11:46,070
+A Terra, a luz e a atmosfera não serão suficientes.
+
+120
+00:11:46,450 --> 00:11:49,350
+A habilidade na criação de conteúdo é necessária.
+
+121
+00:11:49,630 --> 00:11:54,430
+Assim sendo, a vida deve ser desenvolvida como o conteúdo do mundo.
+
+122
+00:11:54,550 --> 00:11:57,110
+através de seis projetos fundamentais.
+
+123
+00:11:58,310 --> 00:11:59,310
+Visão do mundo.
+
+124
+00:12:02,570 --> 00:12:06,090
+Existe vida no mundo e sua tarefa é trazer vida ao mundo.
+
+125
+00:12:08,190 --> 00:12:09,730
+Procedimentos sugeridos
+
+126
+00:12:12,110 --> 00:12:17,730
+A criação será desenvolvida através dos seis seguintes projetos fundamentais de alto nível.
+
+127
+00:12:19,450 --> 00:12:22,170
+Primeiro, criação do céu e da terra
+
+128
+00:12:22,170 --> 00:12:25,030
+Segundo, criação da luz
+
+129
+00:12:27,500 --> 00:12:30,720
+Terceiro, criação dos céus.
+
+130
+00:12:33,100 --> 00:12:35,960
+Quarto, criação das plantas
+
+131
+00:12:38,000 --> 00:12:40,580
+Quinto, criação dos animais
+
+132
+00:12:42,050 --> 00:12:44,830
+Sexto, criação dos seres humanos.
+
+133
+00:12:46,940 --> 00:12:49,980
+O plano de ação do Comitê de Estratégia
+
+134
+00:12:50,250 --> 00:12:56,490
+é o de que grupos de trabalho sejam formados na próxima fase para cada um desses projetos fundamentais.
+
+135
+00:12:58,420 --> 00:13:03,860
+Em sua versão comercial corporativa, a Bíblia teria sido começada por um contrato,
+
+136
+00:13:04,020 --> 00:13:07,840
+onde a criação seria mencionada apenas como uma introdução aos acordos
+
+137
+00:13:08,150 --> 00:13:09,670
+Sobre quem fica com o quê?
+
+138
+00:13:11,650 --> 00:13:12,250
+Contrato.
+
+139
+00:13:12,570 --> 00:13:19,190
+O Criador do Mundo, Doravante, Deus, e as demais partes concedentes dos direitos de uso sobre o mundo.
+
+140
+00:13:19,350 --> 00:13:27,030
+adoravam ante seres humanos, concordaram neste dia 27 de fevereiro de 2347 a.C.,
+
+141
+00:13:27,030 --> 00:13:28,510
+depois do dilúvio, o seguinte.
+
+142
+00:13:29,400 --> 00:13:31,240
+Objeto do contrato
+
+143
+00:13:31,240 --> 00:13:35,000
+Primeiro, os seres humanos do Oravante prometem
+
+144
+00:13:35,700 --> 00:13:38,920
+se arrepender de seus pecados e viver mais corretamente.
+
+145
+00:13:39,750 --> 00:13:44,910
+Arrependimento e penitência devem ser concluídos no prazo acordado, a duração da vida de cada ser humano.
+
+146
+00:13:46,010 --> 00:13:50,190
+Segundo, Deus concede aos seres humanos a graça, composta de dois elementos.
+
+147
+00:13:50,800 --> 00:13:56,960
+abstenção dos próximos dilúvios e vida eterna.
+
+148
+00:13:58,910 --> 00:14:01,610
+Deus atribuirá essa graça em duas etapas.
+
+149
+00:14:01,730 --> 00:14:07,790
+A primeira etapa, ou seja, a abstenção dos próximos dilúvios, será concedida no ato de assinatura deste contrato.
+
+150
+00:14:07,950 --> 00:14:15,810
+A segunda etapa, isto é, vida eterna, será concedida quando o desempenho dos seres humanos tiver sido aprovado por ocasião do fim do mundo.
+
+151
+00:14:17,350 --> 00:14:19,470
+Direitos.
+
+152
+00:14:20,650 --> 00:14:31,670
+3. A distribuição e direitos de uso das concessões mencionadas no item 2, retro, isto é, perdão e vida eterna, serão de uso exclusivo de Deus.
+
+153
+00:14:32,150 --> 00:14:39,050
+Todos os direitos sobre as marcas de produtos mundo e vida eterna são igualmente de propriedade única de Deus.
+
+154
+00:14:40,960 --> 00:14:44,840
+Quarto, proteção de vantagem competitiva
+
+155
+00:14:45,100 --> 00:14:54,040
+Os seres humanos não farão nenhum acordo cujo objeto seja semelhante aos expressos neste contrato, com qualquer das partes em competição com Deus.
+
+156
+00:14:55,600 --> 00:14:58,340
+sanções
+
+157
+00:14:58,340 --> 00:14:59,900
+quinto
+
+158
+00:15:01,050 --> 00:15:06,730
+Caso os seres humanos se mostrem incapazes de satisfazer as obrigações definidas nesse contrato,
+
+159
+00:15:07,440 --> 00:15:10,880
+Deus reserva-se o direito de torturá-los tanto quanto queira,
+
+160
+00:15:11,020 --> 00:15:14,580
+de todas as maneiras que ele possa inventar por toda a eternidade.
+
+161
+00:15:14,860 --> 00:15:17,780
+Os homens não têm ingerência sobre as sanções.
+
+162
+00:15:20,060 --> 00:15:22,620
+Resolução de conflitos contratuais
+
+163
+00:15:23,750 --> 00:15:32,930
+6. Quaisquer conflitos decorrentes deste contrato serão dirimidos na corte do circuito de Helsinki.
+
+164
+00:15:33,450 --> 00:15:42,050
+Assinado, Deus, em nome dos homens, Noé, testemunhas, Abel e Caim.
+
+165
+00:15:43,970 --> 00:15:53,270
+No modelo dos hackers, o indivíduo simplesmente começa a criar sem nenhuma formalidade burocrática e passa sua criação para as demais sem nenhuma complicação legal.
+
+166
+00:15:54,500 --> 00:15:57,340
+A Gênese do Pré-Protestantismo
+
+167
+00:15:58,000 --> 00:16:03,120
+A visão do pré-protestantismo da criação também difere da ética do protestantismo.
+
+168
+00:16:03,400 --> 00:16:07,820
+De acordo com os pais da igreja pré-protestante, Deus não agiu na sexta-feira.
+
+169
+00:16:08,050 --> 00:16:16,510
+Na verdade, o mundo paradisíaco, no qual os seres humanos não eram destinados a fazer coisa alguma, foi criado, muito apropriadamente, num domingo.
+
+170
+00:16:16,900 --> 00:16:21,580
+Domingo é também o dia em que Cristo ressuscitou para seu descanso no céu.
+
+171
+00:16:22,350 --> 00:16:32,970
+Em sua apologia à cristinidade, no segundo século, um dos pais da igreja, Justin Mercher, louva o domingo por essas duas razões.
+
+172
+00:16:34,920 --> 00:16:36,240
+domingo é o dia no qual
+
+173
+00:16:36,240 --> 00:16:38,320
+todos realizamos nossa assembleia comum
+
+174
+00:16:38,320 --> 00:16:40,020
+porque é o primeiro dia
+
+175
+00:16:40,020 --> 00:16:40,860
+no qual Deus
+
+176
+00:16:41,550 --> 00:16:44,490
+tendo provocado uma mudança nas trevas e na matéria.
+
+177
+00:16:44,700 --> 00:16:45,540
+Criou o mundo.
+
+178
+00:16:46,880 --> 00:16:51,340
+E Jesus Cristo, nosso Salvador, no mesmo dia, ressuscitou da morte.
+
+179
+00:16:53,200 --> 00:16:59,300
+A Ética do Protestantismo celebra a sexta-feira, a do pré-protestantismo santifica o domingo.
+
+180
+00:16:59,600 --> 00:17:10,960
+Essa diferença de avaliação é também expressa na maneira como o domingo era considerado o primeiro dia da semana na era do pré-protestantismo, enquanto hoje ela é vista como o último dia da semana.
+
+181
+00:17:12,340 --> 00:17:18,240
+Enquanto a ética do protestantismo é centrada no trabalho, a ética do pré-protestantismo é centrada no lazer
+
+182
+00:17:18,550 --> 00:17:25,010
+No entanto, essa centralização no lazer não encoraja a criatividade mais do que a centralização no trabalho,
+
+183
+00:17:25,430 --> 00:17:29,030
+uma vez que é definida negativamente como sendo de não trabalho.
+
+184
+00:17:29,550 --> 00:17:32,590
+em vez de o ser humano em termos de algum uso positivo.
+
+185
+00:17:33,350 --> 00:17:40,910
+O resultado dessa atitude pode ser observado pela relativa ausência de criatividade durante o transcorrer do primeiro milênio e meio d.C.
+
+186
+00:17:41,400 --> 00:17:44,060
+mais notadamente no campo da ciência.
+
+187
+00:17:44,340 --> 00:17:48,860
+Bem tipicamente, a questão que mais intrigou os pais da igreja pré-protestante,
+
+188
+00:17:49,080 --> 00:17:52,860
+na visão de Santo Agostinho, era o motivo que levou Deus a criar o mundo.
+
+189
+00:17:53,050 --> 00:17:57,670
+De um ponto de vista pré-protestante, este era um problema genuíno.
+
+190
+00:17:58,130 --> 00:18:02,650
+Logicamente, o deus do pré-protestantismo não deve ter considerado o valor do lazer,
+
+191
+00:18:02,810 --> 00:18:04,310
+e por isso não se preocupou.
+
+192
+00:18:04,550 --> 00:18:06,070
+a criar coisa alguma
+
+193
+00:18:07,470 --> 00:18:09,110
+além da sexta-feira
+
+194
+00:18:09,110 --> 00:18:09,830
+e do domingo
+
+195
+00:18:11,710 --> 00:18:20,850
+Ao longo deste livro, usamos a expressão metafórica de que os hackers defendem um domingo contra a sexta-feira, embora essa colocação sempre tenha sido condicionada.
+
+196
+00:18:21,150 --> 00:18:26,930
+Um exame das éticas do protestantismo e do pré-protestantismo no que se refere à criação
+
+197
+00:18:26,930 --> 00:18:31,510
+torna clara a importância dessas qualificações e mostra, ao final,
+
+198
+00:18:31,950 --> 00:18:39,550
+As importantes maneiras pelas quais a ética dos hackers difere de ambos os espíritos, da sexta-feira e do domingo.
+
+199
+00:18:41,370 --> 00:18:47,690
+Do ponto de vista do hacker, a centralização no lazer pode ser tão indesejável quanto a centralização no trabalho.
+
+200
+00:18:48,330 --> 00:18:51,110
+Hackers querem fazer algo significativo, eles querem criar.
+
+201
+00:18:51,550 --> 00:18:55,750
+ao mesmo tempo que evitam atividades que não resultam em oportunidades para a criatividade.
+
+202
+00:18:55,950 --> 00:19:01,050
+Eles também consideram o lazer tão insuficiente quanto aquele em termos de estado ideal.
+
+203
+00:19:01,800 --> 00:19:07,800
+Um domingo dispersado e lazer sem graça pode ser tão aborrecido quanto uma sexta-feira.
+
+204
+00:19:08,200 --> 00:19:15,440
+A simples ideia do céu como uma espécie de domingo eterno fez com que muitos ateístas concordassem com Maquiavel.
+
+205
+00:19:15,820 --> 00:19:18,140
+Acho que preferiam ir para o inferno.
+
+206
+00:19:18,550 --> 00:19:28,930
+Quase sempre pensando na visão do inferno de Dante, no qual os grandes filósofos e cientistas da antiguidade continuam a ter permissão de perseguir suas investigações criativas.
+
+207
+00:19:30,640 --> 00:19:34,820
+Os hackers não consideram o tempo de lazer mais significativo do que o de trabalho.
+
+208
+00:19:35,320 --> 00:19:39,720
+Ambos são igualmente aceitos, dependendo das atividades que envolvem.
+
+209
+00:19:40,400 --> 00:19:47,180
+Do ponto de vista de uma vida significativa, toda dualidade, trabalho, lazer, deve ser abandonada.
+
+210
+00:19:47,550 --> 00:19:50,810
+Na medida em que estamos vivendo nosso trabalho ou nosso lazer,
+
+211
+00:19:51,100 --> 00:19:53,520
+nós não estaremos verdadeiramente vivendo.
+
+212
+00:19:53,680 --> 00:19:57,180
+O significado não pode ser encontrado no trabalho ou no lazer,
+
+213
+00:19:57,420 --> 00:20:00,300
+mas deve surgir da natureza da atividade em si.
+
+214
+00:20:00,550 --> 00:20:04,070
+Acredar paixão, valor social, criatividade.
+
+215
+00:20:04,950 --> 00:20:09,190
+A abordagem de Pitchman, da Gênese, escreve-se de forma brilhante.
+
+216
+00:20:09,650 --> 00:20:18,010
+Com base nessa abordagem, pode-se dizer que a resposta dos hackers à questão levantada por Santo Agostinho é a de que Deus, sendo um ser perfeito,
+
+217
+00:20:18,300 --> 00:20:21,040
+Não precisava fazer nada, mas queria criar.
+
+218
+00:20:21,300 --> 00:20:25,760
+De acordo com o posicionamento dos hackers, a criatividade é um valor intrínseco.
+
+219
+00:20:26,150 --> 00:20:36,190
+Para descrever sua psicologia, o início da gênese deveria ser lido não como uma descrição de criação do mundo, mas menos grandiosamente, como a experiência da ação criativa.
+
+220
+00:20:37,810 --> 00:20:39,250
+e a terra não tinha forma
+
+221
+00:20:39,250 --> 00:20:40,110
+e era vazia
+
+222
+00:20:40,110 --> 00:20:42,290
+e a escuridão estava sobre as profundezas
+
+223
+00:20:42,290 --> 00:20:45,110
+o Espírito de Deus moveu-se sobre a face das águas
+
+224
+00:20:45,110 --> 00:20:46,210
+e Deus disse
+
+225
+00:20:46,210 --> 00:20:47,410
+faça-se a luz
+
+226
+00:20:47,410 --> 00:20:48,290
+e a luz se fez
+
+227
+00:20:48,600 --> 00:20:50,620
+E Deus viu a luz, e ela era boa.
+
+228
+00:20:52,150 --> 00:20:57,770
+Na Gênesis, quando do momento em que a ideia criativa chegou para transformar a escuridão na luz,
+
+229
+00:20:58,210 --> 00:21:00,950
+Deus exclamou como qualquer outro artista criativo.
+
+230
+00:21:01,350 --> 00:21:10,950
+Sim, aí está. Ele não é qualquer um, ele é ele. Por um momento ele se sentiu orgulhoso. Bem, acho que sou bom fazendo isso.
+
+231
+00:21:12,300 --> 00:21:21,060
+A gênese pode ser vista como uma narrativa do tipo de atividade que ocorre em termos de sua própria criatividade.
+
+232
+00:21:21,500 --> 00:21:24,460
+Nela, os talentos são utilizados como imaginação.
+
+233
+00:21:24,850 --> 00:21:30,810
+Ela se reflete a alegria que uma pessoa sente ao surpreender-se e superar-se todos os dias.
+
+234
+00:21:31,210 --> 00:21:33,810
+Deus surge com uma ideia ainda mais extraordinária.
+
+235
+00:21:34,030 --> 00:21:36,090
+Que tal criar criaturas bípedes sem pelos?
+
+236
+00:21:36,550 --> 00:21:45,670
+E ele fica tão entusiasmado com a criação de um mundo para outros, que está pronto a passar seis noites seguidas sem dormir, descansando apenas no sétimo dia.
+
+237
+00:21:46,250 --> 00:21:55,330
+Por causa dessa ênfase na criatividade, a ética dos hackers deve ser, em última análise, considerada diferente tanto da ética do protestantismo quanto da do...
+
+238
+00:21:55,650 --> 00:21:57,710
+pré-protestantismo. De acordo
+
+239
+00:21:57,710 --> 00:21:59,770
+com a ética dos hackers, o sentido da vida
+
+240
+00:21:59,770 --> 00:22:01,890
+não é a sexta-feira, mas também
+
+241
+00:22:01,890 --> 00:22:03,850
+não é o domingo. Os hackers
+
+242
+00:22:03,850 --> 00:22:06,030
+se posicionam entre a cultura da sexta-feira
+
+243
+00:22:06,550 --> 00:22:14,670
+e do domingo, e são, por esse motivo, representantes de um espírito completamente novo, cujo significado apenas começamos a compreender.
+
+244
+00:22:16,000 --> 00:22:18,580
+Fim do capítulo 7.
+
